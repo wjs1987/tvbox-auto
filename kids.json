@@ -18,10 +18,10 @@
       "timeout": 15
     },
     {
-      "key": "src599",
+      "key": "sf23da7d8",
       "name": "极速 零一",
-      "type": 1,
-      "api": "https://ww96.taiee.xyz/api.php/provide/vod/",
+      "type": 0,
+      "api": "https://ww96.taiee.xyz/api.php/provide/vod/at/xml/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -234,6 +234,16 @@
       "timeout": 15
     },
     {
+      "key": "srcX6",
+      "name": "hsckzy",
+      "type": 0,
+      "api": "https://hsckzy.xyz/api.php/provide/vod/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
       "key": "srcX7",
       "name": "subozy",
       "type": 0,
@@ -381,10 +391,10 @@
       "timeout": 15
     },
     {
-      "id": "70",
-      "key": "src319",
-      "name": "森林资源",
-      "api": "https://slapibf.com/api.php/provide/vod/",
+      "id": "69",
+      "key": "src318",
+      "name": "滴滴资源",
+      "api": "https://api.ddapi.cc/api.php/provide/vod/",
       "playUrl": "",
       "search": 1,
       "group": "影视",
@@ -407,10 +417,10 @@
       "timeout": 15
     },
     {
-      "id": "69",
-      "key": "src318",
-      "name": "滴滴资源",
-      "api": "https://api.ddapi.cc/api.php/provide/vod/",
+      "id": "70",
+      "key": "src319",
+      "name": "森林资源",
+      "api": "https://slapibf.com/api.php/provide/vod/",
       "playUrl": "",
       "search": 1,
       "group": "影视",
@@ -427,6 +437,39 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src563",
+      "name": "牛牛资源",
+      "type": 0,
+      "api": "https://api.niuniuzy.me/api.php/provide/vod/at/xml",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src557",
+      "name": "U酷资源",
+      "type": 0,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/at/xmlsea",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src610",
+      "name": "豆瓣",
+      "type": 3,
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "searchable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src987",
+      "name": "腾腾 视频",
+      "type": 3,
+      "api": "https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js",
       "timeout": 15
     },
     {
@@ -456,23 +499,6 @@
       "timeout": 15
     },
     {
-      "key": "src557",
-      "name": "U酷资源",
-      "type": 0,
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/at/xmlsea",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src610",
-      "name": "豆瓣",
-      "type": 3,
-      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
-      "searchable": 1,
-      "timeout": 15
-    },
-    {
       "key": "src785",
       "name": "采集 合集",
       "type": 3,
@@ -496,13 +522,6 @@
       "api": "https://api.wujinapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src987",
-      "name": "腾腾 视频",
-      "type": 3,
-      "api": "https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js",
       "timeout": 15
     },
     {

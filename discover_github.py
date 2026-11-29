@@ -260,7 +260,7 @@ def main():
 
     merged_sites = list(sites.values())
     if len(merged_sites) > MAX_ACC:
-        merged_sites.sort(key=lambda r: -(r.get("_gh_seen") or ""))
+        merged_sites.sort(key=lambda r: str(r.get("_gh_seen") or r.get("_gh_added") or ""), reverse=True)
         merged_sites = merged_sites[:MAX_ACC]
     merged = {"name": "GitHub累计发现",
               "sites": merged_sites,

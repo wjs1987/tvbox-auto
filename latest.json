@@ -5,7 +5,7 @@
       "key": "srcX4",
       "name": "iqiyizy",
       "type": 0,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -150,6 +150,16 @@
       "timeout": 15
     },
     {
+      "key": "srcX9",
+      "name": "如意资源",
+      "type": 0,
+      "api": "https://bycj.rytvapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
       "key": "sb501e306",
       "name": "apibdzy",
       "type": 0,
@@ -160,13 +170,16 @@
       "timeout": 15
     },
     {
-      "key": "sd3f31183",
-      "name": "百度 采集",
-      "type": 0,
-      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
+      "id": "40",
+      "key": "src289",
+      "name": "百度资源",
+      "api": "https://api.apibdzy.com/api.php/provide/vod/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
+      "type": 1,
+      "ext": "",
+      "isActive": true,
       "timeout": 15
     },
     {
@@ -313,22 +326,59 @@
       "timeout": 15
     },
     {
-      "key": "src498",
-      "name": "360资源",
+      "key": "src484",
+      "name": "360 采集 荐片",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/?ac=list",
+      "api": "https://360zy.com/api.php/provide/vod?",
       "searchable": 1,
+      "changeable": 1,
+      "categories": [
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "古装片",
+        "悬疑片",
+        "犯罪片",
+        "灾难片",
+        "国产剧",
+        "香港剧",
+        "韩国剧",
+        "欧美剧",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "欧美动漫",
+        "日韩动漫",
+        "现代都市",
+        "脑洞悬疑",
+        "年代穿越",
+        "古装仙侠",
+        "女频恋爱",
+        "成长逆袭",
+        "反转爽剧"
+      ],
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 15
     },
     {
-      "key": "src517",
+      "key": "src492",
       "name": "魔都资源",
       "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15
     },
     {
@@ -375,17 +425,6 @@
       "timeout": 15
     },
     {
-      "key": "src520",
-      "name": "猫眼影视",
-      "type": 1,
-      "api": "https://api.maoyanapi.top/api.php/provide/vod/from/mym3u8/at/json",
-      "playUrl": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
       "key": "src523",
       "name": "猫眼资源",
       "type": 1,
@@ -395,10 +434,10 @@
       "timeout": 15
     },
     {
-      "key": "src502",
-      "name": "嘿嘿 采集",
+      "key": "src520",
+      "name": "猫眼影视",
       "type": 1,
-      "api": "https://api.heiapi.cc/api.php/provide/vod/",
+      "api": "https://api.maoyanapi.top/api.php/provide/vod/from/mym3u8/at/json",
       "playUrl": "",
       "searchable": 1,
       "quickSearch": 1,
@@ -417,10 +456,21 @@
       "timeout": 15
     },
     {
-      "id": "69",
-      "key": "src318",
-      "name": "滴滴资源",
-      "api": "https://api.ddapi.cc/api.php/provide/vod/",
+      "key": "src502",
+      "name": "嘿嘿 采集",
+      "type": 1,
+      "api": "https://api.heiapi.cc/api.php/provide/vod/",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "id": "62",
+      "key": "src311",
+      "name": "桃花资源",
+      "api": "https://thzy1.me/api.php/provide/vod/",
       "playUrl": "",
       "search": 1,
       "group": "影视",
@@ -430,10 +480,10 @@
       "timeout": 15
     },
     {
-      "id": "62",
-      "key": "src311",
-      "name": "桃花资源",
-      "api": "https://thzy1.me/api.php/provide/vod/",
+      "id": "69",
+      "key": "src318",
+      "name": "滴滴资源",
+      "api": "https://api.ddapi.cc/api.php/provide/vod/",
       "playUrl": "",
       "search": 1,
       "group": "影视",
@@ -453,70 +503,13 @@
       "timeout": 15
     },
     {
-      "key": "src491",
+      "key": "src596",
       "name": "无尽资源",
       "type": 1,
-      "api": "https://api.wujinapi.me/api.php/provide/vod/",
+      "api": "https://api.wujinapi.me/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 15
-    },
-    {
-      "id": "25",
-      "key": "src280",
-      "name": "最大资源",
-      "api": "https://api.zuidapi.com/api.php/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
-      "type": 1,
-      "ext": "",
-      "isActive": true,
-      "timeout": 15
-    },
-    {
-      "key": "src228",
-      "name": "影视 极速[直连]",
-      "type": 1,
-      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "categories": [
-        "欧美剧",
-        "香港剧",
-        "韩剧",
-        "日剧",
-        "马泰剧",
-        "动作片",
-        "爱情片",
-        "喜剧片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "记录片",
-        "动漫",
-        "内地剧",
-        "动画片",
-        "中国动漫",
-        "日本动漫",
-        "欧美动漫",
-        "综艺",
-        "台湾剧",
-        "体育赛事",
-        "大陆综艺",
-        "日韩综艺",
-        "港台综艺",
-        "欧美综艺",
-        "灾难片",
-        "悬疑片",
-        "犯罪片",
-        "奇幻片",
-        "短剧"
-      ],
-      "header": {
-        "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
-      },
       "timeout": 15
     },
     {
@@ -527,21 +520,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src612",
-      "name": "豆瓣",
-      "type": 3,
-      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
-      "searchable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src987",
-      "name": "腾腾 视频",
-      "type": 3,
-      "api": "https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js",
       "timeout": 15
     },
     {
@@ -562,6 +540,21 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src987",
+      "name": "腾腾 视频",
+      "type": 3,
+      "api": "https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js",
+      "timeout": 15
+    },
+    {
+      "key": "src612",
+      "name": "豆瓣",
+      "type": 3,
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "searchable": 1,
       "timeout": 15
     },
     {
@@ -635,6 +628,60 @@
       "style": {
         "type": "rect",
         "ratio": 1.597
+      },
+      "timeout": 15
+    },
+    {
+      "key": "src594",
+      "name": "最大资源",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src228",
+      "name": "影视 极速[直连]",
+      "type": 1,
+      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "categories": [
+        "欧美剧",
+        "香港剧",
+        "韩剧",
+        "日剧",
+        "马泰剧",
+        "动作片",
+        "爱情片",
+        "喜剧片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "记录片",
+        "动漫",
+        "内地剧",
+        "动画片",
+        "中国动漫",
+        "日本动漫",
+        "欧美动漫",
+        "综艺",
+        "台湾剧",
+        "体育赛事",
+        "大陆综艺",
+        "日韩综艺",
+        "港台综艺",
+        "欧美综艺",
+        "灾难片",
+        "悬疑片",
+        "犯罪片",
+        "奇幻片",
+        "短剧"
+      ],
+      "header": {
+        "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
       },
       "timeout": 15
     },
@@ -745,20 +792,20 @@
       "timeout": 15
     },
     {
-      "key": "src595",
-      "name": "樱花资源",
-      "type": 1,
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
+      "key": "src577",
+      "name": "U酷影视",
+      "type": 0,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 15
     },
     {
-      "key": "src577",
-      "name": "U酷影视",
-      "type": 0,
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
+      "key": "src595",
+      "name": "樱花资源",
+      "type": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -786,20 +833,20 @@
       "timeout": 10
     },
     {
-      "name": "直播源·live.fanmingming.c",
-      "url": "https://live.fanmingming.com/tv/m3u/ipv6.m3u",
+      "name": "直播源·38.75.136.137",
+      "url": "http://38.75.136.137:88/api/tvlist.php",
+      "ua": "okHttp/Mod-1.5.0.0",
+      "timeout": 10
+    },
+    {
+      "name": "直播源·develop202.github.",
+      "url": "https://develop202.github.io/migu_video/interface.txt",
       "ua": "okHttp/Mod-1.5.0.0",
       "timeout": 10
     },
     {
       "name": "直播源·raw.githubusercont",
       "url": "https://raw.githubusercontent.com/YanG-1989/m3u/refs/heads/main/Gather.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "timeout": 10
-    },
-    {
-      "name": "直播源·raw.githubusercont",
-      "url": "https://raw.githubusercontent.com/joevess/IPTV/refs/heads/main/home.m3u8",
       "ua": "okHttp/Mod-1.5.0.0",
       "timeout": 10
     }
@@ -884,3 +931,4 @@
     "cms.qdwght.com"
   ]
 }
+

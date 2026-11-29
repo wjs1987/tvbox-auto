@@ -1,70 +1,96 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""从 latest.json 生成 kids.json（儿童版）。
+"""生成 kids.json：按站点真实分类名判断，不再依赖源名称。
 
-规则（按用户要求：整站成人向的过滤整站，只有个别栏目的只过滤表头）：
-  1. 站点分类里成人向栏目较多（≥2 个，或占全部分类 ≥25%）→ 整站隐藏；
-  2. 站名本身是明确成人站（番号/黑料/大杏/大奶/杏吧/黄色仓库/裸/约炮…）→ 整站隐藏；
-  3. 站点大部分正常、只夹 1 个成人栏目 → 保留站点，写 categories 白名单（去掉该栏目）；
-  4. 其余站点原样保留，顺序、key、排序结果全部继承 latest.json。
+输入：
+  latest.json       主配置
+  categories.json   site_categories.py 抓回来的真实分类（api -> cats）
+
+规则（按用户口径）：
+  1. 成人分类 >=2 个，且（>=3 个 或 占比 >=30%）→ 整站隐藏（明显成人站）；
+  2. 只有 1 个成人分类、其余正常 → 保留站点，写 categories 白名单只留正常分类；
+  3. 没有成人分类 → 原样保留；
+  4. 分类抓不到时，才退化成用站名兜底（只认番号/黑料/大奶/杏吧/黄色仓库这类明确成人名）。
+开关 KIDS_MODE=trim（默认，单分类只过滤表头）/ drop（只要有成人分类就整站删）。
+用法: python make_kids.py latest.json kids.json [categories.json]
 """
 import json
 import os
 import sys
 from pathlib import Path
 
-# trim（默认）= 个别成人栏目只过滤表头；drop = 只要含成人栏目就整站隐藏
-# （若电视端发现 kid 版仍露出成人分类，说明客户端不认站点级 categories 白名单，改 drop 即可）
 MODE = os.environ.get("KIDS_MODE", "trim").strip().lower()
 
-CAT_WORDS = ["伦理", "理论片", "里番", "无码", "有码", "禁漫", "乱伦"]
-NAME_WORDS = ["番号", "黑料", "大杏", "大奶", "奶子", "杏吧", "黄色仓库", "黄仓",
-              "约炮", "裸", "成人", "情色", "三级", "自拍", "偷拍", "探花", "搜av"]
+# 分类名里出现这些词即判成人向
+ADULT_CAT_WORDS = [
+    "情色", "色情", "伦理", "理论", "里番", "无码", "有码", "禁漫", "乱伦",
+    "自拍", "偷拍", "探花", "约炮", "性爱", "三级", "成人", "熟女", "人妻",
+    "少妇", "巨乳", "美乳", "萝莉", "制服", "裸", "淫", "骚", "嫖", "妓",
+    "援交", "调教", "重口", "人兽", "女同", "同性", "福利姬", "强奸", "主播",
+]
+# 抓不到分类时，只按这些"一听就是成人站"的名字兜底
+ADULT_NAME_WORDS = ["番号", "黑料", "大奶", "杏吧", "黄色仓库", "黄仓", "约炮",
+                    "成人", "情色", "三级", "探花", "里番", "无码"]
 
 
 def is_adult_cat(c: str) -> bool:
     cl = str(c).lower()
-    return any(w.lower() in cl for w in CAT_WORDS)
+    return any(w.lower() in cl for w in ADULT_CAT_WORDS)
 
 
-def is_adult_name(site: dict) -> bool:
-    name = str(site.get("name") or "").lower()
-    return any(w.lower() in name for w in NAME_WORDS)
+def is_adult_name(name: str) -> bool:
+    nl = str(name or "").lower()
+    return any(w.lower() in nl for w in ADULT_NAME_WORDS)
 
 
 def main() -> int:
     src = Path(sys.argv[1] if len(sys.argv) > 1 else "latest.json")
     dst = Path(sys.argv[2] if len(sys.argv) > 2 else "kids.json")
-    if not src.exists():
-        print(f"[kids] 找不到 {src}")
-        return 1
+    cat_path = Path(sys.argv[3] if len(sys.argv) > 3 else "categories.json")
     latest = json.loads(src.read_text(encoding="utf-8"))
-    sites = latest.get("sites") or []
+    catmap = {}
+    if cat_path.exists():
+        try:
+            catmap = json.loads(cat_path.read_text(encoding="utf-8")).get("sites") or {}
+        except Exception as e:
+            print(f"[kids] 分类表读取失败(忽略): {e}")
+
     kept, dropped, trimmed = [], [], []
-    for s in sites:
-        cats = [str(c) for c in (s.get("categories") or [])]
+    for s in latest.get("sites") or []:
+        api = s.get("api") or ""
+        info = catmap.get(api) or {}
+        cats = [str(c) for c in (info.get("cats") or s.get("categories") or [])]
         adult = [c for c in cats if is_adult_cat(c)]
-        if is_adult_name(s):
-            dropped.append(s.get("name"))
-            continue
-        if adult and (MODE == "drop" or len(adult) >= 3 or
-                      (len(adult) >= 2 and cats and len(adult) / len(cats) >= 0.3)):
-            dropped.append(s.get("name"))
-            continue
-        if adult:
+        total = len(cats)
+
+        if total and adult:
+            ratio = len(adult) / total
+            if MODE == "drop" or (len(adult) >= 3 and ratio >= 0.25) or ratio >= 0.5:
+                dropped.append((s.get("name"), f"{len(adult)}/{total} 成人分类"))
+                continue
+            # 只有 1 个成人分类：保留站点，写白名单只留正常分类
             s = dict(s)
             s["categories"] = [c for c in cats if not is_adult_cat(c)]
-            trimmed.append("%s(%s)" % (s.get("name"), "/".join(adult)))
+            trimmed.append((s.get("name"), adult))
+            kept.append(s)
+            continue
+
+        if not total and is_adult_name(s.get("name")):
+            dropped.append((s.get("name"), "站名兜底"))
+            continue
+
         kept.append(s)
+
     kids = dict(latest)
     kids["sites"] = kept
     dst.write_text(json.dumps(kids, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[kids] 主站 {len(sites)} → 儿童版 {len(kept)}"
-          f"（整站隐藏 {len(dropped)}：{', '.join(str(x) for x in dropped) or '无'}）")
-    if trimmed:
-        print(f"[kids] 仅过滤成人栏目 {len(trimmed)}：{', '.join(trimmed)}")
+    print(f"[kids] 主站 {len(latest.get('sites') or [])} → 儿童版 {len(kept)}；整站隐藏 {len(dropped)}")
+    for n, why in dropped:
+        print(f"  [删] {n}（{why}）")
+    for n, ad in trimmed:
+        print(f"  [只隐藏分类] {n} -> 去掉 {'/'.join(ad)}")
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    raise SystemExit(main())

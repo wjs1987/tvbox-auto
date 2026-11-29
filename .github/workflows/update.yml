@@ -57,9 +57,14 @@ jobs:
         # 有些站 api 写成 /at/json，OK影视 type=0 用 XML 解析会白屏，自动改回 XML 出口
         run: python fix_xml.py latest.json
 
+      - name: Fetch site categories
+        # 配置里没有分类名，必须现场问接口（api?ac=list 的 class 字段）；
+        # 拿到真实分类后 kids 版才能按分类判断，而不是靠站名猜
+        run: python site_categories.py latest.json categories.json || true
+
       - name: Build kids.json
-        # 儿童版由主配置派生：只隐藏"整站成人向"的少量站点，其余顺序与排名全部继承
-        run: python make_kids.py latest.json kids.json
+        # 儿童版：成人分类多的整站删；只有个别成人分类的保留站点、写 categories 白名单
+        run: python make_kids.py latest.json kids.json categories.json
 
       - name: Merge live channels
         # 同名频道合并成一条，多线路用 # 串联（CCTV-1 只显示一个，卡了可切线路）

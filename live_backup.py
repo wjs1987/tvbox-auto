@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""给央视/卫视频道补 1-3 条"备线"（来自其他公开列表，未做速度实测，仅作切换备选）。
+已实测的主线排第一，备线追加在后面；同一频道最多 4 条。"""
+import re
+import sys
+import urllib.request
+
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0"}
+LISTS = [
+    "https://ghproxy.net/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+    "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u",
+    "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+]
+TARGET_GROUPS = ("央视频道", "卫视频道")
+MAX_LINES = 4
+
+
+def key(name):
+    s = re.sub(r"\s+", "", name)
+    s = re.sub(r"(综合|高清|超清|蓝光|HD|频道|台)$", "", s, flags=re.I)
+    s = re.sub(r"(高清|超清|蓝光|HD)$", "", s, flags=re.I)
+    m = re.match(r"(?i)^CCTV-?(\d+\+?)$", s)
+    if m:
+        return "CCTV-" + m.group(1)
+    return s.lower()
+
+
+def fetch(u):
+    req = urllib.request.Request(u, headers=UA)
+    with urllib.request.urlopen(req, timeout=15) as r:
+        return r.read(3_000_000).decode("utf-8", "ignore")
+
+
+def main(path="live.txt"):
+    backups = {}
+    for u in LISTS:
+        try:
+            body = fetch(u)
+        except Exception as e:
+            print("[备线] 拉取失败 {} ({})".format(u, e))
+            continue
+        name = None
+        for line in body.splitlines():
+            line = line.strip()
+            if line.startswith("#EXTINF"):
+                name = line.rsplit(",", 1)[-1].strip()
+            elif line.startswith("http") and name:
+                backups.setdefault(key(name), set()).add(line)
+                name = None
+
+    out = []
+    group = None
+    added = 0
+    for line in open(path, encoding="utf-8").read().splitlines():
+        line = line.rstrip()
+        if line.endswith("#genre#"):
+            group = line[:-7].strip().strip(",")
+            out.append(line)
+            continue
+        if "," not in line or not re.match(r"^[^#].*,\s*https?://", line):
+            out.append(line)
+            continue
+        name, urls = line.split(",", 1)
+        parts = [u for u in urls.split("#") if u]
+        if group in TARGET_GROUPS and len(parts) < MAX_LINES:
+            extra = [u for u in backups.get(key(name), []) if u not in parts]
+            for u in extra[: MAX_LINES - len(parts)]:
+                parts.append(u)
+                added += 1
+        out.append("{},{}".format(name, "#".join(parts)))
+    open(path, "w", encoding="utf-8").write("\n".join(out) + "\n")
+    print("[备线] 追加 {} 条备线".format(added))
+
+
+if __name__ == "__main__":
+    main(sys.argv[1] if len(sys.argv) > 1 else "live.txt")

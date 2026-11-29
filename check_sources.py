@@ -507,8 +507,9 @@ def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, liv
                 continue
         s = dict(s)
         s["name"] = cn
-        s.pop("_src", None)
-        s.pop("_spider", None)
+        # 去掉所有内部标记字段（_src / _spider / _gh_key 等），只把 OK影视 认识的字段写进配置
+        for _k in [k for k in list(s.keys()) if k.startswith("_")]:
+            s.pop(_k, None)
         s.setdefault("timeout", 15)
         # key 必须非空且唯一，否则 OK影视 配置校验直接失败（聚合站抓来的站经常没有 key）
         k = str(s.get("key") or "").strip()
@@ -989,6 +990,32 @@ def auto_mode(args):
                 print(f"  {i}/{len(futs)}")
     alive_sites = [r for r in site_results if r["ok"]]
     dead_sites = [r for r in site_results if not r["ok"]]
+
+    # GitHub 累计源的健康记录：连续 3 次测不过的，由 discover_github.py 下一轮剔除
+    try:
+        hp = Path("github_health.json")
+        health = json.loads(hp.read_text(encoding="utf-8")) if hp.exists() else {}
+        for r in site_results:
+            s = r["site"]
+            if s.get("_src") != "github":
+                continue
+            k = (s.get("_gh_key") or (s.get("api") or "").lower()
+                 .replace("https://", "").replace("http://", "").split("?")[0].rstrip("/"))
+            if not k:
+                continue
+            rec = health.get(k) or {"fail": 0, "ok": 0}
+            if r["ok"]:
+                rec["fail"] = 0
+                rec["ok"] = rec.get("ok", 0) + 1
+            else:
+                rec["fail"] = rec.get("fail", 0) + 1
+            rec["t"] = time.strftime("%Y-%m-%d")
+            health[k] = rec
+        hp.write_text(json.dumps(health, ensure_ascii=False), encoding="utf-8")
+        bad = sum(1 for v in health.values() if v.get("fail", 0) >= 3)
+        print(f"[健康] GitHub 源记录 {len(health)} 条，其中待淘汰 {bad} 个")
+    except Exception as e:
+        print(f"[健康] 记录失败（忽略）: {e}")
 
     print("[检测] 直播频道并发测试...")
     ch_results = []

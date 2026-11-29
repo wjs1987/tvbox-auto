@@ -1209,24 +1209,10 @@ def auto_mode(args):
         }]
         print("[直播] lives 固定指向自建 live.txt")
 
-    # 自建直播后面再挂几个本轮实测最快的直播源文件（GitHub 搜到的仓库里带的 m3u/txt），
-    # 只取 3 秒内能打开的，避免点进去转圈；自建那份永远排第一。
-    try:
-        extra = []
-        for ref in alive_refs:
-            u = (ref or {}).get("url") or ""
-            if not u.startswith("http") or u.endswith("live.txt"):
-                continue
-            host = urllib.parse.urlsplit(u).hostname or "live"
-            extra.append({"name": f"直播源·{host[:18]}", "url": u,
-                          "ua": "okHttp/Mod-1.5.0.0", "timeout": 10})
-            if len(extra) >= 3:
-                break
-        if extra:
-            latest["lives"] = latest["lives"] + extra
-            print(f"[直播] 追加实测可用的外部直播源 {len(extra)} 个")
-    except Exception as e:
-        print(f"[直播] 追加外部直播源失败(忽略): {e}")
+    # 只保留「自建直播」一个入口：家里老人不需要在多个直播源之间切换。
+    # 之前这里会把 GitHub 搜到的外部 m3u/txt 也挂上来（"直播源·xxx"），
+    # 导致 OK影视 的直播列表出现 2-3 个入口，已移除，改由 live.txt 内部做同频道多线路。
+
 
     # 生成超级源静态目录（边缘函数直接秒级加载，不再实时聚合）
     try:

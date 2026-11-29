@@ -130,12 +130,13 @@
       "timeout": 15
     },
     {
-      "key": "src515",
+      "key": "src490",
       "name": "魔都资源",
       "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15
     },
     {
@@ -146,16 +147,6 @@
       "quickSearch": 1,
       "searchable": 1,
       "changeable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src320",
-      "name": "玉兔资源",
-      "type": 0,
-      "api": "https://apiyutu.com/api.php/provide/vod/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "timeout": 15
     },
     {
@@ -235,28 +226,31 @@
       "timeout": 15
     },
     {
+      "id": "142",
       "key": "src390",
       "name": "CK资源采集接口",
-      "type": 0,
       "api": "https://ckzy.me/api.php/provide/vod/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
+      "type": 0,
+      "ext": "",
+      "isActive": true,
       "timeout": 15
     },
     {
       "key": "src403",
       "name": "Ck资源",
-      "type": 0,
-      "api": "https://ckzy.me/api.php/provide/vod/at/xml/",
+      "type": 1,
+      "api": "https://ckzy.me/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
+      "filterable": 0,
       "timeout": 15
     },
     {
-      "key": "sa1bcf0df",
-      "name": "天涯API",
+      "key": "src353",
+      "name": "天涯影视资源网采集接口",
       "type": 0,
       "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
@@ -352,6 +346,17 @@
       "timeout": 15
     },
     {
+      "key": "src518",
+      "name": "猫眼影视",
+      "type": 1,
+      "api": "https://api.maoyanapi.top/api.php/provide/vod/from/mym3u8/at/json",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
       "key": "src521",
       "name": "猫眼资源",
       "type": 1,
@@ -361,10 +366,10 @@
       "timeout": 15
     },
     {
-      "key": "src518",
-      "name": "猫眼影视",
+      "key": "src500",
+      "name": "嘿嘿 采集",
       "type": 1,
-      "api": "https://api.maoyanapi.top/api.php/provide/vod/from/mym3u8/at/json",
+      "api": "https://api.heiapi.cc/api.php/provide/vod/",
       "playUrl": "",
       "searchable": 1,
       "quickSearch": 1,
@@ -383,14 +388,16 @@
       "timeout": 15
     },
     {
-      "key": "src500",
-      "name": "嘿嘿 采集",
-      "type": 1,
-      "api": "https://api.heiapi.cc/api.php/provide/vod/",
+      "id": "69",
+      "key": "src318",
+      "name": "滴滴资源",
+      "api": "https://api.ddapi.cc/api.php/provide/vod/",
       "playUrl": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
+      "search": 1,
+      "group": "影视",
+      "type": 1,
+      "ext": "",
+      "isActive": true,
       "timeout": 15
     },
     {
@@ -407,16 +414,13 @@
       "timeout": 15
     },
     {
-      "id": "69",
-      "key": "src318",
-      "name": "滴滴资源",
-      "api": "https://api.ddapi.cc/api.php/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
+      "key": "360资源",
+      "name": "360 采集",
       "type": 1,
-      "ext": "",
-      "isActive": true,
+      "api": "https://360zy.com/api.php/seaxml/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15
     },
     {
@@ -430,6 +434,32 @@
       "timeout": 15
     },
     {
+      "key": "魔都资源",
+      "name": "魔都 动漫",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src229",
+      "name": "影视 建安",
+      "type": 1,
+      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "style": {
+        "type": "rect",
+        "ratio": 1.33
+      },
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "playerType": 2,
+      "timeout": 15
+    },
+    {
       "key": "src592",
       "name": "最大资源",
       "type": 1,
@@ -437,6 +467,30 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src569",
+      "name": "鸭鸭资源",
+      "type": 1,
+      "api": "https://cj.yayazy.net/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src610",
+      "name": "豆瓣",
+      "type": 3,
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "searchable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src987",
+      "name": "腾腾 视频",
+      "type": 3,
+      "api": "https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js",
       "timeout": 15
     },
     {
@@ -484,60 +538,10 @@
       "timeout": 15
     },
     {
-      "key": "src569",
-      "name": "鸭鸭资源",
-      "type": 1,
-      "api": "https://cj.yayazy.net/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src610",
-      "name": "豆瓣",
-      "type": 3,
-      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
-      "searchable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src987",
-      "name": "腾腾 视频",
-      "type": 3,
-      "api": "https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js",
-      "timeout": 15
-    },
-    {
-      "key": "src229",
-      "name": "影视 建安",
-      "type": 1,
-      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "playerType": 2,
-      "timeout": 15
-    },
-    {
       "key": "srcX1",
       "name": "souavzy",
       "type": 0,
       "api": "https://api.souavzy.vip/api.php/provide/vod/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "srcX3",
-      "name": "apilsbzy",
-      "type": 0,
-      "api": "https://apilsbzy1.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,

@@ -287,10 +287,9 @@
       "key": "src490",
       "name": "魔都资源",
       "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "timeout": 15
     },
     {
@@ -385,6 +384,19 @@
       "timeout": 15
     },
     {
+      "id": "69",
+      "key": "src318",
+      "name": "滴滴资源",
+      "api": "https://api.ddapi.cc/api.php/provide/vod/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
+      "type": 1,
+      "ext": "",
+      "isActive": true,
+      "timeout": 15
+    },
+    {
       "id": "70",
       "key": "src319",
       "name": "森林资源",
@@ -405,7 +417,7 @@
       "playUrl": "",
       "search": 1,
       "group": "影视",
-      "type": 1,
+      "type": 0,
       "ext": "",
       "isActive": true,
       "timeout": 15
@@ -691,7 +703,7 @@
       "timeout": 15
     },
     {
-      "key": "src509",
+      "key": "src507",
       "name": "非凡影视",
       "type": 1,
       "api": "http://ffzy5.tv/api.php/provide/vod/?ac=list",

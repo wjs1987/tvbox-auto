@@ -1,85 +1,13 @@
 {
- "updated": "2026-11-29T15:49:44+08:00",
+ "updated": "2026-11-29T16:09:01+08:00",
  "active_total": 60,
  "new_total": 20,
  "items": [
   {
-   "name": "[1216ms|123] 无尽资源",
-   "api": "https://api.wujinapi.me/api.php/provide/vod/",
+   "name": "豪华资源网采集接口地址",
+   "api": "https://hhzyapi.com/api.php/provide/vod/at/xml/",
    "kind": "active",
-   "key": "src594"
-  },
-  {
-   "name": "[117ms|我的] 无尽COM",
-   "api": "https://api.wujinapi.com/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src568"
-  },
-  {
-   "name": "[58ms|noimank] 💥豆瓣",
-   "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
-   "kind": "active",
-   "key": "src610"
-  },
-  {
-   "name": "[163ms|直播] 采集｜合集",
-   "api": "https://pan.vma.cc/pan/down.php/ec67b9045d393737f073d2c9365533f0.js",
-   "kind": "active",
-   "key": "src785"
-  },
-  {
-   "name": "hsckzy",
-   "api": "https://hsckzy.xyz/api.php/provide/vod/at/xml/",
-   "kind": "active",
-   "key": "srcX6"
-  },
-  {
-   "name": "🍀｜360｜采集",
-   "api": "https://360zy.com/api.php/seaxml/vod/",
-   "kind": "active",
-   "key": "360资源"
-  },
-  {
-   "name": "极速资源",
-   "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
-   "kind": "active",
-   "key": "src283"
-  },
-  {
-   "name": "[58ms|noimank] 💥360",
-   "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "kind": "active",
-   "key": "src628"
-  },
-  {
-   "name": "影视 | 建安",
-   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
-   "kind": "active",
-   "key": "src229"
-  },
-  {
-   "name": "hongniuzy",
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/at/xml/",
-   "kind": "active",
-   "key": "s49f59375"
-  },
-  {
-   "name": "滴滴资源",
-   "api": "https://api.ddapi.cc/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src318"
-  },
-  {
-   "name": "[1216ms|123] 最大资源",
-   "api": "https://api.zuidapi.com/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src592"
-  },
-  {
-   "name": "[117ms|我的] 猫眼资源",
-   "api": "https://api.maoyanapi.top/api.php/provide/vod",
-   "kind": "active",
-   "key": "src521"
+   "key": "src381"
   },
   {
    "name": "apibdzy",
@@ -88,46 +16,28 @@
    "key": "sd3f31183"
   },
   {
-   "name": "番号资源",
-   "api": "http://fhapi9.com/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src332"
-  },
-  {
-   "name": "豪华资源网采集接口地址",
-   "api": "https://hhzyapi.com/api.php/provide/vod/at/xml/",
-   "kind": "active",
-   "key": "src381"
-  },
-  {
-   "name": "[117ms|我的] 鸭鸭资源",
-   "api": "https://cj.yayazy.net/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src569"
-  },
-  {
-   "name": "[55ms|apple] 巨量资源网",
-   "api": "https://api.juliang.live/api/provide/vod/at/xml/",
-   "kind": "active",
-   "key": "src536"
-  },
-  {
-   "name": "桃花资源",
-   "api": "https://thzy1.me/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src311"
-  },
-  {
-   "name": "[739ms|软件] 腾腾｜视频",
-   "api": "https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js",
-   "kind": "active",
-   "key": "src987"
-  },
-  {
    "name": "[136ms|https://clun.top/fun.json] 火速 | 采集",
    "api": "https://api.huosuapi.cc/api.php/provide/vod/",
    "kind": "active",
    "key": "src510"
+  },
+  {
+   "name": "[58ms|noimank] 💥豆瓣",
+   "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+   "kind": "active",
+   "key": "src610"
+  },
+  {
+   "name": "[58ms|noimank] 💥360",
+   "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "kind": "active",
+   "key": "src628"
+  },
+  {
+   "name": "[1216ms|123] 最大资源",
+   "api": "https://api.zuidapi.com/api.php/provide/vod/",
+   "kind": "active",
+   "key": "src592"
   },
   {
    "name": "[136ms|https://clun.top/fun.json] 嘿嘿 | 采集",
@@ -136,34 +46,28 @@
    "key": "src500"
   },
   {
-   "name": "番号资源(卡切)",
-   "api": "http://fhapi9.com/api.php/provide/vod/at/json",
-   "kind": "active",
-   "key": "番号资源"
-  },
-  {
-   "name": "[1155ms|https://www.ls660.com/TV/feimao.json] 📚┃儿童┃启蒙",
-   "api": "https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-   "kind": "active",
-   "key": "src1023"
-  },
-  {
-   "name": "[120ms|5] 猫眼影视",
-   "api": "https://api.maoyanapi.top/api.php/provide/vod/from/mym3u8/at/json",
-   "kind": "active",
-   "key": "src518"
-  },
-  {
    "name": "搜av资源站采集接口",
    "api": "https://api.souavzy.vip/api.php/provide/vod/at/xml/",
    "kind": "active",
    "key": "src361"
   },
   {
-   "name": "[1475ms|xn--6orr3pi6g9uu] 极速┃零一",
-   "api": "https://ww96.taiee.xyz/api.php/provide/vod/",
+   "name": "番号资源(卡切)",
+   "api": "http://fhapi9.com/api.php/provide/vod/at/json",
    "kind": "active",
-   "key": "src599"
+   "key": "番号资源"
+  },
+  {
+   "name": "桃花资源",
+   "api": "https://thzy1.me/api.php/provide/vod/",
+   "kind": "active",
+   "key": "src311"
+  },
+  {
+   "name": "hongniuzy",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/at/xml/",
+   "kind": "active",
+   "key": "s49f59375"
   },
   {
    "name": "🤣魔都┃动漫",
@@ -172,10 +76,100 @@
    "key": "魔都资源"
   },
   {
+   "name": "[55ms|apple] 巨量资源网",
+   "api": "https://api.juliang.live/api/provide/vod/at/xml/",
+   "kind": "active",
+   "key": "src536"
+  },
+  {
+   "name": "[739ms|软件] 腾腾｜视频",
+   "api": "https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js",
+   "kind": "active",
+   "key": "src987"
+  },
+  {
+   "name": "[1475ms|xn--6orr3pi6g9uu] 极速┃零一",
+   "api": "https://ww96.taiee.xyz/api.php/provide/vod/",
+   "kind": "active",
+   "key": "src599"
+  },
+  {
+   "name": "[117ms|我的] 猫眼资源",
+   "api": "https://api.maoyanapi.top/api.php/provide/vod",
+   "kind": "active",
+   "key": "src521"
+  },
+  {
+   "name": "番号资源",
+   "api": "http://fhapi9.com/api.php/provide/vod/",
+   "kind": "active",
+   "key": "src332"
+  },
+  {
+   "name": "滴滴资源",
+   "api": "https://api.ddapi.cc/api.php/provide/vod/",
+   "kind": "active",
+   "key": "src318"
+  },
+  {
+   "name": "[1216ms|123] 无尽资源",
+   "api": "https://api.wujinapi.me/api.php/provide/vod/",
+   "kind": "active",
+   "key": "src594"
+  },
+  {
+   "name": "🍀｜360｜采集",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "kind": "active",
+   "key": "360资源"
+  },
+  {
+   "name": "影视 | 建安",
+   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+   "kind": "active",
+   "key": "src229"
+  },
+  {
+   "name": "[117ms|我的] 鸭鸭资源",
+   "api": "https://cj.yayazy.net/api.php/provide/vod/",
+   "kind": "active",
+   "key": "src569"
+  },
+  {
+   "name": "hsckzy",
+   "api": "https://hsckzy.xyz/api.php/provide/vod/at/xml/",
+   "kind": "active",
+   "key": "srcX6"
+  },
+  {
+   "name": "[120ms|5] 猫眼影视",
+   "api": "https://api.maoyanapi.top/api.php/provide/vod/from/mym3u8/at/json",
+   "kind": "active",
+   "key": "src518"
+  },
+  {
    "name": "[117ms|我的] 牛牛资源",
    "api": "https://api.niuniuzy.me/api.php/provide/vod/at/xml",
    "kind": "active",
    "key": "src563"
+  },
+  {
+   "name": "[117ms|我的] 无尽COM",
+   "api": "https://api.wujinapi.com/api.php/provide/vod/",
+   "kind": "active",
+   "key": "src568"
+  },
+  {
+   "name": "[163ms|直播] 采集｜合集",
+   "api": "https://pan.vma.cc/pan/down.php/ec67b9045d393737f073d2c9365533f0.js",
+   "kind": "active",
+   "key": "src785"
+  },
+  {
+   "name": "[1155ms|https://www.ls660.com/TV/feimao.json] 📚┃儿童┃启蒙",
+   "api": "https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
+   "kind": "active",
+   "key": "src1023"
   },
   {
    "name": "[117ms|我的] U酷资源",
@@ -364,6 +358,12 @@
    "key": "src319"
   },
   {
+   "name": "[1216ms|123] 360资源",
+   "api": "https://360zy.com/api.php/provide/vod/",
+   "kind": "active",
+   "key": "src496"
+  },
+  {
    "name": "🎥┃豪华┃资源",
    "api": "https://hhzyapi.com/api.php/provide/vod/",
    "kind": "new",
@@ -424,10 +424,10 @@
    "key": "src227"
   },
   {
-   "name": "🐉┃索尼┃高清",
+   "name": "🎥┃索尼┃资源",
    "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
    "kind": "new",
-   "key": "src106"
+   "key": "src31"
   },
   {
    "name": "[1216ms|123] C K 资源",

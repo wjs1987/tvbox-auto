@@ -861,7 +861,8 @@ def auto_mode(args):
     print(f"[检测] 直播源引用存活 {len(ref_results)}/{len(ref_deduped)}，精选最快 {len(alive_refs)} 个")
 
     # ===== 点播源分拣：可播性优先 → 片单量 → 速度，只留前 top 个 =====
-    good = [r for r in alive_sites if r["play"] is not False]  # play False 已在检测时标记失效
+    good = [r for r in alive_sites if r["play"] is not False
+            and not is_home_dead(r["site"])]  # play False 失效；家庭实测不可用的源（含 type 3）一律不进候选
     good.sort(key=lambda r: (r["play"] is not True, -min(r["count"], 50), -(r.get("cdn_speed") or 0), r["ms"] or 99999))
     selected_sites = []
     seen_cn = set()

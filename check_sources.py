@@ -620,6 +620,26 @@ HOME_DEAD_APIS = [
 
 
 _REGISTRY_EXCLUDED = None
+_GATE_DEAD = None
+
+
+def _gate_dead() -> set:
+    """site_gate.json 里结构判死的源（HTML冒充JS、源已下架等），自动排除，无需人工加名单。"""
+    global _GATE_DEAD
+    if _GATE_DEAD is None:
+        _GATE_DEAD = set()
+        try:
+            from pathlib import Path as _P
+            p = _P("site_gate.json")
+            if p.exists():
+                d = json.loads(p.read_text(encoding="utf-8"))
+                _GATE_DEAD = {_norm_api_key(k) for k, v in (d.get("sites") or {}).items()
+                              if v.get("verdict") == "dead"}
+                if _GATE_DEAD:
+                    print(f"[闸门] 结构性判死 {len(_GATE_DEAD)} 条，自动排除")
+        except Exception as e:
+            print(f"[闸门] site_gate.json 读取失败(忽略): {e}")
+    return _GATE_DEAD
 
 
 def _norm_api_key(u: str) -> str:
@@ -650,7 +670,7 @@ def is_home_dead(site: dict) -> bool:
     api = str(site.get("api") or "").strip().rstrip("/")
     if any(api == str(d).strip().rstrip("/") for d in HOME_DEAD_APIS):
         return True
-    return _norm_api_key(api) in _registry_excluded()
+    return _norm_api_key(api) in _registry_excluded() or _norm_api_key(api) in _gate_dead()
 
 
 def write_report(path, alive_sites, dead_sites, alive_ch, dead_ch, crawl_failed, crawl_stats, selected_sites):

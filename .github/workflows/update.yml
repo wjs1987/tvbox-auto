@@ -62,9 +62,15 @@ jobs:
         # 拿到真实分类后 kids 版才能按分类判断，而不是靠站名猜
         run: python site_categories.py latest.json categories.json || true
 
+      - name: Site gate check
+        # 统一准入体检：按“接口结构与内容形态”判定每个源（JS 必须是 JS、CMS 必须返回 JSON/XML、
+        # 下架/HTML 冒充/缺站点定义一律不合格），dead 自动排除、unknown 不进儿童版，
+        # 不再靠“发现一个拉黑一个”的站名黑名单
+        run: python site_gate.py latest.json site_gate.json || true
+
       - name: Build kids.json
         # 儿童版：成人分类多的整站删；只有个别成人分类的保留站点、写 categories 白名单
-        run: python make_kids.py latest.json kids.json categories.json
+        run: python make_kids.py latest.json kids.json categories.json site_gate.json
 
       - name: Merge live channels
         # 同名频道合并成一条，多线路用 # 串联（CCTV-1 只显示一个，卡了可切线路）
@@ -109,6 +115,6 @@ jobs:
         # jsDelivr 对 @main 分支有静态缓存（实测能落后 9~10 小时），配置更新后不主动刷新，
         # 用 jsDelivr 地址的客户端会拿到旧配置。
         run: |
-          for f in latest.json kids.json live.txt registry.json test_queue.json home_speed_rank.json; do
+          for f in latest.json kids.json live.txt registry.json test_queue.json home_speed_rank.json site_gate.json; do
             curl -fsS --max-time 20 "https://purge.jsdelivr.net/gh/WJS1987/tvbox-auto@main/$f" >/dev/null 2>&1 || true
           done

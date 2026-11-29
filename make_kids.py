@@ -12,7 +12,11 @@
   3. 没有成人分类 → 原样保留；
   4. 分类抓不到时，才退化成用站名兜底（只认番号/黑料/大奶/杏吧/黄色仓库这类明确成人名）。
 开关 KIDS_MODE=trim（默认，单分类只过滤表头）/ drop（只要有成人分类就整站删）。
-用法: python make_kids.py latest.json kids.json [categories.json]
+准入（标准闸门 site_gate.json，第 4 个参数，缺省自动读取）：
+  dead（结构不符/已下架）与 unknown（无法判定，如内置爬虫、type3 缺站点定义）→ 不进儿童版；
+  suspect（网络抖动/机房被限）仍按分类判断，避免误杀好站；分类抓不到 → 也不进儿童版。
+  也就是“无法证明安全的一律不给孩子看”，不再靠站名黑名单逐个补。
+用法: python make_kids.py latest.json kids.json [categories.json] [site_gate.json]
 """
 import json
 import os
@@ -48,6 +52,7 @@ def main() -> int:
     src = Path(sys.argv[1] if len(sys.argv) > 1 else "latest.json")
     dst = Path(sys.argv[2] if len(sys.argv) > 2 else "kids.json")
     cat_path = Path(sys.argv[3] if len(sys.argv) > 3 else "categories.json")
+    gate_path = Path(sys.argv[4] if len(sys.argv) > 4 else "site_gate.json")
     latest = json.loads(src.read_text(encoding="utf-8"))
     catmap = {}
     if cat_path.exists():
@@ -56,9 +61,20 @@ def main() -> int:
         except Exception as e:
             print(f"[kids] 分类表读取失败(忽略): {e}")
 
+    gatemap = {}
+    if gate_path.exists():
+        try:
+            gatemap = json.loads(gate_path.read_text(encoding="utf-8")).get("sites") or {}
+        except Exception as e:
+            print(f"[kids] 闸门表读取失败(按未知处理): {e}")
+
     kept, dropped, trimmed = [], [], []
     for s in latest.get("sites") or []:
         api = s.get("api") or ""
+        g = (gatemap.get(api) or {}).get("verdict") or "unknown"
+        if g in ("dead", "unknown"):
+            dropped.append((s.get("name"), f"闸门:{g} {(gatemap.get(api) or {}).get('reason','')}"))
+            continue
         info = catmap.get(api) or {}
         cats = [str(c) for c in (info.get("cats") or s.get("categories") or [])]
         adult = [c for c in cats if is_adult_cat(c)]
@@ -77,8 +93,11 @@ def main() -> int:
             kept.append(s)
             continue
 
-        if not total and is_adult_name(s.get("name")):
-            dropped.append((s.get("name"), "站名兜底"))
+        if not total:
+            why = "分类未知（默认不进儿童版）"
+            if is_adult_name(s.get("name")):
+                why = "分类未知 + 站名可疑"
+            dropped.append((s.get("name"), why))
             continue
 
         kept.append(s)

@@ -913,6 +913,22 @@ def auto_mode(args):
         except Exception:
             pass
 
+    # GitHub 每日发现（discover_github.py 产出）：直接并入候选池，省掉二次抓取
+    if args.extra and Path(args.extra).exists():
+        try:
+            ex = json.loads(Path(args.extra).read_text(encoding="utf-8"))
+            ex_sites = [s for s in ex.get("sites", [])
+                        if isinstance(s, dict) and api_valid(s.get("api"))]
+            sites += [dict(s, _src="github") for s in ex_sites]
+            n_ref = 0
+            for r in ex.get("live_refs") or []:
+                if isinstance(r, dict) and str(r.get("url", "")).startswith("http"):
+                    live_refs.append({"name": r.get("name") or "GH直播", "url": r["url"]})
+                    n_ref += 1
+            print(f"[GitHub] 并入发现源 {len(ex_sites)} 个，直播引用 {n_ref} 个")
+        except Exception as e:
+            print(f"[GitHub] 合并失败(忽略): {e}")
+
     # 线上现有配置也并进候选池：保证每日重建"只增不减"，
     # 手机辛苦测出的好源不会因为本轮聚合站没爬到就被丢掉（历史问题：59 站重建后只剩 37 站）
     prev_out = Path(args.out)
@@ -1254,6 +1270,8 @@ def main():
     ap.add_argument("--auto", action="store_true", help="全自动：爬取+检测+生成")
     ap.add_argument("--crawl-only", action="store_true", help="只爬取统计，不测源")
     ap.add_argument("--pool", default="sources_pool.json")
+    ap.add_argument("--extra", default="github_merged.json",
+                    help="GitHub 每日发现合并文件（点播源+直播源），不存在则忽略")
     ap.add_argument("--seed", default="config/tv.json", help="种子配置（参数沿用+兜底源）")
     ap.add_argument("--workers", type=int, default=30)
     ap.add_argument("--timeout", type=float, default=8.0)

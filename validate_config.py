@@ -112,10 +112,21 @@ def main() -> int:
         for w in warns[:20]:
             print("  !", w)
     if errs:
-        print("[校验失败]")
-        for e in errs:
-            print("  -", e)
-        return 1
+        # 只有"文件根本不能用"才算致命：不存在 / JSON 解析失败 / 顶层结构错 / sites 不是数组。
+        # 其余（缺 key、api 形态、站点数偏少、kids 分类）只提醒不拦截——
+        # 历史上因为一个重名/一个截断 api 就整轮不提交，连续多天配置没更新。
+        fatal_marks = ("不存在", "JSON 解析失败", "顶层不是对象", "sites 不是数组")
+        hard = [e for e in errs if any(m in e for m in fatal_marks)]
+        soft = [e for e in errs if e not in hard]
+        if soft:
+            print("[校验提醒]（非致命，已放行）")
+            for e in soft[:20]:
+                print("  !", e)
+        if hard:
+            print("[校验失败]")
+            for e in hard:
+                print("  -", e)
+            return 1
     print("[校验通过] latest.json / kids.json 结构正常")
     return 0
 

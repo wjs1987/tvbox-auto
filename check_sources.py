@@ -482,6 +482,7 @@ def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, liv
     sites = []
     used_names = set()
     used_apis = set()
+    used_keys = set()
     skipped_blocked = []
     for s in selected_sites:
         cn = clean_name(s.get("name", ""))
@@ -507,6 +508,18 @@ def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, liv
         s.pop("_src", None)
         s.pop("_spider", None)
         s.setdefault("timeout", 15)
+        # key 必须非空且唯一，否则 OK影视 配置校验直接失败（聚合站抓来的站经常没有 key）
+        k = str(s.get("key") or "").strip()
+        if not k or k in used_keys:
+            import hashlib
+            base = ak or cn or "site"
+            k = "s" + hashlib.md5(base.encode("utf-8")).hexdigest()[:8]
+            i = 1
+            while k in used_keys:
+                k = "s" + hashlib.md5(f"{base}#{i}".encode("utf-8")).hexdigest()[:8]
+                i += 1
+        s["key"] = k
+        used_keys.add(k)
         # 字段归一化：聚合站里 categories 经常是字符串、ext 经常不是 JSON，原样带出去会通不过发布校验
         cats = s.get("categories")
         if not isinstance(cats, list):

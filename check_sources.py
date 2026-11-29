@@ -219,6 +219,19 @@ def clean_name(name: str) -> str:
     return n or (name or "").strip()
 
 
+def api_valid(u: str) -> bool:
+    """接口地址合法性：聚合站里经常混进被截断的 api（如 https://x.com/api.），
+    这种塞进配置会让 OK影视 校验直接失败，必须在生成端丢掉。"""
+    import re
+    u = (u or "").strip()
+    if not re.match(r"^https?://[A-Za-z0-9.-]+(:\d+)?(/\S*)?$", u):
+        return False
+    if u.endswith(".") or u.endswith("/api.") or u.endswith("/api"):
+        return False
+    host = re.sub(r"^https?://", "", u).split("/")[0].split(":")[0]
+    return "." in host and not host.endswith(".")
+
+
 def play_check(list_url: str, t: int, timeout: float, headers: dict = None):
     """真实可播性测试：优先从列表响应直接找播放链接（多数采集站列表自带），
     找不到再取首部影片详情验证。True=可播 / False=不可播 / None=无法判断。"""
@@ -474,6 +487,8 @@ def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, liv
         cn = clean_name(s.get("name", ""))
         nk = _dedupe_key_name(cn)
         api = s.get("api") or ""
+        if not api_valid(api):
+            continue          # 截断的 api 会让整份配置校验失败，直接不要
         ak = _dedupe_key_api(api) if api.startswith("http") else ""
         if nk in used_names or (ak and ak in used_apis):
             # 同名或同接口 → 只留排名靠前的那一个（validate_config.py 会因重名/重复 key 拦截提交）
@@ -890,7 +905,7 @@ def auto_mode(args):
         try:
             prev = json.loads(prev_out.read_text(encoding="utf-8"))
             prev_sites = [s for s in prev.get("sites", [])
-                          if isinstance(s, dict) and str(s.get("api", "")).startswith("http")]
+                          if isinstance(s, dict) and api_valid(s.get("api"))]
             sites += [dict(s, _src="prev") for s in prev_sites]
             print(f"[并入] 线上现有 {len(prev_sites)} 个站并入候选池")
         except Exception as e:
@@ -918,6 +933,12 @@ def auto_mode(args):
             ref_deduped.append(ref)
 
     print(f"[采集] 点播源 {len(deduped)} 个，直播频道 {len(ch_deduped)} 个，直播源引用 {len(ref_deduped)} 个（已去重）")
+
+    # 丢掉被截断的非法 api（如 https://x.com/api.），否则生成的配置校验会直接失败
+    bad_api = [s for s in deduped if not api_valid(s.get("api"))]
+    if bad_api:
+        deduped = [s for s in deduped if api_valid(s.get("api"))]
+        print(f"[过滤] 丢弃 api 非法的源 {len(bad_api)} 个（例: {bad_api[0].get('name','')} / {bad_api[0].get('api','')[:50]}）")
     if args.crawl_only:
         print("[结束] crawl-only 模式，不联网测源。")
         return
@@ -1048,12 +1069,12 @@ def auto_mode(args):
         if rank_path.exists():
             hr = json.loads(rank_path.read_text(encoding="utf-8"))
             cand = [r for r in hr.get("rank", [])
-                    if r.get("api") and (r.get("speed") or 0) >= 10
+                    if api_valid(r.get("api")) and (r.get("speed") or 0) >= 10
                     and not _is_blocked(r["api"])]
             cand.sort(key=lambda r: -(r.get("speed") or 0))
             n_add = 0
             for r in cand:
-                if len(selected_sites) >= args.top + 20:
+                if len(selected_sites) >= args.top + 10:
                     break
                 a = _api_norm(r["api"])
                 if a in have_api:
@@ -1080,7 +1101,7 @@ def auto_mode(args):
             prev = json.loads(prev_path.read_text(encoding="utf-8"))
             kept = 0
             for s in prev.get("sites", []):
-                if not isinstance(s, dict) or not str(s.get("api", "")).startswith("http"):
+                if not isinstance(s, dict) or not api_valid(s.get("api")):
                     continue
                 a = _api_norm(s["api"])
                 if a in have_api or _is_blocked(s["api"]):

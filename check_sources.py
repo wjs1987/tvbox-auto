@@ -211,6 +211,8 @@ def clean_name(name: str) -> str:
     """清理源名称：去 emoji、装饰符号、来源后缀，便于去重和展示。"""
     import re
     n = name or ""
+    # 聚合站常把测速信息塞进名字，如 "[128ms https://clun.top/fun.json]｜鸡坤 采集"，先剥掉
+    n = re.sub(r"^\[[^\]]*\]\s*", "", n)
     n = re.sub(r"[┃│|｜/\\◆★☆⚡→←➕·•●○]+", " ", n)
     n = re.sub(r"[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE00-\uFE0F\u2B00-\u2BFF]", "", n)
     n = re.sub(r"\s+", " ", n).strip()
@@ -445,10 +447,29 @@ def _dedupe_key_api(u: str) -> str:
     return u.split("?")[0].rstrip("/")
 
 
+_BLOCKED_CACHE = None
+
+
+def _blocked_hosts() -> set:
+    """家宽黑名单域名（home_blocklist.json），命中就不进配置，省得用户点进空白站。"""
+    global _BLOCKED_CACHE
+    if _BLOCKED_CACHE is None:
+        _BLOCKED_CACHE = set()
+        p = Path("home_blocklist.json")
+        if p.exists():
+            try:
+                _BLOCKED_CACHE = {str(x).lower() for x in
+                                  json.loads(p.read_text(encoding="utf-8")).get("hosts", [])}
+            except Exception:
+                _BLOCKED_CACHE = set()
+    return _BLOCKED_CACHE
+
+
 def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, live_refs: list, spider_url: str) -> dict:
     sites = []
     used_names = set()
     used_apis = set()
+    skipped_blocked = []
     for s in selected_sites:
         cn = clean_name(s.get("name", ""))
         nk = _dedupe_key_name(cn)
@@ -460,11 +481,43 @@ def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, liv
         used_names.add(nk)
         if ak:
             used_apis.add(ak)
+        # 家宽黑名单：这些域名在家里打不开，留在配置里只会让用户点到"空白"站点
+        if ak and "." in ak:
+            host = ak.split("/")[0].lower()
+            if host in _blocked_hosts():
+                skipped_blocked.append(cn)
+                continue
         s = dict(s)
         s["name"] = cn
         s.pop("_src", None)
         s.pop("_spider", None)
-        s.setdefault("timeout", 15)  # 显式超时，避免 FongMi 默认值过短误杀慢源
+        s.setdefault("timeout", 15)
+        # 字段归一化：聚合站里 categories 经常是字符串、ext 经常不是 JSON，原样带出去会通不过发布校验
+        cats = s.get("categories")
+        if not isinstance(cats, list):
+            if isinstance(cats, str) and cats.strip():
+                try:
+                    cats = json.loads(cats)
+                except Exception:
+                    cats = None
+            else:
+                cats = None
+        if isinstance(cats, list):
+            vals = [str(c).strip() for c in cats if str(c).strip()]
+            if vals:
+                s["categories"] = vals
+            else:
+                s.pop("categories", None)
+        else:
+            s.pop("categories", None)
+        ext = s.get("ext")
+        if isinstance(ext, dict):
+            s["ext"] = json.dumps(ext, ensure_ascii=False)
+        elif isinstance(ext, str) and ext.strip():
+            try:
+                json.loads(ext)
+            except Exception:
+                s.pop("ext", None)   # 非 JSON 的 ext（多半是误抓的 URL）对点播源无用，直接丢弃
         sites.append(s)
     # ---------- 固定精选：网盘/磁力爬虫源 ----------
     # OK影视(FongMi)原生迅雷引擎可直接播磁力/ed2k；云盘搜索聚合夸克/UC/阿里等公开分享
@@ -481,6 +534,9 @@ def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, liv
         {"key": "new6v", "name": "New6V磁力", "type": 3, "api": "csp_New6v", "jar": PAN_JAR,
          "ext": "https://www.xb6v.com", "searchable": 1, "quickSearch": 1, "filterable": 1, "timeout": 15},
     ])
+    if skipped_blocked:
+        print(f"[黑名单] 跳过家宽打不开的 {len(skipped_blocked)} 个站: "
+              f"{', '.join(skipped_blocked[:8])}")
     lives = list(live_refs)
     if alive_channels:
         lives.append({"group": "精选直播", "channels": alive_channels})

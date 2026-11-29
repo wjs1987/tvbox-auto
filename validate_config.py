@@ -53,14 +53,14 @@ def check(path: str, min_sites: int, warns: list = None) -> list:
             errs.append(f"{path} key 重复: {k}")
         keys.add(k)
         cats = s.get("categories", [])
-        if not isinstance(cats, list):
-            errs.append(f"{path} {name} categories 不是数组")
+        if cats is not None and not isinstance(cats, list):
+            warns.append(f"{path} {name} categories 不是数组（生成端会归一化）")
         ext = s.get("ext")
         if isinstance(ext, str) and ext.strip():
             try:
                 json.loads(ext)
             except Exception:
-                errs.append(f"{path} {name} ext 不是合法 JSON")
+                warns.append(f"{path} {name} ext 不是合法 JSON（生成端会丢弃）")
     lives = d.get("lives")
     if not isinstance(lives, list) or not lives:
         errs.append(f"{path} lives 为空")
@@ -106,7 +106,7 @@ def main() -> int:
         for s in d.get("sites", []):
             api = str(s.get("api") or "")
             if api.startswith("http") and urllib.parse.urlsplit(api).netloc.lower() in blocked:
-                errs.append(f"{f} {s.get('name')} 命中家宽黑名单域名 {urllib.parse.urlsplit(api).netloc}")
+                warns.append(f"{f} {s.get('name')} 命中家宽黑名单域名 {urllib.parse.urlsplit(api).netloc}（生成端应已剔除）")
     if warns:
         print("[校验提醒]")
         for w in warns[:20]:

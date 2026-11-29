@@ -883,6 +883,19 @@ def auto_mode(args):
         except Exception:
             pass
 
+    # 线上现有配置也并进候选池：保证每日重建"只增不减"，
+    # 手机辛苦测出的好源不会因为本轮聚合站没爬到就被丢掉（历史问题：59 站重建后只剩 37 站）
+    prev_out = Path(args.out)
+    if prev_out.exists():
+        try:
+            prev = json.loads(prev_out.read_text(encoding="utf-8"))
+            prev_sites = [s for s in prev.get("sites", [])
+                          if isinstance(s, dict) and str(s.get("api", "")).startswith("http")]
+            sites += [dict(s, _src="prev") for s in prev_sites]
+            print(f"[并入] 线上现有 {len(prev_sites)} 个站并入候选池")
+        except Exception as e:
+            print(f"[并入] 读取线上配置失败(忽略): {e}")
+
     # 兜底去重
     seen, deduped = set(), []
     for s in sites:
@@ -1037,6 +1050,18 @@ def auto_mode(args):
                 break
         except Exception as e:
             print(f"[直播] {live_name} 读取失败，沿用种子直播源: {e}")
+
+    # 直播入口固定指向仓库里自建的 live.txt。
+    # 之前的坑：仓库里并没有 live.json，脚本找不到就回退成种子配置里的外部 m3u，
+    # 结果每天重建一次，就把我们调好的 26 个卫视换掉了。
+    if Path("live.txt").exists():
+        latest["lives"] = [{
+            "name": "自建直播",
+            "url": "https://gh-proxy.com/https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/live.txt",
+            "ua": "okHttp/Mod-1.5.0.0",
+            "timeout": 10,
+        }]
+        print("[直播] lives 固定指向自建 live.txt")
 
     # 生成超级源静态目录（边缘函数直接秒级加载，不再实时聚合）
     try:

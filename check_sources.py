@@ -1025,6 +1025,73 @@ def auto_mode(args):
         else:
             print("[jar] 无可用爬虫包，type 3 源全部排除")
 
+    # ===== 保底合并：手机家宽测速排名里的好源 + 线上现有站点，本轮没选上也要留住 =====
+    # 历史问题：每天从零重筛，GitHub 海外机房测不过的手机好源会被砍掉，
+    # 曾经 59 个站一天缩到 37 个，最快的 iqiyizy 直接消失。
+    def _api_norm(u):
+        u = (u or "").lower().replace("https://", "").replace("http://", "")
+        return u.split("?")[0].rstrip("/")
+
+    blocked_hosts = _blocked_hosts()
+    have_api = {_api_norm(s.get("api")) for s in selected_sites}
+
+    def _is_blocked(u):
+        try:
+            host = urllib.parse.urlsplit(u).hostname or ""
+        except Exception:
+            return False
+        return any(host == h or host.endswith("." + h) for h in blocked_hosts)
+
+    # 1) 手机测速排名里的快源（>=10 说明家宽实测能播，不是网页占位）
+    try:
+        rank_path = Path(args.out).with_name("home_speed_rank.json")
+        if rank_path.exists():
+            hr = json.loads(rank_path.read_text(encoding="utf-8"))
+            cand = [r for r in hr.get("rank", [])
+                    if r.get("api") and (r.get("speed") or 0) >= 10
+                    and not _is_blocked(r["api"])]
+            cand.sort(key=lambda r: -(r.get("speed") or 0))
+            n_add = 0
+            for r in cand:
+                if len(selected_sites) >= args.top + 20:
+                    break
+                a = _api_norm(r["api"])
+                if a in have_api:
+                    continue
+                selected_sites.append({
+                    "key": r.get("key") or "",
+                    "name": r.get("name") or a,
+                    "type": 0,
+                    "api": r["api"],
+                    "searchable": 1,
+                    "quickSearch": 1,
+                    "filterable": 1,
+                })
+                have_api.add(a)
+                n_add += 1
+            print(f"[保底] 手机排名补回快源 {n_add} 个，当前共 {len(selected_sites)} 个")
+    except Exception as e:
+        print(f"[保底] 手机排名合并失败(忽略): {e}")
+
+    # 2) 线上现有配置里的站点（上一轮已经验证活着的，原样留下）
+    try:
+        prev_path = Path(args.out)
+        if prev_path.exists():
+            prev = json.loads(prev_path.read_text(encoding="utf-8"))
+            kept = 0
+            for s in prev.get("sites", []):
+                if not isinstance(s, dict) or not str(s.get("api", "")).startswith("http"):
+                    continue
+                a = _api_norm(s["api"])
+                if a in have_api or _is_blocked(s["api"]):
+                    continue
+                selected_sites.append(s)
+                have_api.add(a)
+                kept += 1
+            print(f"[保底] 线上现有站点保留 {kept} 个，当前共 {len(selected_sites)} 个")
+    except Exception as e:
+        print(f"[保底] 线上现有站点合并失败(忽略): {e}")
+
     # 种子配置里的 flags/ads 等参数沿用
     seed_cfg = {}
     if args.seed and Path(args.seed).exists():

@@ -51,6 +51,10 @@ jobs:
         # 儿童版由主配置派生：只隐藏"整站成人向"的少量站点，其余顺序与排名全部继承
         run: python make_kids.py latest.json kids.json
 
+      - name: Merge live channels
+        # 同名频道合并成一条，多线路用 # 串联（CCTV-1 只显示一个，卡了可切线路）
+        run: python merge_live.py live.txt
+
       - name: Validate configs
         # 两个配置文件都必须结构正确才允许提交，避免"修好一个、另一个挂掉"
         run: python validate_config.py

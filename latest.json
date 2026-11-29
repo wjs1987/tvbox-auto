@@ -231,19 +231,20 @@
       "timeout": 15
     },
     {
-      "key": "src522",
-      "name": "360资源ZZ",
-      "type": 1,
-      "api": "https://360zyzz.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 15
-    },
-    {
       "key": "src630",
       "name": "360",
       "type": 3,
       "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+      "timeout": 15
+    },
+    {
+      "key": "s426223a1",
+      "name": "360资源ZZ",
+      "type": 0,
+      "api": "https://360zyzz.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15
     },
     {
@@ -323,11 +324,47 @@
       "timeout": 15
     },
     {
-      "key": "src498",
-      "name": "360资源",
+      "key": "src484",
+      "name": "360 采集 荐片",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/?ac=list",
+      "api": "https://360zy.com/api.php/provide/vod?",
       "searchable": 1,
+      "changeable": 1,
+      "categories": [
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "古装片",
+        "悬疑片",
+        "犯罪片",
+        "灾难片",
+        "国产剧",
+        "香港剧",
+        "韩国剧",
+        "欧美剧",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "欧美动漫",
+        "日韩动漫",
+        "现代都市",
+        "脑洞悬疑",
+        "年代穿越",
+        "古装仙侠",
+        "女频恋爱",
+        "成长逆袭",
+        "反转爽剧"
+      ],
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 15
@@ -385,17 +422,6 @@
       "timeout": 15
     },
     {
-      "key": "src520",
-      "name": "猫眼影视",
-      "type": 1,
-      "api": "https://api.maoyanapi.top/api.php/provide/vod/from/mym3u8/at/json",
-      "playUrl": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
       "key": "src523",
       "name": "猫眼资源",
       "type": 1,
@@ -405,10 +431,10 @@
       "timeout": 15
     },
     {
-      "key": "src512",
-      "name": "火速 采集",
+      "key": "src520",
+      "name": "猫眼影视",
       "type": 1,
-      "api": "https://api.huosuapi.cc/api.php/provide/vod/",
+      "api": "https://api.maoyanapi.top/api.php/provide/vod/from/mym3u8/at/json",
       "playUrl": "",
       "searchable": 1,
       "quickSearch": 1,
@@ -427,16 +453,14 @@
       "timeout": 15
     },
     {
-      "id": "62",
-      "key": "src311",
-      "name": "桃花资源",
-      "api": "https://thzy1.me/api.php/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
+      "key": "src512",
+      "name": "火速 采集",
       "type": 1,
-      "ext": "",
-      "isActive": true,
+      "api": "https://api.huosuapi.cc/api.php/provide/vod/",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15
     },
     {
@@ -450,6 +474,29 @@
       "type": 1,
       "ext": "",
       "isActive": true,
+      "timeout": 15
+    },
+    {
+      "id": "62",
+      "key": "src311",
+      "name": "桃花资源",
+      "api": "https://thzy1.me/api.php/provide/vod/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
+      "type": 1,
+      "ext": "",
+      "isActive": true,
+      "timeout": 15
+    },
+    {
+      "key": "src601",
+      "name": "极速 零一",
+      "type": 1,
+      "api": "https://ww96.taiee.xyz/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15
     },
     {
@@ -469,13 +516,88 @@
       "timeout": 15
     },
     {
-      "key": "src601",
-      "name": "极速 零一",
+      "key": "src501",
+      "name": "非凡资源",
       "type": 1,
-      "api": "https://ww96.taiee.xyz/api.php/provide/vod/",
+      "api": "http://api.ffzyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src570",
+      "name": "无尽COM",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src509",
+      "name": "非凡影视",
+      "type": 1,
+      "api": "http://ffzy5.tv/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src226",
+      "name": "影视 非凡[直连]",
+      "type": 1,
+      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "categories": [
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "香港剧",
+        "韩国剧",
+        "欧美剧",
+        "记录片",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "港台动漫",
+        "海外动漫"
+      ],
+      "timeout": 15
+    },
+    {
+      "key": "src612",
+      "name": "豆瓣",
+      "type": 3,
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "searchable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src1023",
+      "name": "儿童 启蒙",
+      "type": 3,
+      "api": "https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
       "timeout": 15
     },
     {
@@ -533,38 +655,6 @@
       "timeout": 15
     },
     {
-      "key": "src612",
-      "name": "豆瓣",
-      "type": 3,
-      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
-      "searchable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src1023",
-      "name": "儿童 启蒙",
-      "type": 3,
-      "api": "https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "timeout": 15
-    },
-    {
-      "key": "src509",
-      "name": "非凡影视",
-      "type": 1,
-      "api": "http://ffzy5.tv/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
       "key": "src987",
       "name": "腾腾 视频",
       "type": 3,
@@ -612,15 +702,6 @@
       "name": "U酷资源",
       "type": 0,
       "api": "https://api.ukuapi88.com/api.php/provide/vod/at/xmlsea",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 15
-    },
-    {
-      "key": "se7be2762",
-      "name": "无尽COM",
-      "type": 1,
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 15
@@ -747,20 +828,20 @@
       "timeout": 10
     },
     {
+      "name": "直播源·38.75.136.137",
+      "url": "http://38.75.136.137:88/api/tvlist.php",
+      "ua": "okHttp/Mod-1.5.0.0",
+      "timeout": 10
+    },
+    {
       "name": "直播源·epg.pw",
       "url": "https://epg.pw/test_channels.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
       "timeout": 10
     },
     {
-      "name": "直播源·develop202.github.",
-      "url": "https://develop202.github.io/migu_video/interface.txt",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "timeout": 10
-    },
-    {
-      "name": "直播源·raw.githubusercont",
-      "url": "https://raw.githubusercontent.com/joevess/IPTV/refs/heads/main/home.m3u8",
+      "name": "直播源·gh-proxy.org",
+      "url": "https://gh-proxy.org/raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt",
       "ua": "okHttp/Mod-1.5.0.0",
       "timeout": 10
     }

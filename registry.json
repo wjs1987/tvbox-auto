@@ -52,7 +52,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src227",
    "type": 0
   },
@@ -71,7 +77,13 @@
     "count_server": null,
     "note": "超时/连接失败"
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "noplay"
+   },
    "key": "src283",
    "type": 1,
    "gh_fails": 2
@@ -126,7 +138,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src31",
    "type": 1
   },
@@ -144,7 +162,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 215.5,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src588",
    "type": 1
   },
@@ -180,7 +205,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src591",
    "type": 1
   },
@@ -198,7 +229,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "noseg2"
+   },
    "key": "src598",
    "type": 1
   },
@@ -234,7 +271,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 7.2,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src28",
    "type": 1
   },
@@ -252,7 +296,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "noseg2"
+   },
    "key": "src592",
    "type": 1
   },
@@ -270,7 +320,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "noseg2"
+   },
    "key": "src273",
    "type": 1
   },
@@ -288,7 +344,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "noseg2"
+   },
    "key": "src569",
    "type": 1
   },
@@ -306,7 +368,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src24",
    "type": 1
   },
@@ -324,7 +392,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src116",
    "type": 1
   },
@@ -333,7 +407,7 @@
    "name": "🕹️淘片┃采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -342,7 +416,14 @@
     "count": 30,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 20.7,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src107",
    "type": 1
   },
@@ -351,7 +432,7 @@
    "name": "Ck资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -360,7 +441,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 107.3,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src403",
    "type": 1
   },
@@ -369,7 +457,7 @@
    "name": "百度",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": false,
@@ -379,7 +467,14 @@
     "count_server": null,
     "note": "超时/连接失败"
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 180.2,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src230",
    "type": 1,
    "gh_fails": 2
@@ -407,7 +502,7 @@
    "name": "[1216ms|123] 樱花资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -416,7 +511,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 0.8,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src593",
    "type": 1
   },
@@ -434,7 +536,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src235",
    "type": 1
   },
@@ -452,7 +560,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src587",
    "type": 1
   },
@@ -470,7 +584,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src108",
    "type": 1
   },
@@ -479,7 +599,7 @@
    "name": "影视 | 非凡[直连]",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -488,7 +608,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 1.1,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src226",
    "type": 1
   },
@@ -506,7 +633,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 8.3,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src109",
    "type": 1
   },
@@ -524,7 +658,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src597",
    "type": 1
   },
@@ -542,7 +682,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "noseg2"
+   },
    "key": "src290",
    "type": 1
   },
@@ -560,7 +706,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "html"
+   },
    "key": "src229",
    "type": 1
   },
@@ -569,7 +721,7 @@
    "name": "大奶子资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -578,7 +730,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 236.7,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src308",
    "type": 1
   },
@@ -632,7 +791,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "m3u8"
+   },
    "key": "src318",
    "type": 1
   },
@@ -641,7 +806,7 @@
    "name": "玉兔资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -650,7 +815,14 @@
     "count": 10,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 225.3,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src320",
    "type": 1
   },
@@ -659,7 +831,7 @@
    "name": "155资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -668,7 +840,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 215.8,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src306",
    "type": 1
   },
@@ -713,7 +892,7 @@
    "name": "天涯影视资源网采集接口",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -722,7 +901,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 98.3,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src353",
    "type": 0
   },
@@ -740,7 +926,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "noseg2"
+   },
    "key": "src580",
    "type": 1
   },
@@ -776,7 +968,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "noplay"
+   },
    "key": "src359",
    "type": 0
   },
@@ -821,7 +1019,7 @@
    "name": "黄色仓库",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": false,
@@ -831,7 +1029,14 @@
     "count_server": null,
     "note": "超时/连接失败"
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 4.4,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src343",
    "type": 1,
    "gh_fails": 1
@@ -895,7 +1100,7 @@
    "name": "155资源站采集接口",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -904,7 +1109,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 182.7,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src375",
    "type": 0
   },
@@ -940,7 +1152,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "download"
+   },
    "key": "src311",
    "type": 1
   },
@@ -1075,7 +1293,7 @@
    "name": "[1216ms|123] 360资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -1084,7 +1302,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 2023.8,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src496",
    "type": 1
   },
@@ -1129,7 +1354,7 @@
    "name": "爱坤联盟资源网采集接口",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -1138,7 +1363,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 294.2,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src387",
    "type": 0
   },
@@ -1147,7 +1379,7 @@
    "name": "CK资源采集接口",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -1156,7 +1388,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 111.1,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src390",
    "type": 0
   },
@@ -1210,7 +1449,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "m3u8"
+   },
    "key": "src332",
    "type": 1
   },
@@ -1237,7 +1482,7 @@
    "name": "森林资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -1246,7 +1491,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 315.4,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src319",
    "type": 1
   },
@@ -1255,7 +1507,7 @@
    "name": "百花资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -1264,7 +1516,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 81.3,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src346",
    "type": 1
   },
@@ -1318,7 +1577,13 @@
     "count": 50,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src337",
    "type": 1
   },
@@ -1385,7 +1650,7 @@
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
-    "ms": 116,
+    "ms": 128,
     "play": true,
     "count": 10,
     "count_server": null
@@ -1408,7 +1673,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "noseg2"
+   },
    "key": "src594",
    "type": 1
   },
@@ -1426,7 +1697,13 @@
     "count": 50,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src336",
    "type": 1
   },
@@ -1444,7 +1721,13 @@
     "count": 50,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src377",
    "type": 0
   },
@@ -1525,7 +1808,7 @@
    "name": "[1475ms|xn--6orr3pi6g9uu] 第一┃资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -1534,7 +1817,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 210.1,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src498",
    "type": 1
   },
@@ -1543,7 +1833,7 @@
    "name": "奥斯卡资源API采集接口大全",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -1552,7 +1842,14 @@
     "count": 50,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 84.6,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src388",
    "type": 0
   },
@@ -1579,7 +1876,7 @@
    "name": "[136ms|https://clun.top/fun.json] 鸡坤 | 采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -1588,7 +1885,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 229.1,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src504",
    "type": 1
   },
@@ -1597,7 +1901,7 @@
    "name": "乐播资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -1606,7 +1910,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 294.6,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src329",
    "type": 1
   },
@@ -1615,7 +1926,7 @@
    "name": "🚀深林",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -1624,7 +1935,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 218.2,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src395",
    "type": 1
   },
@@ -1669,7 +1987,7 @@
    "name": "[117ms|我的] 魔都资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -1678,7 +1996,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 278.6,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src515",
    "type": 1
   },
@@ -1687,7 +2012,7 @@
    "name": "🐝非凡资源2",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -1714,7 +2039,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "m3u8"
+   },
    "key": "src500",
    "type": 1
   },
@@ -1750,7 +2081,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "m3u8"
+   },
    "key": "src510",
    "type": 1
   },
@@ -1804,7 +2141,13 @@
     "count": 50,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src394",
    "type": 1
   },
@@ -1885,7 +2228,7 @@
    "name": "天涯资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -1894,7 +2237,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 302.0,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "srcX8",
    "type": 0
   },
@@ -1903,7 +2253,7 @@
    "name": "[117ms|我的] U酷资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -1912,7 +2262,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 0.5,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src557",
    "type": 0
   },
@@ -1930,7 +2287,13 @@
     "count": 50,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src505",
    "type": 1
   },
@@ -1984,7 +2347,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "noseg2"
+   },
    "key": "src563",
    "type": 0
   },
@@ -2074,7 +2443,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "noseg2"
+   },
    "key": "src568",
    "type": 1
   },
@@ -2083,7 +2458,7 @@
    "name": "[120ms|5] U酷影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -2092,7 +2467,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 115.5,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src575",
    "type": 0
   },
@@ -2191,7 +2573,7 @@
    "name": "[136ms|https://clun.top/fun.json] 奥斯卡 | 采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -2200,7 +2582,14 @@
     "count": 50,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 69.5,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src519",
    "type": 1
   },
@@ -2326,7 +2715,13 @@
     "count": 0,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "noplay"
+   },
    "key": "src610",
    "type": 3
   },
@@ -2344,7 +2739,13 @@
     "count": 0,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "noplay"
+   },
    "key": "src628",
    "type": 3
   },
@@ -2461,7 +2862,7 @@
    "name": "[55ms|apple] 黑料",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -2470,7 +2871,14 @@
     "count": 50,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 272.0,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src544",
    "type": 1
   },
@@ -2479,7 +2887,7 @@
    "name": "[1475ms|xn--6orr3pi6g9uu] 速播┃资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -2488,7 +2896,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 0.7,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src600",
    "type": 1
   },
@@ -2524,7 +2939,13 @@
     "count": 30,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "m3u8"
+   },
    "key": "src518",
    "type": 1
   },
@@ -2560,7 +2981,13 @@
     "count": 0,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "noplay"
+   },
    "key": "src785",
    "type": 3
   },
@@ -2578,7 +3005,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "html"
+   },
    "key": "src599",
    "type": 1
   },
@@ -2596,7 +3029,13 @@
     "count": 0,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "noplay"
+   },
    "key": "src987",
    "type": 3
   },
@@ -2614,7 +3053,13 @@
     "count": 30,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "noplay"
+   },
    "key": "src521",
    "type": 1
   },
@@ -2632,7 +3077,13 @@
     "count": 0,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "noplay"
+   },
    "key": "src1023",
    "type": 3
   },
@@ -2650,7 +3101,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "ok": false,
+    "fails": 1,
+    "note": "m3u8"
+   },
    "key": "src536",
    "type": 0
   },
@@ -2715,7 +3172,7 @@
    "name": "[117ms|我的] 360资源ZZ",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -2724,7 +3181,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 3958.8,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src520",
    "type": 1
   },
@@ -2823,7 +3287,7 @@
    "name": "tyyszy",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -2832,7 +3296,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 84.0,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "s89b4bdb9",
    "type": 0
   },
@@ -2877,7 +3348,7 @@
    "name": "subozy",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -2886,7 +3357,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 138.4,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "srcX7",
    "type": 0
   },
@@ -2913,7 +3391,7 @@
    "name": "360zy",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -2922,7 +3400,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 3133.2,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "s848c5b9f",
    "type": 0
   },
@@ -2931,7 +3416,7 @@
    "name": "iqiyizy",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-29",
     "alive": true,
@@ -2940,7 +3425,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-11-29",
+    "tested": "2026-11-29",
+    "speed": 285.1,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "srcX4",
    "type": 0
   },
@@ -7293,7 +7785,7 @@
     "alive": false,
     "play": false,
     "count": 0,
-    "note": "内容非 XML/JSON"
+    "note": "超时/连接失败"
    },
    "home": {},
    "key": "src24",
@@ -7410,7 +7902,7 @@
   },
   "api.suboapi.com/api.php/provide/vod": {
    "api": "http://api.suboapi.com/api.php/provide/vod/",
-   "name": "*速播资源",
+   "name": "(18+)速播资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
    "status": "new",
@@ -7422,7 +7914,7 @@
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src79",
+   "key": "src33",
    "type": 1,
    "gh_fails": 2
   },

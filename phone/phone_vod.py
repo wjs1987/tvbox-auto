@@ -95,9 +95,14 @@ def main():
         len(items), queue.get("active_total", 0), queue.get("new_total", 0)))
 
     qpath = os.path.join(HOME, "queue.txt")
+    # 用编号代替站名传参：站点名里常带 "|"（"[117ms|xxx] 名字"），
+    # 直接当 NAME 会把 speed_par.sh 输出的分隔符撑坏，解析全乱。
+    indexed = []
     with open(qpath, "w", encoding="utf-8") as f:
-        for it in items:
-            f.write("%s|%s|0\n" % (it.get("name") or "unnamed", it.get("api") or ""))
+        for n, it in enumerate(items):
+            tag = "s%04d" % n
+            indexed.append((tag, it))
+            f.write("%s|%s\n" % (tag, it.get("api") or ""))
 
     rpath = os.path.join(HOME, "queue_result.txt")
     env = dict(os.environ, SPEED_TMPD=os.path.join(HOME, "speed_parts"))
@@ -126,9 +131,9 @@ def main():
                     results[name] = {"ok": False, "speed": 0.0, "note": "parse"}
 
     rank, res = [], []
-    for it in items:
+    for tag, it in indexed:
         name, api = it.get("name") or "unnamed", it.get("api") or ""
-        r = results.get(name) or {"ok": False, "speed": 0.0, "note": "not-tested"}
+        r = results.get(tag) or {"ok": False, "speed": 0.0, "note": "not-tested"}
         res.append({"name": name, "api": api, "ok": r["ok"],
                     "speed": r["speed"], "note": r["note"]})
         if r["ok"]:

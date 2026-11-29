@@ -20,13 +20,23 @@ join_url() {
   esac
 }
 
+build_url() {
+  # $1=API  $2=ac 值；API 自带 query（如 ...?ac=list）时不能直接再拼 ?ac=list，
+  # 否则变成 "?ac=list?ac=list"，服务端直接返回空，误判 FAIL|list
+  BASE="${1%%\?*}"
+  QS=""
+  case "$1" in *\?*) QS="${1#*\?}" ;; esac
+  QS=$(echo "$QS" | sed 's/&*ac=[^&]*//g; s/^&//; s/&$//')
+  if [ -n "$QS" ]; then echo "$BASE?$QS&ac=$2"; else echo "$BASE?ac=$2"; fi
+}
+
 test_one() {
   # $1=NAME $2=API  输出一行 NAME|结果
   NAME="$1"; API="$2"
-  LISTURL="${API}?ac=list"
+  LISTURL=$(build_url "$API" list)
   BODY=$(curl -s -A "$UA" --max-time "$TIMEOUT" "$LISTURL" 2>/dev/null)
   if [ -z "$BODY" ]; then
-    LISTURL="${API}?ac=videolist"
+    LISTURL=$(build_url "$API" videolist)
     BODY=$(curl -s -A "$UA" --max-time "$TIMEOUT" "$LISTURL" 2>/dev/null)
   fi
   [ -z "$BODY" ] && { echo "$NAME|FAIL|list"; return; }
@@ -39,6 +49,10 @@ test_one() {
   if [ -z "$PLAY" ]; then
     PLAY=$(xmlplay "$BODY")
   fi
+  # 有些 XML 出口不带 CDATA（<dd flag="...">第01集$http://...</dd>），再兜一层
+  if [ -z "$PLAY" ]; then
+    PLAY=$(echo "$BODY" | tr -d '\r' | grep -o '\$http[^"<]*' | head -1 | cut -c2-)
+  fi
   if [ -z "$PLAY" ]; then
     VID=$(echo "$BODY" | grep -o '"vod_id":[0-9]*' | head -1 | sed 's/.*://')
     [ -z "$VID" ] && VID=$(echo "$BODY" | sed -n 's:.*<id>\([0-9]*\)</id>.*:\1:p' | head -1)
@@ -47,6 +61,7 @@ test_one() {
       DETAIL=$(curl -s -A "$UA" --max-time "$TIMEOUT" "${BASE}?ac=detail&ids=${VID}" 2>/dev/null)
       PLAY=$(echo "$DETAIL" | grep -o '"vod_play_url"[^,}]*' | head -1 | sed 's/.*"vod_play_url"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/')
       [ -z "$PLAY" ] && PLAY=$(xmlplay "$DETAIL")
+      [ -z "$PLAY" ] && PLAY=$(echo "$DETAIL" | tr -d '\r' | grep -o '\$http[^"<]*' | head -1 | cut -c2-)
     fi
   fi
   [ -z "$PLAY" ] && { echo "$NAME|FAIL|noplay"; return; }

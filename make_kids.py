@@ -9,8 +9,13 @@
   4. 其余站点原样保留，顺序、key、排序结果全部继承 latest.json。
 """
 import json
+import os
 import sys
 from pathlib import Path
+
+# trim（默认）= 个别成人栏目只过滤表头；drop = 只要含成人栏目就整站隐藏
+# （若电视端发现 kid 版仍露出成人分类，说明客户端不认站点级 categories 白名单，改 drop 即可）
+MODE = os.environ.get("KIDS_MODE", "trim").strip().lower()
 
 CAT_WORDS = ["伦理", "理论片", "里番", "无码", "有码", "禁漫", "乱伦"]
 NAME_WORDS = ["番号", "黑料", "大杏", "大奶", "奶子", "杏吧", "黄色仓库", "黄仓",
@@ -42,8 +47,8 @@ def main() -> int:
         if is_adult_name(s):
             dropped.append(s.get("name"))
             continue
-        if adult and (len(adult) >= 3 or (len(adult) >= 2 and cats and
-                                          len(adult) / len(cats) >= 0.3)):
+        if adult and (MODE == "drop" or len(adult) >= 3 or
+                      (len(adult) >= 2 and cats and len(adult) / len(cats) >= 0.3)):
             dropped.append(s.get("name"))
             continue
         if adult:

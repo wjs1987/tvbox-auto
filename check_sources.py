@@ -600,6 +600,12 @@ def grade(ms):
 # 2026-11-27 家里网络两轮探测均为 0 成功。按完整 API 地址匹配，避免误杀同域名的正常源。
 # 源若日后恢复，从本列表删除对应行即可重新入选。
 HOME_DEAD_APIS = [
+    # 2026-11-30 手机家宽实测不可用（521/假JS/CF验证页/410下架/403挑战），永久排除
+    "https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js",
+    "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+    "https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
+    "https://pan.vma.cc/pan/down.php/ec67b9045d393737f073d2c9365533f0.js",
+    "https://jszyapi.com/api.php/provide/vod/?ac=list",
     "https://ikunzyapi.com/api.php/provide/vod",
     "https://apilj.com/api.php/provide/vod/at/json/",
     "https://shayuapi.com/api.php/provide/vod/",
@@ -940,7 +946,7 @@ def auto_mode(args):
             hr = json.loads(rank_path.read_text(encoding="utf-8"))
             cand = [r for r in hr.get("rank", [])
                     if api_valid(r.get("api")) and (r.get("speed") or 0) >= 10
-                    and not _is_blocked(r["api"])]
+                    and not _is_blocked(r["api"]) and not is_home_dead({"api": r["api"]})]
             cand.sort(key=lambda r: -(r.get("speed") or 0))
             n_add = 0
             for r in cand:
@@ -974,7 +980,7 @@ def auto_mode(args):
                 if not isinstance(s, dict) or not api_valid(s.get("api")):
                     continue
                 a = _api_norm(s["api"])
-                if a in have_api or _is_blocked(s["api"]):
+                if a in have_api or _is_blocked(s["api"]) or is_home_dead(s):
                     continue
                 selected_sites.append(s)
                 have_api.add(a)

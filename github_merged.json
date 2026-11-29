@@ -1879,50 +1879,6 @@
    "_gh_seen": "2026-11-29"
   },
   {
-   "key": "csp_xml_gc",
-   "name": "官采资源",
-   "type": 1,
-   "api": "http://caiji.nxflv.com/api.php/provide/vod/?ac=list",
-   "playUrl": "parse:自动解析",
-   "categories": [
-    "国产剧",
-    "港台剧",
-    "日韩剧",
-    "欧美剧",
-    "综艺",
-    "动漫",
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "科幻片",
-    "恐怖片",
-    "剧情片",
-    "战争片",
-    "综艺频道"
-   ],
-   "_gh_key": "caiji.nxflv.com/api.php/provide/vod",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "csp_xml_bilibili",
-   "name": "Bilibili",
-   "type": 1,
-   "api": "https://www.qilinzyz.com/api.php/provide/vod/from/bilibili/?ac=list",
-   "playUrl": "https://jx.parwix.com:4433/player/?url=",
-   "categories": [
-    "综艺",
-    "动漫",
-    "电影（B站）",
-    "电视剧（B站）",
-    "番剧（B站）",
-    "国创（B站）"
-   ],
-   "_gh_key": "www.qilinzyz.com/api.php/provide/vod/from/bilibili",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
    "key": "csp_appysv2_大熊",
    "name": "大熊",
    "type": 3,
@@ -1945,32 +1901,6 @@
    "filterable": 0,
    "ext": "https://flying-guys.coding.net/p/mao/d/jar/git/raw/master/xpath/yanetflix.json",
    "_gh_key": "csp_xpathmac",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "csp_xml_yinworld",
-   "name": "影世界",
-   "type": 1,
-   "api": "https://video.yingworld.vip/api.php/provide/vod/?ac=list",
-   "playUrl": "https://analysis.yikan.one/analysis/player/?uid=8&my=fjkmoqFJLORTVZ1359&url=",
-   "categories": [
-    "电影",
-    "连续剧",
-    "综艺",
-    "动漫"
-   ],
-   "_gh_key": "video.yingworld.vip/api.php/provide/vod",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "csp_xml_taopian",
-   "name": "淘片",
-   "type": 0,
-   "api": "https://taopianzy.com/home/cjapi/as/mc10/vod/xml/m3u8",
-   "categories": [],
-   "_gh_key": "taopianzy.com/home/cjapi/as/mc10/vod/xml/m3u8",
    "_gh_added": "2026-11-29",
    "_gh_seen": "2026-11-29"
   }

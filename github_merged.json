@@ -9045,6 +9045,93 @@
    "_gh_key": "./py/爱听音乐.py",
    "_gh_added": "2026-11-29",
    "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "aiyifan_api",
+   "name": "🌏 爱壹帆 (海外)",
+   "type": 3,
+   "api": "https://zoe.im/tvbox/sites/aiyifan/spider.js?v=f5a26a1a&t=1795960294445",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "电影",
+    "剧集",
+    "综艺",
+    "动漫",
+    "短剧",
+    "纪录片"
+   ],
+   "_gh_key": "zoe.im/tvbox/sites/aiyifan/spider.js",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "ddys",
+   "name": "🎞 低端影视",
+   "type": 3,
+   "api": "https://zoe.im/tvbox/sites/ddys/spider.js?v=6e848abf&t=1795960294446",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "categories": [
+    "电影",
+    "剧集",
+    "动漫",
+    "综艺",
+    "纪录片"
+   ],
+   "_gh_key": "zoe.im/tvbox/sites/ddys/spider.js",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "ffzy",
+   "name": "⚡ 非凡资源",
+   "type": 1,
+   "api": "https://cj.ffzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "cj.ffzyapi.com/api.php/provide/vod",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "haohua",
+   "name": "🦁 豪华",
+   "type": 1,
+   "api": "https://www.haohuazy.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "www.haohuazy.com/api.php/provide/vod",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "hongniu",
+   "name": "🐂 红牛",
+   "type": 1,
+   "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "www.hongniuzy3.com/api.php/provide/vod",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "yinghua",
+   "name": "🌸 樱花",
+   "type": 1,
+   "api": "https://api.apiyhzy.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "api.apiyhzy.com/api.php/provide/vod",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
   }
  ],
  "live_refs": [
@@ -10060,6 +10147,60 @@
   {
    "name": "epg.pw 中国",
    "url": "https://m3u.ibert.me/txt/cn.txt",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "name": "🇨🇳 央视卫视地方 (vbskycn)",
+   "url": "https://zoe.im/tvbox/shared/lives/vbskycn-iptv4.m3u",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "name": "🌍 全球直播",
+   "url": "https://zoe.im/tvbox/shared/lives/Global.m3u",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "name": "📺 IPTV 综合",
+   "url": "https://zoe.im/tvbox/shared/lives/IPTV.m3u",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "name": "🇭🇰 港澳台",
+   "url": "https://zoe.im/tvbox/shared/lives/GNTV.m3u",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "name": "🏞 湖南本地",
+   "url": "https://zoe.im/tvbox/shared/lives/Hunan.txt",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "name": "📻 广播电台",
+   "url": "https://zoe.im/tvbox/shared/lives/Radio.m3u",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "name": "🎙 央视备用 (CUTV)",
+   "url": "https://zoe.im/tvbox/shared/lives/CUTV.txt",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "name": "🎬 欧洲 (HBO/Cinemax/AMC)",
+   "url": "https://zoe.im/tvbox/shared/lives/CZ-SK.m3u",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "name": "🔞 Adult",
+   "url": "https://zoe.im/tvbox/shared/lives/Adult.m3u",
    "_gh_added": "2026-11-29",
    "_gh_seen": "2026-11-29"
   }

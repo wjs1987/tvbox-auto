@@ -63,11 +63,66 @@
       ]
     },
     {
-      "key": "src628",
-      "name": "360",
-      "type": 3,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-      "timeout": 15
+      "key": "360资源",
+      "name": "360资源",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15,
+      "categories": [
+        "电影",
+        "连续剧",
+        "综艺",
+        "动漫",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "香港剧",
+        "韩国剧",
+        "欧美剧",
+        "体育",
+        "NBA",
+        "惊悚片",
+        "家庭篇",
+        "古装片",
+        "历史片",
+        "悬疑片",
+        "犯罪片",
+        "灾难片",
+        "纪录片",
+        "短片",
+        "动画片",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "欧美动漫",
+        "日韩动漫",
+        "足球",
+        "篮球",
+        "未分类",
+        "西部片",
+        "爽文短剧",
+        "现代都市",
+        "脑洞悬疑",
+        "年代穿越",
+        "古装仙侠",
+        "反转爽剧",
+        "女频恋爱",
+        "成长逆袭"
+      ]
     },
     {
       "key": "s848c5b9f",
@@ -132,14 +187,12 @@
       ]
     },
     {
-      "key": "src496",
-      "name": "360资源",
+      "key": "src484",
+      "name": "360 采集 荐片",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/?ac=list",
+      "api": "https://360zy.com/api.php/provide/vod?",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15,
+      "changeable": 1,
       "categories": [
         "电影",
         "连续剧",
@@ -191,7 +244,10 @@
         "反转爽剧",
         "女频恋爱",
         "成长逆袭"
-      ]
+      ],
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
     },
     {
       "key": "srcX8",
@@ -297,13 +353,12 @@
       ]
     },
     {
-      "key": "src490",
+      "key": "src515",
       "name": "魔都资源",
       "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "timeout": 15,
       "categories": [
         "国产动漫",
@@ -977,7 +1032,7 @@
       ]
     },
     {
-      "key": "360资源",
+      "key": "s2b6a7be1",
       "name": "360 采集",
       "type": 1,
       "api": "https://360zy.com/api.php/seaxml/vod/",
@@ -1046,20 +1101,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src767",
-      "name": "哔哩 X",
-      "type": 3,
-      "api": "http://nn.4688888.xyz/js/drpy2.min.js",
-      "timeout": 15
-    },
-    {
-      "key": "src723",
-      "name": "芒果TV[追剧]",
-      "type": 3,
-      "api": "https://file.icve.com.cn/file_doc/249/899/3E7E0C8A023B624CEC6BDCC200F06F02.js",
       "timeout": 15
     },
     {
@@ -1712,73 +1753,6 @@
         "网球",
         "AI漫剧"
       ]
-    },
-    {
-      "key": "pan_search",
-      "name": "云盘搜索",
-      "type": 3,
-      "api": "csp_PanSearch",
-      "jar": "https://raw.githubusercontent.com/regtostudy/TVBox_warehouse/main/spider.jar",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "timeout": 15
-    },
-    {
-      "key": "seedhub",
-      "name": "SeedHub磁力",
-      "type": 3,
-      "api": "csp_SeedHub",
-      "jar": "https://raw.githubusercontent.com/regtostudy/TVBox_warehouse/main/spider.jar",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "new6v",
-      "name": "New6V磁力",
-      "type": 3,
-      "api": "csp_New6v",
-      "jar": "https://raw.githubusercontent.com/regtostudy/TVBox_warehouse/main/spider.jar",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "pan_search",
-      "name": "云盘搜索",
-      "type": 3,
-      "api": "csp_PanSearch",
-      "jar": "https://raw.githubusercontent.com/regtostudy/TVBox_warehouse/main/spider.jar",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "timeout": 15
-    },
-    {
-      "key": "seedhub",
-      "name": "SeedHub磁力",
-      "type": 3,
-      "api": "csp_SeedHub",
-      "jar": "https://raw.githubusercontent.com/regtostudy/TVBox_warehouse/main/spider.jar",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "new6v",
-      "name": "New6V磁力",
-      "type": 3,
-      "api": "csp_New6v",
-      "jar": "https://raw.githubusercontent.com/regtostudy/TVBox_warehouse/main/spider.jar",
-      "ext": "https://www.xb6v.com",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
     },
     {
       "key": "src557",

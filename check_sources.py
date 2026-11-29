@@ -596,6 +596,29 @@ def grade(ms):
 
 
 
+# 家庭网络实测稳定失效的源（GitHub 海外机房测出来是活的，但国内连不上，点进去一直转圈）。
+# 2026-11-27 家里网络两轮探测均为 0 成功。按完整 API 地址匹配，避免误杀同域名的正常源。
+# 源若日后恢复，从本列表删除对应行即可重新入选。
+HOME_DEAD_APIS = [
+    "https://ikunzyapi.com/api.php/provide/vod",
+    "https://apilj.com/api.php/provide/vod/at/json/",
+    "https://shayuapi.com/api.php/provide/vod/",
+    "https://lbapi9.com/api.php/provide/vod/at/xml",
+    "https://jszyapi.com/api.php/provide/vod/",
+    "https://suoniapi.com/api.php/provide/vod/",
+    "https://suoniapi.com/api.php/provide/vod/?ac=list",
+    "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+    "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
+    "http://caiji.dyttzyapi.com/api.php/provide/vod",
+]
+
+
+def is_home_dead(site: dict) -> bool:
+    """站点 API 是否在家庭网络实测失效名单里（去尾部斜杠后精确匹配）。"""
+    api = str(site.get("api") or "").strip().rstrip("/")
+    return any(api == str(d).strip().rstrip("/") for d in HOME_DEAD_APIS)
+
+
 def write_report(path, alive_sites, dead_sites, alive_ch, dead_ch, crawl_failed, crawl_stats, selected_sites):
     alive_sites.sort(key=lambda r: (r["play"] is not True, -min(r["count"], 50), -(r.get("cdn_speed") or 0), r["ms"] or 99999))
     selected_keys = {id(s) for s in selected_sites}

@@ -66,7 +66,8 @@ def main() -> int:
 
         if total and adult:
             ratio = len(adult) / total
-            if MODE == "drop" or (len(adult) >= 3 and ratio >= 0.25) or ratio >= 0.5:
+            if (MODE == "drop" or len(adult) >= 10
+                    or (len(adult) >= 3 and ratio >= 0.25) or ratio >= 0.5):
                 dropped.append((s.get("name"), f"{len(adult)}/{total} 成人分类"))
                 continue
             # 只有 1 个成人分类：保留站点，写白名单只留正常分类

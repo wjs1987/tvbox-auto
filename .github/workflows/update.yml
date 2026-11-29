@@ -29,9 +29,19 @@ jobs:
         with:
           python-version: '3.13'
 
+      - name: Discover GitHub sources
+        # 除了固定的聚合配置池，每天再去 GitHub 按关键词搜一遍 TVBox 资源仓库，
+        # 把新出现的配置（含其中的点播源与直播源）补进候选池；上限 150 个，避免流水线跑不完。
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python discover_github.py
+
       - name: Crawl + Test + Build latest.json
         run: |
-          python check_sources.py --auto --workers 30 --timeout 8 --top 50
+          POOL=sources_pool.json
+          [ -f sources_pool_full.json ] && POOL=sources_pool_full.json
+          echo "使用候选池: $POOL"
+          python check_sources.py --auto --pool "$POOL" --workers 30 --timeout 8 --top 50
 
       - name: Build kids.json
         # 儿童版由主配置派生：只隐藏"整站成人向"的少量站点，其余顺序与排名全部继承

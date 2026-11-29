@@ -9132,6 +9132,178 @@
    "_gh_key": "api.apiyhzy.com/api.php/provide/vod",
    "_gh_added": "2026-11-29",
    "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "云播",
+   "name": "云播 • APP",
+   "type": 3,
+   "api": "csp_AppYB",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "csp_appyb",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "未来",
+   "name": "未来 • APP",
+   "type": 3,
+   "api": "csp_AppWL",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "_gh_key": "csp_appwl",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "师兄",
+   "name": "师兄 • APP",
+   "type": 3,
+   "api": "csp_AppV7",
+   "ext": {
+    "host": "http://app2.dsx.ac/ndsx.php",
+    "version": "4.0.6",
+    "version_number": "4006",
+    "pk_id": "com.qdsj.zxt.hzjc",
+    "build_time": "1790053427039",
+    "sign_md5": "56a4bb80bd67422e9c5b48f003d445c8",
+    "apk_length": "59954699",
+    "platform": "",
+    "platform_version": "TP1A.220624.014",
+    "user_agent": "Dart/3.11 (dart:io)",
+    "private_key": "MIICdgIBADANBgkqhkiG9w0BAQEFAASCAmAwggJcAgEAAoGBAO9omsi+ys7fmBH3w1d0DfvRAQlj0wLB1BI3Xsb9WSiu4lEc1Me+XubnzTxaQPCBbnuZURerRrO981n9GhsQkDcWmtW+X1mpCllOWt8bbnWwKPsHqemRFxncDWE/d0nA9yrZn6nLVy/J7DJ3cVJlIs9bNLArqEiR8KVrAf1PNSLXAgMBAAECgYBGPn3z2q8s5cP7uaOSHFYiBZ/1PlniXDa6JY7ked9YJX/35qqz9LJps6evRpf5OTDOiRyXAkUbZedqBu5K9KArSGVyxp/Vym4b0siEVeM8qq9Gbf74lHPH+L+X/NmXemydwZHR1lU9PiLJVMsh8o6aAazkB8ijZcsNMyYZUSH36QJBAPvHq511Uz45lx5BtVSZClcUnqPRFSmNnRdjATikDzFTObemnGJU3eL/7VIPWtjEj9LvGP/WyX6gyo1zKc8BRtUCQQDza9oFnSmMHPkvrll/zMxcy3FeOTW0hctBhdIMbBmjJJyhlfTmBOvxwm8I91F05ydkSZ1yLuLhAjLxbjqs2fD7AkB/KOHQvW+UTqu22ULGfiCNyFkyrSc9/EqphBQa0ijmJX1R9nCm7Ou/eLgYKK8eKW/l/WGn3IeZT4XdGJu185QdAkBthqmivQRktuSoP5qlllCdsCxiaPtxLoI2CTBpxnoCngab7g0zMiO3s/Sh5CYSo69lwHnHVrFe7M5fM2nTPHzhAkEAiJETUvYFwCVKNGTYMzUg7v3QblqYXB+IhzcU37sHZOn6a46V5eJDadavIvuEmoxJHWTybi+1ZkN7LeUUg4ylCw=="
+   },
+   "_gh_key": "csp_appv7",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "花卷",
+   "name": "花卷 • 4K",
+   "type": 3,
+   "api": "csp_PanWebShareHJ",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": {
+    "site": [
+     "https://www.hjzhencai.top",
+     "https://www.huanjuanwp.shop"
+    ]
+   },
+   "timeout": 60,
+   "_gh_key": "csp_panwebsharehj",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "搬运",
+   "name": "搬运 • 4K",
+   "type": 3,
+   "api": "csp_BanYunDao",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "_gh_key": "csp_banyundao",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "茉莉",
+   "name": "茉莉 • 4K",
+   "type": 3,
+   "api": "csp_HDmoli",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": {
+    "site": [
+     "https://www.hdmoli.me",
+     "https://www.hdmoli.org"
+    ]
+   },
+   "timeout": 60,
+   "_gh_key": "csp_hdmoli",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "爱盼",
+   "name": "爱盼 • 4K",
+   "type": 3,
+   "api": "csp_AiPan",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "_gh_key": "csp_aipan",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "卡卡",
+   "name": "卡卡 • 4K",
+   "type": 3,
+   "api": "csp_KKPan",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "style": {
+    "type": "list"
+   },
+   "timeout": 60,
+   "_gh_key": "csp_kkpan",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "看剧",
+   "name": "看剧 • 影视",
+   "type": 3,
+   "api": "csp_KanJuAI",
+   "_gh_key": "csp_kanjuai",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "懂片",
+   "name": "懂片 • 影视",
+   "type": 3,
+   "api": "csp_DongPian",
+   "_gh_key": "csp_dongpian",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "星辰影视",
+   "name": "星辰 • 影视",
+   "type": 3,
+   "api": "csp_XingChen",
+   "_gh_key": "csp_xingchen",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "赏月动漫",
+   "name": "赏月 • 动漫",
+   "type": 3,
+   "api": "csp_AnimeTsukimi",
+   "_gh_key": "csp_animetsukimi",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "稀饭动漫",
+   "name": "稀饭 • 动漫",
+   "type": 3,
+   "api": "csp_AnimeXifan",
+   "_gh_key": "csp_animexifan",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
   }
  ],
  "live_refs": [

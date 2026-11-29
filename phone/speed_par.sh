@@ -1,0 +1,135 @@
+#!/system/bin/sh
+# 并行版家宽测速: 主脚本负责分片调度，worker函数处理单个源
+# 用法: sh speed_par.sh <sites文件> <输出文件> <并发数>
+
+API_LIST="$1"
+OUT="$2"
+WORKERS="${3:-8}"
+CAP=1048576
+TIMEOUT=12
+UA="okhttp/3.12.0"
+TMPD="${SPEED_TMPD:-/data/local/tmp/speed_parts}"
+rm -rf "$TMPD"; mkdir -p "$TMPD"
+
+join_url() {
+  base="$1"; ref="$2"
+  case "$ref" in
+    http*) echo "$ref" ;;
+    /*)    echo "$base" | sed 's|\(://[^/]*\).*|\1|' | sed "s|\$|${ref}|" ;;
+    *)     echo "$base" | sed 's|\(.*/\).*|\1|' | sed "s|\$|${ref}|" ;;
+  esac
+}
+
+test_one() {
+  # $1=NAME $2=API  输出一行 NAME|结果
+  NAME="$1"; API="$2"
+  LISTURL="${API}?ac=list"
+  BODY=$(curl -s -A "$UA" --max-time "$TIMEOUT" "$LISTURL" 2>/dev/null)
+  if [ -z "$BODY" ]; then
+    LISTURL="${API}?ac=videolist"
+    BODY=$(curl -s -A "$UA" --max-time "$TIMEOUT" "$LISTURL" 2>/dev/null)
+  fi
+  [ -z "$BODY" ] && { echo "$NAME|FAIL|list"; return; }
+
+  PLAY=$(echo "$BODY" | grep -o '"vod_play_url"[^,}]*' | head -1 | sed 's/.*"vod_play_url"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/')
+  # XML（苹果CMS）：<dd flag="..."><![CDATA[第01集$http...]]>，JSON 取不到时走这里
+  xmlplay() {
+    echo "$1" | tr -d '\r' | grep -o 'CDATA\[[^]]*\$http[^]]*\]\]>' | head -1 | sed 's/^CDATA\[//; s/\]\]>$//' | cut -d'$' -f2
+  }
+  if [ -z "$PLAY" ]; then
+    PLAY=$(xmlplay "$BODY")
+  fi
+  if [ -z "$PLAY" ]; then
+    VID=$(echo "$BODY" | grep -o '"vod_id":[0-9]*' | head -1 | sed 's/.*://')
+    [ -z "$VID" ] && VID=$(echo "$BODY" | sed -n 's:.*<id>\([0-9]*\)</id>.*:\1:p' | head -1)
+    if [ -n "$VID" ]; then
+      BASE=$(echo "$API" | cut -d'?' -f1)
+      DETAIL=$(curl -s -A "$UA" --max-time "$TIMEOUT" "${BASE}?ac=detail&ids=${VID}" 2>/dev/null)
+      PLAY=$(echo "$DETAIL" | grep -o '"vod_play_url"[^,}]*' | head -1 | sed 's/.*"vod_play_url"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/')
+      [ -z "$PLAY" ] && PLAY=$(xmlplay "$DETAIL")
+    fi
+  fi
+  [ -z "$PLAY" ] && { echo "$NAME|FAIL|noplay"; return; }
+
+  case "$PLAY" in
+    http*) URL="$PLAY" ;;
+    *)     URL=$(echo "$PLAY" | cut -d'$' -f2 | cut -d'#' -f1) ;;
+  esac
+  URL=$(echo "$URL" | sed 's|\\/|/|g')
+  case "$URL" in http*) ;; *) echo "$NAME|FAIL|badurl"; return;; esac
+
+  # 网页链接型源（返回视频网站页面需解析，无法直连播放）直接判FAIL
+  case "$URL" in
+    *".html"|*".html/"*|*"v.qq.com"*|*"youku.com"*|*"iqiyi.com"*|*"mgtv.com"*|*"bilibili.com"*|*"sohu.com"*|*"baidu.com"*)
+      echo "$NAME|FAIL|html"; return;;
+  esac
+
+  SEG="$URL"
+  case "$URL" in
+    *m3u8*)
+      M3U=$(curl -s -A "$UA" --max-time "$TIMEOUT" "$URL" 2>/dev/null)
+      [ -z "$M3U" ] && { echo "$NAME|FAIL|m3u8"; return; }
+      LINE=$(echo "$M3U" | grep -v '^#' | grep -v '^$' | head -1)
+      [ -z "$LINE" ] && { echo "$NAME|FAIL|noseg"; return; }
+      SEG=$(join_url "$URL" "$LINE")
+      case "$SEG" in
+        *m3u8*)
+          M3U2=$(curl -s -A "$UA" --max-time "$TIMEOUT" "$SEG" 2>/dev/null)
+          LINE2=$(echo "$M3U2" | grep -v '^#' | grep -v '^$' | head -1)
+          [ -z "$LINE2" ] && { echo "$NAME|FAIL|noseg2"; return; }
+          SEG=$(join_url "$SEG" "$LINE2")
+          ;;
+      esac
+      ;;
+  esac
+
+  SPEED=$(curl -s -A "$UA" --max-time $((TIMEOUT+5)) -r 0-$CAP -o /dev/null -w '%{speed_download}' "$SEG" 2>/dev/null)
+  if [ -n "$SPEED" ] && [ "$SPEED" != "0.000" ] && [ "$SPEED" != "0" ]; then
+    KB=$(awk -v s="$SPEED" 'BEGIN{printf "%.1f", s/1024}')
+    echo "$NAME|$KB"
+  else
+    echo "$NAME|FAIL|download"
+  fi
+}
+
+# 按并发数分片
+TOTAL=$(grep -c . "$API_LIST")
+PER=$(( (TOTAL + WORKERS - 1) / WORKERS ))
+split -l "$PER" "$API_LIST" "$TMPD/chunk_"
+
+echo "总数:$TOTAL 并发:$WORKERS 分片:$(ls "$TMPD" | grep -c chunk_)"
+
+for f in "$TMPD"/chunk_*; do
+  (
+    OUTP="${f}.out"
+    : > "$OUTP"
+    while IFS='|' read -r NAME API TYPE; do
+      [ -z "$NAME" ] && continue
+      test_one "$NAME" "$API" >> "$OUTP"
+    done < "$f"
+    echo "done" > "${f}.flag"
+  ) &
+done
+
+# 等待全部完成（最多25分钟）：分片文件 = chunk_xx（两位字母后缀），完成标记 = .flag
+CHUNKS=$(ls "$TMPD" | grep -c '^chunk_[a-z][a-z]$')
+echo "等待 $CHUNKS 个分片完成..."
+i=0
+while [ $i -lt 150 ]; do
+  FLAGS=$(ls "$TMPD" 2>/dev/null | grep -c 'flag$')
+  [ "$FLAGS" -ge "$CHUNKS" ] && break
+  sleep 10
+  i=$((i+1))
+done
+echo "分片完成数: $FLAGS/$CHUNKS"
+
+# 汇总
+: > "$OUT"
+echo "家宽真实播放测速（单连接，8路并行）" >> "$OUT"
+echo "时间: $(date '+%Y-%m-%d %H:%M:%S')" >> "$OUT"
+echo "================================" >> "$OUT"
+cat "$TMPD"/chunk_*.out 2>/dev/null >> "$OUT"
+OK=$(grep -vc FAIL "$OUT" 2>/dev/null || echo 0)
+echo "================================" >> "$OUT"
+echo "完成: 可测速 $OK / $TOTAL" >> "$OUT"
+echo "汇总完成 → $OUT"

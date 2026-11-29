@@ -1,0 +1,22 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# 家宽每日实测（名单全部来自 GitHub，手机不保存任何站点名单）
+# 流程: 拉 GitHub 当天 test_queue.json -> 测点播 -> 拉 live.txt -> 测央视/卫视线路 -> 回传结果
+cd /data/data/com.termux/files/home
+termux-wake-lock 2>/dev/null
+LOG=auto_speed.log
+
+# 从 /data/local/tmp 同步最新脚本（电脑 adb push 即可更新）
+cp -f /data/local/tmp/speed_par.sh $HOME/speed_par.sh 2>/dev/null
+cp -f /data/local/tmp/phone_vod.py $HOME/phone_vod.py 2>/dev/null
+cp -f /data/local/tmp/live_test.py $HOME/live_test.py 2>/dev/null
+
+echo "===== $(date '+%Y-%m-%d %H:%M:%S') 开始点播实测（名单来自 GitHub） =====" >> $LOG
+python $HOME/phone_vod.py >> $LOG 2>&1
+
+echo "===== $(date '+%Y-%m-%d %H:%M:%S') 直播线路实测（央视频道/卫视频道） =====" >> $LOG
+python $HOME/live_test.py >> $LOG 2>&1
+
+echo "===== $(date '+%Y-%m-%d %H:%M:%S') 全部完成 =====" >> $LOG
+tail -60 $LOG > $HOME/speed_last.txt
+cp -f $LOG /sdcard/Download/auto_speed.log 2>/dev/null
+termux-wake-unlock 2>/dev/null

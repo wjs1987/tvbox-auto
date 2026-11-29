@@ -29,6 +29,11 @@ jobs:
         with:
           python-version: '3.13'
 
+      - name: Apply phone home results
+        # 手机 04:30 回传的 home_results.json：更新每个站点的家宽实测状态，
+        # 连续失败的进排除名单（FIFO 上限 1000），list 数据只在仓库里维护，手机不存
+        run: python registry.py --apply home_results.json || echo "无回传结果，跳过"
+
       - name: Discover GitHub sources
         # 除了固定的聚合配置池，每天再去 GitHub 按关键词搜一遍 TVBox 资源仓库，
         # 把新出现的配置（含其中的点播源与直播源）补进候选池；上限 150 个，避免流水线跑不完。
@@ -42,6 +47,11 @@ jobs:
           [ -f sources_pool_full.json ] && POOL=sources_pool_full.json
           echo "使用候选池: $POOL"
           python check_sources.py --auto --pool "$POOL" --workers 30 --timeout 8 --top 50
+
+      - name: Sync registry + build test queue
+        # 用今天的爬取快照 candidates.json 更新名单（新/已测/已排除三态），
+        # 再生成手机当天要测的 test_queue.json：在册站点复测 + 新源补测
+        run: python registry.py --sync --queue
 
       - name: Repair api format (XML for type 0)
         # 有些站 api 写成 /at/json，OK影视 type=0 用 XML 解析会白屏，自动改回 XML 出口
@@ -94,6 +104,6 @@ jobs:
         # jsDelivr 对 @main 分支有静态缓存（实测能落后 9~10 小时），配置更新后不主动刷新，
         # 用 jsDelivr 地址的客户端会拿到旧配置。
         run: |
-          for f in latest.json kids.json live.txt; do
+          for f in latest.json kids.json live.txt registry.json test_queue.json home_speed_rank.json; do
             curl -fsS --max-time 20 "https://purge.jsdelivr.net/gh/WJS1987/tvbox-auto@main/$f" >/dev/null 2>&1 || true
           done

@@ -613,10 +613,38 @@ HOME_DEAD_APIS = [
 ]
 
 
+_REGISTRY_EXCLUDED = None
+
+
+def _norm_api_key(u: str) -> str:
+    u = str(u or "").strip().lower()
+    u = re.sub(r"^https?://", "", u)
+    return re.sub(r"/+$", "", u.split("?")[0])
+
+
+def _registry_excluded() -> set:
+    """GitHub 侧名单里的排除名单（手机家宽连续失败 / 机房长期不可达）。"""
+    global _REGISTRY_EXCLUDED
+    if _REGISTRY_EXCLUDED is None:
+        _REGISTRY_EXCLUDED = set()
+        try:
+            from pathlib import Path as _P
+            p = _P("registry.json")
+            if p.exists():
+                d = json.loads(p.read_text(encoding="utf-8"))
+                _REGISTRY_EXCLUDED = {_norm_api_key(k) for k in (d.get("excluded") or [])}
+                print(f"[名单] 排除名单载入 {len(_REGISTRY_EXCLUDED)} 条")
+        except Exception as e:
+            print(f"[名单] registry.json 读取失败(忽略): {e}")
+    return _REGISTRY_EXCLUDED
+
+
 def is_home_dead(site: dict) -> bool:
-    """站点 API 是否在家庭网络实测失效名单里（去尾部斜杠后精确匹配）。"""
+    """站点 API 是否在家庭网络实测失效名单 / 名单排除表里（去尾部斜杠后精确匹配）。"""
     api = str(site.get("api") or "").strip().rstrip("/")
-    return any(api == str(d).strip().rstrip("/") for d in HOME_DEAD_APIS)
+    if any(api == str(d).strip().rstrip("/") for d in HOME_DEAD_APIS):
+        return True
+    return _norm_api_key(api) in _registry_excluded()
 
 
 def write_report(path, alive_sites, dead_sites, alive_ch, dead_ch, crawl_failed, crawl_stats, selected_sites):
@@ -954,6 +982,26 @@ def auto_mode(args):
             print(f"[保底] 线上现有站点保留 {kept} 个，当前共 {len(selected_sites)} 个")
     except Exception as e:
         print(f"[保底] 线上现有站点合并失败(忽略): {e}")
+
+    # ---------- 候选快照：registry.py 用它更新 GitHub 侧唯一名单 ----------
+    try:
+        cand = []
+        for r in alive_sites:
+            s = r.get("site") or {}
+            cand.append({"name": s.get("name"), "api": s.get("api"), "key": s.get("key"),
+                         "type": s.get("type"), "alive": True, "ms": r.get("ms"),
+                         "play": r.get("play"), "count": r.get("count")})
+        for r in dead_sites:
+            s = r.get("site") or {}
+            cand.append({"name": s.get("name"), "api": s.get("api"), "key": s.get("key"),
+                         "type": s.get("type"), "alive": False, "note": r.get("note")})
+        cand_path = Path(args.out).with_name("candidates.json")
+        cand_path.write_text(json.dumps(
+            {"updated": time.strftime("%Y-%m-%dT%H:%M:%S+08:00"), "sites": cand},
+            ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"[候选] 已写 {cand_path.name}（{len(cand)} 条）")
+    except Exception as e:
+        print(f"[候选] 快照写入失败(忽略): {e}")
 
     # 种子配置里的 flags/ads 等参数沿用
     seed_cfg = {}

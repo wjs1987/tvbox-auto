@@ -43,6 +43,10 @@ jobs:
           echo "使用候选池: $POOL"
           python check_sources.py --auto --pool "$POOL" --workers 30 --timeout 8 --top 50
 
+      - name: Repair api format (XML for type 0)
+        # 有些站 api 写成 /at/json，OK影视 type=0 用 XML 解析会白屏，自动改回 XML 出口
+        run: python fix_xml.py latest.json
+
       - name: Build kids.json
         # 儿童版由主配置派生：只隐藏"整站成人向"的少量站点，其余顺序与排名全部继承
         run: python make_kids.py latest.json kids.json

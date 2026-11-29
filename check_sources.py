@@ -594,56 +594,6 @@ def grade(ms):
     return "慢"
 
 
-# ---------- 超级源（全网汇总）置顶 ----------
-SUPER_SOURCE_DOMAIN = os.environ.get("SUPER_SOURCE_DOMAIN", "tvbox-juxu-spegz3xv.edgeone.cool")
-SUPER_SOURCE_PROJECT = os.environ.get("SUPER_SOURCE_PROJECT", "makers-lxb2wlvf61qz")
-SUPER_SOURCE_NAME = "全网汇总"
-
-
-def mint_super_token(api_token: str):
-    """调用 EdgeOne API 为超级源域名签发新的预览访问 token（有效期约 3 小时）。"""
-    body = json.dumps({
-        "Action": "DescribePagesEncipherToken",
-        "Region": "ap-guangzhou",
-        "ProjectId": SUPER_SOURCE_PROJECT,
-        "Text": SUPER_SOURCE_DOMAIN,
-    }).encode()
-    req = urllib.request.Request(
-        "https://pages-api.cloud.tencent.com/v1", data=body,
-        headers={"Content-Type": "application/json", "Authorization": "Bearer " + api_token})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        d = json.loads(r.read().decode())
-    resp = d.get("Data", {}).get("Response", d)
-    tok = resp.get("Token")
-    ts = resp.get("Timestamp")
-    if not tok or not ts:
-        raise RuntimeError(f"token 签发失败: {str(d)[:200]}")
-    return tok, ts
-
-
-def upsert_super_source(latest: dict, api_token: str) -> bool:
-    """在 latest.json 的 sites 列表置顶插入"全网汇总"超级源（带新鲜 token）。"""
-    try:
-        tok, ts = mint_super_token(api_token)
-    except Exception as e:
-        print(f"[超级源] token 签发失败，本轮跳过: {e}")
-        return False
-    # 实测：URL 带 eo_token 会触发 EdgeOne 的 302 换 cookie 流程（FongMi 无 CookieJar 会卡死）；
-    # 只有 Cookie 请求头 + 干净 URL 才直连 200。token 只放 header，不放 URL。
-    url = f"https://{SUPER_SOURCE_DOMAIN}/api"
-    site = {"key": "super", "name": SUPER_SOURCE_NAME, "type": 1, "api": url,
-            # FongMi/TV 无 CookieJar，无法跟随 EdgeOne 的 302 换 cookie 流程，
-            # 必须把 token 直接放进请求头，才能通过 EdgeOne 域名验证
-            "header": {"Cookie": f"eo_token={tok}; eo_time={ts}"},
-            # 官方规范字段：style 控制海报卡片样式（竖版海报3:4），timeout 延长汇总源响应时间
-            "searchable": 1, "quickSearch": 1, "filterable": 1,
-            "style": {"type": "rect", "ratio": 0.75}, "timeout": 20}
-    latest["sites"] = [s for s in latest.get("sites", []) if s.get("key") != "super"]
-    latest["sites"].insert(0, site)
-    print(f"[超级源] 已置顶 {SUPER_SOURCE_NAME}（token 有效期约 3 小时）")
-    return True
-
-
 # ==================== 超级源目录生成（super_catalog.json） ====================
 # 将"聚合片单"这一重活从边缘函数挪到流水线：Actions 深挖生成静态目录，
 # 边缘函数只做秒级加载+内存检索，根治 KV 未批期间冷启动 9 秒重建的卡顿。
@@ -727,112 +677,6 @@ def classify_py(name: str, cat: str, remarks: str) -> str:
         if rx.search(cat or "") or rx.search(name or ""):
             return cid
     return "c_all"
-
-
-def build_super_catalog(selected_sites: list, timeout: float = 8,
-                        latest_pages: int = 20, cat_pages: int = 12,
-                        max_cats: int = 20, max_items: int = 30000,
-                        max_lines: int = 4) -> dict:
-    """深挖各上游源生成汇总目录（去重+多源线路+分类），输出超级源静态目录。"""
-    upstreams = [s for s in selected_sites
-                 if s.get("type", 0) in (0, 1) and s.get("api") and not is_home_dead(s)]
-    if not upstreams:
-        return {"updated": "", "upstreams": [], "classes": FIXED_CLASSES_PY, "items": []}
-    print(f"[目录] 深挖 {len(upstreams)} 个上游（最新{latest_pages}页 + 主流分类{cat_pages}页）...")
-
-    def sep(u):
-        return "&" if "?" in u else "?"
-
-    def pjson(u):
-        # 部分采集站对并发突发限流：失败退避重试2次（0.5s/1.5s）
-        for delay in (0, 0.5, 1.5):
-            if delay:
-                time.sleep(delay)
-            try:
-                return json.loads(fetch(u, timeout=timeout, ua=UA_OKHTTP))
-            except Exception:
-                continue
-        return None
-
-    jobs = []  # (src_name, api, v)
-    for site in upstreams:
-        api = site["api"]
-        base = f"{api}{sep(api)}"
-        # 1) 分类表
-        cls = pjson(api) or {}
-        cat_list = [(str(c.get("type_id")), str(c.get("type_name") or ""))
-                    for c in (cls.get("class") or []) if c.get("type_id") is not None]
-        # 2) 探测 t 参数是否有效：无效的源（如淘片）改为往深翻页
-        first = pjson(f"{base}ac=list&pg=1")
-        t_ok = False
-        if cat_list and first and first.get("list"):
-            probe = pjson(f"{base}ac=list&t={cat_list[0][0]}&pg=1")
-            fids = [v.get("vod_id") for v in first.get("list", [])[:10]]
-            pids = [v.get("vod_id") for v in (probe or {}).get("list", [])[:10]]
-            t_ok = bool(pids) and pids != fids  # 同页码下列表不同=分类过滤生效
-        # 3) 生成抓取 URL
-        urls = []
-        if t_ok:
-            main = [c for c in cat_list if MAIN_CAT_PY.search(c[1])]
-            rest = [c for c in cat_list if c not in main]
-            for _tid, _cname in (main + rest)[:max_cats]:
-                urls += [f"{base}ac=list&t={_tid}&pg={p}" for p in range(1, cat_pages + 1)]
-        else:
-            # t 无效：深翻最新列表（片库按更新排序，翻得越深片越多）
-            urls = [f"{base}ac=list&pg={p}" for p in range(1, latest_pages + 1)]
-        for u in urls:
-            jobs.append((site.get("name") or "", api, u))
-        print(f"[目录] {site.get('name','')[:12]}: t参数{'有效' if t_ok else '无效(深翻页)'}，任务 {len(urls)} 个")
-
-    print(f"[目录] 共 {len(jobs)} 个抓取任务，并发拉取 ...")
-    fetched = {}  # api -> list of (src_name, data)
-    def work(job):
-        name, api, u = job
-        d = pjson(u)
-        return (name, api, d)
-    # 注意：采集站对高并发限流（16并发全被拒），用低并发+重试保证成功率
-    with ThreadPoolExecutor(max_workers=6) as ex:
-        for name, api, d in ex.map(work, jobs):
-            if d and isinstance(d.get("list"), list):
-                fetched.setdefault(api, []).append((name, d))
-
-    # 3) 去重合并（按源优先级，同片名保留多源作备用线路）
-    seen = {}
-    for site in upstreams:  # 按排名顺序处理，保证优先级
-        api = site["api"]
-        src_name = site.get("name") or ""
-        for _name, d in fetched.get(api, []):
-            for v in d["list"]:
-                vn = v.get("vod_name")
-                if not vn or v.get("vod_id") is None:
-                    continue
-                vn = str(vn)
-                key = norm_name_py(vn)
-                if not key:
-                    continue
-                entry = seen.get(key)
-                if entry:
-                    if len(entry["srcs"]) < max_lines:
-                        entry["srcs"].append({"oid": str(v["vod_id"]), "api": api, "name": src_name})
-                    continue
-                seen[key] = {
-                    "id": js_hash_id(key),
-                    "name": vn,
-                    "pic": str(v.get("vod_pic") or ""),
-                    "remarks": str(v.get("vod_remarks") or ""),
-                    "cat": classify_py(str(vn), str(v.get("type_name") or ""), str(v.get("vod_remarks") or "")),
-                    "srcs": [{"oid": str(v["vod_id"]), "api": api, "name": src_name}],
-                }
-
-    items = list(seen.values())[:max_items]
-    catalog = {
-        "updated": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-        "upstreams": [s.get("name") or "" for s in upstreams],
-        "classes": FIXED_CLASSES_PY,
-        "items": items,
-    }
-    print(f"[目录] 完成：{len(items)} 部去重片单（深挖前合并 {sum(len(e['srcs']) for e in seen.values())} 条记录）")
-    return catalog
 
 
 def write_report(path, alive_sites, dead_sites, alive_ch, dead_ch, crawl_failed, crawl_stats, selected_sites):
@@ -1179,10 +1023,6 @@ def auto_mode(args):
         except Exception:
             pass
     latest = build_latest(seed_cfg, selected_sites, alive_ch, alive_refs, spider_url)
-    super_token = os.environ.get("EDGEONE_TOKEN", "")
-    if super_token:
-        upsert_super_source(latest, super_token)
-
     # 自建直播：本地实测过的 live.json 优先；没有则用流水线抓取的 live_raw.json（未测速）
     for live_name in ("live.json", "live_raw.json"):
         live_path = Path(live_name)
@@ -1213,16 +1053,6 @@ def auto_mode(args):
     # 之前这里会把 GitHub 搜到的外部 m3u/txt 也挂上来（"直播源·xxx"），
     # 导致 OK影视 的直播列表出现 2-3 个入口，已移除，改由 live.txt 内部做同频道多线路。
 
-
-    # 生成超级源静态目录（边缘函数直接秒级加载，不再实时聚合）
-    try:
-        catalog = build_super_catalog(selected_sites, timeout=args.timeout)
-        catalog_path = Path(args.out).with_name("super_catalog.json")
-        catalog_path.write_text(json.dumps(catalog, ensure_ascii=False, separators=(",", ":")),
-                                encoding="utf-8")
-        print(f"[输出] {catalog_path.name}（{catalog_path.stat().st_size // 1024}KB）")
-    except Exception as e:
-        print(f"[目录] 生成失败（边缘函数会回退到实时聚合）: {e}")
 
     # ---------- 套用家宽真实播放速度排名（手机定时测速上传 home_speed_rank.json）----------
     # 匹配优先级: api地址(稳定,重建后key会重编号) > key > 名称去空格包含
@@ -1294,26 +1124,12 @@ def main():
     ap.add_argument("--out", default="latest.json")
     ap.add_argument("--report", default="report.md")
     ap.add_argument("--check", action="store_true", help="旧模式参数：联网检测")
-    ap.add_argument("--refresh-super", action="store_true",
-                    help="只刷新超级源 token 并更新 latest.json（轻量，每小时跑）")
     args = ap.parse_args()
 
     if args.legacy:
         legacy_mode(args)
     elif args.auto:
         auto_mode(args)
-    elif args.refresh_super:
-        token = os.environ.get("EDGEONE_TOKEN", "")
-        if not token:
-            print("[超级源] 缺少 EDGEONE_TOKEN 环境变量")
-            return 1
-        p = Path(args.out)
-        latest = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {"sites": [], "lives": []}
-        if upsert_super_source(latest, token):
-            p.write_text(json.dumps(latest, ensure_ascii=False, indent=2), encoding="utf-8")
-            print(f"[输出] {args.out}")
-            return 0
-        return 1
     else:
         ap.print_help()
 

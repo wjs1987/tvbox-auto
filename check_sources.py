@@ -433,14 +433,33 @@ def test_channel(ch: dict, timeout: float) -> dict:
 
 
 # ---------- 生成 ----------
+def _dedupe_key_name(n: str) -> str:
+    """去重用的名字指纹：再去掉所有空白和大小写差异，避免 '天涯资源' / '天涯 资源' 逃过去重。"""
+    return re.sub(r"\s+", "", clean_name(n)).lower()
+
+
+def _dedupe_key_api(u: str) -> str:
+    """去重用的接口指纹：同一接口换 http/https、带不带参数都算同一个站。"""
+    u = (u or "").lower()
+    u = u.replace("https://", "").replace("http://", "")
+    return u.split("?")[0].rstrip("/")
+
+
 def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, live_refs: list, spider_url: str) -> dict:
     sites = []
     used_names = set()
+    used_apis = set()
     for s in selected_sites:
         cn = clean_name(s.get("name", ""))
-        if cn in used_names:  # 清理后同名 → 只留排名靠前的
+        nk = _dedupe_key_name(cn)
+        api = s.get("api") or ""
+        ak = _dedupe_key_api(api) if api.startswith("http") else ""
+        if nk in used_names or (ak and ak in used_apis):
+            # 同名或同接口 → 只留排名靠前的那一个（validate_config.py 会因重名/重复 key 拦截提交）
             continue
-        used_names.add(cn)
+        used_names.add(nk)
+        if ak:
+            used_apis.add(ak)
         s = dict(s)
         s["name"] = cn
         s.pop("_src", None)

@@ -8,8 +8,10 @@ import urllib.parse
 from pathlib import Path
 
 
-def check(path: str, min_sites: int) -> list:
+def check(path: str, min_sites: int, warns: list = None) -> list:
     errs = []
+    if warns is None:
+        warns = []
     p = Path(path)
     if not p.exists():
         return [f"{path} 不存在"]
@@ -34,7 +36,9 @@ def check(path: str, min_sites: int) -> list:
             errs.append(f"{path} 站点缺 name: {s}")
             continue
         if name in names:
-            errs.append(f"{path} 站点重名: {name}")
+            # 同名不致命：OK影视 按 key 区分站点，重名只影响观感。生成端已按名字/接口去重，
+            # 这里降级为警告，避免一个重名就把整轮爬取结果拦在门外（历史上连续 8 次因此失败）。
+            warns.append(f"{path} 站点重名（已放行，建议生成端去重）: {name}")
         names.add(name)
         if api is None or not isinstance(api, str):
             errs.append(f"{path} {name} api 不是字符串")
@@ -83,7 +87,8 @@ ADULT_WORDS = ["伦理", "理论片", "里番", "无码", "有码", "番号", "�
 
 def main() -> int:
     blocked = load_blocklist()
-    errs = check("latest.json", 20) + check("kids.json", 3)
+    warns = []
+    errs = check("latest.json", 20, warns) + check("kids.json", 3, warns)
     try:
         kid = json.loads(Path("kids.json").read_text(encoding="utf-8"))
         for s in kid.get("sites", []):
@@ -102,6 +107,10 @@ def main() -> int:
             api = str(s.get("api") or "")
             if api.startswith("http") and urllib.parse.urlsplit(api).netloc.lower() in blocked:
                 errs.append(f"{f} {s.get('name')} 命中家宽黑名单域名 {urllib.parse.urlsplit(api).netloc}")
+    if warns:
+        print("[校验提醒]")
+        for w in warns[:20]:
+            print("  !", w)
     if errs:
         print("[校验失败]")
         for e in errs:

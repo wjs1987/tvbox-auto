@@ -1,26 +1,23 @@
 {
- "time": "2026-11-29T09:33:09Z",
- "repos": 60,
- "candidates": 145,
- "fetched": 4,
- "sites": 156,
- "live_refs": 5,
- "from": [
-  {
-   "repo": "qist/tvbox",
-   "path": "xiaosa/api.json"
-  },
-  {
-   "repo": "qist/tvbox",
-   "path": "cat/tjs/tv_config.json"
-  },
-  {
-   "repo": "qist/tvbox",
-   "path": "cat/tjs/18_tv_config.json"
-  },
-  {
-   "repo": "2hacc/TVBox",
-   "path": "oktv.json"
-  }
- ]
+ "time": "2026-11-29T10:11:53Z",
+ "repos_total": 196,
+ "repos_this_round": [
+  "GitHubDaily/GitHubDaily",
+  "imDazui/Tvlist-awesome-m3u-m3u8",
+  "youhunwl/TVAPP",
+  "fanmingming/live",
+  "Igglybuff/awesome-piracy",
+  "Guovin/iptv-api",
+  "LibreSpark/LibreTV",
+  "j4Uq/TVBoxOSC"
+ ],
+ "configs_fetched": 0,
+ "configs_in_batch": 0,
+ "new_sites": 0,
+ "new_live": 0,
+ "acc_sites": 156,
+ "acc_live": 5,
+ "dropped_stale": 0,
+ "health": 0,
+ "processed_total": 0
 }

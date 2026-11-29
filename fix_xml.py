@@ -59,23 +59,35 @@ def candidates(api):
 
 
 def repair(site):
+    """返回 (动作, 新api)。动作：'xml' 改写、'drop' 剔除、None 不动。"""
     api = (site.get("api") or "").strip()
-    if not api.startswith("http") or "/at/xml" in api:
-        return None
-    try:
-        t = fetch(with_ac(api))
-    except Exception:
-        return None
-    if not is_json(t):
-        return None
+    if not api.startswith("http"):
+        return (None, None)
+    last = None
+    for _ in range(2):
+        try:
+            t = fetch(with_ac(api))
+            last = t
+            break
+        except Exception as e:
+            last = e
+    if last is None or isinstance(last, Exception):
+        return ("drop", None)
+    if not is_json(last):
+        # 不是 JSON：若连 HTML/空内容都拿不到，也说明源不可用
+        if not is_xml(last) and not norm(last):
+            return ("drop", None)
+        return (None, None)
+    if "/at/xml" in api:
+        return (None, None)
     for c in candidates(api):
         try:
             t2 = fetch(with_ac(c))
         except Exception:
             continue
         if is_xml(t2):
-            return c
-    return None
+            return ("xml", c)
+    return (None, None)
 
 
 def main():
@@ -84,15 +96,23 @@ def main():
         cfg = json.load(f)
     sites = [s for s in cfg.get("sites", []) if int(s.get("type", 0) or 0) == 0]
     fixed = 0
+    dropped = []
     with ThreadPoolExecutor(max_workers=16) as ex:
-        for site, new in zip(sites, ex.map(repair, sites)):
-            if new:
+        for site, res in zip(sites, ex.map(repair, sites)):
+            act, new = res
+            if act == "xml":
                 print("[XML修复] {}: {} -> {}".format(site.get("name"), site.get("api"), new))
                 site["api"] = new
                 fixed += 1
+            elif act == "drop":
+                print("[剔除] {} 接口不可达: {}".format(site.get("name"), site.get("api")))
+                dropped.append(site)
+    if dropped:
+        dead = {id(d) for d in dropped}
+        cfg["sites"] = [s for s in cfg["sites"] if id(s) not in dead]
     with open(path, "w", encoding="utf-8") as f:
         json.dump(cfg, f, ensure_ascii=False, separators=(",", ":"))
-    print("[XML修复] 完成，共修复 {} 个站点，输出 {}".format(fixed, path))
+    print("[XML修复] 完成，修复 {} 个站点，剔除 {} 个，输出 {}".format(fixed, len(dropped), path))
 
 
 if __name__ == "__main__":

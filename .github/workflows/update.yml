@@ -59,6 +59,11 @@ jobs:
         # 央视频道/卫视补 1-3 条备线（来自其他公开列表），主线仍是实测最快的那条
         run: python live_backup.py live.txt
 
+      - name: Apply live speed results
+        # 手机 04:30 家宽实测的央视/卫视线路结果（live_speed.json）：
+        # 按实测速度排序、剔除实测失败的备线，保证"切线路"切到的都是通的
+        run: python apply_live_speed.py live.txt live_speed.json
+
       - name: Validate configs
         # 两个配置文件都必须结构正确才允许提交，避免"修好一个、另一个挂掉"
         run: python validate_config.py

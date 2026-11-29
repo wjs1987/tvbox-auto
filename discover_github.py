@@ -108,6 +108,51 @@ def repo_configs(repo):
     return out
 
 
+def fetch_json(url, tries=2, timeout=8):
+    """拿回配置文本并解析；解析不出但确实是 JSON 对象的，包装成单站配置。"""
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "tvbox-discover"},
+                                         )
+            with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
+                if r.status != 200:
+                    return None
+                body = r.read(1_200_000).decode("utf-8", "replace")
+        except Exception:
+            time.sleep(1)
+            continue
+        t = body.lstrip("\ufeff")
+        t = re.sub(r"^\s*//.*$", "", t, flags=re.M)
+        try:
+            cfg = json.loads(t)
+        except Exception:
+            return None
+        if not isinstance(cfg, dict):
+            return None
+        if isinstance(cfg.get("sites"), list):
+            return cfg
+        if cfg.get("api") and cfg.get("name"):
+            return {"sites": [cfg]}      # 仓库里按"一站一文件"放的配置
+        return {"sites": [], "lives": cfg.get("lives") or []} if cfg.get("lives") else None
+
+
+def verify(cands):
+    """只留真能打开的配置，避免每天把 404 的旧仓库塞进池里白跑一遍。"""
+    good, single = [], 0
+    with ThreadPoolExecutor(max_workers=16) as ex:
+        futs = {ex.submit(fetch_json, c["url"]): c for c in cands}
+        for f in as_completed(futs):
+            c = futs[f]
+            cfg = f.result()
+            if not cfg:
+                continue
+            if len(cfg.get("sites") or []) == 1 and cfg["sites"][0].get("api"):
+                single += 1
+                c = dict(c, single=True)
+            good.append(c)
+    return good, single
+
+
 def main():
     t0 = time.time()
     base = Path("sources_pool.json")
@@ -129,15 +174,13 @@ def main():
     print(f"[发现] 配置候选文件 {len(cand)} 个", flush=True)
 
     seen = set(old)
-    picked = []
-    for c in cand:
-        if len(picked) >= MAX_CONFIGS:
-            break
-        u = c["url"]
-        if u in seen:
-            continue
-        seen.add(u)
-        picked.append(c)
+    ranked = [c for c in cand if c["url"] not in seen]
+    shortlist = ranked[:MAX_CONFIGS * 2]
+    print(f"[发现] 抽查可达性 {len(shortlist)} 个配置 ...", flush=True)
+    good, single = verify(shortlist)
+    good.sort(key=lambda c: (-c["stars"], c["path"].count("/"), len(c["path"])))
+    picked = good[:MAX_CONFIGS]
+    print(f"[发现] 可达 {len(good)} 个（其中单站配置 {single} 个），入池 {len(picked)} 个", flush=True)
 
     pool = old + [c["url"] for c in picked]
     Path("sources_pool_full.json").write_text(

@@ -224,6 +224,8 @@ def api_valid(u: str) -> bool:
     这种塞进配置会让 OK影视 校验直接失败，必须在生成端丢掉。"""
     import re
     u = (u or "").strip()
+    if u.startswith("csp_") or u.startswith("py_"):
+        return True          # TVBox 原生 csp/自定义 JS 源，不是 http 也合法
     if not re.match(r"^https?://[A-Za-z0-9.-]+(:\d+)?(/\S*)?$", u):
         return False
     if u.endswith(".") or u.endswith("/api.") or u.endswith("/api"):

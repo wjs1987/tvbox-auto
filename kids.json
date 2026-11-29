@@ -132,12 +132,14 @@
       ]
     },
     {
-      "key": "src484",
-      "name": "360 采集 荐片",
+      "key": "src496",
+      "name": "360资源",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod?",
+      "api": "https://360zy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
-      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15,
       "categories": [
         "电影",
         "连续剧",
@@ -189,10 +191,7 @@
         "反转爽剧",
         "女频恋爱",
         "成长逆袭"
-      ],
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
+      ]
     },
     {
       "key": "srcX8",
@@ -516,10 +515,10 @@
       ]
     },
     {
-      "key": "src575",
+      "key": "U酷影视",
       "name": "U酷影视",
-      "type": 0,
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
+      "type": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -545,6 +544,11 @@
         "韩剧",
         "泰剧",
         "记录片",
+        "资讯",
+        "新闻资讯",
+        "预告资讯",
+        "影视资讯",
+        "明星资讯",
         "短剧",
         "奇幻片",
         "犯罪片"
@@ -754,14 +758,6 @@
       ]
     },
     {
-      "key": "淘片资源",
-      "name": "淘片资源",
-      "type": 0,
-      "api": "https://taopianapi.com/cjapi/mc10/vod/xml.html",
-      "playUrl": "",
-      "timeout": 15
-    },
-    {
       "key": "src518",
       "name": "猫眼影视",
       "type": 1,
@@ -824,6 +820,14 @@
         "短剧成长逆袭",
         "奇幻片"
       ]
+    },
+    {
+      "key": "淘片资源",
+      "name": "淘片资源",
+      "type": 0,
+      "api": "https://taopianapi.com/cjapi/mc10/vod/xml.html",
+      "playUrl": "",
+      "timeout": 15
     },
     {
       "key": "红牛资源",
@@ -996,6 +1000,100 @@
       ]
     },
     {
+      "key": "src599",
+      "name": "极速 零一",
+      "type": 1,
+      "api": "https://ww96.taiee.xyz/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src489",
+      "name": "无尽资源",
+      "type": 1,
+      "api": "https://api.wujinapi.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15,
+      "categories": [
+        "电影",
+        "连续剧",
+        "综艺",
+        "动漫",
+        "资讯",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "香港剧",
+        "台湾剧",
+        "美国剧",
+        "公告",
+        "头条",
+        "纪录片",
+        "韩国剧",
+        "日本剧",
+        "海外剧",
+        "大陆综艺",
+        "日韩综艺",
+        "港台综艺",
+        "欧美综艺",
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "悬疑片",
+        "动画片",
+        "犯罪片",
+        "奇幻片",
+        "邵氏电影",
+        "泰剧",
+        "体育赛事",
+        "篮球",
+        "影视解说",
+        "短剧",
+        "港台动漫",
+        "海外动漫",
+        "演唱会",
+        "足球",
+        "预告片",
+        "两性课堂",
+        "有声动漫",
+        "女频恋爱",
+        "反转爽剧",
+        "脑洞悬疑",
+        "年代穿越",
+        "古装仙侠",
+        "现代都市",
+        "Netflix电影",
+        "Netflix自制剧",
+        "擦边短剧",
+        "漫剧",
+        "儿童儿歌"
+      ]
+    },
+    {
+      "key": "src610",
+      "name": "豆瓣",
+      "type": 3,
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "searchable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src987",
+      "name": "腾腾 视频",
+      "type": 3,
+      "api": "https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js",
+      "timeout": 15
+    },
+    {
       "key": "src229",
       "name": "影视 建安",
       "type": 1,
@@ -1009,16 +1107,6 @@
       "filterable": 1,
       "changeable": 1,
       "playerType": 2,
-      "timeout": 15
-    },
-    {
-      "key": "src599",
-      "name": "极速 零一",
-      "type": 1,
-      "api": "https://ww96.taiee.xyz/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "timeout": 15
     },
     {
@@ -1085,21 +1173,6 @@
         "科普学习",
         "漫剧"
       ]
-    },
-    {
-      "key": "src610",
-      "name": "豆瓣",
-      "type": 3,
-      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
-      "searchable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src987",
-      "name": "腾腾 视频",
-      "type": 3,
-      "api": "https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js",
-      "timeout": 15
     },
     {
       "key": "src566",
@@ -1213,50 +1286,6 @@
         "科普学习",
         "漫剧"
       ]
-    },
-    {
-      "key": "src228",
-      "name": "影视 极速[直连]",
-      "type": 1,
-      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "categories": [
-        "欧美剧",
-        "香港剧",
-        "韩剧",
-        "日剧",
-        "马泰剧",
-        "动作片",
-        "爱情片",
-        "喜剧片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "记录片",
-        "动漫",
-        "内地剧",
-        "动画片",
-        "中国动漫",
-        "日本动漫",
-        "欧美动漫",
-        "综艺",
-        "台湾剧",
-        "体育赛事",
-        "大陆综艺",
-        "日韩综艺",
-        "港台综艺",
-        "欧美综艺",
-        "灾难片",
-        "悬疑片",
-        "犯罪片",
-        "奇幻片",
-        "短剧"
-      ],
-      "header": {
-        "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
-      },
-      "timeout": 15
     },
     {
       "key": "s49f59375",
@@ -1497,82 +1526,6 @@
       ]
     },
     {
-      "key": "src785",
-      "name": "采集 合集",
-      "type": 3,
-      "api": "https://pan.vma.cc/pan/down.php/ec67b9045d393737f073d2c9365533f0.js",
-      "timeout": 15
-    },
-    {
-      "key": "src489",
-      "name": "无尽资源",
-      "type": 1,
-      "api": "https://api.wujinapi.me/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15,
-      "categories": [
-        "电影",
-        "连续剧",
-        "综艺",
-        "动漫",
-        "资讯",
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "国产剧",
-        "香港剧",
-        "台湾剧",
-        "美国剧",
-        "公告",
-        "头条",
-        "纪录片",
-        "韩国剧",
-        "日本剧",
-        "海外剧",
-        "大陆综艺",
-        "日韩综艺",
-        "港台综艺",
-        "欧美综艺",
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "悬疑片",
-        "动画片",
-        "犯罪片",
-        "奇幻片",
-        "邵氏电影",
-        "泰剧",
-        "体育赛事",
-        "篮球",
-        "影视解说",
-        "短剧",
-        "港台动漫",
-        "海外动漫",
-        "演唱会",
-        "足球",
-        "预告片",
-        "两性课堂",
-        "有声动漫",
-        "女频恋爱",
-        "反转爽剧",
-        "脑洞悬疑",
-        "年代穿越",
-        "古装仙侠",
-        "现代都市",
-        "Netflix电影",
-        "Netflix自制剧",
-        "擦边短剧",
-        "漫剧",
-        "儿童儿歌"
-      ]
-    },
-    {
       "key": "src568",
       "name": "无尽COM",
       "type": 1,
@@ -1639,20 +1592,6 @@
         "漫剧",
         "儿童儿歌"
       ]
-    },
-    {
-      "key": "src1023",
-      "name": "儿童 启蒙",
-      "type": 3,
-      "api": "https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "timeout": 15
     },
     {
       "key": "src538",

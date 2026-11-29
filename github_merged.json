@@ -19,13 +19,15 @@
    "style": {
     "type": "rect",
     "ratio": 1.618
-   }
+   },
+   "_gh_seen": "2026-11-29"
   },
   {
    "key": "本地",
    "name": "本地 • 视频",
    "type": 3,
-   "api": "csp_LocalFile"
+   "api": "csp_LocalFile",
+   "_gh_seen": "2026-11-29"
   },
   {
    "key": "预告",
@@ -255,7 +257,8 @@
    "key": "三六零",
    "name": "三六零 • 视频",
    "type": 3,
-   "api": "csp_SP360"
+   "api": "csp_SP360",
+   "_gh_seen": "2026-11-29"
   },
   {
    "key": "玩偶",
@@ -480,7 +483,8 @@
     "分类": "重生$1#穿越$2#爽剧$3#言情$4#都市$5#古装$6#悬疑$7#剧情$8",
     "分类url": "https://www.mochadj.com/i/{cateId}-{catePg}.html"
    },
-   "genre": "shortdrama"
+   "genre": "shortdrama",
+   "_gh_seen": "2026-11-29"
   },
   {
    "key": "看剧",
@@ -770,7 +774,8 @@
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "_gh_seen": "2026-11-29"
   },
   {
    "key": "酷乐",
@@ -995,7 +1000,8 @@
     "type": "rect",
     "ratio": 3.8
    },
-   "gridview": "0-0-4.1"
+   "gridview": "0-0-4.1",
+   "_gh_seen": "2026-11-29"
   },
   {
    "key": "养生堂",
@@ -1903,6 +1909,404 @@
    "_gh_key": "csp_xpathmac",
    "_gh_added": "2026-11-29",
    "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "drpy_js_豆瓣",
+   "name": "豆瓣┃[js]",
+   "type": 3,
+   "api": "./JS/lib/drpy.min.js",
+   "ext": "./JS/js/drpy.js",
+   "searchable": 1,
+   "quickSearch": 0,
+   "changeable": 0,
+   "_gh_key": "./js/lib/drpy.min.js",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "drpy_js_毒蛇",
+   "name": "毒蛇┃JS",
+   "type": 3,
+   "api": "https://git.acwing.com/iduoduo/orange/-/raw/main/drpy_libs/drpy2.min.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "./JS/js/毒蛇电影.js",
+   "_gh_key": "git.acwing.com/iduoduo/orange/-/raw/main/drpy_libs/drpy2.min.js",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "mp4",
+   "name": "MP4┃磁力",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "playerType": 2,
+   "jar": "./JAR/XYQH.jar;md5;81544697BC790013FC5BB1D2939BF0B6",
+   "ext": "./XYQH/mp4影视.json",
+   "_gh_key": "csp_xyqhiker",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "Bt0",
+   "name": "不太灵┃磁力",
+   "type": 3,
+   "api": "csp_Bt0",
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "timeout": 60,
+   "jar": "http://tv.devopser.org/p/pg.jar",
+   "ext": "http://tv.devopser.org/p/lib/tokenm.json$$$null$$$noproxy$$$1",
+   "style": {
+    "type": "list",
+    "ratio": 1.1
+   },
+   "_gh_key": "csp_bt0",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "新6V",
+   "name": "新6V┃网盘",
+   "type": 3,
+   "api": "csp_Xb6v",
+   "searchable": 1,
+   "changeable": 1,
+   "timeout": 60,
+   "jar": "http://tv.devopser.org/p/pg.jar",
+   "ext": "http://tv.devopser.org/p/lib/tokenm.json$$$https://www.66ss.org$$$null$$$1",
+   "_gh_key": "csp_xb6v",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "360资源",
+   "name": "360┃资源",
+   "type": 1,
+   "api": "https://360zy.com/api.php/provide/vod",
+   "playUrl": "",
+   "categories": [
+    "爽文短剧",
+    "国产剧",
+    "国产动漫",
+    "动画电影",
+    "网络电影",
+    "动作片",
+    "喜剧片",
+    "灾难片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "港台剧",
+    "日韩剧",
+    "欧美剧",
+    "惊悚片",
+    "犯罪片",
+    "冒险片",
+    "悬疑片",
+    "武侠片",
+    "奇幻片",
+    "国产综艺"
+   ],
+   "_gh_key": "360zy.com/api.php/provide/vod",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "ikun",
+   "name": "ikun┃资源",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
+   "playUrl": "",
+   "playerType": 1,
+   "searchable": 1,
+   "changeable": 1,
+   "_gh_key": "ikunzyapi.com/api.php/provide/vod",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "py_cctv",
+   "name": "央视┃PY",
+   "style": {
+    "type": "rect",
+    "ratio": 1.485
+   },
+   "type": 3,
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1,
+   "api": "./py/央视片库.py",
+   "ext": "./py/央视片库.py",
+   "_gh_key": "./py/央视片库.py",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "T4_douban",
+   "name": "影视推荐(T4)",
+   "type": 4,
+   "api": "https://t4.饭太硬.ml/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "t4.饭太硬.ml/vod",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_IQIYI",
+   "name": "爱奇艺〔SP〕",
+   "type": 3,
+   "api": "csp_IQIYI",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "csp_iqiyi",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_Mgtv",
+   "name": "芒果TV〔SP〕",
+   "type": 3,
+   "api": "csp_Mgtv",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "csp_mgtv",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_QQ",
+   "name": "腾讯视频〔SP〕",
+   "type": 3,
+   "api": "csp_QQ",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "csp_qq",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_Tkys",
+   "name": "天空影视〔SP〕",
+   "type": 3,
+   "api": "csp_Tkys",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "csp_tkys",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "AppTT",
+   "name": "图图影视",
+   "type": "3",
+   "api": "csp_Dora",
+   "searchable": "1",
+   "quickSearch": "1",
+   "filterable": "1",
+   "ext": "110c922de7d69804467fb83d3bb664b5",
+   "jar": "./JAR/cs.jar",
+   "_gh_key": "csp_dora",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_Lib",
+   "name": "LIBVIO〔SP〕",
+   "type": 3,
+   "api": "csp_Lib",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "csp_lib",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_SP2345",
+   "name": "2345影视〔SP〕",
+   "type": 3,
+   "api": "csp_SP2345",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "csp_sp2345",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_BuLei",
+   "name": "布雷影院〔SP〕",
+   "type": 3,
+   "api": "csp_BuLei",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "csp_bulei",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_Nmys",
+   "name": "农民影视〔SP〕",
+   "type": 3,
+   "api": "csp_Nmys",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "./XP/nongminyingshi.json",
+   "_gh_key": "csp_nmys",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_Kuaikan",
+   "name": "快看〔SP〕",
+   "type": 3,
+   "api": "csp_Kuaikan",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "csp_kuaikan",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_Xinsj",
+   "name": "新视觉〔SP〕",
+   "type": 3,
+   "api": "csp_Xinsj",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "csp_xinsj",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_Lezhu",
+   "name": "乐猪影视〔SP〕",
+   "api": "csp_Lezhu",
+   "type": 3,
+   "filterable": 1,
+   "quickSearch": 1,
+   "searchable": 1,
+   "_gh_key": "csp_lezhu",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_Bttoo",
+   "name": "两个BT〔SP〕",
+   "type": 3,
+   "api": "csp_Bttoo",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "csp_bttoo",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_Bdys",
+   "name": "哔嘀影视〔SP〕",
+   "type": 3,
+   "api": "csp_Bdys01",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "csp_bdys01",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_Ysgc",
+   "name": "影视工厂〔SP〕",
+   "type": 3,
+   "api": "csp_Ysgc",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "csp_ysgc",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_Dy1010",
+   "name": "双十〔SP〕",
+   "type": 3,
+   "api": "csp_Dy1010",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "csp_dy1010",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_Smdyy",
+   "name": "神马影院〔SP〕",
+   "type": 3,
+   "api": "csp_Smdyy",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "csp_smdyy",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_Paper",
+   "name": "小纸条〔SP〕",
+   "type": 3,
+   "api": "csp_Paper",
+   "searchable": 1,
+   "playerType": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://agit.ai/Yoursmile7/TVBox/raw/branch/master/tok.txt",
+   "jar": "./JS/fm.jar",
+   "_gh_key": "csp_paper",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "Ying",
+   "name": "樱花〔SP〕",
+   "type": 3,
+   "api": "csp_Ying",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "_gh_key": "csp_ying",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "key": "csp_Alist1",
+   "name": "网盘合集(SP)",
+   "type": 3,
+   "api": "csp_AList",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jumpDetail": 0,
+   "reversePlay": 0,
+   "enable": 1,
+   "ext": "./xBPQ/Alist1.json",
+   "_gh_key": "csp_alist",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
   }
  ],
  "live_refs": [
@@ -1928,6 +2332,30 @@
   {
    "name": "平台直播",
    "url": "https://tv.iill.top/m3u/Live",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "name": "DD",
+   "url": "https://cf.ghproxy.cc/https://raw.githubusercontent.com/Dong-learn9/AutoTV/master/output/result.txt",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "name": "YM",
+   "url": "https://live.zbds.top/tv/iptv4.txt",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "name": "QQ",
+   "url": "https://gcore.jsdelivr.net/gh/yuanzl77/IPTV@latest/live.m3u",
+   "_gh_added": "2026-11-29",
+   "_gh_seen": "2026-11-29"
+  },
+  {
+   "name": "LF",
+   "url": "https://cf.ghproxy.cc/https://raw.githubusercontent.com/lalifeier/IPTV/main/txt/IPTV.txt",
+   "_gh_added": "2026-11-29",
    "_gh_seen": "2026-11-29"
   }
  ]

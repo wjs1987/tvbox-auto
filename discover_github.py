@@ -41,6 +41,7 @@ MAX_ACC = 700           # 累计池上限（超过就淘汰最久没见到的）
 MAX_SITES_PER_CFG = 120
 
 NAME_OK = re.compile(r"(config|tvbox|接口|api|box|vod|movie|tv|影视|源|index|main)", re.I)
+RELEVANT = re.compile(r"(tvbox|影视|电视|直播|iptv|m3u|源)", re.I)
 BAD_PATH = re.compile(r"(package\.json|package-lock|tsconfig|composer\.json|manifest\.json|"
                       r"node_modules/|\.github/|README|LICENSE|CHANGELOG|example|demo|test)", re.I)
 
@@ -90,6 +91,11 @@ def search_repos():
                + "&sort=stars&order=desc&per_page=50&page=1")
         for it in (get(url) or {}).get("items") or []:
             fn = it["full_name"]
+            desc = (it.get("description") or "")
+            # 关键词过滤：只要 TVBox/影视/直播/IP TV 相关的仓库，
+            # 否则会混进 GitHubDaily、reader、logo 包这类纯噪音，白白占掉每天的名额
+            if not RELEVANT.search(fn + " " + desc):
+                continue
             if fn not in found and it.get("stargazers_count", 0) >= 3:
                 found[fn] = {"full_name": fn, "branch": it.get("default_branch") or "main",
                              "stars": it.get("stargazers_count", 0)}

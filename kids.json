@@ -251,13 +251,13 @@
       "timeout": 15
     },
     {
-      "key": "src593",
-      "name": "C K 资源",
+      "key": "src403",
+      "name": "Ck资源",
       "type": 1,
-      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "api": "https://ckzy.me/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
+      "filterable": 0,
       "timeout": 15
     },
     {
@@ -297,47 +297,11 @@
       "timeout": 15
     },
     {
-      "key": "src484",
-      "name": "360 采集 荐片",
+      "key": "src498",
+      "name": "360资源",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod?",
+      "api": "https://360zy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
-      "changeable": 1,
-      "categories": [
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "古装片",
-        "悬疑片",
-        "犯罪片",
-        "灾难片",
-        "国产剧",
-        "香港剧",
-        "韩国剧",
-        "欧美剧",
-        "台湾剧",
-        "日本剧",
-        "海外剧",
-        "泰国剧",
-        "大陆综艺",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺",
-        "国产动漫",
-        "欧美动漫",
-        "日韩动漫",
-        "现代都市",
-        "脑洞悬疑",
-        "年代穿越",
-        "古装仙侠",
-        "女频恋爱",
-        "成长逆袭",
-        "反转爽剧"
-      ],
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 15
@@ -386,15 +350,6 @@
       "timeout": 15
     },
     {
-      "key": "src523",
-      "name": "猫眼资源",
-      "type": 1,
-      "api": "https://api.maoyanapi.top/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 15
-    },
-    {
       "key": "src520",
       "name": "猫眼影视",
       "type": 1,
@@ -403,6 +358,15 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src523",
+      "name": "猫眼资源",
+      "type": 1,
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
       "timeout": 15
     },
     {
@@ -470,6 +434,26 @@
       "timeout": 15
     },
     {
+      "key": "src601",
+      "name": "极速 零一",
+      "type": 1,
+      "api": "https://ww96.taiee.xyz/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src594",
+      "name": "最大资源",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
       "key": "src228",
       "name": "影视 极速[直连]",
       "type": 1,
@@ -514,6 +498,28 @@
       "timeout": 15
     },
     {
+      "key": "src612",
+      "name": "豆瓣",
+      "type": 3,
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "searchable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src1023",
+      "name": "儿童 启蒙",
+      "type": 3,
+      "api": "https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "timeout": 15
+    },
+    {
       "key": "src509",
       "name": "非凡影视",
       "type": 1,
@@ -531,14 +537,6 @@
       "timeout": 15
     },
     {
-      "key": "src612",
-      "name": "豆瓣",
-      "type": 3,
-      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
-      "searchable": 1,
-      "timeout": 15
-    },
-    {
       "key": "src538",
       "name": "巨量资源网",
       "type": 0,
@@ -546,16 +544,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src601",
-      "name": "极速 零一",
-      "type": 1,
-      "api": "https://ww96.taiee.xyz/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "timeout": 15
     },
     {
@@ -582,16 +570,6 @@
       "name": "采集 合集",
       "type": 3,
       "api": "https://pan.vma.cc/pan/down.php/ec67b9045d393737f073d2c9365533f0.js",
-      "timeout": 15
-    },
-    {
-      "key": "src592",
-      "name": "最大资源",
-      "type": 1,
-      "api": "https://api.zuidapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "timeout": 15
     },
     {
@@ -626,17 +604,36 @@
       "timeout": 15
     },
     {
-      "key": "src996",
-      "name": "儿童 启蒙",
+      "key": "pan_search",
+      "name": "云盘搜索",
       "type": 3,
-      "api": "https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
+      "api": "csp_PanSearch",
+      "jar": "https://raw.githubusercontent.com/regtostudy/TVBox_warehouse/main/spider.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 15
+    },
+    {
+      "key": "seedhub",
+      "name": "SeedHub磁力",
+      "type": 3,
+      "api": "csp_SeedHub",
+      "jar": "https://raw.githubusercontent.com/regtostudy/TVBox_warehouse/main/spider.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "new6v",
+      "name": "New6V磁力",
+      "type": 3,
+      "api": "csp_New6v",
+      "jar": "https://raw.githubusercontent.com/regtostudy/TVBox_warehouse/main/spider.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15
     },
     {
@@ -702,20 +699,20 @@
       "timeout": 10
     },
     {
-      "name": "直播源·raw.githubusercont",
-      "url": "https://raw.githubusercontent.com/zeee-u/lzh06/main/fl.m3u",
+      "name": "直播源·epg.pw",
+      "url": "https://epg.pw/test_channels.m3u",
+      "ua": "okHttp/Mod-1.5.0.0",
+      "timeout": 10
+    },
+    {
+      "name": "直播源·develop202.github.",
+      "url": "https://develop202.github.io/migu_video/interface.txt",
       "ua": "okHttp/Mod-1.5.0.0",
       "timeout": 10
     },
     {
       "name": "直播源·raw.githubusercont",
-      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/refs/heads/main/Gather.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "timeout": 10
-    },
-    {
-      "name": "直播源·38.75.136.137",
-      "url": "http://38.75.136.137:88/api/tvlist.php",
+      "url": "https://raw.githubusercontent.com/joevess/IPTV/refs/heads/main/home.m3u8",
       "ua": "okHttp/Mod-1.5.0.0",
       "timeout": 10
     }

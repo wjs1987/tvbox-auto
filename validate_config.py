@@ -71,22 +71,11 @@ def check(path: str, min_sites: int, warns: list = None) -> list:
     return errs
 
 
-def load_blocklist() -> set:
-    p = Path("home_blocklist.json")
-    if not p.exists():
-        return set()
-    try:
-        return {str(x).lower() for x in json.loads(p.read_text(encoding="utf-8")).get("hosts", [])}
-    except Exception:
-        return set()
-
-
 ADULT_WORDS = ["伦理", "理论片", "里番", "无码", "有码", "番号", "禁漫", "乱伦", "三级",
                "成人", "福利", "自拍", "偷拍", "探花", "黑料", "约炮", "门事件"]
 
 
 def main() -> int:
-    blocked = load_blocklist()
     warns = []
     errs = check("latest.json", 20, warns) + check("kids.json", 3, warns)
     try:
@@ -98,15 +87,6 @@ def main() -> int:
     except Exception:
         pass
 
-    for f in ("latest.json", "kids.json"):
-        try:
-            d = json.loads(Path(f).read_text(encoding="utf-8"))
-        except Exception:
-            continue
-        for s in d.get("sites", []):
-            api = str(s.get("api") or "")
-            if api.startswith("http") and urllib.parse.urlsplit(api).netloc.lower() in blocked:
-                warns.append(f"{f} {s.get('name')} 命中家宽黑名单域名 {urllib.parse.urlsplit(api).netloc}（生成端应已剔除）")
     if warns:
         print("[校验提醒]")
         for w in warns[:20]:

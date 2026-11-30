@@ -463,21 +463,56 @@ def _dedupe_key_api(u: str) -> str:
 
 
 _BLOCKED_CACHE = None
+BAD_HOST_MIN_FAILS = 2      # 同一域名家宽累计失败达到这个数才算“整域不可信”
 
 
 def _blocked_hosts() -> set:
-    """家宽黑名单域名（home_blocklist.json），命中就不进配置，省得用户点进空白站。"""
+    """整域不可信（规则自动推导，不维护手写域名表）：
+    同一域名下所有源在家宽实测里累计失败 >= 2 次、且没有任何一次成功记录
+    → 该域名下未验证的新源先不放进配置，避免再撞同一批打不开的接口。
+    只要有任意一个源在该域名上实测成功，域名立即解除。"""
     global _BLOCKED_CACHE
     if _BLOCKED_CACHE is None:
         _BLOCKED_CACHE = set()
-        p = Path("home_blocklist.json")
-        if p.exists():
-            try:
-                _BLOCKED_CACHE = {str(x).lower() for x in
-                                  json.loads(p.read_text(encoding="utf-8")).get("hosts", [])}
-            except Exception:
-                _BLOCKED_CACHE = set()
+        try:
+            d = json.loads(Path("registry.json").read_text(encoding="utf-8"))
+        except Exception:
+            return _BLOCKED_CACHE
+        stat = {}
+        for k, e in (d.get("sites") or {}).items():
+            h = e.get("home") or {}
+            host = k.split("/")[0].lower()
+            if not host or "." not in host:
+                continue
+            a = stat.setdefault(host, {"fails": 0, "ok": 0})
+            a["fails"] += int(h.get("fails") or 0)
+            if h.get("ok") is True:
+                a["ok"] += 1
+        _BLOCKED_CACHE = {h for h, a in stat.items()
+                          if a["fails"] >= BAD_HOST_MIN_FAILS and a["ok"] == 0}
+        if _BLOCKED_CACHE:
+            print(f"[整域] 家宽从未连通的域名 {len(_BLOCKED_CACHE)} 个（规则推导，可随实测恢复）")
     return _BLOCKED_CACHE
+
+
+_PREV_APIS = None
+
+
+def _prev_apis() -> set:
+    """上一版配置里已经在用的接口（规范化 key）。整域规则只拦“没用过的新源”，
+    已在用的站点继续给机会，由 API 级失败次数决定去留。"""
+    global _PREV_APIS
+    if _PREV_APIS is None:
+        _PREV_APIS = set()
+        try:
+            d = json.loads(Path("latest.json").read_text(encoding="utf-8"))
+            for x in d.get("sites") or []:
+                a = str(x.get("api") or "")
+                if a.startswith("http"):
+                    _PREV_APIS.add(_dedupe_key_api(a))
+        except Exception:
+            pass
+    return _PREV_APIS
 
 
 def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, live_refs: list, spider_url: str) -> dict:
@@ -499,10 +534,10 @@ def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, liv
         used_names.add(nk)
         if ak:
             used_apis.add(ak)
-        # 家宽黑名单：这些域名在家里打不开，留在配置里只会让用户点到"空白"站点
+        # 整域不可信（由家宽实测数据推导）：该域名下从未连通过，新源先不放进配置
         if ak and "." in ak:
             host = ak.split("/")[0].lower()
-            if host in _blocked_hosts():
+            if host in _blocked_hosts() and ak not in _prev_apis():
                 skipped_blocked.append(cn)
                 continue
         s = dict(s)

@@ -38,7 +38,7 @@ LATEST = Path("latest.json")
 EXCLUDED_CAP = 1000
 
 # 每天给手机的名额：在册站点（当前配置里）全测 + 新源若干
-ACTIVE_PER_DAY = 60
+ACTIVE_PER_DAY = 90   # 覆盖配置里全部站点：速度排序要求每个站每天都有当天数据，否则会拿旧速度排
 NEW_PER_DAY = 20
 MAX_FAILS = 2          # 家宽连续失败几次判死（进排除名单）
 

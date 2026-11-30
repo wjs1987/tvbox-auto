@@ -1633,14 +1633,12 @@
       ]
     },
     {
-      "key": "src512",
-      "name": "辣椒 采集",
+      "key": "src92",
+      "name": "*辣椒资源",
       "type": 1,
-      "api": "https://apilj.com/api.php/provide/vod/",
-      "playUrl": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
+      "api": "https://apilj.com/api.php/provide/vod/at/json/",
+      "searchable": 0,
+      "quickSearch": 0,
       "timeout": 15,
       "categories": [
         "欧美极品",
@@ -1670,12 +1668,14 @@
       ]
     },
     {
-      "key": "src92",
-      "name": "*辣椒资源",
+      "key": "src512",
+      "name": "辣椒 采集",
       "type": 1,
-      "api": "https://apilj.com/api.php/provide/vod/at/json/",
-      "searchable": 0,
-      "quickSearch": 0,
+      "api": "https://apilj.com/api.php/provide/vod/",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15,
       "categories": [
         "欧美极品",

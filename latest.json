@@ -618,16 +618,6 @@
       "timeout": 15
     },
     {
-      "key": "百货资源",
-      "name": "百货资源",
-      "type": 1,
-      "api": "https://ckbh1.xyz/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
       "key": "src495",
       "name": "丨爱看2k丨微广",
       "type": 1,
@@ -738,14 +728,6 @@
       "hide": 1
     },
     {
-      "key": "src516",
-      "name": "精品 采集",
-      "type": 1,
-      "api": "https://www.jingpinx.com/api.php/provide/vod/",
-      "timeout": 15,
-      "hide": 1
-    },
-    {
       "key": "src498",
       "name": "如意 影视",
       "type": 1,
@@ -753,6 +735,24 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 15
+    },
+    {
+      "key": "百货资源",
+      "name": "百货资源",
+      "type": 1,
+      "api": "https://ckbh1.xyz/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src516",
+      "name": "精品 采集",
+      "type": 1,
+      "api": "https://www.jingpinx.com/api.php/provide/vod/",
+      "timeout": 15,
+      "hide": 1
     },
     {
       "id": "60",
@@ -769,6 +769,15 @@
       "hide": 1
     },
     {
+      "key": "src92",
+      "name": "*辣椒资源",
+      "type": 1,
+      "api": "https://apilj.com/api.php/provide/vod/at/json/",
+      "searchable": 0,
+      "quickSearch": 0,
+      "timeout": 15
+    },
+    {
       "key": "src512",
       "name": "辣椒 采集",
       "type": 1,
@@ -780,29 +789,6 @@
       "timeout": 15
     },
     {
-      "key": "src92",
-      "name": "*辣椒资源",
-      "type": 1,
-      "api": "https://apilj.com/api.php/provide/vod/at/json/",
-      "searchable": 0,
-      "quickSearch": 0,
-      "timeout": 15
-    },
-    {
-      "id": "91",
-      "key": "src340",
-      "name": "杏吧资源",
-      "api": "https://xingba111.com/api.php/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
-      "type": 1,
-      "ext": "",
-      "isActive": true,
-      "timeout": 15,
-      "hide": 1
-    },
-    {
       "key": "src511",
       "name": "乐播",
       "type": 0,
@@ -810,20 +796,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "timeout": 15,
-      "hide": 1
-    },
-    {
-      "id": "61",
-      "key": "src310",
-      "name": "鲨鱼资源",
-      "api": "https://shayuapi.com/api.php/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
-      "type": 1,
-      "ext": "",
-      "isActive": true,
       "timeout": 15,
       "hide": 1
     },
@@ -842,12 +814,30 @@
       "hide": 1
     },
     {
-      "key": "src568",
-      "name": "无尽CC",
+      "id": "91",
+      "key": "src340",
+      "name": "杏吧资源",
+      "api": "https://xingba111.com/api.php/provide/vod/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
       "type": 1,
-      "api": "https://api.wujinapi.cc/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
+      "ext": "",
+      "isActive": true,
+      "timeout": 15,
+      "hide": 1
+    },
+    {
+      "id": "61",
+      "key": "src310",
+      "name": "鲨鱼资源",
+      "api": "https://shayuapi.com/api.php/provide/vod/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
+      "type": 1,
+      "ext": "",
+      "isActive": true,
       "timeout": 15,
       "hide": 1
     },
@@ -856,6 +846,38 @@
       "name": "哔哩 X",
       "type": 3,
       "api": "http://nn.4688888.xyz/js/drpy2.min.js",
+      "timeout": 15,
+      "hide": 1
+    },
+    {
+      "key": "src197",
+      "name": "115 分享‍",
+      "type": 3,
+      "api": "csp_FakeAi115ShareGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "timeout": 50,
+      "style": {
+        "type": "list"
+      }
+    },
+    {
+      "key": "src165",
+      "name": "漫剧 小猫",
+      "type": 3,
+      "类型": "短剧",
+      "api": "csp_ManJuAiQiMaoGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "timeout": 15
+    },
+    {
+      "key": "src568",
+      "name": "无尽CC",
+      "type": 1,
+      "api": "https://api.wujinapi.cc/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
       "timeout": 15,
       "hide": 1
     },

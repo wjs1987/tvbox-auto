@@ -658,9 +658,21 @@ def _home_hold() -> set:
             p = _P("registry.json")
             if p.exists():
                 d = json.loads(p.read_text(encoding="utf-8"))
+                # 已在用的站点给一次容错（一次失败不立刻下架，连续失败才排除）；
+                # 没在用过的源零容错，失败过一次就不往配置里塞。
+                prev = set()
+                try:
+                    from pathlib import Path as _Q
+                    lp = _Q("latest.json")
+                    if lp.exists():
+                        prev = {_norm_api_key(x.get("api")) for x in
+                                (json.loads(lp.read_text(encoding="utf-8")).get("sites") or [])}
+                except Exception:
+                    prev = set()
                 for k, e in (d.get("sites") or {}).items():
                     h = e.get("home") or {}
-                    if int(h.get("fails") or 0) >= 1 and h.get("ok") is not True:
+                    if int(h.get("fails") or 0) >= 1 and h.get("ok") is not True \
+                            and _norm_api_key(k) not in prev:
                         _HOME_HOLD.add(_norm_api_key(k))
                 if _HOME_HOLD:
                     print(f"[观察区] 家宽失败待复测 {len(_HOME_HOLD)} 条，暂不入选")

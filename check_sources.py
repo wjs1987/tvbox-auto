@@ -528,18 +528,21 @@ def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, liv
         if not api_valid(api):
             continue          # 截断的 api 会让整份配置校验失败，直接不要
         ak = _dedupe_key_api(api) if api.startswith("http") else ""
-        if nk in used_names or (ak and ak in used_apis):
-            # 同名或同接口 → 只留排名靠前的那一个（validate_config.py 会因重名/重复 key 拦截提交）
+        # 先过淘汰判定，再占名字：否则被淘汰的同名条目会挡住后面可用（不同接口）的同名站
+        if is_home_dead(s):
             continue
-        used_names.add(nk)
-        if ak:
-            used_apis.add(ak)
         # 整域不可信（由家宽实测数据推导）：该域名下从未连通过，新源先不放进配置
         if ak and "." in ak:
             host = ak.split("/")[0].lower()
             if host in _blocked_hosts() and ak not in _prev_apis():
                 skipped_blocked.append(cn)
                 continue
+        if nk in used_names or (ak and ak in used_apis):
+            # 同名或同接口 → 只留排名靠前的那一个（validate_config.py 会因重名/重复 key 拦截提交）
+            continue
+        used_names.add(nk)
+        if ak:
+            used_apis.add(ak)
         s = dict(s)
         s["name"] = cn
         # 去掉所有内部标记字段（_src / _spider / _gh_key 等），只把 OK影视 认识的字段写进配置

@@ -232,9 +232,9 @@
    "count": 0
   },
   {
-   "name": "🅱哔哩┃影视🅱",
-   "api": "csp_BiliYsGuard",
-   "key": "src203",
+   "name": "🌾┃农民┃直连",
+   "api": "csp_Nmys",
+   "key": "src18",
    "type": 3,
    "alive": true,
    "ms": 0,
@@ -382,9 +382,19 @@
    "count": 0
   },
   {
-   "name": "👁️WebDav┃DIY👁️",
-   "api": "csp_WebDAVGuard",
-   "key": "src201",
+   "name": "🐼┃绿豆┃影视",
+   "api": "csp_Lvdou",
+   "key": "src101",
+   "type": 3,
+   "alive": true,
+   "ms": 0,
+   "play": null,
+   "count": 0
+  },
+  {
+   "name": "QQ频道：肥猫宝贝",
+   "api": "csp_Push",
+   "key": "src66",
    "type": 3,
    "alive": true,
    "ms": 0,
@@ -622,6 +632,16 @@
    "count": 0
   },
   {
+   "name": "🍩┃赛文┃资源",
+   "api": "csp_AppYsV2",
+   "key": "src26",
+   "type": 3,
+   "alive": true,
+   "ms": 0,
+   "play": null,
+   "count": 0
+  },
+  {
    "name": "🍉漫剧┃小猫🍉",
    "api": "csp_ManJuAiQiMaoGuard",
    "key": "src165",
@@ -715,6 +735,16 @@
    "name": "🎀┃异界┃动漫",
    "api": "csp_Ysj",
    "key": "src94",
+   "type": 3,
+   "alive": true,
+   "ms": 0,
+   "play": null,
+   "count": 0
+  },
+  {
+   "name": "📽推送",
+   "api": "csp_PushAgent",
+   "key": "src41",
    "type": 3,
    "alive": true,
    "ms": 0,
@@ -875,6 +905,16 @@
    "name": "🌐瓜子┃体育🌐",
    "api": "csp_SportAiGuaZiGuard",
    "key": "src192",
+   "type": 3,
+   "alive": true,
+   "ms": 0,
+   "play": null,
+   "count": 0
+  },
+  {
+   "name": "😾┃七夜┃搜索",
+   "api": "csp_Dovx",
+   "key": "src39",
    "type": 3,
    "alive": true,
    "ms": 0,
@@ -1082,6 +1122,16 @@
    "count": 0
   },
   {
+   "name": "🍉┃瓜子┃影视",
+   "api": "csp_Gz360",
+   "key": "src58",
+   "type": 3,
+   "alive": true,
+   "ms": 0,
+   "play": null,
+   "count": 0
+  },
+  {
    "name": " 🕵┃忍者┃影视",
    "api": "csp_AppRZ",
    "key": "src89",
@@ -1145,6 +1195,36 @@
    "name": "🎼易听┃音乐🎼",
    "api": "csp_MusicAi163Guard",
    "key": "src188",
+   "type": 3,
+   "alive": true,
+   "ms": 0,
+   "play": null,
+   "count": 0
+  },
+  {
+   "name": "🍄┃抠抠┃搜搜",
+   "api": "csp_KkSs",
+   "key": "src70",
+   "type": 3,
+   "alive": true,
+   "ms": 0,
+   "play": null,
+   "count": 0
+  },
+  {
+   "name": "📢公告停更",
+   "api": "csp_Notice",
+   "key": "src125",
+   "type": 3,
+   "alive": true,
+   "ms": 0,
+   "play": null,
+   "count": 0
+  },
+  {
+   "name": "🔥┃火火┃影视",
+   "api": "csp_SaoHuo",
+   "key": "src57",
    "type": 3,
    "alive": true,
    "ms": 0,
@@ -1472,6 +1552,16 @@
    "count": 0
   },
   {
+   "name": "🔥公众号：聚玩盒",
+   "api": "csp_DouDou",
+   "key": "src2",
+   "type": 3,
+   "alive": true,
+   "ms": 0,
+   "play": null,
+   "count": 0
+  },
+  {
    "name": "💃跳舞┃教学💃",
    "api": "csp_MusicAiTangDouGuard",
    "key": "src183",
@@ -1585,6 +1675,16 @@
    "name": "🌸率率",
    "api": "csp_AppLd",
    "key": "src213",
+   "type": 3,
+   "alive": true,
+   "ms": 0,
+   "play": null,
+   "count": 0
+  },
+  {
+   "name": "👀┃一起┃APP",
+   "api": "csp_AppYQK",
+   "key": "src52",
    "type": 3,
    "alive": true,
    "ms": 0,
@@ -2082,10 +2182,10 @@
    "count": 0
   },
   {
-   "name": "🐯虎牙直播",
-   "api": "http://xhztv.top/xhz/js/lib/drpy2.min.js",
-   "key": "src218",
-   "type": 3,
+   "name": "影视 | 索尼[直连]",
+   "api": "https://suoniapi.com/api.php/provide/vod/at/xml/",
+   "key": "src227",
+   "type": 0,
    "alive": true,
    "ms": 214,
    "play": null,
@@ -2242,6 +2342,26 @@
    "count": 0
   },
   {
+   "name": "新浪资源(切)",
+   "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+   "key": "src253",
+   "type": 1,
+   "alive": true,
+   "ms": 144,
+   "play": true,
+   "count": 20
+  },
+  {
+   "name": "🎥┃豪华┃资源",
+   "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
+   "key": "src27",
+   "type": 1,
+   "alive": true,
+   "ms": 1350,
+   "play": true,
+   "count": 20
+  },
+  {
    "name": "闪电资源(切)",
    "api": "http://sdzyapi.com/api.php/provide/vod/",
    "key": "src252",
@@ -2300,6 +2420,26 @@
    "ms": 277,
    "play": true,
    "count": 20
+  },
+  {
+   "name": "🥑┃量子┃资源",
+   "api": "https://lzizy1.com/api.php/provide/vod/",
+   "key": "src109",
+   "type": 1,
+   "alive": true,
+   "ms": 599,
+   "play": true,
+   "count": 20
+  },
+  {
+   "name": "🕹️淘片┃采集",
+   "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+   "key": "src107",
+   "type": 1,
+   "alive": true,
+   "ms": 598,
+   "play": true,
+   "count": 30
   },
   {
    "name": "暴风资源",
@@ -2702,10 +2842,10 @@
    "count": 20
   },
   {
-   "name": "丫丫资源网采集接口",
-   "api": "https://cj.yayazy.net/api.php/provide/vod/at/xml/",
-   "key": "src382",
-   "type": 0,
+   "name": "360资源",
+   "api": "https://360zy.com/api.php/provide/vod/",
+   "key": "src266",
+   "type": 1,
    "alive": true,
    "ms": 237,
    "play": true,
@@ -3192,6 +3332,16 @@
    "count": 0
   },
   {
+   "name": "鲨鱼资源",
+   "api": "https://shayuapi.com/api.php/provide/vod/",
+   "key": "src310",
+   "type": 1,
+   "alive": true,
+   "ms": 1108,
+   "play": true,
+   "count": 20
+  },
+  {
    "name": "4KHDR|网盘",
    "api": "csp_FourKHDR",
    "key": "src447",
@@ -3250,6 +3400,16 @@
    "ms": 0,
    "play": null,
    "count": 0
+  },
+  {
+   "name": "森林资源网采集接口",
+   "api": "https://slapibf.com/api.php/provide/vod/at/xml/",
+   "key": "src389",
+   "type": 0,
+   "alive": true,
+   "ms": 289,
+   "play": true,
+   "count": 20
   },
   {
    "name": "音悦台",
@@ -3372,6 +3532,26 @@
    "count": 0
   },
   {
+   "name": "百花资源",
+   "api": "https://bhziyuan.com/api.php/provide/vod/",
+   "key": "src346",
+   "type": 1,
+   "alive": true,
+   "ms": 757,
+   "play": true,
+   "count": 20
+  },
+  {
+   "name": "暴风资源网采集接口",
+   "api": "https://bfzyapi.com/api.php/provide/vod/at/xml/",
+   "key": "src378",
+   "type": 0,
+   "alive": true,
+   "ms": 1475,
+   "play": true,
+   "count": 20
+  },
+  {
    "name": "360资源站采集接口",
    "api": "https://360zyzz.com/api.php/provide/vod/at/xml/",
    "key": "src386",
@@ -3418,6 +3598,16 @@
    "type": 0,
    "alive": true,
    "ms": 277,
+   "play": true,
+   "count": 20
+  },
+  {
+   "name": "魔都动漫资源采集网采集接口",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
+   "key": "src380",
+   "type": 0,
+   "alive": true,
+   "ms": 605,
    "play": true,
    "count": 20
   },
@@ -3922,9 +4112,9 @@
    "count": 20
   },
   {
-   "name": "[165ms|https://clun.top/fun.json] 精品 | 采集",
-   "api": "https://www.jingpinx.com/api.php/provide/vod/",
-   "key": "src516",
+   "name": "[205ms|我的] 360资源ZZ",
+   "api": "https://360zyzz.com/api.php/provide/vod",
+   "key": "src517",
    "type": 1,
    "alive": true,
    "ms": 768,
@@ -5142,10 +5332,10 @@
    "count": 0
   },
   {
-   "name": "[117ms|noimank] 💥有声绘本(少儿)",
-   "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "key": "src688",
-   "type": 3,
+   "name": "[162ms|5] 量子影视",
+   "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/at/xml/",
+   "key": "src546",
+   "type": 0,
    "alive": true,
    "ms": 171,
    "play": null,
@@ -5158,6 +5348,16 @@
    "type": 3,
    "alive": true,
    "ms": 0,
+   "play": null,
+   "count": 0
+  },
+  {
+   "name": "[117ms|noimank] 💥豆瓣",
+   "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+   "key": "src669",
+   "type": 3,
+   "alive": true,
+   "ms": 275,
    "play": null,
    "count": 0
   },
@@ -6209,7 +6409,7 @@
    "alive": true,
    "ms": 171,
    "play": true,
-   "count": 20
+   "count": 30
   },
   {
    "name": "[595ms|直播] 🍊柚子资源",
@@ -6232,9 +6432,9 @@
    "count": 20
   },
   {
-   "name": "[1139ms|xn--6orr3pi6g9uu] ok┃资源",
-   "api": "https://okzyw.cc/api.php/provide/vod/",
-   "key": "src593",
+   "name": "[386ms|123] 非凡影视",
+   "api": "http://ffzy5.tv/api.php/provide/vod/?ac=list",
+   "key": "src575",
    "type": 1,
    "alive": true,
    "ms": 181,
@@ -7112,6 +7312,36 @@
    "count": 0
   },
   {
+   "name": "[162ms|5] 茅台影视",
+   "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/json",
+   "key": "src545",
+   "type": 1,
+   "alive": true,
+   "ms": 1144,
+   "play": true,
+   "count": 20
+  },
+  {
+   "name": "[1139ms|xn--6orr3pi6g9uu] 速播┃资源",
+   "api": "https://subocj.com/api.php/provide/vod/",
+   "key": "src591",
+   "type": 1,
+   "alive": true,
+   "ms": 860,
+   "play": true,
+   "count": 20
+  },
+  {
+   "name": "[162ms|5] 芒果TV[追剧]",
+   "api": "https://file.icve.com.cn/file_doc/249/899/3E7E0C8A023B624CEC6BDCC200F06F02.js",
+   "key": "src693",
+   "type": 3,
+   "alive": true,
+   "ms": 1199,
+   "play": null,
+   "count": 0
+  },
+  {
    "name": "[3424ms|2] Webhome丨玩偶聚合",
    "api": "csp_Nostr",
    "key": "src1005",
@@ -7159,7 +7389,7 @@
    "alive": true,
    "ms": 466,
    "play": true,
-   "count": 20
+   "count": 30
   },
   {
    "name": "[595ms|直播] 🐝非凡资源",
@@ -7182,10 +7412,10 @@
    "count": 20
   },
   {
-   "name": "[162ms|5] 芒果TV[追剧]",
-   "api": "https://file.icve.com.cn/file_doc/249/899/3E7E0C8A023B624CEC6BDCC200F06F02.js",
-   "key": "src693",
-   "type": 3,
+   "name": "爱奇艺资源站采集接口",
+   "api": "https://www.iqiyizyapi.com/api.php/provide/vod/at/xml/",
+   "key": "src354",
+   "type": 0,
    "alive": true,
    "ms": 2552,
    "play": null,
@@ -8632,6 +8862,16 @@
    "count": 0
   },
   {
+   "name": "优质 | 采集",
+   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+   "key": "优质",
+   "type": 1,
+   "alive": true,
+   "ms": 658,
+   "play": true,
+   "count": 20
+  },
+  {
    "name": "🤣漫国丨动漫",
    "api": "csp_AppSy",
    "key": "漫国动漫",
@@ -8780,6 +9020,16 @@
    "ms": 0,
    "play": null,
    "count": 0
+  },
+  {
+   "name": "艾旦 | 采集",
+   "api": "https://www.lovedan.net/api.php/provide/vod/",
+   "key": "艾旦",
+   "type": 1,
+   "alive": true,
+   "ms": 990,
+   "play": true,
+   "count": 20
   },
   {
    "name": "☀天堂🔹采集",
@@ -9892,9 +10142,29 @@
    "count": 20
   },
   {
-   "name": "暴风影视",
-   "api": "http://by.bfzyapi.com/api.php/provide/vod/at/json",
-   "key": "暴风影视",
+   "name": "红牛云",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnyun/at/xml/",
+   "key": "site_1787074851217",
+   "type": 0,
+   "alive": true,
+   "ms": 231,
+   "play": true,
+   "count": 20
+  },
+  {
+   "name": "新浪资源",
+   "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/from/xlm3u8/at/xml/",
+   "key": "新浪资源",
+   "type": 0,
+   "alive": true,
+   "ms": 569,
+   "play": true,
+   "count": 20
+  },
+  {
+   "name": "❤优质资源",
+   "api": "https://api.1080zyku.com/inc/api_mac10.php?ac=list",
+   "key": "csp_xml_优质",
    "type": 1,
    "alive": true,
    "ms": 387,
@@ -10172,9 +10442,9 @@
    "note": "超时/连接失败"
   },
   {
-   "name": "百度",
-   "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
-   "key": "src230",
+   "name": "🐻┃熊掌┃高清",
+   "api": "https://xzcjz.com/api.php/provide/vod",
+   "key": "src23",
    "type": 1,
    "alive": false,
    "note": "超时/连接失败"
@@ -10186,6 +10456,14 @@
    "type": 1,
    "alive": false,
    "note": "超时/连接失败"
+  },
+  {
+   "name": "⚽310直播",
+   "api": "https://github.moeyy.xyz/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "key": "src32",
+   "type": 3,
+   "alive": false,
+   "note": "ext 不可达"
   },
   {
    "name": "⚽310直播",
@@ -10324,6 +10602,14 @@
    "note": "超时/连接失败"
   },
   {
+   "name": "🧲┃荐片┃磁力",
+   "api": "http://rihou.vip:55/lib/drpy2.min.js",
+   "key": "src19",
+   "type": 3,
+   "alive": false,
+   "note": "ext 不可达"
+  },
+  {
    "name": "金鹰资源",
    "api": "https://jyzyapi.com/provide/vod/",
    "key": "src284",
@@ -10346,6 +10632,14 @@
    "type": 1,
    "alive": false,
    "note": "超时/连接失败"
+  },
+  {
+   "name": "卧龙资源",
+   "api": "https://collect.wolongzyw.com/api.php/provide/vod/",
+   "key": "src286",
+   "type": 1,
+   "alive": false,
+   "note": "内容非 XML/JSON"
   },
   {
    "name": "影图",
@@ -10388,6 +10682,14 @@
    "note": "超时/连接失败"
   },
   {
+   "name": "天翼影视",
+   "api": "https://www.911ysw.top/tianyi.php/provide/vod/",
+   "key": "src292",
+   "type": 1,
+   "alive": false,
+   "note": "内容非 XML/JSON"
+  },
+  {
    "name": "蜂巢片库",
    "api": "https://api.fczy888.me/api.php/provide/vod/",
    "key": "src300",
@@ -10401,7 +10703,7 @@
    "key": "src295",
    "type": 1,
    "alive": false,
-   "note": "内容非 XML/JSON"
+   "note": "超时/连接失败"
   },
   {
    "name": "白狐资源",
@@ -10476,14 +10778,6 @@
    "note": "JSON 无片单"
   },
   {
-   "name": "草榴资源",
-   "api": "https://www.caoliuzyw.com/api.php/provide/vod/",
-   "key": "src321",
-   "type": 1,
-   "alive": false,
-   "note": "超时/连接失败"
-  },
-  {
    "name": "色南国资源",
    "api": "https://api.sexnguon.com/api.php/provide/vod/",
    "key": "src322",
@@ -10503,6 +10797,14 @@
    "name": "美少女资源",
    "api": "https://www.msnii.com/api/json.php",
    "key": "src323",
+   "type": 1,
+   "alive": false,
+   "note": "JSON + 播放链接无效"
+  },
+  {
+   "name": "香奶儿资源",
+   "api": "https://www.gdlsp.com/api/json.php",
+   "key": "src325",
    "type": 1,
    "alive": false,
    "note": "JSON + 播放链接无效"
@@ -10543,6 +10845,22 @@
    "name": "环亚资源",
    "api": "http://hysscj.com/inc/sapi.php",
    "key": "src334",
+   "type": 0,
+   "alive": false,
+   "note": "超时/连接失败"
+  },
+  {
+   "name": "淫水机资源",
+   "api": "https://www.xrbsp.com/api/json.php",
+   "key": "src324",
+   "type": 1,
+   "alive": false,
+   "note": "JSON + 播放链接无效"
+  },
+  {
+   "name": "富二代资源",
+   "api": "http://f2dcj6.com/sapi",
+   "key": "src330",
    "type": 0,
    "alive": false,
    "note": "超时/连接失败"
@@ -10652,10 +10970,10 @@
    "note": "JSON + 播放链接无效"
   },
   {
-   "name": "YES资源",
-   "api": "https://www.yeszy1.com/api.php/provide/vod/",
-   "key": "src341",
-   "type": 1,
+   "name": "幸资源站采集接口",
+   "api": "https://xzybb1.com/api.php/provide/vod/at/xml/",
+   "key": "src351",
+   "type": 0,
    "alive": false,
    "note": "超时/连接失败"
   },
@@ -10666,6 +10984,14 @@
    "type": 0,
    "alive": false,
    "note": "超时/连接失败"
+  },
+  {
+   "name": "558资源",
+   "api": "http://558zy.com/api.php/provide/vod/",
+   "key": "src344",
+   "type": 1,
+   "alive": false,
+   "note": "内容非 XML/JSON"
   },
   {
    "name": "X细胞资源网采集接口",
@@ -10764,6 +11090,14 @@
    "note": "超时/连接失败"
   },
   {
+   "name": "麒麟资源站全站采集接口",
+   "api": "http://www.qilinzyz.com/api.php/provide/vod/at/xml/",
+   "key": "src372",
+   "type": 0,
+   "alive": false,
+   "note": "内容非 XML/JSON"
+  },
+  {
    "name": "极速资源网采集接口",
    "api": "https://jszyapi.com/api.php/provide/vod/at/xml/",
    "key": "src379",
@@ -10796,6 +11130,14 @@
    "note": "超时/连接失败"
   },
   {
+   "name": "金马资源",
+   "api": "https://api.jmzy.com/api.php/provide/vod/",
+   "key": "src269",
+   "type": 1,
+   "alive": false,
+   "note": "超时/连接失败"
+  },
+  {
    "name": "🚀湿园",
    "api": "https://xxavs.com/api.php/provide/vod/at/json",
    "key": "src398",
@@ -10809,7 +11151,7 @@
    "key": "src399",
    "type": 1,
    "alive": false,
-   "note": "内容非 XML/JSON"
+   "note": "超时/连接失败"
   },
   {
    "name": "🚀橘猫",
@@ -10945,7 +11287,15 @@
    "key": "src461",
    "type": 3,
    "alive": false,
-   "note": "ext 不可达"
+   "note": "超时/连接失败"
+  },
+  {
+   "name": "乐视",
+   "api": "https://leshiapi.com/api.php/provide/vod",
+   "key": "src476",
+   "type": 1,
+   "alive": false,
+   "note": "超时/连接失败"
   },
   {
    "name": "快帆",
@@ -10988,10 +11338,10 @@
    "note": "超时/连接失败"
   },
   {
-   "name": "卧龙资源",
-   "api": "https://collect.wolongzyw.com/api.php/provide/vod/",
-   "key": "src486",
-   "type": 3,
+   "name": "[162ms|5] 金鹰影视",
+   "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/xml/",
+   "key": "src490",
+   "type": 0,
    "alive": false,
    "note": "type3 无 ext"
   },
@@ -11044,12 +11394,12 @@
    "note": "XML + 播放链接无效"
   },
   {
-   "name": "[106ms|111] 淫水机",
-   "api": "https://www.xrbsp.com/api/xml.php",
-   "key": "src507",
-   "type": 0,
+   "name": "搜AV资源",
+   "api": "https://api.souavzy.vip/api.php/provide/vod/",
+   "key": "src339",
+   "type": 1,
    "alive": false,
-   "note": "XML + 播放链接无效"
+   "note": "超时/连接失败"
   },
   {
    "name": "[165ms|https://clun.top/fun.json] 湿妹 | 采集",
@@ -11073,7 +11423,7 @@
    "key": "src355",
    "type": 0,
    "alive": false,
-   "note": "超时/连接失败"
+   "note": "XML + 播放链接无效"
   },
   {
    "name": "[77ms|vv] 影视 • 卧龙资源[直连]",
@@ -11108,9 +11458,25 @@
    "note": "超时/连接失败"
   },
   {
-   "name": "[120ms|apple] 卧龙资源",
-   "api": "https://collect.wolongzy.cc/api.php/provide/vod/",
-   "key": "src526",
+   "name": "[120ms|apple] 旺旺资源",
+   "api": "https://api.wwzy.tv/api.php/provide/vod/?ac=list",
+   "key": "src524",
+   "type": 1,
+   "alive": false,
+   "note": "内容非 XML/JSON"
+  },
+  {
+   "name": "[77ms|vv] 影视 • 卧龙资源[直连]",
+   "api": "https://wolongzyw.com/api.php/provide/vod/?ac=list",
+   "key": "src518",
+   "type": 1,
+   "alive": false,
+   "note": "内容非 XML/JSON"
+  },
+  {
+   "name": "[120ms|apple] 🎀光速┃采集",
+   "api": "http://api.guangsuapi.com/api.php/provide/vod/",
+   "key": "src527",
    "type": 1,
    "alive": false,
    "note": "超时/连接失败"
@@ -11120,14 +11486,6 @@
    "api": "https://www.xiangjiaozyw.com/api.php/provide/vod/at/xml/",
    "key": "src528",
    "type": 0,
-   "alive": false,
-   "note": "超时/连接失败"
-  },
-  {
-   "name": "[120ms|apple] 🎀光速┃采集",
-   "api": "http://api.guangsuapi.com/api.php/provide/vod/",
-   "key": "src527",
-   "type": 1,
    "alive": false,
    "note": "超时/连接失败"
   },
@@ -11153,7 +11511,7 @@
    "key": "src524",
    "type": 1,
    "alive": false,
-   "note": "内容非 XML/JSON"
+   "note": "超时/连接失败"
   },
   {
    "name": "[120ms|apple] 成人51",
@@ -11284,10 +11642,10 @@
    "note": "超时/连接失败"
   },
   {
-   "name": "[162ms|5] 点播源",
-   "api": "http://www.xyba.cn/api.php/provide/vod/at/xml/",
-   "key": "src549",
-   "type": 0,
+   "name": "[386ms|123] 豆瓣资源",
+   "api": "https://dbzy.tv/api.php/provide/vod/?ac=list",
+   "key": "src577",
+   "type": 1,
    "alive": false,
    "note": "超时/连接失败"
   },
@@ -11300,18 +11658,10 @@
    "note": "超时/连接失败"
   },
   {
-   "name": "[386ms|123] 豆瓣资源",
-   "api": "https://dbzy.tv/api.php/provide/vod/?ac=list",
-   "key": "src577",
-   "type": 1,
-   "alive": false,
-   "note": "超时/连接失败"
-  },
-  {
-   "name": "[205ms|我的] 追剧吧",
-   "api": "https://zjuba.vip/api.php/provide/vod",
-   "key": "src572",
-   "type": 1,
+   "name": "[162ms|5] 点播源",
+   "api": "http://www.xyba.cn/api.php/provide/vod/at/xml/",
+   "key": "src549",
+   "type": 0,
    "alive": false,
    "note": "超时/连接失败"
   },
@@ -11468,6 +11818,14 @@
    "note": "type3 无 ext"
   },
   {
+   "name": "[205ms|我的] 追剧吧",
+   "api": "https://zjuba.vip/api.php/provide/vod",
+   "key": "src572",
+   "type": 1,
+   "alive": false,
+   "note": "超时/连接失败"
+  },
+  {
    "name": "[162ms|5] 腾讯视频",
    "api": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/drpy2.min.js",
    "key": "src692",
@@ -11596,9 +11954,17 @@
    "note": "超时/连接失败"
   },
   {
-   "name": "[355ms|00000] 影视-橘子APP(T4)",
-   "api": "https://catbox.n13.club/ai/橘子APP.php",
-   "key": "src831",
+   "name": "[1208ms|金鹰] 🥘微吧┃影视",
+   "api": "https://cjhwba.com/api.php/provide/vod/?ac=list",
+   "key": "src597",
+   "type": 1,
+   "alive": false,
+   "note": "内容非 XML/JSON"
+  },
+  {
+   "name": "[355ms|00000] 喜福短剧",
+   "api": "https://catbox.n13.club/ai/喜福短剧.php",
+   "key": "src824",
    "type": 4,
    "alive": false,
    "note": "超时/连接失败"
@@ -11652,9 +12018,17 @@
    "note": "超时/连接失败"
   },
   {
-   "name": "[355ms|00000] 影视-火猫APP(T4)",
-   "api": "https://catbox.n13.club/ai/火猫APP.php",
-   "key": "src833",
+   "name": "[355ms|00000] 影视-七壹APP(T4)",
+   "api": "https://catbox.n13.club/ai/七壹APP.php",
+   "key": "src827",
+   "type": 4,
+   "alive": false,
+   "note": "超时/连接失败"
+  },
+  {
+   "name": "[355ms|00000] 甜圈短剧",
+   "api": "https://catbox.n13.club/ai/甜圈短剧.php",
+   "key": "src825",
    "type": 4,
    "alive": false,
    "note": "超时/连接失败"
@@ -11804,9 +12178,9 @@
    "note": "超时/连接失败"
   },
   {
-   "name": "[355ms|00000] B站-小灯塔科学(T4)",
-   "api": "https://catbox.n13.club/t9/bili.php?id=小灯塔科学",
-   "key": "src869",
+   "name": "[355ms|00000] B站-MTV(T4)",
+   "api": "https://catbox.n13.club/t9/bili.php?id=bMTV",
+   "key": "src863",
    "type": 4,
    "alive": false,
    "note": "超时/连接失败"
@@ -12084,9 +12458,9 @@
    "note": "type3 无 ext"
   },
   {
-   "name": "[355ms|00000] B站-软件教程(T4)",
-   "api": "https://catbox.n13.club/t9/bili.php?id=软件教程",
-   "key": "src874",
+   "name": "[355ms|00000] B站-儿童硬笔(T4)",
+   "api": "https://catbox.n13.club/t9/bili.php?id=儿童硬笔",
+   "key": "src872",
    "type": 4,
    "alive": false,
    "note": "超时/连接失败"
@@ -12098,6 +12472,22 @@
    "type": 3,
    "alive": false,
    "note": "type3 无 ext"
+  },
+  {
+   "name": "[355ms|00000] B站-哔哩套餐1(T4)",
+   "api": "https://catbox.n13.club/t9/bili.php?id=哔哩套餐1",
+   "key": "src873",
+   "type": 4,
+   "alive": false,
+   "note": "超时/连接失败"
+  },
+  {
+   "name": "[355ms|00000] B站-中医(T4)",
+   "api": "https://catbox.n13.club/t9/bili.php?id=中医",
+   "key": "src877",
+   "type": 4,
+   "alive": false,
+   "note": "超时/连接失败"
   },
   {
    "name": "[355ms|00000] B站-儿童拼音(T4)",
@@ -12209,15 +12599,7 @@
    "key": "src906",
    "type": 4,
    "alive": false,
-   "note": "超时/连接失败"
-  },
-  {
-   "name": "[595ms|直播] 影视播放",
-   "api": "http://zhangqun1818.serv00.net/zh/2243.php",
-   "key": "src908",
-   "type": 4,
-   "alive": false,
-   "note": "超时/连接失败"
+   "note": "ext 不可达"
   },
   {
    "name": "银龙资源(已修复)",
@@ -12290,6 +12672,14 @@
    "type": 0,
    "alive": false,
    "note": "内容非 XML/JSON"
+  },
+  {
+   "name": "博天堂18x",
+   "api": "http://bttcj.com/inc/sapi.php",
+   "key": "src17",
+   "type": 0,
+   "alive": false,
+   "note": "超时/连接失败"
   },
   {
    "name": "(18+)狼少年",
@@ -12436,10 +12826,10 @@
    "note": "超时/连接失败"
   },
   {
-   "name": "(18+)523资源",
-   "api": "https://caiji.523zyw.com/inc/api.php",
-   "key": "src19",
-   "type": 0,
+   "name": "[165ms|https://clun.top/fun.json] AV | 采集",
+   "api": "https://api.souavzy.vip/api.php/provide/vod/at/json",
+   "key": "src551",
+   "type": 1,
    "alive": false,
    "note": "超时/连接失败"
   },
@@ -12490,6 +12880,46 @@
    "type": 0,
    "alive": false,
    "note": "超时/连接失败"
+  },
+  {
+   "name": "[3424ms|2] 阿里┃网盘搜索",
+   "api": "https://so.yinpai.xyz/api.php?type=aliyun",
+   "key": "src1001",
+   "type": 4,
+   "alive": false,
+   "note": "JSON 无片单"
+  },
+  {
+   "name": "[3424ms|2] 百度┃网盘搜索",
+   "api": "https://so.yinpai.xyz/api.php?type=baidu",
+   "key": "src998",
+   "type": 4,
+   "alive": false,
+   "note": "JSON 无片单"
+  },
+  {
+   "name": "[3424ms|2] 天翼┃网盘推送",
+   "api": "https://so.yinpai.xyz/api.php?type=tianyi",
+   "key": "src1000",
+   "type": 4,
+   "alive": false,
+   "note": "JSON 无片单"
+  },
+  {
+   "name": "[3424ms|2] UC┃网盘搜索",
+   "api": "https://so.yinpai.xyz/api.php?type=uc",
+   "key": "src999",
+   "type": 4,
+   "alive": false,
+   "note": "JSON 无片单"
+  },
+  {
+   "name": "[3424ms|2] 123┃网盘搜索",
+   "api": "https://so.yinpai.xyz/api.php?type=123",
+   "key": "src1002",
+   "type": 4,
+   "alive": false,
+   "note": "JSON 无片单"
   },
   {
    "name": "*快播盒子资源",
@@ -12608,6 +13038,22 @@
    "api": "https://api.suboapi.com/api.php/provide/vod/",
    "key": "src79",
    "type": 1,
+   "alive": false,
+   "note": "超时/连接失败"
+  },
+  {
+   "name": "*酷伦理",
+   "api": "https://api.kudian70.com/api.php/provide/vod/",
+   "key": "src82",
+   "type": 1,
+   "alive": false,
+   "note": "超时/连接失败"
+  },
+  {
+   "name": "*麻豆视频",
+   "api": "https://www.caiji04.com/home/cjapi/cfc7/mc10/vod/xml",
+   "key": "src66",
+   "type": 0,
    "alive": false,
    "note": "超时/连接失败"
   },
@@ -12777,7 +13223,15 @@
    "key": "src75",
    "type": 1,
    "alive": false,
-   "note": "JSON + 播放链接无效"
+   "note": "超时/连接失败"
+  },
+  {
+   "name": "(18+)100ai",
+   "api": "http://www.010aizy.com/API/maxs.php",
+   "key": "src32",
+   "type": 0,
+   "alive": false,
+   "note": "超时/连接失败"
   },
   {
    "name": "*久草资源",
@@ -12873,7 +13327,7 @@
    "key": "src1001",
    "type": 4,
    "alive": false,
-   "note": "JSON 无片单"
+   "note": "超时/连接失败"
   },
   {
    "name": "TV直播test",
@@ -12999,6 +13453,14 @@
    "name": "*AV集中淫",
    "api": "https://www.caiji22.com/home/cjapi/klp0/mc10/vod/xml",
    "key": "src52",
+   "type": 0,
+   "alive": false,
+   "note": "超时/连接失败"
+  },
+  {
+   "name": "*52AVAV",
+   "api": "https://52zyapi.com/home/cjapi/asda/mc10/vod/xml",
+   "key": "src50",
    "type": 0,
    "alive": false,
    "note": "超时/连接失败"

@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-30T12:51:14+08:00",
  "counts": {
-  "ok": 69,
+  "ok": 70,
   "unknown": 7,
   "suspect": 2,
   "dead": 0
@@ -169,8 +169,8 @@
    "reason": "",
    "kind": 1
   },
-  "https://taopianapi.com/cjapi/mc/vod/json.html": {
-   "name": "淘片 采集",
+  "https://hsckzy888.com/api.php/provide/vod/from/hsckm3u8/at/json": {
+   "name": "HS资源",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -211,8 +211,14 @@
    "reason": "",
    "kind": 1
   },
-  "https://api.xiaojizy.live/provide/vod/": {
-   "name": "小鸡资源",
+  "https://api.douapi.cc/api.php/provide/vod/?ac=list": {
+   "name": "豆豆",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://api.heiapi.cc/api.php/provide/vod/": {
+   "name": "嘿嘿 采集",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -283,8 +289,8 @@
    "reason": "",
    "kind": 1
   },
-  "https://apilj.com/api.php/provide/vod/at/json/": {
-   "name": "*辣椒资源",
+  "https://ckbh1.xyz/api.php/provide/vod/?ac=list": {
+   "name": "百货资源",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -391,11 +397,29 @@
    "reason": "",
    "kind": 0
   },
-  "https://hhzyapi.com/api.php/provide/vod/at/xml/": {
-   "name": "hhzy",
+  "https://360zy.com/api.php/seaxml/vod/": {
+   "name": "360 采集",
    "verdict": "ok",
    "reason": "",
-   "kind": 0
+   "kind": 1
+  },
+  "https://cj.yayazy.net/api.php/provide/vod/?ac=list": {
+   "name": "鸭鸭资源",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://shayuapi.com/api.php/provide/vod/": {
+   "name": "鲨鱼资源",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://api.xinlangapi.com/xinlangapi.php/provide/vod/josn": {
+   "name": "新浪",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
   },
   "https://api.ukuapi88.com/api.php/provide/vod/?ac=list": {
    "name": "樱花资源",
@@ -407,13 +431,7 @@
    "name": "桃花资源",
    "verdict": "ok",
    "reason": "",
-   "kind": 1
-  },
-  "https://api.wujinapi.com/api.php/provide/vod/": {
-   "name": "无尽COM",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
+   "kind": 0
   },
   "https://hsckzy.vip/api.php/provide/vod/": {
    "name": "黄色仓库",

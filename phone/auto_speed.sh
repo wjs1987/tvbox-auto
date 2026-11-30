@@ -1,7 +1,9 @@
 #!/data/data/com.termux/files/usr/bin/bash
 # 家宽每日实测（名单全部来自 GitHub，手机不保存任何站点名单）
 # 流程: 拉 GitHub 当天 test_queue.json -> 测点播 -> 拉 live.txt -> 测央视/卫视线路 -> 回传结果
-cd /data/data/com.termux/files/home
+# cron 下 HOME 可能不是 Termux 家目录，token（~/.gh_token）就会找不到：显式固定
+export HOME=/data/data/com.termux/files/home
+cd $HOME
 termux-wake-lock 2>/dev/null
 LOG=auto_speed.log
 

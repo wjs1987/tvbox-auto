@@ -44,8 +44,19 @@ def gh_get_raw(path):
 
 
 def push_file(path, content, msg):
-    data = json.dumps({"message": msg, "branch": BRANCH,
-                       "content": base64.b64encode(content.encode()).decode()}).encode()
+    payload = {"message": msg, "branch": BRANCH,
+               "content": base64.b64encode(content.encode()).decode()}
+    # 文件已存在时必须带 sha，否则 GitHub 返回 422
+    try:
+        req = urllib.request.Request("%s/repos/%s/contents/%s?ref=%s&t=%d" % (GH, REPO, path, BRANCH, int(time.time())),
+                                     headers={"Authorization": "token " + TOKEN,
+                                              "Accept": "application/vnd.github+json",
+                                              "User-Agent": "site-probe"})
+        with OPENER.open(req, timeout=30) as r:
+            payload["sha"] = json.loads(r.read().decode()).get("sha")
+    except Exception:
+        pass
+    data = json.dumps(payload).encode()
     req = urllib.request.Request("%s/repos/%s/contents/%s" % (GH, REPO, path), data=data, method="PUT",
                                  headers={"Authorization": "token " + TOKEN,
                                           "Content-Type": "application/json", "User-Agent": "site-probe"})

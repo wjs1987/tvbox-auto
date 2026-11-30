@@ -57,6 +57,11 @@ jobs:
         # 有些站 api 写成 /at/json，OK影视 type=0 用 XML 解析会白屏，自动改回 XML 出口
         run: python fix_xml.py latest.json
 
+      - name: Normalize config
+        # 兼容性清理（只两件事）：同 key 多条只留 ext 最完整的一条；
+        # type3 且没有 ext 的站（只有引擎、点开必失败）打 hide，界面不露出
+        run: python normalize_config.py latest.json
+
       - name: Fetch site categories
         # 配置里没有分类名，必须现场问接口（api?ac=list 的 class 字段）；
         # 拿到真实分类后 kids 版才能按分类判断，而不是靠站名猜

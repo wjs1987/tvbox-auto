@@ -201,10 +201,6 @@
    "bad": 4,
    "hidden": true
   },
-  "https://api.wujinapi.me/api.php/provide/vod": {
-   "bad": 0,
-   "hidden": false
-  },
   "https://tyyszyapi.com/api.php/provide/vod": {
    "bad": 0,
    "hidden": false
@@ -252,6 +248,18 @@
   "https://hsckzy.vip/api.php/provide/vod": {
    "bad": 4,
    "hidden": true
+  },
+  "https://360zy.com/api.php/provide/vod/at/json": {
+   "bad": 0,
+   "hidden": false
+  },
+  "https://360zy.com/api.php/provide/vod?": {
+   "bad": 0,
+   "hidden": false
+  },
+  "https://www.mdzyapi.com/api.php/provide/vod/?ac=list": {
+   "bad": 0,
+   "hidden": false
   }
  }
 }

@@ -107,11 +107,11 @@
    "home": {},
    "key": "src1",
    "type": 3,
-   "gh_fails": 1
+   "gh_fails": 2
   },
   "hhzyapi.com/api.php/provide/vod": {
    "api": "https://hhzyapi.com/api.php/provide/vod/",
-   "name": "🦊火狐采集",
+   "name": "🎥┃豪华┃资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
    "status": "new",
@@ -131,7 +131,7 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src115",
+   "key": "src27",
    "type": 1
   },
   "suoniapi.com/api.php/provide/vod": {
@@ -610,7 +610,8 @@
     "note": "list"
    },
    "key": "src108",
-   "type": 1
+   "type": 1,
+   "gh_fails": 1
   },
   "ffzy.tv/api.php/provide/vod": {
    "api": "http://ffzy.tv/api.php/provide/vod/",
@@ -2273,7 +2274,7 @@
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
-    "ms": 132,
+    "ms": 242,
     "play": true,
     "count": 20,
     "count_server": null
@@ -7931,7 +7932,7 @@
   },
   "catbox.n13.club/t9/bili.php": {
    "api": "https://catbox.n13.club/t9/bili.php?id=2024",
-   "name": "[355ms|00000] B站-球类合集(T4)",
+   "name": "[355ms|00000] B站-合集(T4)",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
    "status": "excluded",
@@ -7943,7 +7944,7 @@
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src878",
+   "key": "src875",
    "type": 4,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -9280,7 +9281,7 @@
     "alive": false,
     "play": false,
     "count": 0,
-    "note": "内容非 XML/JSON"
+    "note": "超时/连接失败"
    },
    "home": {},
    "key": "src98",

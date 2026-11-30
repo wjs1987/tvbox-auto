@@ -77,11 +77,13 @@ def repair(site):
         except Exception as e:
             last = e
     if last is None or isinstance(last, Exception):
-        return ("drop", None)
+        # 机房/云主机连不上不代表家里打不开（实测有源云上 000、家宽 200），
+        # 这里不删站，只跳过修复，交给家宽实测和结构闸门判断
+        return (None, None)
     if not is_json(last):
         # 不是 JSON：若连 HTML/空内容都拿不到，也说明源不可用
         if not is_xml(last) and not norm(last):
-            return ("drop", None)
+            return (None, None)
         return (None, None)
     if "/at/xml" in api:
         return (None, None)

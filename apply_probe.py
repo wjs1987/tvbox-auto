@@ -52,19 +52,23 @@ def main():
             continue
         kept.add(api)
         st = sites_state.setdefault(api, {"bad": 0, "hidden": False})
+        was_hidden = s.get("hide") == 1 and st.get("hidden")
         if v in GOOD:
             st["bad"] = 0
             if st.get("hidden"):
                 if s.get("hide") == 1:
                     s.pop("hide", None)
                 st["hidden"] = False
-                recovered.append(s.get("name"))
+                if was_hidden:
+                    recovered.append(s.get("name"))
         else:
             st["bad"] = THRESHOLD if v in HARD_BAD else int(st.get("bad") or 0) + 1
-            if st["bad"] >= THRESHOLD and not st.get("hidden"):
-                s["hide"] = 1
+            if st["bad"] >= THRESHOLD:
+                # 状态与实际配置分开看：配置里没 hide 就补上（上次构建可能重建了站点对象）
+                if s.get("hide") != 1:
+                    s["hide"] = 1
+                    hidden_now.append("%s(%s)" % (s.get("name"), v))
                 st["hidden"] = True
-                hidden_now.append("%s(%s)" % (s.get("name"), v))
     # 只保留仍在配置里的状态，防止文件膨胀
     state["sites"] = {k: v for k, v in sites_state.items() if k in kept}
     state["updated"] = probe.get("updated") or ""

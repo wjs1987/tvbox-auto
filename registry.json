@@ -101,15 +101,17 @@
     "ms": 1227,
     "play": null,
     "count": 0,
-    "count_server": null
+    "count_server": null,
+    "note": "ext 不可达"
    },
    "home": {},
    "key": "src1",
-   "type": 3
+   "type": 3,
+   "gh_fails": 1
   },
   "hhzyapi.com/api.php/provide/vod": {
    "api": "https://hhzyapi.com/api.php/provide/vod/",
-   "name": "🎥┃豪华┃资源",
+   "name": "🦊火狐采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
    "status": "new",
@@ -129,12 +131,12 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src27",
+   "key": "src115",
    "type": 1
   },
   "suoniapi.com/api.php/provide/vod": {
    "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
-   "name": "🎥┃索尼┃资源",
+   "name": "🐉┃索尼┃高清",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
    "status": "new",
@@ -153,7 +155,7 @@
     "fails": 1,
     "note": "list"
    },
-   "key": "src31",
+   "key": "src106",
    "type": 1
   },
   "tyyszy.com/api.php/provide/vod": {
@@ -2461,7 +2463,7 @@
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
-    "ms": 144,
+    "ms": 168,
     "play": true,
     "count": 20,
     "count_server": null
@@ -9589,7 +9591,7 @@
   },
   "zhangqun1818.serv00.net/cj/cjjh.php": {
    "api": "http://zhangqun1818.serv00.net/cj/cjjh.php",
-   "name": "[595ms|直播] 采集集合+",
+   "name": "[595ms|直播] 采集┃聚合",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
    "status": "excluded",
@@ -9603,7 +9605,7 @@
     "count_server": null
    },
    "home": {},
-   "key": "src906",
+   "key": "src916",
    "type": 4,
    "gh_fails": 5,
    "reason": "gh-unreachable",

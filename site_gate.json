@@ -13,6 +13,18 @@
    "reason": "",
    "kind": 0
   },
+  "https://jkunzyapi.com/api.php/provide/vod/": {
+   "name": "鸡坤 采集",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://lbapi9.com/api.php/provide/vod/at/xml/": {
+   "name": "乐播",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 0
+  },
   "https://360zyzz.com/api.php/provide/vod": {
    "name": "360资源ZZ",
    "verdict": "ok",
@@ -126,6 +138,18 @@
    "verdict": "ok",
    "reason": "",
    "kind": 0
+  },
+  "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/": {
+   "name": "红牛资源",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://api.xiaojizy.live/provide/vod/": {
+   "name": "小鸡资源",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
   },
   "https://taopianapi.com/cjapi/mc/vod/json.html": {
    "name": "淘片 采集",
@@ -307,11 +331,11 @@
    "reason": "type3 只有引擎、ext 为空，站点定义缺失",
    "kind": 3
   },
-  "https://file.icve.com.cn/file_doc/249/899/3E7E0C8A023B624CEC6BDCC200F06F02.js": {
-   "name": "芒果TV[追剧]",
-   "verdict": "unknown",
-   "reason": "type3 只有引擎、ext 为空，站点定义缺失",
-   "kind": 3
+  "https://tyyszyapi.com/api.php/provide/vod": {
+   "name": "天涯API",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
   },
   "http://154.219.117.232:9981/jacloudapi.php/provide/vod": {
    "name": "影视 建安",
@@ -333,6 +357,12 @@
   },
   "https://shayuapi.com/api.php/provide/vod/": {
    "name": "鲨鱼资源",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://cj.yayazy.net/api.php/provide/vod/?ac=list": {
+   "name": "鸭鸭资源",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -445,8 +475,20 @@
    "reason": "",
    "kind": 1
   },
-  "http://nn.4688888.xyz/js/drpy2.min.js": {
-   "name": "哔哩 X",
+  "http://ffzy.tv/api.php/provide/vod/": {
+   "name": "影视 非凡[直连]",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://api.wujinapi.com/api.php/provide/vod/": {
+   "name": "无尽COM",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://file.icve.com.cn/file_doc/249/899/3E7E0C8A023B624CEC6BDCC200F06F02.js": {
+   "name": "芒果TV[追剧]",
    "verdict": "unknown",
    "reason": "type3 只有引擎、ext 为空，站点定义缺失",
    "kind": 3
@@ -462,6 +504,12 @@
    "verdict": "ok",
    "reason": "",
    "kind": 1
+  },
+  "http://nn.4688888.xyz/js/drpy2.min.js": {
+   "name": "哔哩 X",
+   "verdict": "unknown",
+   "reason": "type3 只有引擎、ext 为空，站点定义缺失",
+   "kind": 3
   },
   "https://api.juliang.live/api/provide/vod/at/xml/": {
    "name": "巨量资源网",

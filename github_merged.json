@@ -566,32 +566,6 @@
    "_gh_seen": "2026-11-30"
   },
   {
-   "key": "涂城",
-   "name": "涂城┃App",
-   "type": 0,
-   "api": "http://154.12.81.149/aatucheng/api.php/provide/vod/at/xml",
-   "searchable": 1,
-   "quickSearch": 1,
-   "playerType": 2,
-   "filterable": 1,
-   "_gh_key": "154.12.81.149/aatucheng/api.php/provide/vod/at/xml",
-   "_gh_added": "2026-11-30",
-   "_gh_seen": "2026-11-30"
-  },
-  {
-   "key": "玉米",
-   "name": "玉米┃App",
-   "type": 0,
-   "api": "http://124.222.116.5/macos/api.php/provide/vod/at/xml/",
-   "searchable": 1,
-   "playerType": 2,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "124.222.116.5/macos/api.php/provide/vod/at/xml",
-   "_gh_added": "2026-11-30",
-   "_gh_seen": "2026-11-30"
-  },
-  {
    "key": "蚂蚁",
    "name": "蚂蚁┃App",
    "type": 3,
@@ -1344,6 +1318,550 @@
    "_gh_seen": "2026-11-30"
   },
   {
+   "key": "nangua",
+   "name": "🎃┃南瓜影视┃🎃",
+   "api": "./js/nangua.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "tiantian",
+   "name": "⛄┃天天影视┃⛄",
+   "api": "./js/tiantian.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/tiantian.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "star",
+   "name": "☄️┃星视界┃墙☄️",
+   "api": "./js/star.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/star.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "aiyingshi",
+   "name": "🚀‍┃爱影视┃🚀",
+   "api": "./js/aiyingshi.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/aiyingshi.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "gitcafe",
+   "name": "🦊┃阿里纸条┃🦊",
+   "api": "./js/gitcafe.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox",
+    "aliToken": "26fc6787afff43e78b78992e782502f1",
+    "quarkCookie": "_UP_A4A_11_=wb965111521e45ffa80410c24a071a54; _UP_D_=pc; tfstk=fXFith4nnRk114LAjWc1TT-OQUXL5hGjqodxDjnVLDoBBchYujR4Drht3GaYxmqYlcPtWc34mknIMcFTB-Y_tuAv6G6_uIcxggIRw_U15jGV2EjCXmnslyoqlSMN9PGjgMEW0dR85uVOAjYmgwcEoqOqgIrqLyoIlq-ZuC738DgqgCJZgH8EuqxZNmAqqSPQTaC3h7bb2rFnSvW87D8jTW0iX0zasIR2zVDi4Poh2svabvzjnSTXixaaFogzbhS-Cry3xVcc9dlz--roR55Jj2wT8znUrEdYrfV3t-kh71znscDo-vYWpf24fSD_IE_78frQF0MNdMg367HmVvxFbyUnbY20XMOqX84UxYFpvQhbA-rqok-G4A9eUc4wG27YtK9jQ2gnVNJioG_mbu_h-wv5CAuIWgQh-K9jQ2gn2wbHFhMZRVIR.; __pus=c81f57897dafcb65d4ecb501bc299199AARcqF72zsatdbsCbiT3qVqsk36caaycoPQW7hz8rbEf+UY7f5aGgH1e90lsONAUwCAW8y27u5A/KXyYqkHCWgjS; __kp=99fa2760-1669-11ef-90cf-8f7a59c3b86e; __kps=AATSt4xuf6r6bqes3LdJvxvy; __ktd=c2e+aLICIvFoeklXXz36VA==; __uid=AATSt4xuf6r6bqes3LdJvxvy; Video-Auth=smob3MOUslklDq2MutANJYZCVo50sLv0GFelx3+cu1nK2fkdL2kvkdpT5yNOhNz0NLTyi5ThWRL47+ztJA4kXQ==; __puus=72f667c533c9a22496f88d2f1bb7ae71AAQ7mrvFw7s9AUPUXvnuGPkcDU3RRTVPdYaYQfsM9Cje2doYXgRZXbImg02EaUaEG+G9ikpo3xubGGdElArOuYvUtJzIXb6yHDnSZbtEUxkwvjfQRNEnDnVwLQ6LL2ORjRaxa9OUfwk/WppWvy6OcDqQtHYkaqB+Poxn5kFs7ZVdAtX7ZQks1czD+g9gAZjsbeBHxHQ1AP5MGc1s3M4RhwZQ"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/gitcafe.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "jianpian",
+   "name": "🌼┃荐片┃🌼",
+   "api": "./js/jianpian.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/jianpian.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "huya",
+   "name": "🐯┃虎牙直播┃🐯",
+   "api": "./js/huya.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/huya.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "kankan70",
+   "name": "📺┃70看看┃📺",
+   "api": "./js/kankan70.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/kankan70.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "xb6v",
+   "name": "🧲┃磁力新6V┃🧲",
+   "api": "./js/xb6v.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/xb6v.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "douban",
+   "name": "🍥┃豆瓣┃🍥",
+   "api": "./js/douban.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/douban.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "changzhang",
+   "name": "🏭️┃厂长直连┃🏭️",
+   "api": "./js/changzhang.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox",
+    "aliToken": "26fc6787afff43e78b78992e782502f1",
+    "quarkCookie": "_UP_A4A_11_=wb965111521e45ffa80410c24a071a54; _UP_D_=pc; tfstk=fXFith4nnRk114LAjWc1TT-OQUXL5hGjqodxDjnVLDoBBchYujR4Drht3GaYxmqYlcPtWc34mknIMcFTB-Y_tuAv6G6_uIcxggIRw_U15jGV2EjCXmnslyoqlSMN9PGjgMEW0dR85uVOAjYmgwcEoqOqgIrqLyoIlq-ZuC738DgqgCJZgH8EuqxZNmAqqSPQTaC3h7bb2rFnSvW87D8jTW0iX0zasIR2zVDi4Poh2svabvzjnSTXixaaFogzbhS-Cry3xVcc9dlz--roR55Jj2wT8znUrEdYrfV3t-kh71znscDo-vYWpf24fSD_IE_78frQF0MNdMg367HmVvxFbyUnbY20XMOqX84UxYFpvQhbA-rqok-G4A9eUc4wG27YtK9jQ2gnVNJioG_mbu_h-wv5CAuIWgQh-K9jQ2gn2wbHFhMZRVIR.; __pus=c81f57897dafcb65d4ecb501bc299199AARcqF72zsatdbsCbiT3qVqsk36caaycoPQW7hz8rbEf+UY7f5aGgH1e90lsONAUwCAW8y27u5A/KXyYqkHCWgjS; __kp=99fa2760-1669-11ef-90cf-8f7a59c3b86e; __kps=AATSt4xuf6r6bqes3LdJvxvy; __ktd=c2e+aLICIvFoeklXXz36VA==; __uid=AATSt4xuf6r6bqes3LdJvxvy; Video-Auth=smob3MOUslklDq2MutANJYZCVo50sLv0GFelx3+cu1nK2fkdL2kvkdpT5yNOhNz0NLTyi5ThWRL47+ztJA4kXQ==; __puus=72f667c533c9a22496f88d2f1bb7ae71AAQ7mrvFw7s9AUPUXvnuGPkcDU3RRTVPdYaYQfsM9Cje2doYXgRZXbImg02EaUaEG+G9ikpo3xubGGdElArOuYvUtJzIXb6yHDnSZbtEUxkwvjfQRNEnDnVwLQ6LL2ORjRaxa9OUfwk/WppWvy6OcDqQtHYkaqB+Poxn5kFs7ZVdAtX7ZQks1czD+g9gAZjsbeBHxHQ1AP5MGc1s3M4RhwZQ"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/changzhang.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "kuaikan",
+   "name": "🛥︎┃快看视频┃🛥︎",
+   "api": "./js/kuaikan.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/kuaikan.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "mp4movie",
+   "name": "🍚┃Mp4电影┃🍚",
+   "api": "./js/mp4movie.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/mp4movie.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "cntv",
+   "name": "🤵‍♂️┃中央影视┃🤵‍♂️",
+   "api": "./js/cntv.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/cntv.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "dubo",
+   "name": "🛶┃独播影视┃🛶",
+   "api": "./js/dubo.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/dubo.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "newvision",
+   "name": "🐼┃新视觉影院┃🐼",
+   "api": "./js/newvision.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/newvision.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "aliyunpanshare",
+   "name": "🥏‍┃阿里云盘分享┃🥏‍",
+   "api": "./js/aliyunpanshare.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox",
+    "aliToken": "26fc6787afff43e78b78992e782502f1",
+    "quarkCookie": "_UP_A4A_11_=wb965111521e45ffa80410c24a071a54; _UP_D_=pc; tfstk=fXFith4nnRk114LAjWc1TT-OQUXL5hGjqodxDjnVLDoBBchYujR4Drht3GaYxmqYlcPtWc34mknIMcFTB-Y_tuAv6G6_uIcxggIRw_U15jGV2EjCXmnslyoqlSMN9PGjgMEW0dR85uVOAjYmgwcEoqOqgIrqLyoIlq-ZuC738DgqgCJZgH8EuqxZNmAqqSPQTaC3h7bb2rFnSvW87D8jTW0iX0zasIR2zVDi4Poh2svabvzjnSTXixaaFogzbhS-Cry3xVcc9dlz--roR55Jj2wT8znUrEdYrfV3t-kh71znscDo-vYWpf24fSD_IE_78frQF0MNdMg367HmVvxFbyUnbY20XMOqX84UxYFpvQhbA-rqok-G4A9eUc4wG27YtK9jQ2gnVNJioG_mbu_h-wv5CAuIWgQh-K9jQ2gn2wbHFhMZRVIR.; __pus=c81f57897dafcb65d4ecb501bc299199AARcqF72zsatdbsCbiT3qVqsk36caaycoPQW7hz8rbEf+UY7f5aGgH1e90lsONAUwCAW8y27u5A/KXyYqkHCWgjS; __kp=99fa2760-1669-11ef-90cf-8f7a59c3b86e; __kps=AATSt4xuf6r6bqes3LdJvxvy; __ktd=c2e+aLICIvFoeklXXz36VA==; __uid=AATSt4xuf6r6bqes3LdJvxvy; Video-Auth=smob3MOUslklDq2MutANJYZCVo50sLv0GFelx3+cu1nK2fkdL2kvkdpT5yNOhNz0NLTyi5ThWRL47+ztJA4kXQ==; __puus=72f667c533c9a22496f88d2f1bb7ae71AAQ7mrvFw7s9AUPUXvnuGPkcDU3RRTVPdYaYQfsM9Cje2doYXgRZXbImg02EaUaEG+G9ikpo3xubGGdElArOuYvUtJzIXb6yHDnSZbtEUxkwvjfQRNEnDnVwLQ6LL2ORjRaxa9OUfwk/WppWvy6OcDqQtHYkaqB+Poxn5kFs7ZVdAtX7ZQks1czD+g9gAZjsbeBHxHQ1AP5MGc1s3M4RhwZQ"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/aliyunpanshare.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "nivod",
+   "name": "👑‍┃泥视频┃墙👑",
+   "api": "./js/nivod.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox",
+    "code": 0
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/nivod.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "sp360",
+   "name": "🥎┃360影视┃🥎",
+   "api": "./js/sp360.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/sp360.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "alipansou",
+   "name": "😸┃阿里猫狸┃😸",
+   "api": "./js/alipansou.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox",
+    "aliToken": "26fc6787afff43e78b78992e782502f1",
+    "quarkCookie": "_UP_A4A_11_=wb965111521e45ffa80410c24a071a54; _UP_D_=pc; tfstk=fXFith4nnRk114LAjWc1TT-OQUXL5hGjqodxDjnVLDoBBchYujR4Drht3GaYxmqYlcPtWc34mknIMcFTB-Y_tuAv6G6_uIcxggIRw_U15jGV2EjCXmnslyoqlSMN9PGjgMEW0dR85uVOAjYmgwcEoqOqgIrqLyoIlq-ZuC738DgqgCJZgH8EuqxZNmAqqSPQTaC3h7bb2rFnSvW87D8jTW0iX0zasIR2zVDi4Poh2svabvzjnSTXixaaFogzbhS-Cry3xVcc9dlz--roR55Jj2wT8znUrEdYrfV3t-kh71znscDo-vYWpf24fSD_IE_78frQF0MNdMg367HmVvxFbyUnbY20XMOqX84UxYFpvQhbA-rqok-G4A9eUc4wG27YtK9jQ2gnVNJioG_mbu_h-wv5CAuIWgQh-K9jQ2gn2wbHFhMZRVIR.; __pus=c81f57897dafcb65d4ecb501bc299199AARcqF72zsatdbsCbiT3qVqsk36caaycoPQW7hz8rbEf+UY7f5aGgH1e90lsONAUwCAW8y27u5A/KXyYqkHCWgjS; __kp=99fa2760-1669-11ef-90cf-8f7a59c3b86e; __kps=AATSt4xuf6r6bqes3LdJvxvy; __ktd=c2e+aLICIvFoeklXXz36VA==; __uid=AATSt4xuf6r6bqes3LdJvxvy; Video-Auth=smob3MOUslklDq2MutANJYZCVo50sLv0GFelx3+cu1nK2fkdL2kvkdpT5yNOhNz0NLTyi5ThWRL47+ztJA4kXQ==; __puus=72f667c533c9a22496f88d2f1bb7ae71AAQ7mrvFw7s9AUPUXvnuGPkcDU3RRTVPdYaYQfsM9Cje2doYXgRZXbImg02EaUaEG+G9ikpo3xubGGdElArOuYvUtJzIXb6yHDnSZbtEUxkwvjfQRNEnDnVwLQ6LL2ORjRaxa9OUfwk/WppWvy6OcDqQtHYkaqB+Poxn5kFs7ZVdAtX7ZQks1czD+g9gAZjsbeBHxHQ1AP5MGc1s3M4RhwZQ"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/alipansou.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "cilixiong",
+   "name": "🐻┃磁力熊┃🐻",
+   "api": "./js/cilixiong.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/cilixiong.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "bilibili",
+   "name": "🏰┃哔哩哔哩┃🏰",
+   "api": "./js/bilibili.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox",
+    "cookie": "buvid3=02675249-8ED3-C418-87F5-59E18316459714816infoc; b_nut=1704421014; _uuid=5D435F74-F574-D9AB-62C1-B9294DE465D913102infoc; buvid_fp=e8c5650c749398e9b5cad3f3ddb5081e; buvid4=007E85D1-52C1-7E6E-07CF-837FFBC9349516677-024010502-J5vTDSZDCw4fNnXRejbSVg%3D%3D; rpdid=|()kYJmulRu0J'u~|RRJl)JR; PVID=1; SESSDATA=3be091d3%2C1720332009%2C699ed%2A11CjAcCdwXG5kY1umhCOpQHOn_WP7L9xFBfWO7KKd4BPweodpR6VyIfeNyPiRmkr5jCqsSVjg0R0dZOVVHRUo3RnhPRTZFc3JPbGdiUjFCdHpiRDhiTkticmdKTjVyS1VhbDdvNjFMSDJlbUJydUlRdjFUNGFBNkJlV2ZTa0N1Q1BEVi1QYTQzTUh3IIEC; bili_jct=b0ee7b5d3f27df893545d811d95506d4; DedeUserID=78014638; DedeUserID__ckMd5=4c8c5d65065e468a; enable_web_push=DISABLE; header_theme_version=CLOSE; home_feed_column=5; CURRENT_BLACKGAP=0; CURRENT_FNVAL=4048; b_lsid=75E916AA_18EA1A8D995; bsource=search_baidu; FEED_LIVE_VERSION=V_HEADER_LIVE_NO_POP; browser_resolution=1507-691; bili_ticket=eyJhbGciOiJIUzI1NiIsImtpZCI6InMwMyIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTIzNjk5MTMsImlhdCI6MTcxMjExMDY1MywicGx0IjotMX0.8zQW_fNTCSBlK_JkHnzu3gDw62wuTK1qgKcbGec3swM; bili_ticket_expires=171236985"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/bilibili.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "dygangs",
+   "name": "🏖️┃电影港┃🏖️",
+   "api": "./js/dygangs.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/dygangs.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "lovemovie",
+   "name": "💕┃爱情电影网┃💕",
+   "api": "./js/lovemovie.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/lovemovie.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "pan_search",
+   "name": "🗂️┃阿里盘搜┃🗂️",
+   "api": "./js/pan_search.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox",
+    "aliToken": "26fc6787afff43e78b78992e782502f1",
+    "quarkCookie": "_UP_A4A_11_=wb965111521e45ffa80410c24a071a54; _UP_D_=pc; tfstk=fXFith4nnRk114LAjWc1TT-OQUXL5hGjqodxDjnVLDoBBchYujR4Drht3GaYxmqYlcPtWc34mknIMcFTB-Y_tuAv6G6_uIcxggIRw_U15jGV2EjCXmnslyoqlSMN9PGjgMEW0dR85uVOAjYmgwcEoqOqgIrqLyoIlq-ZuC738DgqgCJZgH8EuqxZNmAqqSPQTaC3h7bb2rFnSvW87D8jTW0iX0zasIR2zVDi4Poh2svabvzjnSTXixaaFogzbhS-Cry3xVcc9dlz--roR55Jj2wT8znUrEdYrfV3t-kh71znscDo-vYWpf24fSD_IE_78frQF0MNdMg367HmVvxFbyUnbY20XMOqX84UxYFpvQhbA-rqok-G4A9eUc4wG27YtK9jQ2gnVNJioG_mbu_h-wv5CAuIWgQh-K9jQ2gn2wbHFhMZRVIR.; __pus=c81f57897dafcb65d4ecb501bc299199AARcqF72zsatdbsCbiT3qVqsk36caaycoPQW7hz8rbEf+UY7f5aGgH1e90lsONAUwCAW8y27u5A/KXyYqkHCWgjS; __kp=99fa2760-1669-11ef-90cf-8f7a59c3b86e; __kps=AATSt4xuf6r6bqes3LdJvxvy; __ktd=c2e+aLICIvFoeklXXz36VA==; __uid=AATSt4xuf6r6bqes3LdJvxvy; Video-Auth=smob3MOUslklDq2MutANJYZCVo50sLv0GFelx3+cu1nK2fkdL2kvkdpT5yNOhNz0NLTyi5ThWRL47+ztJA4kXQ==; __puus=72f667c533c9a22496f88d2f1bb7ae71AAQ7mrvFw7s9AUPUXvnuGPkcDU3RRTVPdYaYQfsM9Cje2doYXgRZXbImg02EaUaEG+G9ikpo3xubGGdElArOuYvUtJzIXb6yHDnSZbtEUxkwvjfQRNEnDnVwLQ6LL2ORjRaxa9OUfwk/WppWvy6OcDqQtHYkaqB+Poxn5kFs7ZVdAtX7ZQks1czD+g9gAZjsbeBHxHQ1AP5MGc1s3M4RhwZQ"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/pan_search.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "mxanime",
+   "name": "🍒┃MX动漫┃🍒",
+   "api": "./js/mxanime.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/mxanime.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "wogg",
+   "name": "💂‍┃阿里玩偶┃💂",
+   "api": "./js/wogg.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox",
+    "aliToken": "26fc6787afff43e78b78992e782502f1",
+    "quarkCookie": "_UP_A4A_11_=wb965111521e45ffa80410c24a071a54; _UP_D_=pc; tfstk=fXFith4nnRk114LAjWc1TT-OQUXL5hGjqodxDjnVLDoBBchYujR4Drht3GaYxmqYlcPtWc34mknIMcFTB-Y_tuAv6G6_uIcxggIRw_U15jGV2EjCXmnslyoqlSMN9PGjgMEW0dR85uVOAjYmgwcEoqOqgIrqLyoIlq-ZuC738DgqgCJZgH8EuqxZNmAqqSPQTaC3h7bb2rFnSvW87D8jTW0iX0zasIR2zVDi4Poh2svabvzjnSTXixaaFogzbhS-Cry3xVcc9dlz--roR55Jj2wT8znUrEdYrfV3t-kh71znscDo-vYWpf24fSD_IE_78frQF0MNdMg367HmVvxFbyUnbY20XMOqX84UxYFpvQhbA-rqok-G4A9eUc4wG27YtK9jQ2gnVNJioG_mbu_h-wv5CAuIWgQh-K9jQ2gn2wbHFhMZRVIR.; __pus=c81f57897dafcb65d4ecb501bc299199AARcqF72zsatdbsCbiT3qVqsk36caaycoPQW7hz8rbEf+UY7f5aGgH1e90lsONAUwCAW8y27u5A/KXyYqkHCWgjS; __kp=99fa2760-1669-11ef-90cf-8f7a59c3b86e; __kps=AATSt4xuf6r6bqes3LdJvxvy; __ktd=c2e+aLICIvFoeklXXz36VA==; __uid=AATSt4xuf6r6bqes3LdJvxvy; Video-Auth=smob3MOUslklDq2MutANJYZCVo50sLv0GFelx3+cu1nK2fkdL2kvkdpT5yNOhNz0NLTyi5ThWRL47+ztJA4kXQ==; __puus=72f667c533c9a22496f88d2f1bb7ae71AAQ7mrvFw7s9AUPUXvnuGPkcDU3RRTVPdYaYQfsM9Cje2doYXgRZXbImg02EaUaEG+G9ikpo3xubGGdElArOuYvUtJzIXb6yHDnSZbtEUxkwvjfQRNEnDnVwLQ6LL2ORjRaxa9OUfwk/WppWvy6OcDqQtHYkaqB+Poxn5kFs7ZVdAtX7ZQks1czD+g9gAZjsbeBHxHQ1AP5MGc1s3M4RhwZQ"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/wogg.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "haiwaikan",
+   "name": "☕┃海外看┃☕墙",
+   "api": "./js/haiwaikan.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/haiwaikan.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "ciliduo",
+   "name": "🔞┃磁力多BT┃🔞",
+   "api": "./js/ciliduo.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/ciliduo.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "nivod_18",
+   "name": "🔞┃泥视频18+┃🔞",
+   "api": "./js/nivod_18.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/nivod_18.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "jable",
+   "name": "🔞┃Jable┃🔞",
+   "api": "./js/jable.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/jable.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "sehuatang",
+   "name": "🔞┃色花堂BT┃🔞",
+   "api": "./js/sehuatang.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/sehuatang.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "asianx",
+   "name": "🔞┃海外宅┃🔞",
+   "api": "./js/asianx.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/asianx.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "hanxiucao",
+   "name": "🔞┃含羞草┃🔞",
+   "api": "./js/hanxiucao.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/hanxiucao.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "lovemovie18",
+   "name": "🔞┃爱情电影网18+┃🔞",
+   "api": "./js/lovemovie18.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/lovemovie18.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "doll",
+   "name": "🔞┃玩偶姐姐┃🔞",
+   "api": "./js/doll.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/doll.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "hscangku",
+   "name": "🔞┃黄色仓库┃🔞",
+   "api": "./js/hscangku.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/hscangku.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
+   "key": "jiujiuliu",
+   "name": "🔞┃九九六影视┃🔞",
+   "api": "./js/jiujiuliu.js",
+   "timeout": 30,
+   "ext": {
+    "box": "TVBox"
+   },
+   "playerType": 0,
+   "type": 3,
+   "_gh_key": "./js/jiujiuliu.js",
+   "_gh_added": "2026-11-30",
+   "_gh_seen": "2026-11-30"
+  },
+  {
    "key": "豆瓣",
    "name": "豆瓣 • 首页",
    "type": 3,
@@ -1720,18 +2238,6 @@
     "ratio": 3.8
    },
    "gridview": "0-0-4.1",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "nangua",
-   "name": "🎃┃南瓜影视┃🎃",
-   "api": "./js/nangua.js",
-   "timeout": 30,
-   "ext": {
-    "box": "TVBox"
-   },
-   "playerType": 0,
-   "type": 3,
    "_gh_seen": "2026-11-29"
   },
   {
@@ -8790,433 +9296,13 @@
    "_gh_key": "caiji.kuaichezy.org/api.php/provide/vod",
    "_gh_added": "2026-11-29",
    "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "site_1787075347510",
-   "name": "牛牛",
-   "type": 0,
-   "api": "https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/at/xml",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/at/xml",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "site_1787075480731",
-   "name": "豪华",
-   "type": 0,
-   "api": "https://hhzyapi.com/api.php/provide/vod/from/hhyun/at/xml",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "hhzyapi.com/api.php/provide/vod/from/hhyun/at/xml",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "site_1787075954622",
-   "name": "速播",
-   "type": 1,
-   "api": "https://subocj.com/api.php/provide/vod/from/subyun/at/json",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "subocj.com/api.php/provide/vod/from/subyun/at/json",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "🔞滴滴资源",
-   "name": "🔞滴滴资源",
-   "type": 1,
-   "api": "https://api.ddapi.cc/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "_gh_key": "api.ddapi.cc/api.php/provide/vod",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "🔞souav资源",
-   "name": "🔞souav资源",
-   "type": 1,
-   "api": "https://api.souavzyw.net/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "_gh_key": "api.souavzyw.net/api.php/provide/vod",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "lsbzy",
-   "name": "🔞老色b",
-   "type": 1,
-   "api": "https://apilsbzy1.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "_gh_key": "apilsbzy1.com/api.php/provide/vod",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "hsckzy",
-   "name": "🔞HS资源",
-   "type": 1,
-   "api": "https://hsckzy888.com/api.php/provide/vod/from/hsckm3u8/at/json",
-   "searchable": 1,
-   "quickSearch": 1,
-   "_gh_key": "hsckzy888.com/api.php/provide/vod/from/hsckm3u8/at/json",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "bhzy",
-   "name": "🔞百花资源",
-   "type": 1,
-   "api": "https://bhziyuan.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "_gh_key": "bhziyuan.com/api.php/provide/vod",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "155zy",
-   "name": "🔞155资源",
-   "type": 1,
-   "api": "https://155api.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "_gh_key": "155api.com/api.php/provide/vod",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "百货资源",
-   "name": "🔞百货资源",
-   "type": 1,
-   "api": "https://ckbh1.xyz/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "ckbh1.xyz/api.php/provide/vod",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "桃花资源",
-   "name": "🔞桃花资源",
-   "type": 1,
-   "api": "https://thzy1.me/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 0,
-   "_gh_key": "thzy1.me/api.php/provide/vod",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "杏吧资源",
-   "name": "🔞杏吧资源",
-   "type": 0,
-   "api": "https://xingba222.com/api.php/provide/vod/at/xml",
-   "searchable": 1,
-   "quickSearch": 0,
-   "_gh_key": "xingba222.com/api.php/provide/vod/at/xml",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "大奶子",
-   "name": "🔞大奶子",
-   "type": 1,
-   "api": "https://apidanaizi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "apidanaizi.com/api.php/provide/vod",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "玉兔",
-   "name": "🔞玉兔",
-   "type": 0,
-   "api": "https://apiyutu.com/api.php/provide/vod/at/xml/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "apiyutu.com/api.php/provide/vod/at/xml",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "黑料",
-   "name": "🔞黑料",
-   "type": 1,
-   "api": "https://heiliaozyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "heiliaozyapi.com/api.php/provide/vod",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "豆豆",
-   "name": "🔞豆豆",
-   "type": 1,
-   "api": "https://api.douapi.cc/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "api.douapi.cc/api.php/provide/vod",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "小鸡资源",
-   "name": "🔞小鸡资源",
-   "type": 1,
-   "api": "https://api.xiaojizy.live/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "api.xiaojizy.live/provide/vod",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "西瓜🍉",
-   "name": "西瓜🍉",
-   "type": 0,
-   "api": "https://caiji.xgzyapi.com/api.php/provide/vod/at/xml/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "caiji.xgzyapi.com/api.php/provide/vod/at/xml",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "大众",
-   "name": "大众",
-   "type": 1,
-   "api": "https://cdn.dzzyapi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "cdn.dzzyapi.com/api.php/provide/vod",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "site_1788420456236",
-   "name": "爱奇艺",
-   "type": 0,
-   "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "iqiyizyapi.com/api.php/provide/vod/at/xml",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "site_1789643682508",
-   "name": "新浪",
-   "type": 1,
-   "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/josn",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "api.xinlangapi.com/xinlangapi.php/provide/vod/josn",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "电影天堂",
-   "name": "电影天堂",
-   "type": 0,
-   "api": "https://api.dyttcj.com/api.php/provide/vod/at/xml/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "api.dyttcj.com/api.php/provide/vod/at/xml",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "最大资源",
-   "name": "最大资源",
-   "type": 1,
-   "api": "https://api.zuidapi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "categories": [],
-   "_gh_key": "api.zuidapi.com/api.php/provide/vod",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "天涯",
-   "name": "天涯",
-   "type": 1,
-   "api": "https://ty.tyyszy5.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "ty.tyyszy5.com/api.php/provide/vod",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "site_1788302425440",
-   "name": "非凡",
-   "type": 0,
-   "api": "http://api.ffzyapi.com/api.php/provide/vod/at/xml/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "api.ffzyapi.com/api.php/provide/vod/at/xml",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "豆瓣",
-   "name": "豆瓣",
-   "type": 1,
-   "api": "https://caiji.dbzy5.com/api.php/provide/vod/at/josn/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "categories": [],
-   "_gh_key": "caiji.dbzy5.com/api.php/provide/vod/at/josn",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "夸克",
-   "name": "夸克｜4K",
-   "type": 3,
-   "api": "csp_PanWebShareCloudKK",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "ext": {
-    "site": [
-     "https://www.quarktv.cc"
-    ]
-   },
-   "_gh_key": "csp_panwebsharecloudkk",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "甜圈短剧",
-   "name": "甜圈｜短剧",
-   "type": 3,
-   "api": "csp_TianquanDJ",
-   "searchable": 1,
-   "changeable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "csp_tianquandj",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "锦鲤短剧",
-   "name": "锦鲤｜短剧",
-   "type": 3,
-   "api": "csp_JinliDJ",
-   "searchable": 1,
-   "changeable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "csp_jinlidj",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "星阁短剧",
-   "name": "星阁｜短剧",
-   "type": 3,
-   "api": "csp_XinggeDJ",
-   "searchable": 1,
-   "changeable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "csp_xinggedj",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "星芽短剧",
-   "name": "星芽｜短剧",
-   "type": 3,
-   "api": "./py/星芽短剧.py",
-   "searchable": 1,
-   "changeable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "./py/星芽短剧.py",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "剧王短剧",
-   "name": "剧王｜短剧",
-   "type": 3,
-   "api": "./py/剧王短剧.py",
-   "searchable": 1,
-   "changeable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "./py/剧王短剧.py",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "木兮影视",
-   "name": "木兮｜影视",
-   "type": 3,
-   "api": "csp_Symx",
-   "ext": "https://film.symx.club",
-   "_gh_key": "csp_symx",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "零度影视",
-   "name": "零度｜影视",
-   "type": 3,
-   "api": "csp_Lingdu",
-   "searchable": 1,
-   "filterable": 1,
-   "_gh_key": "csp_lingdu",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "一起影视",
-   "name": "一起 • APP",
-   "type": 3,
-   "api": "csp_AppYQK",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "_gh_key": "csp_appyqk",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
   }
  ],
  "live_refs": [
   {
    "name": "live",
    "url": "https://gh.con.sh/https://github.com/jadehh/LiveSpider/blob/main/live/live.txt",
-   "_gh_seen": "2026-11-29"
+   "_gh_seen": "2026-11-30"
   },
   {
    "name": "IPV4",

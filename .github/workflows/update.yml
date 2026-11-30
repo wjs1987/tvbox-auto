@@ -113,10 +113,12 @@ jobs:
             echo "配置无变化，跳过提交"
           else
             git commit -m "auto update $(date -u +%Y-%m-%d)"
-            # 并发冲突（refresh_token 作业同时改 latest.json）时，一律保留本次新生成的版本：
-            # -X ours 在 rebase 里指"正在重放的提交"，即刚跑出来的配置。
+            # 并发冲突时，一律保留本次刚跑出来的版本：
+            # rebase 语义下 ours = 远端(上游)版本、theirs = 正在重放的提交(本次构建)，
+            # 所以这里必须用 -X theirs；用 -X ours 会把旧构建的 live.txt/latest.json 覆盖回来
+            # （曾导致直播线路排序被旧顺序顶掉、实测失败线路残留）。
             for i in 1 2 3 4 5; do
-              git pull --rebase -X ours origin main -q && git push origin main -q && exit 0
+              git pull --rebase -X theirs origin main -q && git push origin main -q && exit 0
               git rebase --abort 2>/dev/null || true
               echo "第 $i 次推送失败，等待后重试"
               sleep 20

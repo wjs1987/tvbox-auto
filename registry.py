@@ -245,15 +245,17 @@ def build_queue(d: dict, active_n: int, new_n: int) -> None:
                       "kind": "active", "key": e.get("key") or ""})
         seen.add(k)
 
-    # 2) 新源：GitHub 侧存活且没实测过的，按片单量优先
+    # 2) 新源/待复测源：GitHub 侧存活的，先测“失败过一次、还没成功过”的（观察区复测），
+    #    再测从没测过的。否则进过观察区的源永远排不上队，等于变相永久黑名单。
     news = [(-(1 if (e.get("home") or {}).get("ok") else 0),
+             -(1 if int((e.get("home") or {}).get("fails") or 0) >= 1 else 0),
              -int((e.get("gh") or {}).get("count") or 0), k, e)
             for k, e in d["sites"].items()
             if e.get("status") == "new" and k not in seen
             and (e.get("gh") or {}).get("alive") is True
             and int((e.get("home") or {}).get("fails") or 0) < MAX_FAILS]
-    news.sort(key=lambda x: (x[0], x[1]))
-    for _, _, k, e in news[:new_n]:
+    news.sort(key=lambda x: (x[0], x[1], x[2]))
+    for _, _, _, k, e in news[:new_n]:
         items.append({"name": e.get("name") or e.get("api"), "api": e.get("api"),
                       "kind": "new", "key": e.get("key") or ""})
         seen.add(k)

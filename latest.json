@@ -2,25 +2,44 @@
   "spider": "http://oss4liview.moji.com/thd_file/2026/11/27/0213f017ffc1b0ffc289883771ca2c5a.jpg",
   "sites": [
     {
-      "key": "番号资源",
-      "name": "番号资源(卡切)",
-      "type": 1,
-      "api": "http://fhapi9.com/api.php/provide/vod/at/json",
+      "key": "srcX4",
+      "name": "iqiyizy",
+      "type": 0,
+      "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15
     },
     {
-      "id": "70",
-      "key": "src319",
-      "name": "森林资源",
-      "api": "https://slapibf.com/api.php/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
+      "key": "魔都资源",
+      "name": "魔都 动漫",
       "type": 1,
-      "ext": "",
-      "isActive": true,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src352",
+      "name": "大奶子资源网采集接口",
+      "type": 0,
+      "api": "https://apidanaizi.com/api.php/provide/vod/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "红牛资源",
+      "name": "红牛资源",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15
     },
     {
@@ -37,49 +56,6 @@
       "timeout": 15
     },
     {
-      "key": "src387",
-      "name": "爱坤联盟资源网采集接口",
-      "type": 0,
-      "api": "https://www.jkunzyapi.com/api.php/provide/vod/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src492",
-      "name": "第一 资源",
-      "type": 1,
-      "api": "https://caiji.diyizy.net/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
-      "id": "83",
-      "key": "src332",
-      "name": "番号资源",
-      "api": "http://fhapi9.com/api.php/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
-      "type": 1,
-      "ext": "",
-      "isActive": true,
-      "timeout": 15
-    },
-    {
-      "key": "魔都资源",
-      "name": "魔都 动漫",
-      "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
       "id": "127",
       "key": "src375",
       "name": "155资源站采集接口",
@@ -90,6 +66,16 @@
       "type": 0,
       "ext": "",
       "isActive": true,
+      "timeout": 15
+    },
+    {
+      "key": "srcX7",
+      "name": "subozy",
+      "type": 0,
+      "api": "https://subocj.com/api.php/provide/vod/from/subm3u8/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15
     },
     {
@@ -104,256 +90,6 @@
       "ext": "",
       "isActive": true,
       "timeout": 15
-    },
-    {
-      "key": "src320",
-      "name": "玉兔资源",
-      "type": 0,
-      "api": "https://apiyutu.com/api.php/provide/vod/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src494",
-      "name": "魔都资源",
-      "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src395",
-      "name": "深林",
-      "type": 1,
-      "api": "https://slapibf.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
-      "id": "9",
-      "key": "src266",
-      "name": "360资源",
-      "api": "https://360zy.com/api.php/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
-      "type": 1,
-      "ext": "",
-      "isActive": true,
-      "timeout": 15
-    },
-    {
-      "key": "大众",
-      "name": "大众",
-      "type": 1,
-      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "s848c5b9f",
-      "name": "360zy",
-      "type": 0,
-      "api": "https://360zy.com/api.php/provide/vod/from/360zy/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src493",
-      "name": "鸡坤 采集",
-      "type": 1,
-      "api": "https://jkunzyapi.com/api.php/provide/vod/",
-      "quickSearch": 1,
-      "searchable": 1,
-      "changeable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "hsckzy",
-      "name": "HS资源",
-      "type": 0,
-      "api": "https://hsckzy888.com/api.php/provide/vod/from/hsckm3u8/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
-      "id": "142",
-      "key": "src390",
-      "name": "CK资源采集接口",
-      "api": "https://ckzy.me/api.php/provide/vod/at/xml/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
-      "type": 0,
-      "ext": "",
-      "isActive": true,
-      "timeout": 15
-    },
-    {
-      "key": "src517",
-      "name": "360资源ZZ",
-      "type": 1,
-      "api": "https://360zyzz.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src230",
-      "name": "百度",
-      "type": 0,
-      "api": "https://api.apibdzy.com/api.php/provide/vod/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src403",
-      "name": "Ck资源",
-      "type": 1,
-      "api": "https://ckzy.me/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "timeout": 15
-    },
-    {
-      "key": "src505",
-      "name": "巨量资源网",
-      "type": 0,
-      "api": "https://api.juliang.live/api/provide/vod/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
-      "id": "97",
-      "key": "src346",
-      "name": "百花资源",
-      "api": "https://bhziyuan.com/api.php/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
-      "type": 1,
-      "ext": "",
-      "isActive": true,
-      "timeout": 15,
-      "hide": 1
-    },
-    {
-      "key": "srcX4",
-      "name": "iqiyizy",
-      "type": 0,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15,
-      "hide": 1
-    },
-    {
-      "key": "srcX7",
-      "name": "subozy",
-      "type": 0,
-      "api": "https://subocj.com/api.php/provide/vod/from/subm3u8/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15,
-      "hide": 1
-    },
-    {
-      "key": "src482",
-      "name": "天涯资源",
-      "type": 1,
-      "api": "https://tyyszy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15,
-      "hide": 1
-    },
-    {
-      "key": "src503",
-      "name": "奥斯卡 采集",
-      "type": 1,
-      "api": "https://aosikazy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15,
-      "hide": 1
-    },
-    {
-      "id": "140",
-      "key": "src388",
-      "name": "奥斯卡资源API采集接口大全",
-      "api": "https://aosikazy.com/api.php/provide/vod/at/xml/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
-      "type": 0,
-      "ext": "",
-      "isActive": true,
-      "timeout": 15,
-      "hide": 1
-    },
-    {
-      "key": "红牛资源",
-      "name": "红牛资源",
-      "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
-      "playUrl": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15,
-      "hide": 1
-    },
-    {
-      "key": "360资源",
-      "name": "360 采集",
-      "type": 1,
-      "api": "https://360zy.com/api.php/seaxml/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15,
-      "hide": 1
-    },
-    {
-      "key": "src567",
-      "name": "天涯API",
-      "type": 1,
-      "api": "https://tyyszyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 15,
-      "hide": 1
-    },
-    {
-      "key": "src543",
-      "name": "U酷影视",
-      "type": 0,
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15,
-      "hide": 1
     },
     {
       "key": "src107",
@@ -394,14 +130,291 @@
         "电影/悬疑片",
         "电影/纪录片"
       ],
-      "timeout": 15,
-      "hide": 1
+      "timeout": 15
     },
     {
-      "key": "豆豆",
-      "name": "豆豆",
+      "key": "src395",
+      "name": "深林",
       "type": 1,
-      "api": "https://api.douapi.cc/api.php/provide/vod/?ac=list",
+      "api": "https://slapibf.com/api.php/provide/vod/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src494",
+      "name": "魔都资源",
+      "type": 1,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15
+    },
+    {
+      "id": "70",
+      "key": "src319",
+      "name": "森林资源",
+      "api": "https://slapibf.com/api.php/provide/vod/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
+      "type": 1,
+      "ext": "",
+      "isActive": true,
+      "timeout": 15
+    },
+    {
+      "key": "src508",
+      "name": "成人01",
+      "type": 0,
+      "api": "https://dadiapi.com/api.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src493",
+      "name": "鸡坤 采集",
+      "type": 1,
+      "api": "https://jkunzyapi.com/api.php/provide/vod/",
+      "quickSearch": 1,
+      "searchable": 1,
+      "changeable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src385",
+      "name": "玉兔资源采集接口",
+      "type": 0,
+      "api": "https://apiyutu.com/api.php/provide/vod/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src505",
+      "name": "巨量资源网",
+      "type": 0,
+      "api": "https://api.juliang.live/api/provide/vod/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "id": "83",
+      "key": "src332",
+      "name": "番号资源",
+      "api": "http://fhapi9.com/api.php/provide/vod/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
+      "type": 1,
+      "ext": "",
+      "isActive": true,
+      "timeout": 15
+    },
+    {
+      "key": "s848c5b9f",
+      "name": "360zy",
+      "type": 0,
+      "api": "https://360zy.com/api.php/provide/vod/from/360zy/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "id": "139",
+      "key": "src387",
+      "name": "爱坤联盟资源网采集接口",
+      "api": "https://www.jkunzyapi.com/api.php/provide/vod/at/xml/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
+      "type": 0,
+      "ext": "",
+      "isActive": true,
+      "timeout": 15
+    },
+    {
+      "key": "大众",
+      "name": "大众",
+      "type": 1,
+      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "hsckzy",
+      "name": "HS资源",
+      "type": 0,
+      "api": "https://hsckzy888.com/api.php/provide/vod/from/hsckm3u8/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "番号资源",
+      "name": "番号资源(卡切)",
+      "type": 1,
+      "api": "http://fhapi9.com/api.php/provide/vod/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src517",
+      "name": "360资源ZZ",
+      "type": 1,
+      "api": "https://360zyzz.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src567",
+      "name": "天涯API",
+      "type": 1,
+      "api": "https://tyyszyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src525",
+      "name": "天涯资源",
+      "type": 1,
+      "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src230",
+      "name": "百度",
+      "type": 0,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "id": "142",
+      "key": "src390",
+      "name": "CK资源采集接口",
+      "api": "https://ckzy.me/api.php/provide/vod/at/xml/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
+      "type": 0,
+      "ext": "",
+      "isActive": true,
+      "timeout": 15
+    },
+    {
+      "key": "src488",
+      "name": "360 采集",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod?",
+      "searchable": 1,
+      "changeable": 1,
+      "categories": [
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "古装片",
+        "悬疑片",
+        "犯罪片",
+        "灾难片",
+        "国产剧",
+        "香港剧",
+        "韩国剧",
+        "欧美剧",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "欧美动漫",
+        "日韩动漫",
+        "现代都市",
+        "脑洞悬疑",
+        "年代穿越",
+        "古装仙侠",
+        "女频恋爱",
+        "成长逆袭",
+        "反转爽剧"
+      ],
+      "timeout": 15
+    },
+    {
+      "key": "src403",
+      "name": "Ck资源",
+      "type": 1,
+      "api": "https://ckzy.me/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 15
+    },
+    {
+      "key": "src503",
+      "name": "奥斯卡 采集",
+      "type": 1,
+      "api": "https://aosikazy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "id": "140",
+      "key": "src388",
+      "name": "奥斯卡资源API采集接口大全",
+      "api": "https://aosikazy.com/api.php/provide/vod/at/xml/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
+      "type": 0,
+      "ext": "",
+      "isActive": true,
+      "timeout": 15
+    },
+    {
+      "id": "97",
+      "key": "src346",
+      "name": "百花资源",
+      "api": "https://bhziyuan.com/api.php/provide/vod/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
+      "type": 1,
+      "ext": "",
+      "isActive": true,
+      "timeout": 15
+    },
+    {
+      "key": "src353",
+      "name": "天涯影视资源网采集接口",
+      "type": 0,
+      "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -409,10 +422,21 @@
       "hide": 1
     },
     {
-      "key": "src353",
-      "name": "天涯影视资源网采集接口",
+      "key": "src543",
+      "name": "U酷影视",
       "type": 0,
-      "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15,
+      "hide": 1
+    },
+    {
+      "key": "src492",
+      "name": "第一 资源",
+      "type": 1,
+      "api": "https://caiji.diyizy.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -427,20 +451,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 15,
-      "hide": 1
-    },
-    {
-      "id": "94",
-      "key": "src343",
-      "name": "黄色仓库",
-      "api": "https://hsckzy.vip/api.php/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
-      "type": 1,
-      "ext": "",
-      "isActive": true,
       "timeout": 15,
       "hide": 1
     },
@@ -466,14 +476,28 @@
       "hide": 1
     },
     {
-      "id": "133",
-      "key": "src381",
-      "name": "豪华资源网采集接口地址",
-      "api": "https://hhzyapi.com/api.php/provide/vod/at/xml/",
+      "id": "111",
+      "key": "src359",
+      "name": "黄色仓库资源采集网采集接口",
+      "api": "https://hsckzy888.com/api.php/provide/vod/at/xml/",
       "playUrl": "",
       "search": 1,
       "group": "影视",
       "type": 0,
+      "ext": "",
+      "isActive": true,
+      "timeout": 15,
+      "hide": 1
+    },
+    {
+      "id": "94",
+      "key": "src343",
+      "name": "黄色仓库",
+      "api": "https://hsckzy.vip/api.php/provide/vod/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
+      "type": 1,
       "ext": "",
       "isActive": true,
       "timeout": 15,
@@ -491,73 +515,16 @@
       "hide": 1
     },
     {
-      "id": "111",
-      "key": "src359",
-      "name": "黄色仓库资源采集网采集接口",
-      "api": "https://hsckzy888.com/api.php/provide/vod/at/xml/",
+      "id": "133",
+      "key": "src381",
+      "name": "豪华资源网采集接口地址",
+      "api": "https://hhzyapi.com/api.php/provide/vod/at/xml/",
       "playUrl": "",
       "search": 1,
       "group": "影视",
       "type": 0,
       "ext": "",
       "isActive": true,
-      "timeout": 15,
-      "hide": 1
-    },
-    {
-      "key": "src226",
-      "name": "影视 非凡[直连]",
-      "type": 1,
-      "api": "http://ffzy.tv/api.php/provide/vod/",
-      "searchable": 1,
-      "categories": [
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "国产剧",
-        "香港剧",
-        "韩国剧",
-        "欧美剧",
-        "记录片",
-        "台湾剧",
-        "日本剧",
-        "海外剧",
-        "泰国剧",
-        "大陆综艺",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺",
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "港台动漫",
-        "海外动漫"
-      ],
-      "timeout": 15,
-      "hide": 1
-    },
-    {
-      "key": "src562",
-      "name": "非凡资源2",
-      "type": 1,
-      "api": "http://ffzy5.tv/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 15,
-      "hide": 1
-    },
-    {
-      "key": "src591",
-      "name": "速播 资源",
-      "type": 1,
-      "api": "https://subocj.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "timeout": 15,
       "hide": 1
     },
@@ -598,6 +565,73 @@
       "hide": 1
     },
     {
+      "key": "src591",
+      "name": "速播 资源",
+      "type": 1,
+      "api": "https://subocj.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15,
+      "hide": 1
+    },
+    {
+      "key": "src561",
+      "name": "非凡资源",
+      "type": 1,
+      "api": "http://api.ffzyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15,
+      "hide": 1
+    },
+    {
+      "key": "src562",
+      "name": "非凡资源2",
+      "type": 1,
+      "api": "http://ffzy5.tv/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15,
+      "hide": 1
+    },
+    {
+      "key": "src226",
+      "name": "影视 非凡[直连]",
+      "type": 1,
+      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "categories": [
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "香港剧",
+        "韩国剧",
+        "欧美剧",
+        "记录片",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "港台动漫",
+        "海外动漫"
+      ],
+      "timeout": 15,
+      "hide": 1
+    },
+    {
       "key": "src530",
       "name": "黑料",
       "type": 1,
@@ -613,6 +647,20 @@
       "api": "https://taopianapi.com/cjapi/mc10/vod/xml.html",
       "playUrl": "",
       "timeout": 15
+    },
+    {
+      "id": "60",
+      "key": "src309",
+      "name": "小鸡资源",
+      "api": "https://api.xiaojizy.live/provide/vod/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
+      "type": 1,
+      "ext": "",
+      "isActive": true,
+      "timeout": 15,
+      "hide": 1
     },
     {
       "key": "src495",
@@ -725,16 +773,13 @@
       "hide": 1
     },
     {
-      "id": "80",
-      "key": "src329",
-      "name": "乐播资源",
-      "api": "https://lbapi9.com/api.php/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
+      "key": "豆豆",
+      "name": "豆豆",
       "type": 1,
-      "ext": "",
-      "isActive": true,
+      "api": "https://api.douapi.cc/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15,
       "hide": 1
     },
@@ -747,7 +792,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 15
+      "timeout": 15,
+      "hide": 1
     },
     {
       "key": "src92",
@@ -756,13 +802,42 @@
       "api": "https://apilj.com/api.php/provide/vod/at/json/",
       "searchable": 0,
       "quickSearch": 0,
-      "timeout": 15
+      "timeout": 15,
+      "hide": 1
+    },
+    {
+      "id": "91",
+      "key": "src340",
+      "name": "杏吧资源",
+      "api": "https://xingba111.com/api.php/provide/vod/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
+      "type": 1,
+      "ext": "",
+      "isActive": true,
+      "timeout": 15,
+      "hide": 1
     },
     {
       "id": "61",
       "key": "src310",
       "name": "鲨鱼资源",
       "api": "https://shayuapi.com/api.php/provide/vod/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
+      "type": 1,
+      "ext": "",
+      "isActive": true,
+      "timeout": 15,
+      "hide": 1
+    },
+    {
+      "id": "80",
+      "key": "src329",
+      "name": "乐播资源",
+      "api": "https://lbapi9.com/api.php/provide/vod/",
       "playUrl": "",
       "search": 1,
       "group": "影视",
@@ -784,40 +859,62 @@
       "hide": 1
     },
     {
-      "id": "91",
-      "key": "src340",
-      "name": "杏吧资源",
-      "api": "https://xingba111.com/api.php/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
+      "key": "src592",
+      "name": "暴风 资源",
       "type": 1,
-      "ext": "",
-      "isActive": true,
-      "timeout": 15,
-      "hide": 1
-    },
-    {
-      "id": "60",
-      "key": "src309",
-      "name": "小鸡资源",
-      "api": "https://api.xiaojizy.live/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
-      "type": 1,
-      "ext": "",
-      "isActive": true,
-      "timeout": 15,
-      "hide": 1
-    },
-    {
-      "key": "src561",
-      "name": "非凡资源",
-      "type": 1,
-      "api": "http://api.ffzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://bfzy2.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15,
+      "hide": 1
+    },
+    {
+      "key": "src558",
+      "name": "暴风资源2",
+      "type": 1,
+      "api": "http://bf.xoxowin86cisyap.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src568",
+      "name": "无尽CC",
+      "type": 1,
+      "api": "https://api.wujinapi.cc/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src903",
+      "name": "哔哩 X",
+      "type": 3,
+      "api": "http://nn.4688888.xyz/js/drpy2.min.js",
+      "timeout": 15,
+      "hide": 1
+    },
+    {
+      "key": "src133",
+      "name": "‍观影 4K‍",
+      "type": 3,
+      "api": "csp_AiNewGuanYingGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "timeout": 15
+    },
+    {
+      "key": "src196",
+      "name": "WWE 体育",
+      "type": 3,
+      "api": "csp_SportAiWweGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "list"
+      },
       "timeout": 15
     },
     {
@@ -849,14 +946,6 @@
       "timeout": 15
     },
     {
-      "key": "src903",
-      "name": "哔哩 X",
-      "type": 3,
-      "api": "http://nn.4688888.xyz/js/drpy2.min.js",
-      "timeout": 15,
-      "hide": 1
-    },
-    {
       "key": "src201",
       "name": "WebDav DIY",
       "type": 3,
@@ -882,7 +971,8 @@
       "api": "http://cj.rycjapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
-      "timeout": 15
+      "timeout": 15,
+      "hide": 1
     },
     {
       "key": "src477",
@@ -953,28 +1043,6 @@
       "timeout": 15
     },
     {
-      "key": "src133",
-      "name": "‍观影 4K‍",
-      "type": 3,
-      "api": "csp_AiNewGuanYingGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "timeout": 15
-    },
-    {
-      "key": "src196",
-      "name": "WWE 体育",
-      "type": 3,
-      "api": "csp_SportAiWweGuard",
-      "searchable": 1,
-      "changeable": 0,
-      "style": {
-        "type": "list"
-      },
-      "timeout": 15
-    },
-    {
       "key": "src197",
       "name": "115 分享‍",
       "type": 3,
@@ -994,15 +1062,6 @@
       "api": "csp_ManJuAiQiMaoGuard",
       "searchable": 1,
       "changeable": 0,
-      "timeout": 15
-    },
-    {
-      "key": "src568",
-      "name": "无尽CC",
-      "type": 1,
-      "api": "https://api.wujinapi.cc/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
       "timeout": 15
     },
     {
@@ -1067,7 +1126,8 @@
       "type": 1,
       "ext": "",
       "isActive": true,
-      "timeout": 15
+      "timeout": 15,
+      "hide": 1
     },
     {
       "key": "优质",
@@ -1087,7 +1147,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 15
+      "timeout": 15,
+      "hide": 1
     },
     {
       "key": "src596",
@@ -1125,7 +1186,8 @@
         "日韩动漫",
         "欧美动漫"
       ],
-      "timeout": 15
+      "timeout": 15,
+      "hide": 1
     },
     {
       "key": "量子资源",
@@ -1137,25 +1199,6 @@
       "filterable": 1,
       "timeout": 15,
       "hide": 1
-    },
-    {
-      "key": "src558",
-      "name": "暴风资源2",
-      "type": 1,
-      "api": "http://bf.xoxowin86cisyap.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src592",
-      "name": "暴风 资源",
-      "type": 1,
-      "api": "https://bfzy2.tv/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
     },
     {
       "key": "src519",

@@ -67,6 +67,11 @@ jobs:
         # 形态不符/HTML/空白一次即隐藏，连接失败连续两次隐藏；恢复后自动取消隐藏
         run: python apply_probe.py latest.json home_probe.json probe_state.json || true
 
+      - name: Speed gate (fast first)
+        # 按手机家宽实测速度定可见范围：>=80KB/s 的按速度从快到慢排前面，
+        # 低于 80KB/s 的（实测点开就在转圈）打 hide，变快后自动恢复
+        run: python speed_gate.py latest.json home_speed_rank.json speed_state.json || true
+
       - name: Fetch site categories
         # 配置里没有分类名，必须现场问接口（api?ac=list 的 class 字段）；
         # 拿到真实分类后 kids 版才能按分类判断，而不是靠站名猜

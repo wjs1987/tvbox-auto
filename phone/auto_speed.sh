@@ -9,6 +9,10 @@ LOG=auto_speed.log
 cp -f /data/local/tmp/speed_par.sh $HOME/speed_par.sh 2>/dev/null
 cp -f /data/local/tmp/phone_vod.py $HOME/phone_vod.py 2>/dev/null
 cp -f /data/local/tmp/live_test.py $HOME/live_test.py 2>/dev/null
+cp -f /data/local/tmp/site_probe.py $HOME/site_probe.py 2>/dev/null
+
+echo "===== $(date '+%Y-%m-%d %H:%M:%S') 首页形态体检（每个站点 api?ac=list） =====" >> $LOG
+python $HOME/site_probe.py >> $LOG 2>&1
 
 echo "===== $(date '+%Y-%m-%d %H:%M:%S') 开始点播实测（名单来自 GitHub） =====" >> $LOG
 python $HOME/phone_vod.py >> $LOG 2>&1

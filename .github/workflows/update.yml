@@ -62,6 +62,11 @@ jobs:
         # type3 且没有 ext 的站（只有引擎、点开必失败）打 hide，界面不露出
         run: python normalize_config.py latest.json
 
+      - name: Apply phone probe results
+        # 手机端对每个站点抓 api?ac=list，判断首页能否出内容：
+        # 形态不符/HTML/空白一次即隐藏，连接失败连续两次隐藏；恢复后自动取消隐藏
+        run: python apply_probe.py latest.json home_probe.json probe_state.json || true
+
       - name: Fetch site categories
         # 配置里没有分类名，必须现场问接口（api?ac=list 的 class 字段）；
         # 拿到真实分类后 kids 版才能按分类判断，而不是靠站名猜

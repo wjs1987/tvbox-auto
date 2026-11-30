@@ -12,6 +12,7 @@
   返回 JSON 时才尝试 XML 候选，命中 <?xml / <rss 就替换，未命中保持原样。
 """
 import json
+import re
 import sys
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -52,8 +53,12 @@ def candidates(api):
     a = api.strip()
     if "/at/json" in a:
         out.append(a.replace("/at/json", "/at/xml").rstrip("/") + "/")
+    # 形如 .../vod/at/ 或 .../vod/at/?ac=list 的写法：该路径是 JSON 默认出口，
+    # 同站 XML 出口就是 /at/xml/（苹果CMS 通用约定，不针对某个站）
+    if re.search(r"/at/(\?|$)", a):
+        out.append(re.sub(r"/at/(\?.*)?$", "/at/xml/", a))
     if "/at/xml" not in a:
-        b = a.rstrip("/")
+        b = a.split("?")[0].rstrip("/")
         out.append(b + "/at/xml/")
     return out
 
@@ -110,6 +115,18 @@ def main():
     if dropped:
         dead = {id(d) for d in dropped}
         cfg["sites"] = [s for s in cfg["sites"] if id(s) not in dead]
+    # 修复后可能有两个站指向同一个接口（同源不同名）→ 保留靠前的一个
+    seen, uniq = set(), []
+    for s in cfg["sites"]:
+        api = str(s.get("api") or "").strip().rstrip("/").lower()
+        k = (int(s.get("type", 0) or 0), api)
+        if api.startswith("http") and k in seen:
+            print("[去重] {} 与前面的站接口相同，丢弃".format(s.get("name")))
+            continue
+        if api.startswith("http"):
+            seen.add(k)
+        uniq.append(s)
+    cfg["sites"] = uniq
     with open(path, "w", encoding="utf-8") as f:
         json.dump(cfg, f, ensure_ascii=False, separators=(",", ":"))
     print("[XML修复] 完成，修复 {} 个站点，剔除 {} 个，输出 {}".format(fixed, len(dropped), path))

@@ -59,13 +59,21 @@
       "id": "127",
       "key": "src375",
       "name": "155资源站采集接口",
-      "api": "https://155api.com/api.php/provide/vod/at/xml/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
       "type": 0,
-      "ext": "",
-      "isActive": true,
+      "api": "https://155api.com/api.php/provide/vod/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "srcX7",
+      "name": "subozy",
+      "type": 0,
+      "api": "https://subocj.com/api.php/provide/vod/from/subm3u8/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15
     },
     {
@@ -928,12 +936,13 @@
       "timeout": 15
     },
     {
-      "key": "src563",
-      "name": "快车资源",
+      "key": "优质",
+      "name": "优质 采集",
       "type": 1,
-      "api": "https://caiji.kuaichezy.org/api.php/provide/vod/?ac=list",
+      "api": "https://api.yyzy-tv.vip/inc/apijson.php",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15
     },
     {
@@ -982,45 +991,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 15
-    },
-    {
-      "key": "src199",
-      "name": "Emby001 4K",
-      "type": 3,
-      "api": "csp_EmbyDiyGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "{\"embynumber\": 0}",
-      "timeout": 15
-    },
-    {
-      "key": "src135",
-      "name": "盘库 4K",
-      "type": 3,
-      "api": "csp_AiNewPianKuGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "timeout": 15
-    },
-    {
-      "key": "百货资源",
-      "name": "百货资源",
-      "type": 1,
-      "api": "https://ckbh1.xyz/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
-      "key": "src516",
-      "name": "精品 采集",
-      "type": 1,
-      "api": "https://www.jingpinx.com/api.php/provide/vod/",
-      "timeout": 15,
-      "hide": 1
     },
     {
       "key": "src164",

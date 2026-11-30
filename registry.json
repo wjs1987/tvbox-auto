@@ -113,7 +113,7 @@
   },
   "hhzyapi.com/api.php/provide/vod": {
    "api": "https://hhzyapi.com/api.php/provide/vod/",
-   "name": "🎥┃豪华┃资源",
+   "name": "🦊火狐采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
    "status": "ok",
@@ -126,14 +126,14 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 0.8,
+    "speed": 2.7,
     "ok": true,
     "fails": 0,
     "note": ""
    },
-   "key": "src27",
+   "key": "src115",
    "type": 1
   },
   "suoniapi.com/api.php/provide/vod": {
@@ -167,7 +167,7 @@
    "name": "[386ms|123] 天涯资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -177,9 +177,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 153.3,
+    "speed": 295.5,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -292,9 +292,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 11.9,
+    "speed": 22.4,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -447,9 +447,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 19.7,
+    "speed": 587.0,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -472,9 +472,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 95.0,
+    "speed": 215.5,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -552,9 +552,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 2.3,
+    "speed": 5.1,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -660,9 +660,9 @@
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 1.7,
+    "speed": 0.8,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -685,9 +685,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 2.6,
+    "speed": 0.0,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -788,9 +788,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 222.9,
+    "speed": 594.5,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -812,7 +812,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-01",
+    "tested": "2026-11-30",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src583",
    "type": 1
   },
@@ -821,7 +827,7 @@
    "name": "[595ms|直播] 🐝非凡资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -831,14 +837,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "src588",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-11-30"
   },
   "api.ddapi.cc/api.php/provide/vod": {
    "api": "https://api.ddapi.cc/api.php/provide/vod/",
@@ -882,9 +890,9 @@
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 272.4,
+    "speed": 406.1,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -907,9 +915,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 340.9,
+    "speed": 615.8,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -922,7 +930,7 @@
    "name": "小鸡资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -932,14 +940,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "src309",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-11-30"
   },
   "caiji.maotaizy.cc/api.php/provide/vod": {
    "api": "https://caiji.maotaizy.cc/api.php/provide/vod/",
@@ -955,7 +965,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-01",
+    "tested": "2026-11-30",
+    "ok": false,
+    "fails": 1,
+    "note": "m3u8"
+   },
    "key": "src576",
    "type": 1
   },
@@ -974,9 +990,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 257.2,
+    "speed": 74.3,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -1026,7 +1042,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-01",
+    "tested": "2026-11-30",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src297",
    "type": 1
   },
@@ -1046,12 +1068,12 @@
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": true,
     "fails": 0,
     "note": "",
-    "speed": 2.2
+    "speed": 4.4
    },
    "key": "src359",
    "type": 0,
@@ -1062,7 +1084,7 @@
    "name": "大奶子资源网采集接口",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -1071,7 +1093,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-01",
+    "tested": "2026-11-30",
+    "speed": 644.0,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src352",
    "type": 0
   },
@@ -1113,9 +1142,9 @@
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 1.1,
+    "speed": 4.3,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -1129,7 +1158,7 @@
    "name": "[106ms|111] 成人01",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -1138,7 +1167,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-01",
+    "tested": "2026-11-30",
+    "speed": 523.0,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src508",
    "type": 0
   },
@@ -1147,7 +1183,7 @@
    "name": "无尽资源网采集接口",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -1157,14 +1193,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "noseg2"
    },
    "key": "src369",
-   "type": 0
+   "type": 0,
+   "reason": "home-fail:noseg2",
+   "excluded_at": "2026-11-30"
   },
   "caiji.semaozy.net/inc/api.php/provide/vod/at/xml": {
    "api": "https://caiji.semaozy.net/inc/api.php/provide/vod/at/xml/",
@@ -1199,9 +1237,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 340.2,
+    "speed": 609.7,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -1304,9 +1342,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 0.7,
+    "speed": 2.7,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -1368,9 +1406,9 @@
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 206.3,
+    "speed": 469.3,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -1402,7 +1440,7 @@
    "name": "[386ms|123] 360资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -1413,9 +1451,9 @@
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 73.1,
+    "speed": 217.2,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -1448,7 +1486,7 @@
    "name": "[595ms|直播] 🌼如意┃影视🌼",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -1458,14 +1496,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "src498",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-11-30"
   },
   "www.jkunzyapi.com/api.php/provide/vod/at/xml": {
    "api": "https://www.jkunzyapi.com/api.php/provide/vod/at/xml/",
@@ -1482,9 +1522,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 305.0,
+    "speed": 386.9,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -1507,9 +1547,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 169.1,
+    "speed": 243.4,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -1568,12 +1608,12 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": true,
     "fails": 0,
     "note": "",
-    "speed": 157.0
+    "speed": 439.0
    },
    "key": "src332",
    "type": 1
@@ -1611,9 +1651,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 345.5,
+    "speed": 523.2,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -1636,9 +1676,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 58.4,
+    "speed": 96.1,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -1651,7 +1691,7 @@
    "name": "杏吧资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -1661,14 +1701,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "src340",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-11-30"
   },
   "slapibf.com/api.php/provide/vod/at/xml": {
    "api": "https://slapibf.com/api.php/provide/vod/at/xml/",
@@ -1757,7 +1799,7 @@
    "name": "鲨鱼资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -1767,14 +1809,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "src310",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-11-30"
   },
   "apiyutu.com/api.php/provide/vod/at/json": {
    "api": "https://apiyutu.com/api.php/provide/vod/at/json",
@@ -1906,7 +1950,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-01",
+    "tested": "2026-11-30",
+    "ok": false,
+    "fails": 1,
+    "note": "download"
+   },
    "key": "src477",
    "type": 1
   },
@@ -1961,9 +2011,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 298.3,
+    "speed": 58.4,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -1986,9 +2036,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 68.3,
+    "speed": 156.2,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -2029,9 +2079,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 155.6,
+    "speed": 504.5,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -2044,7 +2094,7 @@
    "name": "乐播资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "ok",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -2054,15 +2104,17 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "speed": 294.6,
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "src329",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-11-30"
   },
   "slapibf.com/api.php/provide/vod/at/json": {
    "api": "https://slapibf.com/api.php/provide/vod/at/json",
@@ -2079,9 +2131,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 193.2,
+    "speed": 578.0,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -2130,7 +2182,7 @@
    "name": "[205ms|我的] 魔都资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -2141,9 +2193,9 @@
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 262.8,
+    "speed": 566.3,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -2166,9 +2218,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 0.9,
+    "speed": 0.8,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -2207,7 +2259,7 @@
    "name": "[205ms|我的] 非凡资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -2216,7 +2268,14 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-01",
+    "tested": "2026-11-30",
+    "speed": 0.9,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src561",
    "type": 1
   },
@@ -2251,7 +2310,7 @@
    "name": "[1208ms|金鹰] 🥣爱坤┃影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -2261,21 +2320,23 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "src497",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-11-30"
   },
   "ikunzyapi.com/api.php/provide/vod/from/ikm3u8": {
    "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
    "name": "[120ms|apple] 💥丨爱看2k丨微广",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -2285,14 +2346,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "src495",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-11-30"
   },
   "naixxzy.com/api.php/provide/vod/at/json": {
    "api": "https://naixxzy.com/api.php/provide/vod/at/json",
@@ -2352,7 +2415,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-01",
+    "tested": "2026-11-30",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src596",
    "type": 1
   },
@@ -2409,9 +2478,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 183.6,
+    "speed": 265.7,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -2434,9 +2503,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 1.7,
+    "speed": 5.6,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -2475,7 +2544,7 @@
    "name": "[120ms|apple] 🔞乐播",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -2485,14 +2554,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "src511",
-   "type": 0
+   "type": 0,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-11-30"
   },
   "cj.lziapi.com/api.php/provide/vod/from/lzm3u8/at/xml": {
    "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/at/xml/",
@@ -2599,7 +2670,7 @@
    "name": "[205ms|我的] 天涯API",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -2609,9 +2680,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 160.2,
+    "speed": 279.2,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -2650,7 +2721,7 @@
    "name": "[162ms|5] U酷影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -2660,9 +2731,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 23.1,
+    "speed": 60.7,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -2675,7 +2746,7 @@
    "name": "[205ms|我的] 无尽CC",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -2685,14 +2756,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
-    "note": "list"
+    "fails": 2,
+    "note": "m3u8"
    },
    "key": "src568",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:m3u8",
+   "excluded_at": "2026-11-30"
   },
   "caiji.kuaichezy.org/api.php/provide/vod": {
    "api": "https://caiji.kuaichezy.org/api.php/provide/vod/?ac=list",
@@ -2717,7 +2790,7 @@
    "name": "[77ms|vv] 影视 • 尤酷[直连]",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -2727,14 +2800,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "src519",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-11-30"
   },
   "iqiyizyapi.com/api.php/provide/vod": {
    "api": "https://iqiyizyapi.com/api.php/provide/vod/",
@@ -2787,9 +2862,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 81.7,
+    "speed": 160.3,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -2856,7 +2931,7 @@
    "name": "[165ms|https://clun.top/fun.json] 精品 | 采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -2866,21 +2941,23 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "src516",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-11-30"
   },
   "apilj.com/api.php/provide/vod": {
    "api": "https://apilj.com/api.php/provide/vod/",
    "name": "[165ms|https://clun.top/fun.json] 辣椒 | 采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -2890,14 +2967,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "src512",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-11-30"
   },
   "api.souavzy.vip/api.php/provide/vod/at/json": {
    "api": "https://api.souavzy.vip/api.php/provide/vod/at/json",
@@ -2926,7 +3005,7 @@
    "name": "[117ms|noimank] 💥豆瓣",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -2937,15 +3016,17 @@
     "note": "ext 不可达"
    },
    "home": {
-    "applied": "2026-11-29",
-    "tested": "2026-11-29",
+    "applied": "2026-12-01",
+    "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "noplay"
    },
    "key": "src669",
    "type": 3,
-   "gh_fails": 2
+   "gh_fails": 2,
+   "reason": "home-fail:noplay",
+   "excluded_at": "2026-11-30"
   },
   "gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js": {
    "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -3077,7 +3158,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-01",
+    "tested": "2026-11-30",
+    "ok": false,
+    "fails": 1,
+    "note": "m3u8"
+   },
    "key": "src558",
    "type": 1
   },
@@ -3086,7 +3173,7 @@
    "name": "[120ms|apple] 黑料",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -3097,16 +3184,18 @@
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "speed": 272.0,
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "m3u8"
    },
    "key": "src530",
    "type": 1,
-   "gh_fails": 1
+   "gh_fails": 1,
+   "reason": "home-fail:m3u8",
+   "excluded_at": "2026-11-30"
   },
   "subocj.com/api.php/provide/vod": {
    "api": "https://subocj.com/api.php/provide/vod/",
@@ -3123,9 +3212,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 1.1,
+    "speed": 1.6,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -3194,7 +3283,33 @@
    "name": "[595ms|直播] 哔哩｜X",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-11-30",
+    "alive": true,
+    "ms": 714,
+    "play": null,
+    "count": 0,
+    "count_server": null
+   },
+   "home": {
+    "applied": "2026-12-01",
+    "tested": "2026-11-30",
+    "ok": false,
+    "fails": 2,
+    "note": "noplay"
+   },
+   "key": "src903",
+   "type": 3,
+   "reason": "home-fail:noplay",
+   "excluded_at": "2026-11-30"
+  },
+  "pan.vma.cc/pan/down.php/ec67b9045d393737f073d2c9365533f0.js": {
+   "api": "https://pan.vma.cc/pan/down.php/ec67b9045d393737f073d2c9365533f0.js",
+   "name": "[595ms|直播] 采集｜合集",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -3204,7 +3319,7 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
     "fails": 1,
@@ -3235,7 +3350,9 @@
     "note": "noplay"
    },
    "key": "src921",
-   "type": 3
+   "type": 3,
+   "reason": "home-fail:noplay",
+   "excluded_at": "2026-11-30"
   },
   "ww96.taiee.xyz/api.php/provide/vod": {
    "api": "https://ww96.taiee.xyz/api.php/provide/vod/",
@@ -3268,7 +3385,7 @@
    "name": "[580ms|软件] 腾腾｜视频",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -3278,14 +3395,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-29",
-    "tested": "2026-11-29",
+    "applied": "2026-12-01",
+    "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "noplay"
    },
    "key": "src886",
-   "type": 3
+   "type": 3,
+   "reason": "home-fail:noplay",
+   "excluded_at": "2026-11-30"
   },
   "api.maoyanapi.top/api.php/provide/vod": {
    "api": "https://api.maoyanapi.top/api.php/provide/vod",
@@ -3320,7 +3439,7 @@
    "name": "[845ms|https://www.ls660.com/TV/feimao.json] 📚┃儿童┃启蒙",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -3331,15 +3450,17 @@
     "note": "ext 不可达"
    },
    "home": {
-    "applied": "2026-11-29",
-    "tested": "2026-11-29",
+    "applied": "2026-12-01",
+    "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "noplay"
    },
    "key": "src937",
    "type": 3,
-   "gh_fails": 1
+   "gh_fails": 1,
+   "reason": "home-fail:noplay",
+   "excluded_at": "2026-11-30"
   },
   "api.juliang.live/api/provide/vod/at/xml": {
    "api": "https://api.juliang.live/api/provide/vod/at/xml/",
@@ -3356,12 +3477,12 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": true,
     "fails": 0,
     "note": "",
-    "speed": 94.7
+    "speed": 465.3
    },
    "key": "src505",
    "type": 0
@@ -3398,7 +3519,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-01",
+    "tested": "2026-11-30",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src592",
    "type": 1
   },
@@ -3437,9 +3564,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 106.6,
+    "speed": 292.9,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -3534,9 +3661,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 13.9,
+    "speed": 11.9,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -3559,9 +3686,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 192.8,
+    "speed": 72.8,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -3584,9 +3711,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 102.5,
+    "speed": 256.8,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -3627,9 +3754,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 244.5,
+    "speed": 606.8,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -3642,7 +3769,7 @@
    "name": "*辣椒资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -3652,14 +3779,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "src92",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-11-30"
   },
   "360zy.com/api.php/provide/vod/from/360zy/at/xml": {
    "api": "https://360zy.com/api.php/provide/vod/from/360zy/at/xml/",
@@ -3676,9 +3805,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 182.8,
+    "speed": 399.1,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -3702,9 +3831,9 @@
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 71.1,
+    "speed": 1509.2,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -10297,7 +10426,7 @@
    "name": "番号资源(卡切)",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -10307,11 +10436,12 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "ok": false,
-    "fails": 1,
-    "note": "list"
+    "ok": true,
+    "fails": 0,
+    "note": "",
+    "speed": 319.2
    },
    "key": "番号资源",
    "type": 1
@@ -10339,7 +10469,7 @@
    "name": "❤新浪资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -10349,14 +10479,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "csp_xml_新浪",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-11-30"
   },
   "cj.ffzyapi.com/api.php/provide/vod/at/xml": {
    "api": "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
@@ -10408,7 +10540,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-01",
+    "tested": "2026-11-30",
+    "ok": false,
+    "fails": 1,
+    "note": "noplay"
+   },
    "key": "优质",
    "type": 1
   },
@@ -10426,7 +10564,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-01",
+    "tested": "2026-11-30",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "csp_xml_优质",
    "type": 1
   },
@@ -10445,9 +10589,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 215.1,
+    "speed": 727.9,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -10491,9 +10635,9 @@
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 117.7,
+    "speed": 265.0,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -13182,7 +13326,7 @@
    "name": "🌼量子┃影视🌼",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -13193,15 +13337,17 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "量子资源",
    "type": 1,
-   "gh_fails": 1
+   "gh_fails": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-11-30"
   },
   "www.caiji25.com/home/cjapi/p0as/zp/vod/xml": {
    "api": "http://www.caiji25.com/home/cjapi/p0as/zp/vod/xml",
@@ -13364,7 +13510,7 @@
    "name": "淘片资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -13374,14 +13520,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "noplay"
    },
    "key": "淘片资源",
-   "type": 0
+   "type": 0,
+   "reason": "home-fail:noplay",
+   "excluded_at": "2026-11-30"
   },
   "api.wujinapi.me/api.php/provide/vod/from/wjm3u8/at/xml": {
    "api": "https://api.wujinapi.me/api.php/provide/vod/from/wjm3u8/at/xml/",
@@ -13416,9 +13564,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 145.5,
+    "speed": 411.9,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -13449,7 +13597,7 @@
    "name": "最大资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -13459,14 +13607,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "noseg2"
    },
    "key": "最大资源",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:noseg2",
+   "excluded_at": "2026-11-30"
   },
   "api.okzyw.net/api.php/provide/vod/from/okm3u8/at/json": {
    "api": "https://api.okzyw.net/api.php/provide/vod/from/okm3u8/at/json",
@@ -13519,9 +13669,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 221.3,
+    "speed": 622.4,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -13580,9 +13730,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 158.1,
+    "speed": 269.7,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -13767,7 +13917,7 @@
    "name": "新浪",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -13777,14 +13927,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "site_1789643682508",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-11-30"
   },
   "api.souavzyw.net/api.php/provide/vod": {
    "api": "https://api.souavzyw.net/api.php/provide/vod/",
@@ -13867,7 +14019,7 @@
    "name": "豆豆",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -13877,14 +14029,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "m3u8"
    },
    "key": "豆豆",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:m3u8",
+   "excluded_at": "2026-11-30"
   },
   "subocj.com/api.php/provide/vod/from/subyun/at/json": {
    "api": "https://subocj.com/api.php/provide/vod/from/subyun/at/json",
@@ -13901,9 +14055,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 2.0,
+    "speed": 2.9,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -13926,9 +14080,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 133.6,
+    "speed": 383.0,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -13977,7 +14131,7 @@
    "name": "百货资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -13987,14 +14141,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "download"
    },
    "key": "百货资源",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:download",
+   "excluded_at": "2026-11-30"
   },
   "cj.rycjapi.com/api.php/provide/vod/from/ruyi/at/xml": {
    "api": "https://cj.rycjapi.com/api.php/provide/vod/from/ruyi/at/xml/",
@@ -14028,7 +14184,13 @@
     "count": 50,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-01",
+    "tested": "2026-11-30",
+    "ok": false,
+    "fails": 1,
+    "note": "m3u8"
+   },
    "key": "黑料",
    "type": 1
   },
@@ -14037,7 +14199,7 @@
    "name": "HS资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-30",
     "alive": false,
@@ -14048,9 +14210,9 @@
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-11-30",
+    "applied": "2026-12-01",
     "tested": "2026-11-30",
-    "speed": 204.9,
+    "speed": 376.0,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -14928,6 +15090,34 @@
   "ffzy1.tv/api.php/provide/vod",
   "subocaiji.com/api.php/provide/vod",
   "api.wujinapi.net/api.php/provide/vod",
-  "api.niuniuzy.me/api.php/provide/vod/at/xml"
+  "api.niuniuzy.me/api.php/provide/vod/at/xml",
+  "xingba111.com/api.php/provide/vod",
+  "ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
+  "ckbh1.xyz/api.php/provide/vod",
+  "nn.4688888.xyz/js/drpy2.min.js",
+  "api.ukuapi.com/api.php/provide/vod",
+  "api.douapi.cc/api.php/provide/vod",
+  "cj.rycjapi.com/api.php/provide/vod",
+  "api.wujinapi.cc/api.php/provide/vod",
+  "cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+  "api.xiaojizy.live/provide/vod",
+  "www.jingpinx.com/api.php/provide/vod",
+  "lbapi9.com/api.php/provide/vod/at/xml",
+  "apilj.com/api.php/provide/vod/at/json",
+  "apilj.com/api.php/provide/vod",
+  "shayuapi.com/api.php/provide/vod",
+  "ikunzyapi.com/api.php/provide/vod/from/ikm3u8",
+  "taopianapi.com/cjapi/mc10/vod/xml.html",
+  "www.heiliaozyapi.com/api.php/provide/vod",
+  "lbapi9.com/api.php/provide/vod",
+  "cj.ffzyapi.com/api.php/provide/vod",
+  "api.wujinapi.me/api.php/provide/vod/at/xml",
+  "api.xinlangapi.com/xinlangapi.php/provide//vod",
+  "api.zuidapi.com/api.php/provide/vod/from/zuidam3u8",
+  "api.xinlangapi.com/xinlangapi.php/provide/vod/josn",
+  "www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+  "pan.vma.cc/pan/down.php/ec67b9045d393737f073d2c9365533f0.js",
+  "file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js",
+  "gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/ext/refs/heads/main/drpy2.min.js"
  ]
 }

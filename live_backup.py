@@ -7,10 +7,18 @@ import sys
 import urllib.request
 
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0"}
+# (主地址, 备用地址)：构建跑在 GitHub Actions 上，直连 raw 最快最稳；
+# 主地址失败再退回 ghproxy 中转（手机端拉取仍然走 gh-proxy，与此无关）。
 LISTS = [
-    "https://ghproxy.net/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
-    "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u",
-    "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+    ("iptv-api",
+     "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+     "https://ghproxy.net/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"),
+    ("fanmingming",
+     "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u",
+     "https://ghproxy.net/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u"),
+    ("aptv",
+     "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+     "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"),
 ]
 TARGET_GROUPS = ("央视频道", "卫视频道")
 MAX_LINES = 5   # 央视/卫视每台最多 5 条，留给手动切换
@@ -36,11 +44,16 @@ def fetch(u):
 
 def main(path="live.txt"):
     backups = {}
-    for u in LISTS:
-        try:
-            body = fetch(u)
-        except Exception as e:
-            print("[备线] 拉取失败 {} ({})".format(u, e))
+    for label, primary, fallback in LISTS:
+        body = None
+        for u in (primary, fallback):
+            try:
+                body = fetch(u)
+                print("[备线] {} 拉取成功（{}）".format(label, "直连" if u == primary else "中转"))
+                break
+            except Exception as e:
+                print("[备线] {} 拉取失败 {} ({})".format(label, u, e))
+        if body is None:
             continue
         name = None
         for line in body.splitlines():

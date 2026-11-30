@@ -596,27 +596,6 @@ def grade(ms):
 
 
 
-# 家庭网络实测稳定失效的源（GitHub 海外机房测出来是活的，但国内连不上，点进去一直转圈）。
-# 2026-11-27 家里网络两轮探测均为 0 成功。按完整 API 地址匹配，避免误杀同域名的正常源。
-# 源若日后恢复，从本列表删除对应行即可重新入选。
-HOME_DEAD_APIS = [
-    # 2026-11-30 手机家宽实测不可用（521/假JS/CF验证页/410下架/403挑战），永久排除
-    "https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js",
-    "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
-    "https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-    "https://pan.vma.cc/pan/down.php/ec67b9045d393737f073d2c9365533f0.js",
-    "https://jszyapi.com/api.php/provide/vod/?ac=list",
-    "https://ikunzyapi.com/api.php/provide/vod",
-    "https://apilj.com/api.php/provide/vod/at/json/",
-    "https://shayuapi.com/api.php/provide/vod/",
-    "https://lbapi9.com/api.php/provide/vod/at/xml",
-    "https://jszyapi.com/api.php/provide/vod/",
-    "https://suoniapi.com/api.php/provide/vod/",
-    "https://suoniapi.com/api.php/provide/vod/?ac=list",
-    "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
-    "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
-    "http://caiji.dyttzyapi.com/api.php/provide/vod",
-]
 
 
 _REGISTRY_EXCLUDED = None
@@ -665,12 +644,35 @@ def _registry_excluded() -> set:
     return _REGISTRY_EXCLUDED
 
 
+_HOME_HOLD = None
+
+
+def _home_hold() -> set:
+    """观察区：家宽实测失败过（fails>=1）且还没有一次成功记录的源，暂不入选。
+    纯规则判定，与具体站点无关：实测恢复成功会把 fails 归零、自动回到候选。"""
+    global _HOME_HOLD
+    if _HOME_HOLD is None:
+        _HOME_HOLD = set()
+        try:
+            from pathlib import Path as _P
+            p = _P("registry.json")
+            if p.exists():
+                d = json.loads(p.read_text(encoding="utf-8"))
+                for k, e in (d.get("sites") or {}).items():
+                    h = e.get("home") or {}
+                    if int(h.get("fails") or 0) >= 1 and h.get("ok") is not True:
+                        _HOME_HOLD.add(_norm_api_key(k))
+                if _HOME_HOLD:
+                    print(f"[观察区] 家宽失败待复测 {len(_HOME_HOLD)} 条，暂不入选")
+        except Exception as e:
+            print(f"[观察区] registry.json 读取失败(忽略): {e}")
+    return _HOME_HOLD
+
+
 def is_home_dead(site: dict) -> bool:
-    """站点 API 是否在家庭网络实测失效名单 / 名单排除表里（去尾部斜杠后精确匹配）。"""
-    api = str(site.get("api") or "").strip().rstrip("/")
-    if any(api == str(d).strip().rstrip("/") for d in HOME_DEAD_APIS):
-        return True
-    return _norm_api_key(api) in _registry_excluded() or _norm_api_key(api) in _gate_dead()
+    """站点是否该排除：结构判死（闸门）、家宽连续失败（排除名单）、失败待复测（观察区）。"""
+    api = _norm_api_key(site.get("api") or "")
+    return api in _registry_excluded() or api in _gate_dead() or api in _home_hold()
 
 
 def write_report(path, alive_sites, dead_sites, alive_ch, dead_ch, crawl_failed, crawl_stats, selected_sites):

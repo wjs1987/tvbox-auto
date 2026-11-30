@@ -6,7 +6,7 @@
 
 1. `build_live.py` → 抓 GitHub 上的 m3u 直播列表、归一化、分组、合并线路 → 写 `live.txt`
 2. `check_sources.py --auto --top 50` → 爬 `sources_pool.json` 里的 GitHub 配置清单（多仓递归一层）
-   → 提取源 → 并发测活/测速/试播 → 剔除 `HOME_DEAD_APIS` → 排序取 50 → 写 `latest.json` + `report.md`
+   → 提取源 → 并发测活/测速/试播 → 过三道判定（结构闸门 / 观察区 / 排除名单）→ 排序取 50 → 写 `latest.json` + `report.md`
 3. Actions 自动提交；提交时用 `git pull --rebase -X ours` 重试 5 次防并发冲突
 4. 收尾 purge jsDelivr 的 `latest.json` / `live.txt` 缓存
 
@@ -26,7 +26,7 @@
 |---|---|
 | 全网汇总 / 超级源（EdgeOne 边缘函数、网盘播放、panck Cookie） | 代码与目录已删除，源站也已被删 |
 | EdgeOne token 续签工作流 | 已删除 |
-| 国内节点探测（EdgeOne 中转） | 已删除，只靠 `HOME_DEAD_APIS` 兜底 |
+| 国内节点探测（EdgeOne 中转） | 已删除，改由家宽实测状态机（`registry.json`）兜底 |
 | 网盘站（云盘搜索 / 我的云盘扫码登录 / 玩偶哥哥4K） | 已删除，网盘爬虫包 `libs/fty_spider.png` 一并删除 |
 | 非 GitHub 源地址（gitee、ztha.top、nxog、qiaoji8、盒子迷、zbds 等） | 已删除，源池只留 GitHub |
 | `device_test.py`（家宽端到端实测脚本） | 已删除（结论已定：瓶颈在 App 首屏） |
@@ -41,5 +41,5 @@
 ## 增删源怎么做
 
 - 加清单仓库：编辑 `sources_pool.json`，加一行 GitHub raw 地址
-- 屏蔽某个具体源：把它的完整 API 加进 `check_sources.py` 的 `HOME_DEAD_APIS`
+- 不手工屏蔽单个源：坏源由规则自动下沉（结构判死 / 家宽连续失败 / 失败观察区）；实测恢复会自动复活，无需人工放行
 - 调数量：改 workflow 里的 `--top 50`（越大首页越重、加载越慢）

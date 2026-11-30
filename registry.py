@@ -108,7 +108,7 @@ def apply_results(d: dict, path: Path) -> None:
     items = data.get("results") or []
     now = today()
     run_day = str(data.get("updated") or "")[:10]
-    ok_n = bad_n = new_ex = 0
+    ok_n = bad_n = new_ex = revived = 0
     for r in items:
         api = r.get("api") or ""
         if not api:
@@ -124,7 +124,16 @@ def apply_results(d: dict, path: Path) -> None:
             home["ok"] = True
             home["fails"] = 0
             home["note"] = r.get("note") or ""
-            if e.get("status") != "excluded":
+            key = norm_api(api)
+            if e.get("status") == "excluded":
+                # 复活：实测恢复可用就移出排除名单，让名单只是“当前观测”，不是永久判决
+                if key in d["excluded"]:
+                    d["excluded"].remove(key)
+                e["status"] = "ok"
+                e.pop("reason", None)
+                e.pop("excluded_at", None)
+                revived += 1
+            else:
                 e["status"] = "ok"
             ok_n += 1
         else:
@@ -146,8 +155,8 @@ def apply_results(d: dict, path: Path) -> None:
             d["sites"].pop(k, None)
             print("[registry] 排除名单满 %d，淘汰最早: %s" % (EXCLUDED_CAP, k))
     save(d)
-    print("[registry] 应用手机结果 %d 条：可用 %d / 失败 %d / 新排除 %d；排除名单 %d 条"
-          % (len(items), ok_n, bad_n, new_ex, len(d["excluded"])))
+    print("[registry] 应用手机结果 %d 条：可用 %d / 失败 %d / 新排除 %d / 复活 %d；排除名单 %d 条"
+          % (len(items), ok_n, bad_n, new_ex, revived, len(d["excluded"])))
 
 
 def sync(d: dict, path: Path) -> None:

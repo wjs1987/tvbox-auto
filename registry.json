@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:25:23+08:00",
+ "updated": "2026-11-30T11:36:24+08:00",
  "excluded_cap": 1000,
  "sites": {
   "xhztv.top/xhz/js/lib/drpy.min.js": {
@@ -67,7 +67,7 @@
    "name": "极速资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "excluded",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-30",
     "alive": false,
@@ -78,17 +78,16 @@
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-11-29",
-    "tested": "2026-11-29",
-    "ok": false,
-    "fails": 1,
-    "note": "noplay"
+    "applied": "2026-11-30",
+    "tested": "2026-11-30",
+    "ok": true,
+    "fails": 0,
+    "note": "",
+    "speed": 300.0
    },
    "key": "src283",
    "type": 1,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
+   "gh_fails": 5
   },
   "jihulab.com/yydfys/yydf/-/raw/main/yydf/lib/drpy2.min.js": {
    "api": "https://jihulab.com/yydfys/yydf/-/raw/main/yydf/lib/drpy2.min.js",
@@ -13892,7 +13891,6 @@
   }
  },
  "excluded": [
-  "jszyapi.com/api.php/provide/vod",
   "files.catbox.moe/gd1tos.js",
   "cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/py/py_douban.py",
   "rihou.vip:55/lib/drpy2.min.js",

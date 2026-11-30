@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 把手机实测结果（live_speed.json）应用到 live.txt：
-- 只处理 央视频道 / 卫视频道 两组；
+- 处理 live_speed.json 里测过的所有频道组（央视/卫视每日测，其余组每周一次）；
 - 同一频道内按实测速度排序：可用线路（快→慢）在前，未测的新备线次之，实测失败的剔除；
 - 若某频道所有线路都失败，则原样保留（避免整条频道消失）；
 - 每频道最多 4 条线路。
@@ -14,7 +14,7 @@ from pathlib import Path
 
 LIVE = Path(sys.argv[1] if len(sys.argv) > 1 else "live.txt")
 SPEED = Path(sys.argv[2] if len(sys.argv) > 2 else "live_speed.json")
-TARGET = ("央视频道", "卫视频道")
+SKIP_GROUPS = ("更新时间",)
 MAX_LINES = 4
 
 
@@ -45,7 +45,7 @@ def main():
             group = s.split(",")[0].strip()
             out.append(s)
             continue
-        if not s or group not in TARGET or "," not in s:
+        if not s or group in SKIP_GROUPS or "," not in s:
             out.append(s)
             continue
 
@@ -55,7 +55,12 @@ def main():
             out.append(s)
             continue
         members = [u for u in urls.split("#") if u.strip()]
-        recs = {r["url"]: r for r in chans.get(name, [])}
+        chrec = chans.get(name) or []
+        # 同名频道可能出现在不同组里：组对不上就不动
+        if any(r.get("g") and r["g"] != group for r in chrec):
+            out.append(s)
+            continue
+        recs = {r["url"]: r for r in chrec}
 
         ok = [u for u in members if recs.get(u, {}).get("ok")]
         unknown = [u for u in members if u not in recs]

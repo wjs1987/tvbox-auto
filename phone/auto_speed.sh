@@ -19,8 +19,12 @@ python $HOME/site_probe.py >> $LOG 2>&1
 echo "===== $(date '+%Y-%m-%d %H:%M:%S') 开始点播实测（名单来自 GitHub） =====" >> $LOG
 python $HOME/phone_vod.py >> $LOG 2>&1
 
-echo "===== $(date '+%Y-%m-%d %H:%M:%S') 直播线路实测（央视频道/卫视频道） =====" >> $LOG
-python $HOME/live_test.py >> $LOG 2>&1
+# 直播：平时只测央视/卫视，周日全量测所有频道组（地方/港澳台/轮播等）
+LIVE_ARG=""
+[ "$(date +%u)" = "7" ] && LIVE_ARG="--full"
+[ "$FULL_LIVE" = "1" ] && LIVE_ARG="--full"
+echo "===== $(date '+%Y-%m-%d %H:%M:%S') 直播线路实测（${LIVE_ARG:-央视频道/卫视频道}） =====" >> $LOG
+python $HOME/live_test.py $LIVE_ARG >> $LOG 2>&1
 
 echo "===== $(date '+%Y-%m-%d %H:%M:%S') 全部完成 =====" >> $LOG
 tail -60 $LOG > $HOME/speed_last.txt

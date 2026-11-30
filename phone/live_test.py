@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-手机端直播线路实测（只测 央视频道 / 卫视频道 两组）。
+手机端直播线路实测（默认只测 央视频道 / 卫视频道；--full 测全部频道组，每周跑一次）。
 
 流程：拉线上 live.txt -> 拆频道线路 -> 8 并发逐条测（读 m3u8 首段，range 0-512KB 测速）
       -> 写 live_speed.json（频道下每条线路的实测速度/失败原因）-> 推送 GitHub。
@@ -13,6 +13,8 @@ GitHub 端 apply_live_speed.py 会用这份结果给 live.txt 排序、剔除死
     python live_test.py                 # 正常：测完推送 live_speed.json
     python live_test.py --dry-run       # 只测不推，写本地 live_speed.json / live_speed.txt
     python live_test.py --limit 12      # 只测前 12 条线路（调试用）
+    python live_test.py --full          # 全量：测所有频道组（每周一次）
+    python live_test.py --groups "地方频道,港澳台"   # 指定组
 """
 import json, os, re, ssl, subprocess, sys, time, base64
 import urllib.request, urllib.error, urllib.parse
@@ -32,7 +34,9 @@ REPO = "WJS1987/tvbox-auto"
 BRANCH = "main"
 GH = "https://api.github.com"
 UA = "okhttp/3.12.0"
-TARGET_GROUPS = ("央视频道", "卫视频道")
+DAILY_GROUPS = ("央视频道", "卫视频道")
+SKIP_GROUPS = ("更新时间",)
+TARGET_GROUPS = DAILY_GROUPS
 WORKERS = 8
 SEG_CAP = "0-524287"          # 512KB 足够判断线路是否可用且能算出速度
 PL_TIMEOUT = 10               # 拉 m3u8 列表
@@ -40,10 +44,17 @@ SEG_TIMEOUT = 15              # 拉首段
 MAX_LINES = 4
 
 DRY = "--dry-run" in sys.argv
+FULL = "--full" in sys.argv
 LIMIT = 0
 for i, a in enumerate(sys.argv):
     if a == "--limit" and i + 1 < len(sys.argv):
         LIMIT = int(sys.argv[i + 1])
+
+for i, a in enumerate(sys.argv):
+    if a == "--groups" and i + 1 < len(sys.argv):
+        TARGET_GROUPS = tuple(x.strip() for x in sys.argv[i + 1].split(",") if x.strip())
+    elif a == "--full":
+        TARGET_GROUPS = None   # None 表示全部组（除 SKIP_GROUPS）
 
 CTX = ssl.create_default_context()
 OPENER = urllib.request.build_opener(
@@ -177,13 +188,23 @@ def main():
     raw = gh_get_raw("live.txt")
     lines = raw.splitlines()
     group = ""
+    all_groups = []
+    for ln in lines:
+        if "#genre#" in ln:
+            g = ln.split("#genre#")[0].split(",")[0].strip()
+            if g and g not in SKIP_GROUPS and g not in all_groups:
+                all_groups.append(g)
+    groups = tuple(all_groups) if TARGET_GROUPS is None else TARGET_GROUPS
+    print("[直播] 本次测试组：%s" % "、".join(groups))
+
+    group = ""
     targets = []   # (group, name, [urls])
     for ln in lines:
         s = ln.rstrip("\r")
         if "#genre#" in s:
             group = s.split(",")[0].strip()
             continue
-        if not s or group not in TARGET_GROUPS:
+        if not s or group not in groups:
             continue
         if "," not in s:
             continue
@@ -231,17 +252,38 @@ def main():
     for g, n, r in results:
         by_ch.setdefault((g, n), []).append(r)
 
+    today = time.strftime("%Y-%m-%d")
     data = {"updated": time.strftime("%Y-%m-%dT%H:%M:%S+08:00"),
-            "groups": list(TARGET_GROUPS),
+            "groups": list(groups),
             "channels": {}}
     ok_lines = 0
     for (g, n), rs in by_ch.items():
         rs.sort(key=lambda x: (not x["ok"], -x["kb"]))
         ok_lines += sum(1 for x in rs if x["ok"])
-        data["channels"][n] = [{"url": x["url"], "kb": x["kb"], "ok": x["ok"], "note": x["note"]}
+        data["channels"][n] = [{"url": x["url"], "kb": x["kb"], "ok": x["ok"],
+                               "note": x["note"], "g": g, "t": today}
                                for x in rs[:MAX_LINES + 2]]
 
-    txt = ["# 直播线路实测 %s（央视频道/卫视频道）" % data["updated"], ""]
+    # 非本次测试组的老数据沿用（最长 10 天），避免每周只测一次后排序隔天就失效
+    if not FULL:
+        try:
+            old = json.loads(gh_get_raw("live_speed.json"))
+            kept = 0
+            cutoff = time.strftime("%Y-%m-%d", time.localtime(time.time() - 10 * 86400))
+            for n, rs in (old.get("channels") or {}).items():
+                if n in data["channels"]:
+                    continue
+                if all((r.get("t") or "") >= cutoff for r in rs):
+                    data["channels"][n] = rs
+                    g0 = rs[0].get("g")
+                    if g0 and g0 not in data["groups"]:
+                        data["groups"].append(g0)
+                    kept += 1
+            print("[直播] 沿用上次其它频道组结果 %d 个" % kept)
+        except Exception as e:
+            print("[直播] 沿用旧结果失败（忽略）：%s" % e)
+
+    txt = ["# 直播线路实测 %s（%s）" % (data["updated"], "、".join(data["groups"]))]
     for (g, n), rs in sorted(by_ch.items(), key=lambda kv: (kv[0][0], kv[0][1])):
         txt.append("[%s] %s  可用 %d/%d" % (g, n, sum(1 for x in rs if x["ok"]), len(rs)))
         for x in rs:

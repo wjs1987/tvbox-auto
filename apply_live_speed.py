@@ -15,7 +15,7 @@ from pathlib import Path
 LIVE = Path(sys.argv[1] if len(sys.argv) > 1 else "live.txt")
 SPEED = Path(sys.argv[2] if len(sys.argv) > 2 else "live_speed.json")
 SKIP_GROUPS = ("更新时间",)
-MAX_LINES = 4
+MAX_LINES = 5   # 与 live_backup.py 一致：每台最多 5 条
 
 
 def main():

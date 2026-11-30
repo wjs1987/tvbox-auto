@@ -13,16 +13,18 @@ LISTS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
 ]
 TARGET_GROUPS = ("央视频道", "卫视频道")
-MAX_LINES = 4
+MAX_LINES = 5   # 央视/卫视每台最多 5 条，留给手动切换
 
 
 def key(name):
+    """台名归一化：CCTV+数字 一律归到同一个键，后面跟什么后缀都不影响
+    （CCTV-6 / CCTV-6 电影 / CCTV6高清 / CCTV-6总决赛 都是同一台）。"""
     s = re.sub(r"\s+", "", name)
+    m = re.match(r"(?i)^(?:cctv|央视)[-]?(\d+)(\+?)", s)
+    if m:
+        return "CCTV-" + m.group(1) + m.group(2)
     s = re.sub(r"(综合|高清|超清|蓝光|HD|频道|台)$", "", s, flags=re.I)
     s = re.sub(r"(高清|超清|蓝光|HD)$", "", s, flags=re.I)
-    m = re.match(r"(?i)^CCTV-?(\d+\+?)$", s)
-    if m:
-        return "CCTV-" + m.group(1)
     return s.lower()
 
 

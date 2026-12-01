@@ -2,14 +2,18 @@ name: Auto Update TV Config
 
 on:
   schedule:
-    # UTC 19:00 = 北京时间凌晨 3:00（GitHub 定时任务可能有 0~60 分钟延迟，属正常）
-    - cron: '0 19 * * *'
+    # UTC 22:00 = 北京时间 06:30。这一轮只是"兜底"，放在手机 04:30 回传之后：
+    # 当天已经有成功的构建就由 precheck 直接跳过（几秒钟，不产出第二份提交）；
+    # 只有手机没回传、或回传了但 push 没触发成功时，这一轮才真正干活。
+    # 不再放在凌晨 3:00 —— 那时手机结果还没到，跑一轮必然是旧数据，纯属浪费。
+    - cron: '0 22 * * *'
   workflow_dispatch: {}   # 允许手动触发
   push:
-    branches: [main]      # 每次推送代码后自动跑一轮验证
+    branches: [main]      # 手机回传/代码推送后自动跑一轮
 
 permissions:
   contents: write
+  actions: read           # 兜底轮需要查本仓库今天的运行记录，判断是否已有成功构建
 
 concurrency:
   # 手动触发与定时任务共用同一组，排队串行，避免两次作业同时改写
@@ -18,7 +22,55 @@ concurrency:
   cancel-in-progress: false  # 排队等待，不取消正在跑的作业
 
 jobs:
+  precheck:
+    # 只对"定时兜底"做去重判断：push / 手动触发一律照常执行。
+    # 判据：北京时间今天 0 点以后，本仓库已有一次成功（或还在跑）的构建，就跳过。
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.decide.outputs.skip }}
+    steps:
+      - name: Judge whether today already built
+        id: decide
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "触发方式为 ${{ github.event_name }}，不是兜底定时，正常执行"
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          SINCE=$(TZ=Asia/Shanghai date +%Y-%m-%dT00:00:00+08:00)
+          echo "检查北京时间 $SINCE 之后是否已有构建"
+          curl -fsS -H "Authorization: token $GH_TOKEN" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/runs?per_page=30" \
+            -o /tmp/runs.json
+          python3 - "$SINCE" "${{ github.run_id }}" <<'PY' > /tmp/decide.txt
+          import json, sys, datetime
+          since = datetime.datetime.fromisoformat(sys.argv[1]).astimezone(datetime.timezone.utc)
+          cur = int(sys.argv[2])
+          runs = json.load(open("/tmp/runs.json")).get("workflow_runs") or []
+          today = [r for r in runs
+                   if r["id"] != cur
+                   and datetime.datetime.fromisoformat(r["created_at"].replace("Z", "+00:00")) >= since]
+          alive = [r for r in today
+                   if r.get("conclusion") == "success" or r.get("status") in ("in_progress", "queued")]
+          print("今天已有运行 %d 条，其中成功/在跑 %d 条" % (len(today), len(alive)))
+          for r in today:
+              print("  run %s 触发=%s 状态=%s 结果=%s" % (r["run_number"], r["event"], r["status"], r.get("conclusion")))
+          print("skip=%s" % ("true" if alive else "false"))
+          PY
+          cat /tmp/decide.txt
+          if grep -q '^skip=true$' /tmp/decide.txt; then
+            echo "今天已有成功构建，兜底轮跳过"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "今天还没有成功构建，兜底轮照常执行"
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
   update:
+    needs: precheck
+    if: needs.precheck.outputs.skip != 'true'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout

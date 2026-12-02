@@ -1,25 +1,13 @@
 {
- "updated": "2026-12-02T01:13:32+08:00",
- "active_total": 56,
+ "updated": "2026-12-02T01:18:36+08:00",
+ "active_total": 57,
  "new_total": 20,
  "items": [
-  {
-   "name": "森林资源网采集接口",
-   "api": "https://slapibf.com/api.php/provide/vod/at/xml/",
-   "kind": "active",
-   "key": "src389"
-  },
   {
    "name": "[127ms|我的] 闪电资源",
    "api": "https://shandianzy.com/api.php/provide/vod/at/xml",
    "kind": "active",
    "key": "src555"
-  },
-  {
-   "name": "[1712ms|xn--6orr3pi6g9uu] ok┃资源",
-   "api": "https://okzyw.cc/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src593"
   },
   {
    "name": "[36ms|我] 荐片P2P",
@@ -46,22 +34,28 @@
    "key": "src561"
   },
   {
-   "name": "U酷资源",
+   "name": "[1712ms|xn--6orr3pi6g9uu] ok┃资源",
+   "api": "https://okzyw.cc/api.php/provide/vod/",
+   "kind": "active",
+   "key": "src593"
+  },
+  {
+   "name": "森林资源网采集接口",
+   "api": "https://slapibf.com/api.php/provide/vod/at/xml/",
+   "kind": "active",
+   "key": "src389"
+  },
+  {
+   "name": "[507ms|123] 樱花资源",
    "api": "https://api.ukuapi88.com/api.php/provide/vod/",
    "kind": "active",
-   "key": "src265"
+   "key": "src583"
   },
   {
    "name": "[127ms|我的] U酷资源",
    "api": "https://api.ukuapi88.com/api.php/provide/vod/at/xmlsea",
    "kind": "active",
    "key": "src546"
-  },
-  {
-   "name": "影视 | 非凡[直连]",
-   "api": "http://ffzy.tv/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src226"
   },
   {
    "name": "[127ms|我的] 非凡资源",
@@ -94,10 +88,10 @@
    "key": "src381"
   },
   {
-   "name": "🦊火狐采集",
+   "name": "🎥┃豪华┃资源",
    "api": "https://hhzyapi.com/api.php/provide/vod/",
    "kind": "active",
-   "key": "src115"
+   "key": "src27"
   },
   {
    "name": "速播",
@@ -130,16 +124,16 @@
    "key": "s49f59375"
   },
   {
-   "name": "U酷影视",
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/json",
-   "kind": "active",
-   "key": "U酷影视"
-  },
-  {
    "name": "[1712ms|xn--6orr3pi6g9uu] 第一┃资源",
    "api": "https://caiji.diyizy.net/api.php/provide/vod/",
    "kind": "active",
    "key": "src490"
+  },
+  {
+   "name": "[374ms|5] U酷影视",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
+   "kind": "active",
+   "key": "src566"
   },
   {
    "name": "百度",
@@ -158,6 +152,12 @@
    "api": "https://tyyszyapi.com/api.php/provide/vod",
    "kind": "active",
    "key": "src557"
+  },
+  {
+   "name": "[92ms|apple] 天涯资源",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "kind": "active",
+   "key": "src535"
   },
   {
    "name": "奥斯卡资源API采集接口大全",
@@ -352,10 +352,10 @@
    "key": "src109"
   },
   {
-   "name": "[92ms|apple] 天涯资源",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "name": "U酷影视",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/json",
    "kind": "new",
-   "key": "src535"
+   "key": "U酷影视"
   },
   {
    "name": "360资源",
@@ -424,6 +424,12 @@
    "key": "src574"
   },
   {
+   "name": "玉兔资源",
+   "api": "https://apiyutu.com/api.php/provide/vod/",
+   "kind": "new",
+   "key": "src320"
+  },
+  {
    "name": "索尼┃资源",
    "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
    "kind": "new",
@@ -458,12 +464,6 @@
    "api": "https://caiji.maotaizy.cc/api.php/provide/vod/at/xml/",
    "kind": "new",
    "key": "src358"
-  },
-  {
-   "name": "[92ms|apple] 新浪资源",
-   "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/at/xml/",
-   "kind": "new",
-   "key": "src530"
   }
  ]
 }

@@ -135,6 +135,11 @@ jobs:
         # 不再靠“发现一个拉黑一个”的站名黑名单
         run: python site_gate.py latest.json site_gate.json || true
 
+      - name: Normalize categories
+        # 分类标准化：名和顺序一律以接口真实 class 为准，剔除父类（容器类，
+        # 点进去必然 0 条的空 tab）。配置自带的 categories 常错序，会点开空白
+        run: python fix_categories.py latest.json categories.json || true
+
       - name: Build kids.json
         # 儿童版：成人分类多的整站删；只有个别成人分类的保留站点、写 categories 白名单
         run: python make_kids.py latest.json kids.json categories.json site_gate.json

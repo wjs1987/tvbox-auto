@@ -46,11 +46,28 @@ def variants(api: str):
     return uniq
 
 
-def parse_cats(body: str):
-    cats = []
+def parse_classes(body: str):
+    """从 class 块里抽出 (type_id, type_name) 对；顺带识别父类（被条目的 type_id_1 引用的 id）。"""
+    classes, parents = [], set()
     m = re.search(r'"class"\s*:\s*\[(.*?)\]', body, re.S)
     if m:
-        cats += re.findall(r'"type_name"\s*:\s*"([^"]*)"', m.group(1))
+        block = m.group(1)
+        pairs = re.findall(r'"type_id"\s*:\s*"?(\d+)"?[^}]*?"type_name"\s*:\s*"([^"]*)"', block)
+        if not pairs:
+            pairs = [(i, n) for n, i in re.findall(
+                r'"type_name"\s*:\s*"([^"]*)"[^}]*?"type_id"\s*:\s*"?(\d+)"?', block)]
+        classes = [{"id": int(i), "name": n.strip()} for i, n in pairs if n.strip()]
+    for pid in re.findall(r'"type_id_1"\s*:\s*"?(\d+)"?', body):
+        if int(pid) > 0:
+            parents.add(int(pid))
+    return classes, parents
+
+
+def parse_cats(body: str):
+    classes, parents = parse_classes(body)
+    cats = [c["name"] for c in classes]
+    if not cats:
+        cats = re.findall(r'<ty[^>]*>([^<]+)</ty>', body)
     if not cats:
         cats += re.findall(r"<ty[^>]*>([^<]+)</ty>", body)
     src = "class"
@@ -67,7 +84,36 @@ def parse_cats(body: str):
         c = c.strip()
         if c and c not in uniq:
             uniq.append(c)
-    return uniq, src
+    return uniq, src, classes, parents
+
+
+
+def fetch_parents(api: str):
+    """class 里没带父类线索时，抽一页真实条目，用 type_id_1 反推容器类。
+
+    判定：某 id 被条目的 type_id_1 引用、却从未作为条目自己的 type_id 出现 → 它是父类（点进去必然 0 条）。
+    """
+    base = strip_ac(api).rstrip("/")
+    urls = [f"{base}?ac=detail&pg=1"]
+    if "/at/xml" in base:
+        b2 = base[: base.rfind("/at/")].rstrip("/")
+        urls.insert(0, f"{b2}/at/?ac=detail&pg=1")
+    seen_t1, seen_t = set(), set()
+    for url in urls:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            body = urllib.request.urlopen(req, timeout=TIMEOUT).read().decode("utf-8", "ignore")
+        except Exception:
+            continue
+        for t, t1 in re.findall(r'"type_id"\s*:\s*"?(\d+)"?[^}]*?"type_id_1"\s*:\s*"?(\d+)"?', body):
+            seen_t.add(int(t))
+            if int(t1) > 0:
+                seen_t1.add(int(t1))
+        if seen_t1:
+            break
+    if not seen_t1:
+        return set()
+    return {i for i in seen_t1 if i not in seen_t}
 
 
 def fetch(api: str):
@@ -84,11 +130,13 @@ def fetch(api: str):
             if not body.strip():
                 last = "empty"
                 continue
-            cats, src = parse_cats(body)
+            cats, src, classes, parents = parse_cats(body)
             if cats:
-                return cats, True, "", src
+                if classes and not parents:
+                    parents = fetch_parents(api)
+                return cats, True, "", src, classes, parents
             last = "no-class"
-    return [], False, last, ""
+    return [], False, last, "", [], set()
 
 
 def main():
@@ -107,14 +155,16 @@ def main():
         futs = {ex.submit(fetch, s["api"]): s for s in sites}
         for fu in as_completed(futs):
             s = futs[fu]
-            cats, ok, note, how = fu.result()
+            cats, ok, note, how, classes, parents = fu.result()
             if not ok:
                 old = prev.get(s["api"]) or {}
                 if old.get("cats"):
                     cats, ok, how = old["cats"], True, "prev"
+                    classes, parents = old.get("classes") or [], set(old.get("parents") or [])
                     reuse += 1
             out[s["api"]] = {"name": s.get("name"), "cats": cats, "ok": ok,
-                             "note": note, "src": how}
+                             "note": note, "src": how,
+                             "classes": classes, "parents": sorted(parents)}
             if ok:
                 ok_n += 1
     dst.write_text(json.dumps({"updated": time.strftime("%Y-%m-%dT%H:%M:%S+08:00"),

@@ -37,7 +37,7 @@ ADULT_CAT_WORDS = [
     # —— 行为/体位/器官类 ——
     "口交", "口活", "颜射", "内射", "自慰", "做爱", "性交", "啪啪", "炮友",
     "肛", "潮吹", "足交", "裸聊", "无套", "3p", "sm", "大秀", "换妻", "偷情",
-    "av明星", "av女",
+    "av明星", "av女", "福利",
 ]
 # 抓不到分类时，只按这些"一听就是成人站"的名字兜底
 ADULT_NAME_WORDS = ["番号", "黑料", "大奶", "杏吧", "黄色仓库", "黄仓", "约炮",
@@ -47,6 +47,17 @@ ADULT_NAME_WORDS = ["番号", "黑料", "大奶", "杏吧", "黄色仓库", "黄
 def is_adult_cat(c: str) -> bool:
     cl = str(c).lower()
     return any(w.lower() in cl for w in ADULT_CAT_WORDS)
+
+
+# 软成人词：只隐藏该分类，不因它整站删站（用户口径：福利只隐藏分类）
+SOFT_ADULT_CAT_WORDS = ["福利"]
+
+
+def is_soft_adult_cat(c: str) -> bool:
+    cl = str(c).lower()
+    if "福利姬" in cl:      # 福利姬 是硬成人，不算软
+        return False
+    return any(w in cl for w in SOFT_ADULT_CAT_WORDS)
 
 
 def is_adult_name(name: str) -> bool:
@@ -87,10 +98,11 @@ def main() -> int:
         total = len(cats)
 
         if total and adult:
-            ratio = len(adult) / total
-            if (MODE == "drop" or len(adult) >= 10
-                    or (len(adult) >= 3 and ratio >= 0.25) or ratio >= 0.5):
-                dropped.append((s.get("name"), f"{len(adult)}/{total} 成人分类"))
+            hard = [c for c in adult if not is_soft_adult_cat(c)]
+            ratio = len(hard) / total
+            if hard and (MODE == "drop" or len(hard) >= 10
+                         or (len(hard) >= 3 and ratio >= 0.25) or ratio >= 0.5):
+                dropped.append((s.get("name"), f"{len(hard)}/{total} 成人分类"))
                 continue
             # 只有 1 个成人分类：保留站点，写白名单只留正常分类
             s = dict(s)

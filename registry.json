@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:11:27+08:00",
+ "updated": "2026-12-02T01:13:32+08:00",
  "excluded_cap": 1000,
  "sites": {
   "xhztv.top/xhz/js/lib/drpy.min.js": {
@@ -11,7 +11,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 104,
+    "ms": 142,
     "play": null,
     "count": 0,
     "count_server": null
@@ -29,7 +29,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 120,
+    "ms": 189,
     "play": null,
     "count": 0,
     "count_server": null
@@ -47,7 +47,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 256,
+    "ms": 563,
     "play": true,
     "count": 20,
     "count_server": null
@@ -73,7 +73,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": false,
-    "ms": 199,
+    "ms": 275,
     "play": false,
     "count": 0,
     "count_server": null,
@@ -99,9 +99,9 @@
    "status": "new",
    "gh": {
     "checked": "2026-12-02",
-    "alive": true,
-    "ms": 1164,
-    "play": null,
+    "alive": false,
+    "ms": 735,
+    "play": false,
     "count": 0,
     "count_server": null,
     "note": "ext 不可达"
@@ -109,32 +109,32 @@
    "home": {},
    "key": "src1",
    "type": 3,
-   "gh_fails": 3
+   "gh_fails": 4
   },
   "hhzyapi.com/api.php/provide/vod": {
    "api": "https://hhzyapi.com/api.php/provide/vod/",
-   "name": "🎥┃豪华┃资源",
+   "name": "🦊火狐采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-02",
    "status": "ok",
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 930,
+    "ms": 302,
     "play": true,
     "count": 20,
     "count_server": null,
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 2.7,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 2.5,
     "ok": true,
     "fails": 0,
     "note": ""
    },
-   "key": "src27",
+   "key": "src115",
    "type": 1
   },
   "suoniapi.com/api.php/provide/vod": {
@@ -146,7 +146,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 249,
+    "ms": 160,
     "play": true,
     "count": 20,
     "count_server": null
@@ -172,18 +172,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 158,
+    "ms": 172,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 295.5,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src577",
    "type": 1
@@ -197,7 +197,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 1303,
+    "ms": 1096,
     "play": null,
     "count": 0,
     "count_server": null,
@@ -217,7 +217,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 237,
+    "ms": 152,
     "play": true,
     "count": 20,
     "count_server": null
@@ -243,7 +243,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 254,
+    "ms": 213,
     "play": true,
     "count": 20,
     "count_server": null
@@ -269,7 +269,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 2162,
+    "ms": 1494,
     "play": null,
     "count": 0,
     "count_server": null
@@ -293,12 +293,12 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 22.4,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src28",
    "type": 1
@@ -312,7 +312,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 43,
+    "ms": 96,
     "play": true,
     "count": 20,
     "count_server": null
@@ -338,7 +338,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 172,
+    "ms": 374,
     "play": true,
     "count": 20,
     "count_server": null
@@ -364,7 +364,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 141,
+    "ms": 272,
     "play": true,
     "count": 20,
     "count_server": null
@@ -390,7 +390,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 178,
+    "ms": 307,
     "play": true,
     "count": 20,
     "count_server": null
@@ -416,7 +416,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 392,
+    "ms": 725,
     "play": true,
     "count": 20,
     "count_server": null
@@ -442,15 +442,15 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 248,
+    "ms": 563,
     "play": true,
     "count": 30,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 587.0,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 541.5,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -467,18 +467,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 112,
+    "ms": 279,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 215.5,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src403",
    "type": 1
@@ -492,7 +492,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": false,
-    "ms": 214,
+    "ms": 248,
     "play": false,
     "count": 0,
     "count_server": null,
@@ -521,7 +521,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 260,
+    "ms": 648,
     "play": true,
     "count": 20,
     "count_server": null
@@ -540,27 +540,27 @@
   },
   "api.ukuapi88.com/api.php/provide/vod": {
    "api": "https://api.ukuapi88.com/api.php/provide/vod/",
-   "name": "[507ms|123] 樱花资源",
+   "name": "U酷资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-02",
    "status": "ok",
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 77,
+    "ms": 350,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 5.1,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 0.3,
     "ok": true,
     "fails": 0,
     "note": ""
    },
-   "key": "src583",
+   "key": "src265",
    "type": 1
   },
   "caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8": {
@@ -572,7 +572,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 503,
+    "ms": 188,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -600,7 +600,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 53,
+    "ms": 177,
     "play": true,
     "count": 20,
     "count_server": null
@@ -626,7 +626,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 55,
+    "ms": 642,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -654,16 +654,16 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 67,
+    "ms": 168,
     "play": true,
     "count": 20,
     "count_server": null,
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 0.8,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 1.5,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -680,15 +680,15 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 302,
+    "ms": 484,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 0.0,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 2.6,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -705,7 +705,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 382,
+    "ms": 469,
     "play": true,
     "count": 20,
     "count_server": null
@@ -731,7 +731,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 295,
+    "ms": 315,
     "play": true,
     "count": 20,
     "count_server": null
@@ -757,7 +757,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 323,
+    "ms": 436,
     "play": true,
     "count": 20,
     "count_server": null
@@ -783,18 +783,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 390,
+    "ms": 482,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 594.5,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src308",
    "type": 1
@@ -804,24 +804,26 @@
    "name": "[507ms|123] 量子资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-02",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 611,
+    "ms": 745,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "src586",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-12-02"
   },
   "cj.ffzyapi.com/api.php/provide/vod": {
    "api": "http://cj.ffzyapi.com/api.php/provide/vod/",
@@ -832,7 +834,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 218,
+    "ms": 336,
     "play": true,
     "count": 20,
     "count_server": null
@@ -858,7 +860,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 327,
+    "ms": 273,
     "play": true,
     "count": 20,
     "count_server": null
@@ -884,19 +886,19 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 146,
+    "ms": 277,
     "play": true,
     "count": 10,
     "count_server": null,
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 406.1,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src320",
    "type": 1
@@ -910,18 +912,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 138,
+    "ms": 496,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 615.8,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src306",
    "type": 1
@@ -935,7 +937,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 166,
+    "ms": 385,
     "play": true,
     "count": 20,
     "count_server": null
@@ -957,24 +959,26 @@
    "name": "[507ms|123] 茅台资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-02",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 873,
+    "ms": 710,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "m3u8"
    },
    "key": "src579",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:m3u8",
+   "excluded_at": "2026-12-02"
   },
   "tyyszyapi.com/api.php/provide/vod/at/xml": {
    "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
@@ -985,15 +989,15 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 265,
+    "ms": 381,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 74.3,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 314.6,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -1010,7 +1014,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 138,
+    "ms": 259,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -1034,24 +1038,26 @@
    "name": "优质资源库",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-02",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 546,
+    "ms": 453,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "src297",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-12-02"
   },
   "hsckzy888.com/api.php/provide/vod/at/xml": {
    "api": "https://hsckzy888.com/api.php/provide/vod/at/xml/",
@@ -1062,18 +1068,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 167,
+    "ms": 150,
     "play": true,
     "count": 20,
     "count_server": null,
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "ok": true,
-    "fails": 0,
-    "note": "",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "list",
     "speed": 4.4
    },
    "key": "src359",
@@ -1089,18 +1095,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 375,
+    "ms": 437,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 644.0,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src352",
    "type": 0
@@ -1114,7 +1120,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 134,
+    "ms": 463,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -1136,19 +1142,19 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 376,
+    "ms": 145,
     "play": true,
     "count": 20,
     "count_server": null,
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 4.3,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src343",
    "type": 1,
@@ -1163,18 +1169,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 690,
+    "ms": 776,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 523.0,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src495",
    "type": 0
@@ -1188,7 +1194,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 83,
+    "ms": 243,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1214,7 +1220,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 117,
+    "ms": 289,
     "play": null,
     "count": 0,
     "count_server": null
@@ -1232,18 +1238,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 215,
+    "ms": 446,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 609.7,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src375",
    "type": 0
@@ -1257,12 +1263,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 89,
+    "ms": 428,
     "play": true,
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src356",
    "type": 0
   },
@@ -1275,7 +1287,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 1025,
+    "ms": 922,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1301,12 +1313,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 87,
+    "ms": 266,
     "play": true,
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src374",
    "type": 0
   },
@@ -1319,12 +1337,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 447,
+    "ms": 512,
     "play": true,
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src357",
    "type": 0
   },
@@ -1337,15 +1361,15 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 283,
+    "ms": 321,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 2.7,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 1.6,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -1362,12 +1386,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 156,
+    "ms": 341,
     "play": true,
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "noseg2"
+   },
    "key": "src382",
    "type": 0
   },
@@ -1380,13 +1410,19 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 927,
+    "ms": 616,
     "play": true,
     "count": 20,
     "count_server": null,
     "note": "超时/连接失败"
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src279",
    "type": 1,
    "gh_fails": 1
@@ -1400,19 +1436,19 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 116,
+    "ms": 465,
     "play": true,
     "count": 10,
     "count_server": null,
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 469.3,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src385",
    "type": 0,
@@ -1423,16 +1459,23 @@
    "name": "魔都动漫资源采集网采集接口",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-02",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 194,
+    "ms": 386,
     "play": true,
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 359.6,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src380",
    "type": 0
   },
@@ -1445,16 +1488,16 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 595,
+    "ms": 1441,
     "play": true,
     "count": 20,
     "count_server": null,
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 217.2,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 1708.4,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -1471,7 +1514,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 140,
+    "ms": 582,
     "play": true,
     "count": 10,
     "count_server": null,
@@ -1491,7 +1534,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 665,
+    "ms": 868,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1517,18 +1560,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 109,
+    "ms": 216,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 386.9,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src387",
    "type": 0
@@ -1542,18 +1585,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 97,
+    "ms": 152,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 243.4,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src390",
    "type": 0
@@ -1567,12 +1610,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 709,
+    "ms": 957,
     "play": true,
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src378",
    "type": 0
   },
@@ -1581,16 +1630,23 @@
    "name": "360资源站采集接口",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-02",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 342,
+    "ms": 378,
     "play": true,
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 330.8,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src386",
    "type": 0
   },
@@ -1603,17 +1659,17 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 482,
+    "ms": 555,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "ok": true,
-    "fails": 0,
-    "note": "",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "list",
     "speed": 439.0
    },
    "key": "src332",
@@ -1628,12 +1684,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 1028,
+    "ms": 919,
     "play": true,
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src365",
    "type": 0
   },
@@ -1646,18 +1708,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 272,
+    "ms": 669,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 523.2,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src319",
    "type": 1
@@ -1671,18 +1733,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 896,
+    "ms": 827,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 96.1,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src346",
    "type": 1
@@ -1696,7 +1758,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 353,
+    "ms": 454,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -1723,12 +1785,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 221,
+    "ms": 367,
     "play": true,
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src389",
    "type": 0
   },
@@ -1740,10 +1808,10 @@
    "status": "excluded",
    "gh": {
     "checked": "2026-12-02",
-    "alive": false,
-    "ms": 517,
-    "play": false,
-    "count": 0,
+    "alive": true,
+    "ms": 535,
+    "play": true,
+    "count": 50,
     "count_server": null,
     "note": "超时/连接失败"
    },
@@ -1769,12 +1837,19 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 591,
+    "ms": 1238,
     "play": true,
     "count": 11,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 1.7,
+    "ok": true,
+    "fails": 0,
+    "note": ""
+   },
    "key": "src376",
    "type": 0
   },
@@ -1787,7 +1862,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 69,
+    "ms": 421,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1805,7 +1880,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 898,
+    "ms": 1042,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1831,7 +1906,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 197,
+    "ms": 521,
     "play": true,
     "count": 10,
     "count_server": null,
@@ -1851,7 +1926,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 76,
+    "ms": 151,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1876,12 +1951,11 @@
    "status": "excluded",
    "gh": {
     "checked": "2026-12-02",
-    "alive": false,
-    "ms": 607,
-    "play": false,
-    "count": 0,
-    "count_server": null,
-    "note": "超时/连接失败"
+    "alive": true,
+    "ms": 544,
+    "play": true,
+    "count": 50,
+    "count_server": null
    },
    "home": {
     "applied": "2026-11-30",
@@ -1904,7 +1978,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 403,
+    "ms": 545,
     "play": true,
     "count": 50,
     "count_server": null
@@ -1930,7 +2004,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 876,
+    "ms": 1063,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1944,21 +2018,22 @@
    "name": "🐝金鹰资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-02",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 175,
+    "ms": 253,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "ok": false,
-    "fails": 1,
-    "note": "download"
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": true,
+    "fails": 0,
+    "note": "",
+    "speed": 4.7
    },
    "key": "src477",
    "type": 1
@@ -1972,12 +2047,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 227,
+    "ms": 368,
     "play": true,
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "noseg2"
+   },
    "key": "src489",
    "type": 1
   },
@@ -1990,7 +2071,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 990,
+    "ms": 917,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2008,18 +2089,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 345,
+    "ms": 305,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 58.4,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "download"
    },
    "key": "src490",
    "type": 1
@@ -2033,18 +2114,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 231,
+    "ms": 419,
     "play": true,
     "count": 50,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 156.2,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src388",
    "type": 0
@@ -2058,7 +2139,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 1633,
+    "ms": 1918,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2076,18 +2157,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 230,
+    "ms": 206,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 504.5,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src494",
    "type": 1
@@ -2101,7 +2182,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 330,
+    "ms": 1021,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2128,18 +2209,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 228,
+    "ms": 391,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 578.0,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src395",
    "type": 1
@@ -2153,7 +2234,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 251,
+    "ms": 682,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2171,7 +2252,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 1181,
+    "ms": 1080,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2189,16 +2270,16 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 216,
+    "ms": 457,
     "play": true,
     "count": 20,
     "count_server": null,
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 566.3,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 340.5,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -2215,14 +2296,14 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 538,
+    "ms": 148,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 0.8,
     "ok": true,
     "fails": 0,
@@ -2240,7 +2321,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 486,
+    "ms": 468,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2266,15 +2347,15 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 196,
+    "ms": 409,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 0.9,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 0.8,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -2291,7 +2372,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 248,
+    "ms": 280,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2317,7 +2398,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 109,
+    "ms": 260,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2343,7 +2424,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 111,
+    "ms": 224,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2369,8 +2450,8 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 327,
-    "play": null,
+    "ms": 338,
+    "play": true,
     "count": 50,
     "count_server": null
    },
@@ -2395,7 +2476,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 564,
+    "ms": 170,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2409,24 +2490,26 @@
    "name": "[2149ms|金鹰] 🍎高清┃2K",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-02",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 533,
+    "ms": 410,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "src596",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-12-02"
   },
   "www.iqiyizyapi.com/api.php/provide/vod/at/xml": {
    "api": "https://www.iqiyizyapi.com/api.php/provide/vod/at/xml/",
@@ -2437,7 +2520,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 1764,
+    "ms": 2837,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -2457,7 +2540,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 1020,
+    "ms": 1173,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2475,15 +2558,15 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 167,
+    "ms": 255,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 265.7,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 133.2,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -2500,15 +2583,15 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 68,
+    "ms": 172,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 5.6,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 0.4,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -2525,8 +2608,8 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 294,
-    "play": null,
+    "ms": 386,
+    "play": true,
     "count": 50,
     "count_server": null,
     "note": "超时/连接失败"
@@ -2552,7 +2635,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 341,
+    "ms": 1033,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2578,7 +2661,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 623,
+    "ms": 853,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2596,7 +2679,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 335,
+    "ms": 372,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2622,12 +2705,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 240,
+    "ms": 411,
     "play": true,
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "noseg2"
+   },
    "key": "src555",
    "type": 0
   },
@@ -2640,7 +2729,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 434,
+    "ms": 699,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -2665,7 +2754,13 @@
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "noseg2"
+   },
    "key": "src561",
    "type": 0
   },
@@ -2678,15 +2773,15 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 181,
+    "ms": 216,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 279.2,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 130.3,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -2703,7 +2798,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 119,
+    "ms": 351,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2729,18 +2824,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 87,
+    "ms": 983,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 60.7,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "download"
    },
    "key": "src566",
    "type": 0
@@ -2754,7 +2849,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 191,
+    "ms": 295,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2780,12 +2875,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 164,
+    "ms": 380,
     "play": true,
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "list"
+   },
    "key": "src553",
    "type": 1
   },
@@ -2798,7 +2899,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 210,
+    "ms": 327,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -2825,7 +2926,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 1256,
+    "ms": 1536,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2843,7 +2944,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 940,
+    "ms": 1158,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2861,18 +2962,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 258,
+    "ms": 287,
     "play": true,
     "count": 50,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 160.3,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src511",
    "type": 1
@@ -2886,7 +2987,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 468,
+    "ms": 424,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2904,7 +3005,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 397,
+    "ms": 613,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2922,7 +3023,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 399,
+    "ms": 521,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2940,7 +3041,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 952,
+    "ms": 862,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2966,7 +3067,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 731,
+    "ms": 916,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2992,7 +3093,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 131,
+    "ms": 312,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -3014,7 +3115,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 205,
+    "ms": 145,
     "play": null,
     "count": 0,
     "count_server": null,
@@ -3042,7 +3143,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 222,
+    "ms": 140,
     "play": null,
     "count": 0,
     "count_server": null
@@ -3068,7 +3169,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 177,
+    "ms": 584,
     "play": null,
     "count": 20,
     "count_server": null
@@ -3104,7 +3205,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 291,
+    "ms": 596,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3140,12 +3241,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 194,
-    "play": null,
+    "ms": 364,
+    "play": true,
     "count": 20,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "noseg2"
+   },
    "key": "src593",
    "type": 1
   },
@@ -3154,21 +3261,22 @@
    "name": "[127ms|我的] 暴风资源2",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-02",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 481,
+    "ms": 518,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "ok": false,
-    "fails": 1,
-    "note": "m3u8"
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": true,
+    "fails": 0,
+    "note": "",
+    "speed": 686.5
    },
    "key": "src548",
    "type": 1
@@ -3182,7 +3290,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 646,
+    "ms": 1076,
     "play": true,
     "count": 50,
     "count_server": null,
@@ -3211,15 +3319,15 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 828,
+    "ms": 960,
     "play": true,
     "count": 20,
     "count_server": null,
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 1.6,
     "ok": true,
     "fails": 0,
@@ -3237,7 +3345,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 1196,
+    "ms": 2039,
     "play": null,
     "count": 0,
     "count_server": null,
@@ -3265,7 +3373,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 735,
+    "ms": 741,
     "play": true,
     "count": 30,
     "count_server": null,
@@ -3293,7 +3401,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 657,
+    "ms": 876,
     "play": null,
     "count": 0,
     "count_server": null
@@ -3319,7 +3427,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 580,
+    "ms": 379,
     "play": null,
     "count": 0,
     "count_server": null
@@ -3345,7 +3453,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 300,
+    "ms": 420,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3371,7 +3479,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 388,
+    "ms": 244,
     "play": null,
     "count": 0,
     "count_server": null
@@ -3397,7 +3505,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 638,
+    "ms": 756,
     "play": true,
     "count": 30,
     "count_server": null,
@@ -3425,7 +3533,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 1030,
+    "ms": 368,
     "play": null,
     "count": 0,
     "count_server": null,
@@ -3453,17 +3561,17 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 1642,
+    "ms": 1567,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "ok": true,
-    "fails": 0,
-    "note": "",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "m3u8",
     "speed": 465.3
    },
    "key": "src512",
@@ -3478,7 +3586,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 674,
+    "ms": 897,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3492,21 +3600,22 @@
    "name": "[1712ms|xn--6orr3pi6g9uu] 暴风┃资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-02",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 375,
+    "ms": 568,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "ok": false,
-    "fails": 1,
-    "note": "list"
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": true,
+    "fails": 0,
+    "note": "",
+    "speed": 373.6
    },
    "key": "src592",
    "type": 1
@@ -3520,7 +3629,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 740,
+    "ms": 1369,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -3540,15 +3649,15 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 205,
+    "ms": 282,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 292.9,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 489.5,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -3565,7 +3674,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 1271,
+    "ms": 935,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3583,7 +3692,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 887,
+    "ms": 947,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3601,7 +3710,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 1027,
+    "ms": 1235,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3619,7 +3728,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 895,
+    "ms": 1172,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3637,18 +3746,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 201,
+    "ms": 260,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 11.9,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "s49f59375",
    "type": 0
@@ -3668,12 +3777,12 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 72.8,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "src574",
    "type": 0
@@ -3687,15 +3796,15 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 163,
+    "ms": 330,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 256.8,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 73.4,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -3712,7 +3821,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 690,
+    "ms": 782,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3730,15 +3839,15 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 858,
+    "ms": 889,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 606.8,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 246.6,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -3755,7 +3864,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 752,
+    "ms": 890,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3781,15 +3890,15 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 772,
+    "ms": 1142,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 399.1,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 320.5,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -3806,19 +3915,19 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 1641,
+    "ms": 1964,
     "play": true,
     "count": 20,
     "count_server": null,
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 1509.2,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "srcX4",
    "type": 0
@@ -9614,7 +9723,7 @@
     "alive": false,
     "play": false,
     "count": 0,
-    "note": "内容非 XML/JSON"
+    "note": "超时/连接失败"
    },
    "home": {},
    "key": "src98",
@@ -9935,7 +10044,7 @@
     "play": null,
     "count": 20,
     "note": "超时/连接失败",
-    "ms": 2825,
+    "ms": 6420,
     "count_server": null
    },
    "home": {},
@@ -10412,17 +10521,17 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 453,
+    "ms": 533,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "ok": true,
-    "fails": 0,
-    "note": "",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "list",
     "speed": 319.2
    },
    "key": "番号资源",
@@ -10437,7 +10546,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 101,
+    "ms": 788,
     "play": true,
     "count": 20,
     "count_server": null
@@ -10455,7 +10564,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 221,
+    "ms": 452,
     "play": true,
     "count": 20,
     "count_server": null
@@ -10481,7 +10590,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 291,
+    "ms": 698,
     "play": true,
     "count": 11,
     "count_server": null
@@ -10499,7 +10608,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 580,
+    "ms": 869,
     "play": true,
     "count": 20,
     "count_server": null
@@ -10513,48 +10622,52 @@
    "name": "优质 | 采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-02",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 604,
+    "ms": 942,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "noplay"
    },
    "key": "优质",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:noplay",
+   "excluded_at": "2026-12-02"
   },
   "api.1080zyku.com/inc/api_mac10.php": {
    "api": "https://api.1080zyku.com/inc/api_mac10.php?ac=list",
    "name": "❤优质资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-02",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 520,
+    "ms": 381,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "ok": false,
-    "fails": 1,
+    "fails": 2,
     "note": "list"
    },
    "key": "csp_xml_优质",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-12-02"
   },
   "caiji.moduapi.cc/api.php/provide/vod": {
    "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
@@ -10565,18 +10678,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 178,
+    "ms": 459,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 727.9,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "魔都资源",
    "type": 1
@@ -10590,7 +10703,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 1387,
+    "ms": 952,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -10606,20 +10719,20 @@
    "name": "🍀｜360｜采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-02",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 521,
+    "ms": 432,
     "play": true,
     "count": 20,
     "count_server": null,
     "note": "超时/连接失败"
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 265.0,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 2101.5,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -10636,7 +10749,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 1189,
+    "ms": 999,
     "play": true,
     "count": 20,
     "count_server": null
@@ -10654,7 +10767,7 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 374,
+    "ms": 1348,
     "play": true,
     "count": 11,
     "count_server": null
@@ -10835,7 +10948,7 @@
     "play": null,
     "count": 0,
     "note": "ext 不可达",
-    "ms": 607,
+    "ms": 750,
     "count_server": null
    },
    "home": {},
@@ -13315,7 +13428,7 @@
     "play": true,
     "count": 20,
     "note": "JSON + 播放链接无效",
-    "ms": 595,
+    "ms": 760,
     "count_server": null
    },
    "home": {
@@ -13536,7 +13649,7 @@
    "name": "U酷影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "ok",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -13546,9 +13659,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 411.9,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 43.6,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -13645,18 +13758,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 214,
+    "ms": 319,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "speed": 622.4,
-    "ok": true,
-    "fails": 0,
-    "note": ""
+    "ok": false,
+    "fails": 1,
+    "note": "list"
    },
    "key": "红牛资源",
    "type": 1
@@ -13712,9 +13825,9 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 269.7,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 2020.4,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -14031,15 +14144,15 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 730,
+    "ms": 1843,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 2.9,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 2.7,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -14056,15 +14169,15 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 83,
+    "ms": 191,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
-    "speed": 383.0,
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "speed": 221.3,
     "ok": true,
     "fails": 0,
     "note": ""
@@ -14157,7 +14270,7 @@
    "name": "🔞黑料",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "status": "new",
+   "status": "excluded",
    "gh": {
     "checked": "2026-11-30",
     "alive": true,
@@ -14167,14 +14280,16 @@
     "count_server": null
    },
    "home": {
-    "applied": "2026-12-01",
-    "tested": "2026-11-30",
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
     "ok": false,
-    "fails": 1,
-    "note": "m3u8"
+    "fails": 2,
+    "note": "list"
    },
    "key": "黑料",
-   "type": 1
+   "type": 1,
+   "reason": "home-fail:list",
+   "excluded_at": "2026-12-02"
   },
   "hsckzy888.com/api.php/provide/vod/from/hsckm3u8/at/json": {
    "api": "https://hsckzy888.com/api.php/provide/vod/from/hsckm3u8/at/json",
@@ -14566,12 +14681,18 @@
    "gh": {
     "checked": "2026-12-02",
     "alive": true,
-    "ms": 153,
+    "ms": 329,
     "play": null,
     "count": 0,
     "count_server": null
    },
-   "home": {},
+   "home": {
+    "applied": "2026-12-02",
+    "tested": "2026-12-02",
+    "ok": false,
+    "fails": 1,
+    "note": "noplay"
+   },
    "key": "src599",
    "type": 3
   }
@@ -15125,6 +15246,13 @@
   "gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/ext/refs/heads/main/drpy2.min.js",
   "pan.vma.cc/pan/down.php/ec67b9045d393737f073d2c9365533f0.js",
   "hsckzy888.com/api.php/provide/vod/from/hsckm3u8/at/json",
-  "hsckzy888.com/api.php/provide/vod/from/hsckm3u8/at/xml"
+  "hsckzy888.com/api.php/provide/vod/from/hsckm3u8/at/xml",
+  "api.yzzy-api.com/inc/api_mac10.php",
+  "api.yyzy-tv.vip/inc/apijson.php",
+  "heiliaozyapi.com/api.php/provide/vod",
+  "cj.lziapi.com/api.php/provide/vod",
+  "caiji.maotaizy.cc/api.php/provide/vod",
+  "api.1080zyku.com/inc/apijson.php",
+  "api.1080zyku.com/inc/api_mac10.php"
  ]
 }

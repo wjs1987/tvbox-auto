@@ -4,7 +4,8 @@
 
 判定（与具体站点无关）：
 - 形态正常（xml / json）      → 坏计数清零；
-- 连接失败/5xx/超时           → 坏计数 +1（可能是网络抖动，连续 2 次才隐藏）；
+- 超时/连接被拒               → 坏计数 +1（可能是网络抖动，连续 2 次才隐藏）；
+- 域名解析失败(dns)/TLS 握手被重置(tls) → 确定性错误，一次就隐藏（每次必坏）；
 - HTML/空内容/类型不符        → 坏计数直接到阈值（确定性错误，一次就隐藏）。
 
 用法: python apply_probe.py latest.json home_probe.json probe_state.json
@@ -14,7 +15,10 @@ from pathlib import Path
 
 THRESHOLD = 2
 GOOD = {"xml", "json"}
-HARD_BAD = {"html", "empty", "json_on_xml", "xml_on_json", "unknown"}
+# 确定性坏（每次必坏，一次就隐藏）：返回了错的格式、空白、域名解析失败、TLS 握手被重置
+HARD_BAD = {"html", "empty", "json_on_xml", "xml_on_json", "unknown", "dns", "tls"}
+# 抖动型坏（连续 2 次才隐藏）：超时、连接被拒
+SOFT_BAD = {"timeout", "conn", "unreachable"}
 
 
 def key(api):

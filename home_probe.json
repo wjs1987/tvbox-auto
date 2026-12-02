@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:32:34+08:00",
+ "updated": "2026-12-03T01:14:20+08:00",
  "results": [
   {
    "api": "http://fhapi9.com/api.php/provide/vod/at/json",
@@ -546,12 +546,13 @@
    "size": 4000
   },
   {
-   "api": "https://bfzy2.tv/api.php/provide/vod/",
+   "api": "https://bfzy2.tv/api.php/provide/vod",
    "name": "暴风 资源",
    "type": 1,
-   "verdict": "unreachable",
+   "verdict": "dns",
    "code": 0,
-   "size": 0
+   "size": 0,
+   "detail": "解析到 1.1.1.1"
   },
   {
    "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
@@ -560,6 +561,16 @@
    "verdict": "unreachable",
    "code": 0,
    "size": 0
+  },
+  {
+   "api": "https://api.wsyzy.net/api.php/provide/vod",
+   "name": "裤佬丨采集",
+   "type": 1,
+   "verdict": "dns",
+   "code": 0,
+   "size": 0,
+   "detail": "解析到 1.1.1.1"
   }
- ]
+ ],
+ "source": "家宽体检（魔屏 192.168.31.87 与手机同一出口）"
 }

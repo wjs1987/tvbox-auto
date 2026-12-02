@@ -54,3 +54,11 @@ https://gh-proxy.com/https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/l
 - 软词（如「福利」）只裁分类，永不计入删站判定；「福利姬」仍算硬词。
 - 站名兜底只在分类完全抓不到时启用，分类能拿到就不看站名。
 - 分类抓不到、或闸门判 dead/unknown 的站，不进儿童版。
+
+**家宽可达性口径（2026-12-03 增补）**
+
+- 手机端首页体检 `phone/site_probe.py` 在请求前先做一次域名解析体检：解析失败、或解析到 1.1.1.1 / 0.0.0.0 / 127.x（不可能提供内容的地址）→ 判 `dns`，即"域名被污染/解析异常"，不用等超时去猜。
+- TLS 握手被重置 → 判 `tls`。
+- 判定阈值：`dns` / `tls` / 返回错格式（html、empty、json_on_xml、xml_on_json、unknown）属**确定性坏**，一次即 `hide`；`timeout` / `conn` 属抖动，连续 2 次才 `hide`。恢复正常后自动取消 hide。
+- 被 hide 的站仍在配置与数据里，只是客户端不露出，可随时恢复；不删站、不加站名黑名单。
+- 已知案例：`api.wsyzy.net`（裤佬丨采集）与 `bfzy2.tv`（暴风 资源）在家宽解析到 1.1.1.1，TLS 握手被重置，属于线路侧拦截，本地改 DNS 无效。

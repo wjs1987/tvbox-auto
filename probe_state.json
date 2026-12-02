@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:32:34+08:00",
+ "updated": "2026-12-03T01:14:20+08:00",
  "sites": {
   "https://360zyzz.com/api.php/provide/vod": {
    "bad": 0,
@@ -158,7 +158,7 @@
    "hidden": false
   },
   "https://api.yzzy-api.com/inc/api_mac10.php": {
-   "bad": 9,
+   "bad": 10,
    "hidden": true
   },
   "https://api.yyzy-tv.vip/inc/apijson.php": {
@@ -170,7 +170,7 @@
    "hidden": false
   },
   "https://bfzy2.tv/api.php/provide/vod": {
-   "bad": 9,
+   "bad": 2,
    "hidden": true
   },
   "https://hsckzy888.com/api.php/provide/vod/at/xml": {
@@ -184,6 +184,10 @@
   "https://360zy.com/api.php/provide/vod/?ac=list": {
    "bad": 0,
    "hidden": false
+  },
+  "https://api.wsyzy.net/api.php/provide/vod": {
+   "bad": 2,
+   "hidden": true
   }
  }
 }

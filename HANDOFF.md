@@ -7,11 +7,11 @@
 1. `build_live.py` → 抓 GitHub 上的 m3u 直播列表、归一化、分组、合并线路 → 写 `live.txt`
 2. `check_sources.py --auto --top 50` → 爬 `sources_pool.json` 里的 GitHub 配置清单（多仓递归一层）
    → 提取源 → 并发测活/测速/试播 → 过三道判定（结构闸门 / 观察区 / 排除名单）→ 排序取 50 → 写 `latest.json` + `report.md`
-3. Actions 自动提交；提交时用 `git pull --rebase -X ours` 重试 5 次防并发冲突
+3. Actions 自动提交；提交时用 `git pull --rebase -X theirs` 重试 5 次防并发冲突
 4. 收尾 purge jsDelivr 的 `latest.json` / `live.txt` 缓存
 
-定时：`.github/workflows/update.yml`，`cron: 0 19 * * *`（UTC）= 每天 03:00 北京时间；
-也可以手动 `workflow_dispatch`，或直接 push 触发。
+定时：`.github/workflows/update.yml`，`cron: 0 22 * * *`（UTC）= 每天 06:30 北京时间，仅作兜底
+（当天已有成功构建则 precheck 直接跳过）；主触发是手机 04:30 测速后 push，也可以手动 `workflow_dispatch`。
 
 ## 配置里是什么
 

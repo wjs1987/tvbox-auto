@@ -14,7 +14,7 @@
 | 种子配置 | `config/tv.json` | 参数沿用（ads 黑名单等）+ 兜底源 + 直播频道原料 |
 | 主流水线 | `check_sources.py` | 爬取 → 去重 → 测活/测速/试播 → 排序精选 → 写 `latest.json`、`report.md` |
 | 直播整理 | `build_live.py` | 抓 GitHub m3u → 归一化分组 → 多线路合并 → 写 `live.txt` |
-| 定时任务 | `.github/workflows/update.yml` | 每天 03:00 北京时间 + push 触发；跑完提交并 purge jsDelivr |
+| 定时任务 | `.github/workflows/update.yml` | 主触发为手机 04:30 push（小米自动任务 04:25 打开 Termux）；06:30 兜底，当天已成功则跳过；跑完提交并 purge jsDelivr |
 | 自托管 jar | `libs/*.png` | `spider.png`（全局 type3）、`pan_spider.png`（磁力站），jsDelivr 分发 |
 
 ## 客户端地址

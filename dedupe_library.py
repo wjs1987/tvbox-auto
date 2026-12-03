@@ -20,7 +20,13 @@
 import json
 import re
 import sys
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
+UA = "okhttp/3.12.0"
+PROBE_TIMEOUT = 8
+PROBE_WORKERS = 6
 
 JACCARD = 0.85
 MIN_SHARED = 8
@@ -48,6 +54,25 @@ def load_fingerprints(res_path: Path):
         if len(ids) >= MIN_SHARED:
             fps[canon(r.get("api"))] = ids
     return fps
+
+
+def probe_ids(api: str):
+    """手机还没回传指纹时，构建机自己抓一次首页 vod_id 兜底（手机数据优先）。"""
+    base = (api or "").strip().split("?")[0].rstrip("/")
+    base = re.sub(r"/at/xml.*$", "", base)
+    for u in (f"{base}?ac=list&pg=1", f"{base}?ac=detail&pg=1"):
+        try:
+            body = urllib.request.urlopen(
+                urllib.request.Request(u, headers={"User-Agent": UA}),
+                timeout=PROBE_TIMEOUT).read().decode("utf-8", "ignore")
+        except Exception:
+            continue
+        ids = re.findall(r'"vod_id"\s*:\s*"?(\d+)"?', body)[:20]
+        if not ids:
+            ids = re.findall(r"<id>(\d+)</id>", body)[:20]
+        if ids:
+            return {i for i in ids}
+    return set()
 
 
 def jac(a: set, b: set) -> float:
@@ -92,6 +117,25 @@ def main() -> int:
                         s["_speed"] = it.get("speed") or 0.0
         except Exception:
             pass
+
+    # 兜底探测：只对"当前可见但没有指纹"的站点补抓，避免全量请求拖慢构建
+    have = {canon(s.get("api")) for _, s, _ in cand}
+    todo = [s for s in sites
+            if s.get("hide") != 1
+            and (s.get("api") or "").strip().startswith("http")
+            and not (s.get("api") or "").startswith("csp_")
+            and s.get("type") != 3
+            and canon(s.get("api")) not in have]
+    probed = 0
+    if todo:
+        with ThreadPoolExecutor(max_workers=PROBE_WORKERS) as ex:
+            for s, ids in zip(todo, ex.map(lambda x: probe_ids(x.get("api")), todo)):
+                if len(ids) >= MIN_SHARED:
+                    cand.append((sites.index(s), s, ids))
+                    fps[canon(s.get("api"))] = ids
+                    probed += 1
+    if probed:
+        print(f"[同库] 构建机兜底补抓指纹 {probed} 个站（手机未回传的部分）")
 
     groups, used = [], set()
     for i, s, fp in cand:

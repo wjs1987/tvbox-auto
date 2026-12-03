@@ -2,13 +2,12 @@
   "spider": "http://oss4liview.moji.com/thd_file/2026/11/27/0213f017ffc1b0ffc289883771ca2c5a.jpg",
   "sites": [
     {
-      "key": "src481",
+      "key": "src517",
       "name": "魔都资源",
       "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "timeout": 15,
       "categories": [
         "国产动漫",
@@ -51,16 +50,13 @@
       ]
     },
     {
-      "id": "105",
       "key": "src353",
       "name": "天涯影视资源网采集接口",
-      "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
       "type": 0,
-      "ext": "",
-      "isActive": true,
+      "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15,
       "categories": [
         "动作片",
@@ -328,6 +324,44 @@
         "古装仙侠",
         "女频恋爱",
         "成长逆袭"
+      ]
+    },
+    {
+      "key": "src522",
+      "name": "大众资源",
+      "type": 0,
+      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/at/xml/",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15,
+      "categories": [
+        "综艺",
+        "动漫",
+        "剧情片",
+        "爱情片",
+        "喜剧片",
+        "恐怖片",
+        "科幻片",
+        "战争片",
+        "惊悚片",
+        "国产剧",
+        "港台剧",
+        "欧美剧",
+        "日剧",
+        "短剧",
+        "动画片",
+        "纪录片",
+        "韩剧",
+        "泰剧",
+        "国产动漫",
+        "日本动漫",
+        "欧美动漫",
+        "动作片",
+        "犯罪片",
+        "奇幻片",
+        "海外动漫",
+        "海外剧"
       ]
     }
   ],

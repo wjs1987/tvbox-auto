@@ -1,25 +1,13 @@
 {
- "updated": "2026-12-03T02:09:52+08:00",
- "active_total": 59,
+ "updated": "2026-12-03T02:39:08+08:00",
+ "active_total": 60,
  "new_total": 20,
  "items": [
   {
-   "name": "艾旦 | 采集",
-   "api": "https://www.lovedan.net/api.php/provide/vod/",
+   "name": "[335ms|我的] 鸭鸭资源2",
+   "api": "https://yayazy2.com/api.php/provide/vod/at/xml",
    "kind": "active",
-   "key": "艾旦"
-  },
-  {
-   "name": "[55ms|我] 荐片P2P",
-   "api": "https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js",
-   "kind": "active",
-   "key": "src599"
-  },
-  {
-   "name": "[1358ms|xn--6orr3pi6g9uu] ok┃资源",
-   "api": "https://okzyw.cc/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src593"
+   "key": "src571"
   },
   {
    "name": "[335ms|我的] 闪电资源",
@@ -28,10 +16,16 @@
    "key": "src565"
   },
   {
-   "name": "[335ms|我的] 鸭鸭资源2",
-   "api": "https://yayazy2.com/api.php/provide/vod/at/xml",
+   "name": "艾旦 | 采集",
+   "api": "https://www.lovedan.net/api.php/provide/vod/",
    "kind": "active",
-   "key": "src571"
+   "key": "艾旦"
+  },
+  {
+   "name": "[1358ms|xn--6orr3pi6g9uu] ok┃资源",
+   "api": "https://okzyw.cc/api.php/provide/vod/",
+   "kind": "active",
+   "key": "src593"
   },
   {
    "name": "[335ms|我的] 爱蛋资源",
@@ -52,10 +46,10 @@
    "key": "src492"
   },
   {
-   "name": "[498ms|123] 非凡影视",
-   "api": "https://ffzy5.tv/api.php/provide/vod/",
+   "name": "[55ms|我] 荐片P2P",
+   "api": "https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js",
    "kind": "active",
-   "key": "src578"
+   "key": "src599"
   },
   {
    "name": "[335ms|我的] 非凡资源",
@@ -64,10 +58,10 @@
    "key": "src561"
   },
   {
-   "name": "影视 | 非凡[直连]",
-   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "name": "[498ms|123] 非凡影视",
+   "api": "https://ffzy5.tv/api.php/provide/vod/",
    "kind": "active",
-   "key": "src226"
+   "key": "src578"
   },
   {
    "name": "[1358ms|xn--6orr3pi6g9uu] 速播┃资源",
@@ -76,16 +70,22 @@
    "key": "src591"
   },
   {
+   "name": "影视 | 非凡[直连]",
+   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "kind": "active",
+   "key": "src226"
+  },
+  {
    "name": "豪华资源网采集接口地址",
    "api": "https://hhzyapi.com/api.php/provide/vod/at/xml/",
    "kind": "active",
    "key": "src381"
   },
   {
-   "name": "🦊火狐采集",
+   "name": "🎥┃豪华┃资源",
    "api": "https://hhzyapi.com/api.php/provide/vod/",
    "kind": "active",
-   "key": "src115"
+   "key": "src27"
   },
   {
    "name": "速播",
@@ -262,6 +262,12 @@
    "key": "src500"
   },
   {
+   "name": "[93ms|apple] 天涯资源",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "kind": "active",
+   "key": "src525"
+  },
+  {
    "name": "天涯影视资源网采集接口",
    "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
    "kind": "active",
@@ -334,14 +340,14 @@
    "key": "s848c5b9f"
   },
   {
-   "name": "[498ms|123] 360资源",
+   "name": "[97ms|荐片] 🦚360┃采集",
    "api": "https://360zy.com/api.php/provide/vod/",
    "kind": "active",
-   "key": "src488"
+   "key": "src487"
   },
   {
-   "name": "🍀｜360｜采集",
-   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "name": "360资源",
+   "api": "https://360zy.com/api.php/provide/vod/at/json",
    "kind": "active",
    "key": "360资源"
   },
@@ -364,22 +370,16 @@
    "key": "src376"
   },
   {
-   "name": "[93ms|apple] 天涯资源",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "name": "🍀｜360｜采集",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
    "kind": "new",
-   "key": "src525"
+   "key": "360资源"
   },
   {
    "name": "U酷影视",
    "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/json",
    "kind": "new",
    "key": "U酷影视"
-  },
-  {
-   "name": "360资源",
-   "api": "https://360zy.com/api.php/provide/vod/at/json",
-   "kind": "new",
-   "key": "360资源"
   },
   {
    "name": "🎥┃红牛┃资源",
@@ -476,6 +476,12 @@
    "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
    "kind": "new",
    "key": "src552"
+  },
+  {
+   "name": "茅台资源站采集接口",
+   "api": "https://caiji.maotaizy.cc/api.php/provide/vod/at/xml/",
+   "kind": "new",
+   "key": "src358"
   }
  ]
 }

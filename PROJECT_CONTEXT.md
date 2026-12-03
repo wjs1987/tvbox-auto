@@ -62,3 +62,14 @@ https://gh-proxy.com/https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/l
 - 判定阈值：`dns` / `tls` / 返回错格式（html、empty、json_on_xml、xml_on_json、unknown）属**确定性坏**，一次即 `hide`；`timeout` / `conn` 属抖动，连续 2 次才 `hide`。恢复正常后自动取消 hide。
 - 被 hide 的站仍在配置与数据里，只是客户端不露出，可随时恢复；不删站、不加站名黑名单。
 - 已知案例：`api.wsyzy.net`（裤佬丨采集）与 `bfzy2.tv`（暴风 资源）在家宽解析到 1.1.1.1，TLS 握手被重置，属于线路侧拦截，本地改 DNS 无效。
+
+**可见性与排序口径（2026-12-03 修订，取代旧的“没数据就保持可见”）**
+
+- 唯一依据：手机家宽实测 `home_results.json`（全量）+ `home_speed_rank.json`（通过项）+ 首页体检 `home_probe.json`。
+- 匹配以**接口归一**为准：忽略协议、query(?ac=list)、尾斜杠、首尾空白。同一域名的同一类 `provide/vod` 接口，**整组全部达标**才允许按“同站”套用（取组内最低速度）；整组有快有慢视为不同站，不互相套用；key/名称不做兜底，杜绝 key 重名串台。
+- 判定：实测通过且 ≥ `SPEED_MIN`(80KB/s) → 可见并按速度从快到慢排；播放失败（`m3u8`/`noplay`/`noseg2`/`list`）或低于下限 → `hide`（可恢复）。
+- 新源宽限 `NEW_SITE_GRACE_DAYS`(1 天)：从没测到的先放行一天，到期仍无数据即 `hide`。
+- 历史数据有效期 `KEEP_OK_DAYS`(3 天)：通过记录过期即 `hide`，避免旧速度长期撑门面；实测文件本身不是当天时，整轮按历史口径处理、不做新判定。
+- 体检闸门（dns/tls/空白）已判死的站，速度再快也不复活，两道闸门互斥。
+- `csp_*`（jar/spider 功能源：网盘、直播、体育、短剧、磁力、DIY）手机脚本不可测 → 不参与速度闸门，保持可见，排在实测站之后。
+- `hide` 只是客户端不露出，站点与数据都保留，实测通过会自动恢复；不删站、不加站名黑名单。

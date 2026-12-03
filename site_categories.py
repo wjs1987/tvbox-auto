@@ -116,6 +116,41 @@ def fetch_parents(api: str):
     return {i for i in seen_t1 if i not in seen_t}
 
 
+def probe_totals(api: str, ids, workers: int = 4):
+    """直接问接口"这个分类有多少条"，返回 {id: total}；问不到的不返回（不据此判定）。
+
+    这是唯一可靠的“空分类”判据：父容器 id 查出来 total=0，个别父类（如短剧汇总）其实有货，
+    靠结构猜会误删，所以一律以接口返回的 total 为准。
+    """
+    base = strip_ac(api).rstrip("/")
+    urls = [f"{base}?ac=list&t={{t}}&pg=1"]
+    if "/at/xml" in base:
+        b2 = base[: base.rfind("/at/")].rstrip("/")
+        urls.append(f"{b2}/at/?ac=list&t={{t}}&pg=1")
+
+    def one(tid):
+        for u in urls:
+            try:
+                req = urllib.request.Request(u.format(t=tid), headers={"User-Agent": UA})
+                body = urllib.request.urlopen(req, timeout=TIMEOUT).read().decode("utf-8", "ignore")
+            except Exception:
+                continue
+            m = re.search(r'"total"\s*:\s*"?(\d+)"?', body)
+            if m:
+                return tid, int(m.group(1))
+        return tid, None
+
+    out = {}
+    ids = [i for i in ids if str(i).isdigit() or isinstance(i, int)]
+    if not ids:
+        return out
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        for tid, total in ex.map(one, ids):
+            if total is not None:
+                out[int(tid)] = total
+    return out
+
+
 def fetch(api: str):
     last = ""
     for url in variants(api):
@@ -134,6 +169,12 @@ def fetch(api: str):
             if cats:
                 if classes and not parents:
                     parents = fetch_parents(api)
+                if classes:
+                    # 以接口 total 为准剔除空分类：父容器/无影片的分类点进去就是空白 tab
+                    totals = probe_totals(api, [c["id"] for c in classes])
+                    empty = {i for i, t in totals.items() if t == 0}
+                    if len(empty) > 0 and len(classes) - len(empty) >= 2:
+                        parents = set(parents) | empty
                 return cats, True, "", src, classes, parents
             last = "no-class"
     return [], False, last, "", [], set()

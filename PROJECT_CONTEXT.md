@@ -43,7 +43,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/l
 **站内分类（所有站点通用）**
 
 - 名字与顺序**一律以接口真实 `class` 为准**，不用配置自带的 categories（旧配置常缺项/错序，会导致「点开分类一条都没有」）。
-- **剔除父类（容器类）**：凡是只被条目 `type_id_1` 引用、自己从不作为条目 `type_id` 出现的 id，点进去必然 0 条，属于无意义空 tab，不写进 categories。
+- **剔除空分类（以接口实测为准）**：抓完 class 后逐类问一次 `?ac=list&t=<id>&pg=1` 的 `total`，`total==0` 才是空 tab，才剔除。不能靠结构猜：有的接口条目不带 `type_id_1`（如 360资源ZZ），父类剔不掉；也有父类其实有货（360资源ZZ 的 `t=46 爽文短剧` = 28297 条），结构法会误删。
   判定方式：抓一页真实条目反推，不写死「电影/电视剧/综艺/动漫」这类具体 id。
 - 拿不到 `class` 的站点保持原样，不猜。
 
@@ -67,7 +67,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/l
 
 - 唯一依据：手机家宽实测 `home_results.json`（全量）+ `home_speed_rank.json`（通过项）+ 首页体检 `home_probe.json`。
 - 匹配以**接口归一**为准：忽略协议、query(?ac=list)、尾斜杠、首尾空白。同一域名的同一类 `provide/vod` 接口，**整组全部达标**才允许按“同站”套用（取组内最低速度）；整组有快有慢视为不同站，不互相套用；key/名称不做兜底，杜绝 key 重名串台。
-- 判定：实测通过且 ≥ `SPEED_MIN`(80KB/s) → 可见并按速度从快到慢排；播放失败（`m3u8`/`noplay`/`noseg2`/`list`）或低于下限 → `hide`（可恢复）。
+- 判定：实测通过且 ≥ `SPEED_MIN`(200KB/s，2026-12-03 由 80 上调：80 仍会卡) → 可见并按速度从快到慢排；播放失败（`m3u8`/`noplay`/`noseg2`/`list`）或低于下限 → `hide`（可恢复）。
 - 新源宽限 `NEW_SITE_GRACE_DAYS`(1 天)：从没测到的先放行一天，到期仍无数据即 `hide`。
 - 历史数据有效期 `KEEP_OK_DAYS`(3 天)：通过记录过期即 `hide`，避免旧速度长期撑门面；实测文件本身不是当天时，整轮按历史口径处理、不做新判定。
 - 体检闸门（dns/tls/空白）已判死的站，速度再快也不复活，两道闸门互斥。

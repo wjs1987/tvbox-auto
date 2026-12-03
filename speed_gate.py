@@ -17,7 +17,7 @@ import json, re, sys
 from datetime import date, datetime
 from pathlib import Path
 
-SPEED_MIN = 80.0          # KB/s；低于这个值实测基本是“点开转圈”
+SPEED_MIN = 200.0         # KB/s；低于这个值实测基本是“点开转圈”（2026-12-03 由 80 上调）
 NEW_SITE_GRACE_DAYS = 1   # 全新源宽限天数（当天还没轮到测，先放行一天）
 KEEP_OK_DAYS = 3          # 历史通过记录有效期（天），超过未复测即隐藏
 

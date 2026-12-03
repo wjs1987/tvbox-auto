@@ -1069,7 +1069,9 @@ def auto_mode(args):
             s = r.get("site") or {}
             cand.append({"name": s.get("name"), "api": s.get("api"), "key": s.get("key"),
                          "type": s.get("type"), "alive": True, "ms": r.get("ms"),
-                         "play": r.get("play"), "count": r.get("count")})
+                         "play": r.get("play"), "count": r.get("count"),
+                         # 构建机实测的视频分片下载速度（MB/s）：手机停摆时用它给长尾排序
+                         "cdn_speed": r.get("cdn_speed")})
         for r in dead_sites:
             s = r.get("site") or {}
             cand.append({"name": s.get("name"), "api": s.get("api"), "key": s.get("key"),

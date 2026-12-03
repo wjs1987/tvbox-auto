@@ -20,6 +20,8 @@ from pathlib import Path
 SPEED_MIN = 200.0         # KB/s；低于这个值实测基本是“点开转圈”（2026-12-03 由 80 上调）
 NEW_SITE_GRACE_DAYS = 1   # 全新源宽限天数（当天还没轮到测，先放行一天）
 KEEP_OK_DAYS = 3          # 历史通过记录有效期（天），超过未复测即隐藏
+STALL_DAYS = 2            # 手机回传超过这么多天没更新 -> 切兜底名单（头部锁手机前 N 名）
+LOCK_TOP_N = 8            # 兜底时锁定"最后一次手机实测"的前 N 名，不让位给构建机结果
 
 
 def canon(api):
@@ -105,6 +107,7 @@ def main():
     state_path = Path(sys.argv[3] if len(sys.argv) > 3 else "speed_state.json")
     res_path = Path(sys.argv[4] if len(sys.argv) > 4 else "home_results.json")
     probe_path = Path(sys.argv[5] if len(sys.argv) > 5 else "probe_state.json")
+    cand_path = Path(sys.argv[6] if len(sys.argv) > 6 else "candidates.json")
     if not cfg_path.exists():
         return 0
     cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
@@ -143,6 +146,69 @@ def main():
     fresh = days_since(mdate) == 0
     if not fresh:
         print("[速度] 实测数据不是今天的（%s），按历史口径处理，不做新判定" % mdate)
+
+    # ---------- 手机长期停摆：头部锁手机前 N 名，长尾按构建机实测填充 ----------
+    # 触发条件：手机回传数据超过 STALL_DAYS 天没更新（坏了/换机/忘了测）。
+    # 逻辑：家宽实测是最可靠的头部证据，短期内采集站不会集体失效，所以锁定不退；
+    # 长尾本来就该频繁换，用构建机（GitHub Actions）实测的视频分片下载速度排序填充，
+    # 保证榜单不空、不出现大面积死链。手机一恢复，当天就切回正常口径。
+    if days_since(mdate) >= STALL_DAYS:
+        cands = {}
+        if cand_path.exists():
+            try:
+                for r in (json.loads(cand_path.read_text(encoding="utf-8")).get("sites") or []):
+                    c = canon(r.get("api"))
+                    if c:
+                        cands[c] = r
+            except Exception:
+                cands = {}
+
+        def dead_by_crawl(c, s):
+            r = cands.get(c)
+            if not r:
+                return False                      # 构建机没抓到它的记录，不据此判死
+            if r.get("alive") is False:
+                return True
+            return r.get("play") is False
+
+        def cdn(c):
+            r = cands.get(c) or {}
+            v = r.get("cdn_speed")
+            return float(v) if isinstance(v, (int, float)) else -1.0
+
+        feat, locked, tail, dead = [], [], [], []
+        lock_ids = [c for c, sp in sorted(rank.items(), key=lambda x: -x[1]) if sp > 0][:LOCK_TOP_N]
+        lock_set = set(lock_ids)
+        for i, s in enumerate(cfg.get("sites") or []):
+            api = str(s.get("api") or "").strip()
+            c = canon(api)
+            if api.lower().startswith("csp_") or not api.lower().startswith("http") or int(s.get("type") or 0) == 3:
+                feat.append((1, i, s))
+                continue
+            if dead_by_crawl(c, s):
+                s["hide"] = 1
+                dead.append(s.get("name"))
+                continue
+            s.pop("hide", None)
+            if c in lock_set:
+                locked.append((-float(rank.get(c) or 0), i, s))
+            else:
+                tail.append((0 if cdn(c) >= 0 else 1, -cdn(c), i, s))
+        locked.sort(key=lambda x: (x[0], x[1]))
+        tail.sort(key=lambda x: (x[0], x[1], x[2]))
+        cfg["sites"] = ([x[2] for x in locked] + [x[3] for x in tail]
+                        + [x[2] for x in feat])
+        state["hidden"] = sorted({canon(x.get("api")) for x in cfg["sites"] if x.get("hide") == 1})
+        state["reason"] = {k: v for k, v in reason.items() if k in {canon(y.get("api")) for y in cfg["sites"]}}
+        state["updated"] = mdate
+        state_path.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+        cfg_path.write_text(json.dumps(cfg, ensure_ascii=False, indent=2), encoding="utf-8")
+        vis = [x for x in cfg["sites"] if x.get("hide") != 1]
+        print("[速度] 手机已 %d 天未回传（最后 %s）→ 兜底名单：锁手机前 %d 名（实际 %d）+ 构建机排序 %d + 功能源 %d，判死 %d，可见 %d"
+              % (days_since(mdate), mdate, LOCK_TOP_N, len(locked), len(tail), len(feat), len(dead), len(vis)))
+        for n in dead[:8]:
+            print("  [兜底判死]", n)
+        return 0
 
     # 体检闸门（dns/tls/空白）已经判死的站，速度再快也不复活，避免两道闸门互相打脸
     probed_dead = set()

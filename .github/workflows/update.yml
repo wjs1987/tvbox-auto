@@ -122,7 +122,7 @@ jobs:
       - name: Speed gate (fast first)
         # 口径：测过且通、>=80KB/s 才可见并按速度排序；播放失败/太慢 hide（可恢复）；
         # 新源给 1 天宽限；历史数据 3 天有效期；csp 功能源不参与测速
-        run: python speed_gate.py latest.json home_speed_rank.json speed_state.json home_results.json probe_state.json || true
+        run: python speed_gate.py latest.json home_speed_rank.json speed_state.json home_results.json probe_state.json candidates.json || true
 
       - name: Dedupe same-library entries
         # 同一个资源库挂多个接口/域名时（360资源ZZ 与 360资源站采集接口、天涯/魔都/暴风/大众/爱蛋 等），

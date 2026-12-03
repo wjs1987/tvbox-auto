@@ -2,12 +2,13 @@
   "spider": "http://oss4liview.moji.com/thd_file/2026/11/27/0213f017ffc1b0ffc289883771ca2c5a.jpg",
   "sites": [
     {
-      "key": "src517",
+      "key": "src481",
       "name": "魔都资源",
       "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15,
       "categories": [
         "国产动漫",
@@ -15,6 +16,7 @@
         "欧美动漫",
         "港台动漫",
         "动漫电影",
+        "电影",
         "动作片",
         "喜剧片",
         "爱情片",

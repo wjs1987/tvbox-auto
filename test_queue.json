@@ -1,13 +1,19 @@
 {
- "updated": "2026-12-03T02:57:12+08:00",
- "active_total": 58,
+ "updated": "2026-12-03T02:59:41+08:00",
+ "active_total": 59,
  "new_total": 20,
  "items": [
   {
-   "name": "[335ms|我的] 鸭鸭资源2",
-   "api": "https://yayazy2.com/api.php/provide/vod/at/xml",
+   "name": "[335ms|我的] 闪电资源",
+   "api": "https://shandianzy.com/api.php/provide/vod/at/xml",
    "kind": "active",
-   "key": "src571"
+   "key": "src565"
+  },
+  {
+   "name": "[55ms|我] 荐片P2P",
+   "api": "https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js",
+   "kind": "active",
+   "key": "艾旦"
   },
   {
    "name": "艾旦 | 采集",
@@ -16,40 +22,34 @@
    "key": "艾旦"
   },
   {
-   "name": "[335ms|我的] 爱蛋资源",
-   "api": "https://lovedan.net/api.php/provide/vod",
-   "kind": "active",
-   "key": "src557"
-  },
-  {
-   "name": "[335ms|我的] 闪电资源",
-   "api": "https://shandianzy.com/api.php/provide/vod/at/xml",
-   "kind": "active",
-   "key": "src565"
-  },
-  {
-   "name": "[476ms|直播] 👖裤佬丨采集",
-   "api": "https://api.wsyzy.net/api.php/provide/vod",
-   "kind": "active",
-   "key": "src492"
-  },
-  {
    "name": "[335ms|我的] 快车资源",
    "api": "https://caiji.kuaichezy.org/api.php/provide/vod/?ac=list",
    "kind": "active",
    "key": "src563"
   },
   {
-   "name": "[55ms|我] 荐片P2P",
-   "api": "https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js",
-   "kind": "active",
-   "key": "src599"
-  },
-  {
    "name": "[1358ms|xn--6orr3pi6g9uu] ok┃资源",
    "api": "https://okzyw.cc/api.php/provide/vod/",
    "kind": "active",
    "key": "src593"
+  },
+  {
+   "name": "[335ms|我的] 鸭鸭资源2",
+   "api": "https://yayazy2.com/api.php/provide/vod/at/xml",
+   "kind": "active",
+   "key": "src571"
+  },
+  {
+   "name": "[335ms|我的] 爱蛋资源",
+   "api": "https://lovedan.net/api.php/provide/vod",
+   "kind": "active",
+   "key": "src557"
+  },
+  {
+   "name": "[476ms|直播] 👖裤佬丨采集",
+   "api": "https://api.wsyzy.net/api.php/provide/vod",
+   "kind": "active",
+   "key": "src492"
   },
   {
    "name": "[335ms|我的] 非凡资源",
@@ -328,10 +328,10 @@
    "key": "s848c5b9f"
   },
   {
-   "name": "[97ms|荐片] 🦚360┃采集",
+   "name": "[498ms|123] 360资源",
    "api": "https://360zy.com/api.php/provide/vod/",
    "kind": "active",
-   "key": "src487"
+   "key": "src488"
   },
   {
    "name": "🍀｜360｜采集",
@@ -356,6 +356,12 @@
    "api": "http://api.ffzyapi.com/api.php/provide/vod/at/xml/",
    "kind": "new",
    "key": "src376"
+  },
+  {
+   "name": "[300ms|5] 非凡影视",
+   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
+   "kind": "new",
+   "key": "src552"
   },
   {
    "name": "U酷影视",
@@ -430,18 +436,6 @@
    "key": "src446"
   },
   {
-   "name": "天涯资源",
-   "api": "https://tyyszy.com/api.php/provide/vod/at/xml/",
-   "kind": "new",
-   "key": "src574"
-  },
-  {
-   "name": "玉兔资源",
-   "api": "https://apiyutu.com/api.php/provide/vod/",
-   "kind": "new",
-   "key": "src320"
-  },
-  {
    "name": "辣椒资源网采集接口",
    "api": "https://apilj.com/api.php/provide/vod/at/xml/",
    "kind": "new",
@@ -460,10 +454,16 @@
    "key": "src364"
   },
   {
-   "name": "[300ms|5] 非凡影视",
-   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
+   "name": "天涯资源",
+   "api": "https://tyyszy.com/api.php/provide/vod/at/xml/",
    "kind": "new",
-   "key": "src552"
+   "key": "src574"
+  },
+  {
+   "name": "玉兔资源",
+   "api": "https://apiyutu.com/api.php/provide/vod/",
+   "kind": "new",
+   "key": "src320"
   },
   {
    "name": "茅台资源站采集接口",

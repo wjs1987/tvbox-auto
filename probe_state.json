@@ -145,6 +145,10 @@
    "bad": 0,
    "hidden": false
   },
+  "https://360zy.com/api.php/seaxml/vod": {
+   "bad": 3,
+   "hidden": true
+  },
   "https://api.ukuapi88.com/api.php/provide/vod/?ac=list": {
    "bad": 0,
    "hidden": false
@@ -169,11 +173,23 @@
    "bad": 0,
    "hidden": false
   },
+  "https://360zy.com/api.php/provide/vod/?ac=list": {
+   "bad": 3,
+   "hidden": true
+  },
   "https://bfzy2.tv/api.php/provide/vod": {
    "bad": 2,
    "hidden": true
   },
+  "https://hhzyapi.com/api.php/provide/vod": {
+   "bad": 0,
+   "hidden": false
+  },
   "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list": {
+   "bad": 0,
+   "hidden": false
+  },
+  "https://www.mdzyapi.com/api.php/provide/vod": {
    "bad": 0,
    "hidden": false
   }

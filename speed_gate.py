@@ -33,6 +33,19 @@ def canon(api):
     return host + "/" + "/".join(s for s in path.split("/") if s)
 
 
+def strip_at(c):
+    """去掉尾部 at/xml 形态差异：修复步骤会把 type0 的 api 改写成 /at/xml/，而手机回传的是改动前的写法。"""
+    c = re.sub(r"/at/(xml|json|sea)?$", "", c)
+    return c.rstrip("/")
+
+
+def name_core(n):
+    """站名归一：去掉 [123ms|我的] 这类前缀标记和符号，只留中英文数字。"""
+    t = re.sub(r"^\[[^\]]*\]", "", str(n or ""))
+    t = re.sub(r"[^0-9A-Za-z\u4e00-\u9fff]", "", t)
+    return t
+
+
 def family(api):
     """同一域名的同一类采集接口（用于唯一性兜底匹配）。"""
     c = canon(api)
@@ -177,8 +190,40 @@ def main():
             return float(v) if isinstance(v, (int, float)) else -1.0
 
         feat, locked, tail, dead = [], [], [], []
-        lock_ids = [c for c, sp in sorted(rank.items(), key=lambda x: -x[1]) if sp > 0][:LOCK_TOP_N]
-        lock_set = set(lock_ids)
+        # 手机回传的 api 写法与配置里可能不同（修复步骤会把 type0 改写成 /at/xml/，
+        # 手机测的还是改动前的写法），锁定名额按三级匹配：canon 全等 → 去 at 尾部全等 → 站名包含
+        cfg_by_canon = {canon(s0.get("api")): s0 for s0 in (cfg.get("sites") or [])}
+        raw = []
+        try:
+            raw = json.loads(rank_path.read_text(encoding="utf-8")).get("rank") or []
+        except Exception:
+            raw = [{"api": a, "speed": sp} for a, sp in rank.items()]
+        raw = [x for x in raw if (x.get("speed") or 0) > 0]
+        raw.sort(key=lambda x: -(x.get("speed") or 0))
+        lock_set, used = set(), set()
+        for x in raw:
+            if len(lock_set) >= LOCK_TOP_N:
+                break
+            c = canon(x.get("api"))
+            hit = c if (c in cfg_by_canon and c not in used) else None
+            if not hit:
+                for c2 in cfg_by_canon:
+                    if c2 not in used and strip_at(c2) == strip_at(c):
+                        hit = c2
+                        break
+            if not hit:
+                rn = name_core(x.get("name"))
+                if rn:
+                    for c2, s2 in cfg_by_canon.items():
+                        if c2 in used:
+                            continue
+                        cn = name_core(s2.get("name"))
+                        if cn and (cn in rn or rn in cn):
+                            hit = c2
+                            break
+            if hit:
+                lock_set.add(hit)
+                used.add(hit)
         for i, s in enumerate(cfg.get("sites") or []):
             api = str(s.get("api") or "").strip()
             c = canon(api)

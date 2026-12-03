@@ -14,7 +14,16 @@
 用法: python speed_gate.py latest.json home_speed_rank.json speed_state.json [home_results.json]
 """
 import json, re, sys
-from datetime import date, datetime
+from datetime import datetime, timedelta, timezone
+
+# 业务时区固定 +08:00：GitHub Actions 运行器是 UTC，用 date.today() 会在北京时间
+# 00:00–08:00 之间把"今天刚回传的数据"判成昨天的数据（实测 06:50 那轮被误判成
+# 历史口径，今日实测放行从 21 掉到 2）。所有日期比较一律用手机回传的 +08:00 口径。
+CST = timezone(timedelta(hours=8))
+
+
+def _today():
+    return datetime.now(CST).date()
 from pathlib import Path
 
 SPEED_MIN = 200.0         # KB/s；低于这个值实测基本是“点开转圈”（2026-12-03 由 80 上调）
@@ -109,7 +118,7 @@ def load_results(path):
 
 def days_since(d):
     try:
-        return (date.today() - datetime.strptime(str(d)[:10], "%Y-%m-%d").date()).days
+        return (_today() - datetime.strptime(str(d)[:10], "%Y-%m-%d").date()).days
     except Exception:
         return 9999
 
@@ -154,7 +163,7 @@ def main():
     seen = dict(state.get("seen") or {})    # canon -> 首次见到日期
     okhist = dict(state.get("ok") or {})    # canon -> {"speed":x,"date":"YYYY-MM-DD"}
     reason = dict(state.get("reason") or {})
-    today = date.today().isoformat()
+    today = _today().isoformat()
     mdate = (dsize(rank_path) or dsize(res_path) or today)[:10]
     fresh = days_since(mdate) == 0
     if not fresh:

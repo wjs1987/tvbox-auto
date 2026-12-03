@@ -1,5 +1,121 @@
 {
- "updated": "2026-12-03T02:39:10+08:00",
- "groups": [],
- "hidden": []
+ "updated": "2026-12-03T02:42:47+08:00",
+ "groups": [
+  {
+   "kept": "360资源ZZ",
+   "members": [
+    "360资源ZZ",
+    "360资源站采集接口"
+   ]
+  },
+  {
+   "kept": "360 采集",
+   "members": [
+    "360 采集",
+    "360资源",
+    "360zy"
+   ]
+  },
+  {
+   "kept": "天涯影视资源网采集接口",
+   "members": [
+    "天涯影视资源网采集接口",
+    "天涯资源",
+    "天涯API"
+   ]
+  },
+  {
+   "kept": "魔都动漫资源采集网采集接口",
+   "members": [
+    "魔都动漫资源采集网采集接口",
+    "魔都资源"
+   ]
+  },
+  {
+   "kept": "暴风 资源",
+   "members": [
+    "暴风 资源",
+    "暴风资源2"
+   ]
+  },
+  {
+   "kept": "大众",
+   "members": [
+    "大众",
+    "大众资源"
+   ]
+  },
+  {
+   "kept": "爱蛋资源",
+   "members": [
+    "爱蛋资源",
+    "艾旦 采集"
+   ]
+  }
+ ],
+ "hidden": [
+  {
+   "name": "360资源站采集接口",
+   "api": "https://360zyzz.com/api.php/provide/vod/at/xml/",
+   "kept": "360资源ZZ",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "360资源",
+   "api": "https://360zy.com/api.php/provide/vod/at/xml/",
+   "kept": "360 采集",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "360zy",
+   "api": "https://360zy.com/api.php/provide/vod/from/360zy/at/xml/",
+   "kept": "360 采集",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "天涯资源",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "kept": "天涯影视资源网采集接口",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "天涯API",
+   "api": "https://tyyszyapi.com/api.php/provide/vod",
+   "kept": "天涯影视资源网采集接口",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "魔都资源",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "kept": "魔都动漫资源采集网采集接口",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "暴风资源2",
+   "api": "http://bf.xoxowin86cisyap.com/api.php/provide/vod/at/xml/",
+   "kept": "暴风 资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "大众资源",
+   "api": " https://cdn.dzzyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "大众",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "艾旦 采集",
+   "api": "https://www.lovedan.net/api.php/provide/vod/",
+   "kept": "爱蛋资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  }
+ ]
 }

@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T22:50:53+08:00",
+ "updated": "2026-12-03T23:17:04+08:00",
  "groups": [
   {
-   "kept": "深林",
+   "kept": "红牛资源",
    "members": [
-    "深林",
-    "森林资源"
+    "红牛资源",
+    "索尼资源"
    ]
   },
   {
@@ -23,11 +23,11 @@
    ]
   },
   {
-   "kept": "天涯资源",
+   "kept": "魔都 动漫",
    "members": [
-    "天涯资源",
-    "影视 天涯",
-    "天涯API"
+    "魔都 动漫",
+    "魔都资源",
+    "魔都动漫资源采集网采集接口"
    ]
   },
   {
@@ -38,28 +38,58 @@
    ]
   },
   {
-   "kept": "魔都 动漫",
+   "kept": "天涯资源",
    "members": [
-    "魔都 动漫",
-    "魔都资源"
+    "天涯资源",
+    "天涯API",
+    "天涯影视资源网采集接口"
+   ]
+  },
+  {
+   "kept": "黄色仓库",
+   "members": [
+    "黄色仓库",
+    "黄色仓库资源采集网采集接口"
+   ]
+  },
+  {
+   "kept": "豪华 资源",
+   "members": [
+    "豪华 资源",
+    "豪华资源网采集接口地址"
    ]
   },
   {
    "kept": "非凡资源",
    "members": [
     "非凡资源",
-    "影视 非凡[直连]",
+    "非凡资源2",
     "非凡影视"
+   ]
+  },
+  {
+   "kept": "暴风资源2",
+   "members": [
+    "暴风资源2",
+    "暴风影视"
+   ]
+  },
+  {
+   "kept": "U酷资源",
+   "members": [
+    "U酷资源",
+    "樱花资源",
+    "U酷影视"
    ]
   }
  ],
  "hidden": [
   {
-   "name": "森林资源",
-   "api": "https://slapibf.com/api.php/provide/vod/",
-   "kept": "深林",
-   "speed": 0.0,
-   "kept_speed": 679.6
+   "name": "索尼资源",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list",
+   "kept": "红牛资源",
+   "speed": 24.0,
+   "kept_speed": 623.1
   },
   {
    "name": "爱坤联盟资源网采集接口",
@@ -76,18 +106,18 @@
    "kept_speed": 340.5
   },
   {
-   "name": "影视 天涯",
-   "api": "http://tyyszy.com/api.php/provide/vod",
-   "kept": "天涯资源",
-   "speed": 115.0,
-   "kept_speed": 116.8
+   "name": "魔都资源",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
+   "kept": "魔都 动漫",
+   "speed": 0.5,
+   "kept_speed": 280.4
   },
   {
-   "name": "天涯API",
-   "api": "https://tyyszyapi.com/api.php/provide/vod",
-   "kept": "天涯资源",
-   "speed": 113.4,
-   "kept_speed": 116.8
+   "name": "魔都动漫资源采集网采集接口",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "魔都 动漫",
+   "speed": 0.0,
+   "kept_speed": 280.4
   },
   {
    "name": "奥斯卡资源API采集接口大全",
@@ -97,25 +127,67 @@
    "kept_speed": 154.7
   },
   {
-   "name": "魔都资源",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
-   "kept": "魔都 动漫",
-   "speed": 0.5,
-   "kept_speed": 280.4
+   "name": "天涯API",
+   "api": "https://tyyszyapi.com/api.php/provide/vod",
+   "kept": "天涯资源",
+   "speed": 113.4,
+   "kept_speed": 115.0
   },
   {
-   "name": "影视 非凡[直连]",
-   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "name": "天涯影视资源网采集接口",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "天涯资源",
+   "speed": 0.0,
+   "kept_speed": 115.0
+  },
+  {
+   "name": "黄色仓库资源采集网采集接口",
+   "api": "https://hsckzy888.com/api.php/provide/vod/at/xml/",
+   "kept": "黄色仓库",
+   "speed": 0.0,
+   "kept_speed": 4.2
+  },
+  {
+   "name": "豪华资源网采集接口地址",
+   "api": "https://hhzyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "豪华 资源",
+   "speed": 0.0,
+   "kept_speed": 2.5
+  },
+  {
+   "name": "非凡资源2",
+   "api": "http://ffzy5.tv/api.php/provide/vod",
    "kept": "非凡资源",
-   "speed": 1.7,
+   "speed": 0.5,
    "kept_speed": 2.2
   },
   {
    "name": "非凡影视",
-   "api": "http://ffzy5.tv/api.php/provide/vod/?ac=list",
+   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
    "kept": "非凡资源",
-   "speed": 0.5,
+   "speed": 0.0,
    "kept_speed": 2.2
+  },
+  {
+   "name": "暴风影视",
+   "api": "http://by.bfzyapi.com/api.php/provide/vod/at/xml",
+   "kept": "暴风资源2",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "樱花资源",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
+   "kept": "U酷资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "U酷影视",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
+   "kept": "U酷资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
   }
  ]
 }

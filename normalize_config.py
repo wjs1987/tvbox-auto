@@ -18,6 +18,18 @@ def main():
     data = json.loads(path.read_text(encoding="utf-8"))
     sites = data.get("sites") or []
 
+    # 0) 去掉 api / name / key 首尾空白（配置里偶有 " https://..." 这种写法，
+    #    带空格会让客户端解析失败，也会让下游类型判断把点播站误当功能源）
+    fixed = []
+    for s in sites:
+        for f in ("api", "name", "key"):
+            v = s.get(f)
+            if isinstance(v, str) and v != v.strip():
+                s[f] = v.strip()
+                fixed.append(s.get("name"))
+    if fixed:
+        print(f"[修正] 去首尾空白 {len(set(fixed))} 站：{sorted(set(fixed))}")
+
     # 1) 按 key 去重，保留 ext 更完整的一条
     best, order, dropped = {}, [], []
     for s in sites:

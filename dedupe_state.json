@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:47:14+08:00",
+ "updated": "2026-12-03T02:57:14+08:00",
  "groups": [
   {
    "kept": "360资源ZZ",
@@ -20,6 +20,7 @@
    "kept": "天涯影视资源网采集接口",
    "members": [
     "天涯影视资源网采集接口",
+    "天涯资源",
     "天涯API"
    ]
   },
@@ -64,6 +65,13 @@
    "name": "360zy",
    "api": "https://360zy.com/api.php/provide/vod/from/360zy/at/xml/",
    "kept": "360 采集",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "天涯资源",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "kept": "天涯影视资源网采集接口",
    "speed": 0.0,
    "kept_speed": 0.0
   },

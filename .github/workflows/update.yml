@@ -187,9 +187,13 @@ jobs:
             # （曾导致直播线路排序被旧顺序顶掉、实测失败线路残留）。
             for i in 1 2 3 4 5; do
               git pull --rebase -X theirs origin main -q || true
-              # rebase 可能把另一轮构建的文件混进来，推送前再核一次：
-              # 儿童版与主版不一致就拒绝推送（曾出现 kids 的 api 与 latest 不是同一快照）
-              python kids_parity.py latest.json kids.json || { echo "kids 与 latest 不是同一份配置，停止推送"; exit 1; }
+              # rebase 可能把另一轮构建的文件混进来（曾出现 kids 的 api/filterable 与 latest
+              # 不是同一快照，推送前 parity 闸门直接拦停整轮）。这里不再只检查，
+              # 而是用当前 latest.json 原地重建一次 kids.json，再校验、再提交，保证同源。
+              python make_kids.py latest.json kids.json categories.json site_gate.json \
+                && python kids_parity.py latest.json kids.json || { echo "kids 与 latest 不是同一份配置，停止推送"; exit 1; }
+              git add kids.json
+              git diff --cached --quiet || git commit --amend --no-edit -q
               git push origin main -q && exit 0
               git rebase --abort 2>/dev/null || true
               echo "第 $i 次推送失败，等待后重试"

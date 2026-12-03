@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:42:47+08:00",
+ "updated": "2026-12-03T02:47:14+08:00",
  "groups": [
   {
    "kept": "360资源ZZ",
@@ -20,7 +20,6 @@
    "kept": "天涯影视资源网采集接口",
    "members": [
     "天涯影视资源网采集接口",
-    "天涯资源",
     "天涯API"
    ]
   },
@@ -44,13 +43,6 @@
     "大众",
     "大众资源"
    ]
-  },
-  {
-   "kept": "爱蛋资源",
-   "members": [
-    "爱蛋资源",
-    "艾旦 采集"
-   ]
   }
  ],
  "hidden": [
@@ -63,7 +55,7 @@
   },
   {
    "name": "360资源",
-   "api": "https://360zy.com/api.php/provide/vod/at/xml/",
+   "api": "https://360zy.com/api.php/provide/vod/",
    "kept": "360 采集",
    "speed": 0.0,
    "kept_speed": 0.0
@@ -76,13 +68,6 @@
    "kept_speed": 0.0
   },
   {
-   "name": "天涯资源",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-   "kept": "天涯影视资源网采集接口",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
    "name": "天涯API",
    "api": "https://tyyszyapi.com/api.php/provide/vod",
    "kept": "天涯影视资源网采集接口",
@@ -91,7 +76,7 @@
   },
   {
    "name": "魔都资源",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
    "kept": "魔都动漫资源采集网采集接口",
    "speed": 0.0,
    "kept_speed": 0.0
@@ -107,13 +92,6 @@
    "name": "大众资源",
    "api": " https://cdn.dzzyapi.com/api.php/provide/vod/at/xml/",
    "kept": "大众",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "艾旦 采集",
-   "api": "https://www.lovedan.net/api.php/provide/vod/",
-   "kept": "爱蛋资源",
    "speed": 0.0,
    "kept_speed": 0.0
   }

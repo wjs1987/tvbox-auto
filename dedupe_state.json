@@ -1,43 +1,21 @@
 {
- "updated": "2026-12-03T02:59:44+08:00",
+ "updated": "2026-12-03T04:04:59+08:00",
  "groups": [
   {
-   "kept": "暴风 资源",
+   "kept": "暴风资源2",
    "members": [
-    "暴风 资源",
-    "暴风资源2"
-   ]
-  },
-  {
-   "kept": "天涯资源",
-   "members": [
-    "天涯资源",
-    "天涯API",
-    "天涯影视资源网采集接口"
+    "暴风资源2",
+    "暴风 资源"
    ]
   }
  ],
  "hidden": [
   {
-   "name": "暴风资源2",
-   "api": "http://bf.xoxowin86cisyap.com/api.php/provide/vod/at/xml/",
-   "kept": "暴风 资源",
+   "name": "暴风 资源",
+   "api": "https://bfzy2.tv/api.php/provide/vod/at/xml/",
+   "kept": "暴风资源2",
    "speed": 0.0,
-   "kept_speed": 456.5
-  },
-  {
-   "name": "天涯API",
-   "api": "https://tyyszyapi.com/api.php/provide/vod",
-   "kept": "天涯资源",
-   "speed": 279.0,
-   "kept_speed": 316.8
-  },
-  {
-   "name": "天涯影视资源网采集接口",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "天涯资源",
-   "speed": 0.0,
-   "kept_speed": 316.8
+   "kept_speed": 0.0
   }
  ]
 }

@@ -17,8 +17,15 @@
 用法: python fix_categories.py latest.json categories.json
 """
 import json
+import re
 import sys
 from pathlib import Path
+
+
+def host_of(api: str) -> str:
+    a = (api or "").strip()
+    m = re.match(r"https?://([^/]+)", a)
+    return (m.group(1) if m else "").lower()
 
 
 def main() -> int:
@@ -29,11 +36,25 @@ def main() -> int:
         print("[分类修正] 缺少 categories.json，跳过")
         return 0
     cm = json.loads(catp.read_text(encoding="utf-8")).get("sites") or {}
+    # 同一站的 api 写法常有多种（/from/xxx/、/at/xml/、?ac=list），按域名建索引兜底，
+    # 否则这些变体拿不到 class，主版会缺分类、儿童版也就没法按同一口径裁剪
+    by_host = {}
+    for a, info in cm.items():
+        h = host_of(a)
+        if not (h and info.get("classes")):
+            continue
+        cur = by_host.get(h)
+        # 同域名的多种写法里，取"剔除依据最全"的那份（父类/空类名单最长），再按 class 数
+        if cur is None or (len(info.get("parents") or []), len(info["classes"])) > \
+                (len(cur.get("parents") or []), len(cur["classes"])):
+            by_host[h] = info
 
     changed, kept, noinfo = [], 0, 0
     for s in latest.get("sites") or []:
         api = s.get("api") or ""
         info = cm.get(api) or {}
+        if not info.get("classes"):
+            info = by_host.get(host_of(api)) or info
         classes = info.get("classes") or []
         if not classes:
             noinfo += 1

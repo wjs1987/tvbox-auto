@@ -11,6 +11,9 @@
   2. 只有 1 个成人分类、其余正常 → 保留站点，写 categories 白名单只留正常分类；
   3. 没有成人分类 → 原样保留；
   4. 分类抓不到时，才退化成用站名兜底（只认番号/黑料/大奶/杏吧/黄色仓库这类明确成人名）。
+  5. 除内容过滤外，儿童版与主版规格必须一致：主版 hide=1 的站不进儿童版；
+     分类一律沿用主版已标准化的 categories（剔除空 tab 后的名单），categories.json
+     只用来判断成人比例；只做白名单裁剪，不重新排序、不复活空分类。
 开关 KIDS_MODE=trim（默认，单分类只过滤表头）/ drop（只要有成人分类就整站删）。
 准入（标准闸门 site_gate.json，第 4 个参数，缺省自动读取）：
   dead（结构不符/已下架）与 unknown（无法判定，如内置爬虫、type3 缺站点定义）→ 不进儿童版；
@@ -92,8 +95,13 @@ def main() -> int:
         if g in ("dead", "unknown"):
             dropped.append((s.get("name"), f"闸门:{g} {(gatemap.get(api) or {}).get('reason','')}"))
             continue
+        if s.get("hide"):
+            dropped.append((s.get("name"), "主版已隐藏(hide=1)"))
+            continue
         info = catmap.get(api) or {}
+        # 判定成人比例用接口全量分类；输出一律用主版已标准化的 categories
         cats = [str(c) for c in (info.get("cats") or s.get("categories") or [])]
+        base = [str(c) for c in (s.get("categories") or [])]   # 严格用主版名单，不自行补
         adult = [c for c in cats if is_adult_cat(c)]
         total = len(cats)
 
@@ -104,9 +112,13 @@ def main() -> int:
                          or (len(hard) >= 3 and ratio >= 0.25) or ratio >= 0.5):
                 dropped.append((s.get("name"), f"{len(hard)}/{total} 成人分类"))
                 continue
-            # 只有 1 个成人分类：保留站点，写白名单只留正常分类
+            # 只有 1 个成人分类：保留站点，写白名单只留正常分类（基于主版名单，保序）
+            if not base:
+                # 主版没有分类名单（配置本身没写），无法在不改规格的前提下裁掉成人 tab
+                dropped.append((s.get("name"), "主版无分类名单，无法裁剪成人分类"))
+                continue
             s = dict(s)
-            s["categories"] = [c for c in cats if not is_adult_cat(c)]
+            s["categories"] = [c for c in base if not is_adult_cat(c)]
             trimmed.append((s.get("name"), adult))
             kept.append(s)
             continue
@@ -122,6 +134,22 @@ def main() -> int:
 
     kids = dict(latest)
     kids["sites"] = kept
+    # 自检：儿童版不得出现 hide，分类必须是主版分类的子序列（只许删、不许加/换序）
+    lm = {x.get("api"): x for x in latest.get("sites") or []}
+    bad = 0
+    for x in kept:
+        l = lm.get(x.get("api")) or {}
+        if x.get("hide") or not l:
+            bad += 1
+            continue
+        ref = [str(c) for c in (l.get("categories") or [])]
+        sub = [str(c) for c in (x.get("categories") or [])]
+        it = iter(ref)
+        if not all(c in it for c in sub):
+            bad += 1
+            print(f"  [自检] {x.get('name')} 分类不是主版子序列")
+    if bad:
+        print(f"[kids] 自检不通过：{bad} 个站与主版规格不一致")
     dst.write_text(json.dumps(kids, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"[kids] 主站 {len(latest.get('sites') or [])} → 儿童版 {len(kept)}；整站隐藏 {len(dropped)}")
     for n, why in dropped:

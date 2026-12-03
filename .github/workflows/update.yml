@@ -144,6 +144,11 @@ jobs:
         # 儿童版：成人分类多的整站删；只有个别成人分类的保留站点、写 categories 白名单
         run: python make_kids.py latest.json kids.json categories.json site_gate.json
 
+      - name: Check kids parity
+        # 儿童版 = 主版规格 + 内容过滤：主版怎么排序、怎么隐藏、怎么剔空分类，儿童版必须同源。
+        # 两份不一致就直接失败，避免只改了一份配置就发出去。
+        run: python kids_parity.py latest.json kids.json
+
       - name: Merge live channels
         # 同名频道合并成一条，多线路用 # 串联（CCTV-1 只显示一个，卡了可切线路）
         run: python merge_live.py live.txt

@@ -73,3 +73,11 @@ https://gh-proxy.com/https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/l
 - 体检闸门（dns/tls/空白）已判死的站，速度再快也不复活，两道闸门互斥。
 - `csp_*`（jar/spider 功能源：网盘、直播、体育、短剧、磁力、DIY）手机脚本不可测 → 不参与速度闸门，保持可见，排在实测站之后。
 - `hide` 只是客户端不露出，站点与数据都保留，实测通过会自动恢复；不删站、不加站名黑名单。
+
+**双配置同源规则（2026-12-03，长期约束）**
+
+- `kids.json` 是 `latest.json` 的**同规格过滤版**：除内容过滤（删成人站 / 去掉成人分类）外，排序、可见性、分类标准化、接口归一、字段结构必须完全一致，不允许各改各的。
+- 生成顺序固定：`Crawl → Repair api → Normalize config → Apply probe → Speed gate → Fetch categories → Site gate → Fix categories(latest) → Make kids(读 latest 的 categories) → 校验同源`。
+- `make_kids.py` 只允许对主版 `categories` 做“删分类、删站”两种操作：不重排、不补分类、不复活已剔除的空分类；主版 `hide=1` 的站不进儿童版；主版没有分类名单的站无法安全裁剪 → 整站不进儿童版。
+- `kids_parity.py` 作为硬闸门挂在构建里，校验 hide、关键字段、分类子序列，不一致直接构建失败。
+- 以后任何新规则（新增字段、改排序、改闸门）都必须同时落到两份配置，并同步更新本节。

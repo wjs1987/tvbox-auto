@@ -186,7 +186,11 @@ jobs:
             # 所以这里必须用 -X theirs；用 -X ours 会把旧构建的 live.txt/latest.json 覆盖回来
             # （曾导致直播线路排序被旧顺序顶掉、实测失败线路残留）。
             for i in 1 2 3 4 5; do
-              git pull --rebase -X theirs origin main -q && git push origin main -q && exit 0
+              git pull --rebase -X theirs origin main -q || true
+              # rebase 可能把另一轮构建的文件混进来，推送前再核一次：
+              # 儿童版与主版不一致就拒绝推送（曾出现 kids 的 api 与 latest 不是同一快照）
+              python kids_parity.py latest.json kids.json || { echo "kids 与 latest 不是同一份配置，停止推送"; exit 1; }
+              git push origin main -q && exit 0
               git rebase --abort 2>/dev/null || true
               echo "第 $i 次推送失败，等待后重试"
               sleep 20

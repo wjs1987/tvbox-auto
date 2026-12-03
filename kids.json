@@ -2,13 +2,12 @@
   "spider": "http://oss4liview.moji.com/thd_file/2026/11/27/0213f017ffc1b0ffc289883771ca2c5a.jpg",
   "sites": [
     {
-      "key": "src481",
+      "key": "src517",
       "name": "魔都资源",
       "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "timeout": 15,
       "categories": [
         "国产动漫",
@@ -236,13 +235,16 @@
       ]
     },
     {
-      "key": "src488",
+      "id": "9",
+      "key": "src266",
       "name": "360资源",
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
+      "ext": "",
+      "isActive": true,
       "timeout": 15,
       "categories": [
         "动作片",

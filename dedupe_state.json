@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-03T12:37:33+08:00",
+ "updated": "2026-12-03T12:41:08+08:00",
  "groups": [
+  {
+   "kept": "360 采集",
+   "members": [
+    "360 采集",
+    "360资源"
+   ]
+  },
   {
    "kept": "360资源ZZ",
    "members": [
@@ -38,6 +45,13 @@
   }
  ],
  "hidden": [
+  {
+   "name": "360资源",
+   "api": "https://360zy.com/api.php/provide/vod/?ac=list",
+   "kept": "360 采集",
+   "speed": 1153.4,
+   "kept_speed": 1186.4
+  },
   {
    "name": "360资源站采集接口",
    "api": "https://360zyzz.com/api.php/provide/vod/at/xml/",

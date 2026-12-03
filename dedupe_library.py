@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""同库入口合并：同一个资源库挂在多个接口/域名上时，只留最快的一条，其余 hide。
+
+为什么需要：
+- 榜单前几名常被"同一个库的多个入口"占满（360资源ZZ / 360资源站采集接口 / 360采集 /
+  360资源 / 360zy 实测内容完全一样），等于浪费席位、把真正的差异站挤下去；
+- 但按域名词/站名去合并会误杀：api.ukuapi88.com 上同时挂着 U酷影视、U酷资源、樱花资源，
+  同域名不等于同内容。唯一可靠判据是**内容指纹**。
+
+口径（规则化，不写死任何站名）：
+1. 指纹 = 手机家宽测速时顺带回传的首页 20 个 vod_id（speed_par.sh 里 GET `ac=list` 的 BODY）；
+2. 两站指纹的 Jaccard 相似度 >= 0.85 且共同 id >= 8 → 判为同一库；
+3. 同库内只让**当前可见且速度最快**的那条留在榜上，其余 `hide=1`（可恢复、不删站）；
+4. 指纹缺失 → 不动它（宁可留着重复，也不误删差异站）；
+5. 每天重算，天然自愈：留下的那条哪天掉线被速度闸门隐藏，组内次快的当天就会顶上来。
+
+用法: python dedupe_library.py latest.json home_results.json home_speed_rank.json dedupe_state.json
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+JACCARD = 0.85
+MIN_SHARED = 8
+
+
+def canon(api: str) -> str:
+    a = (api or "").strip()
+    a = re.sub(r"^https?://", "", a)
+    a = a.split("#")[0].split("?")[0].rstrip("/")
+    return a
+
+
+def load_fingerprints(res_path: Path):
+    """{canon(api): set(ids)}，只收有 >=MIN_SHARED 个 id 的记录。"""
+    fps = {}
+    try:
+        data = json.loads(res_path.read_text(encoding="utf-8"))
+    except Exception:
+        return fps
+    for r in data.get("results") or []:
+        raw = str(r.get("ids") or "").strip().strip(",")
+        if not raw:
+            continue
+        ids = {x.strip() for x in raw.split(",") if x.strip().isdigit()}
+        if len(ids) >= MIN_SHARED:
+            fps[canon(r.get("api"))] = ids
+    return fps
+
+
+def jac(a: set, b: set) -> float:
+    inter = len(a & b)
+    if inter < MIN_SHARED:
+        return 0.0
+    return inter / float(len(a | b))
+
+
+def main() -> int:
+    src = Path(sys.argv[1] if len(sys.argv) > 1 else "latest.json")
+    res_path = Path(sys.argv[2] if len(sys.argv) > 2 else "home_results.json")
+    rank_path = Path(sys.argv[3] if len(sys.argv) > 3 else "home_speed_rank.json")
+    state_path = Path(sys.argv[4] if len(sys.argv) > 4 else "dedupe_state.json")
+    cfg = json.loads(src.read_text(encoding="utf-8"))
+    fps = load_fingerprints(res_path)
+
+    sites = cfg.get("sites") or []
+    # 逐站打分：可见的优先留，其次速度快的（速度来自 home_speed_rank / 状态里的记录）
+    cand = []
+    for i, s in enumerate(sites):
+        api = s.get("api") or ""
+        if not api.strip().startswith("http") or api.startswith("csp_"):
+            continue
+        if s.get("type") == 3:
+            continue
+        fp = fps.get(canon(api))
+        if fp:
+            cand.append((i, s, fp))
+
+    def speed_of(s):
+        v = s.get("_speed")
+        return v if isinstance(v, (int, float)) else 0.0
+
+    # 用 home_speed_rank 补速度（若存在）
+    if rank_path.exists():
+        try:
+            for it in (json.loads(rank_path.read_text(encoding="utf-8")).get("rank") or []):
+                c = canon(it.get("api"))
+                for _, s, _ in cand:
+                    if canon(s.get("api")) == c:
+                        s["_speed"] = it.get("speed") or 0.0
+        except Exception:
+            pass
+
+    groups, used = [], set()
+    for i, s, fp in cand:
+        if i in used:
+            continue
+        grp = [(i, s, fp)]
+        used.add(i)
+        for j, s2, fp2 in cand:
+            if j in used or i == j:
+                continue
+            if jac(fp, fp2) >= JACCARD:
+                grp.append((j, s2, fp2))
+                used.add(j)
+        if len(grp) > 1:
+            groups.append(grp)
+
+    kept, hidden, report = [], [], []
+    for grp in groups:
+        vis = [(s, speed_of(s)) for _, s, _ in grp if s.get("hide") != 1]
+        if len(vis) < 2:
+            continue        # 只有一条可见，没什么可合并的（其余本来就不露出）
+        vis.sort(key=lambda x: -x[1])
+        keep = vis[0][0]
+        kept.append({"name": keep.get("name"), "api": keep.get("api")})
+        names = [v[0].get("name") for v in vis]
+        for s, sp in vis[1:]:
+            s["hide"] = 1
+            hidden.append({"name": s.get("name"), "api": s.get("api"),
+                           "kept": keep.get("name"), "speed": sp,
+                           "kept_speed": vis[0][1]})
+        report.append({"kept": keep.get("name"), "members": names})
+
+    # 清掉临时字段，配置里不留脏数据
+    for s in sites:
+        s.pop("_speed", None)
+    src.write_text(json.dumps(cfg, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    now = False
+    try:
+        import time
+        now = time.strftime("%Y-%m-%dT%H:%M:%S+08:00")
+    except Exception:
+        now = ""
+    state_path.write_text(json.dumps(
+        {"updated": now, "groups": report, "hidden": hidden},
+        ensure_ascii=False, indent=1), encoding="utf-8")
+
+    print(f"[同库] 指纹站点 {len(cand)} 个，识别同库组 {len(report)} 组，隐藏重复入口 {len(hidden)} 个")
+    for g in report:
+        print(f"  [同库] 留 {g['kept']}，其余 {[n for n in g['members'] if n != g['kept']]} 隐藏")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -125,8 +125,10 @@ def main():
                 results[name] = {"ok": False, "speed": 0.0,
                                  "note": parts[2] if len(parts) > 2 else "fail"}
             else:
+                # 第 3 段是首页 20 个 vod_id（内容指纹），用于构建侧识别同一库的多个入口
+                ids = parts[2].strip().strip(",") if len(parts) > 2 else ""
                 try:
-                    results[name] = {"ok": True, "speed": float(val), "note": ""}
+                    results[name] = {"ok": True, "speed": float(val), "note": "", "ids": ids}
                 except ValueError:
                     results[name] = {"ok": False, "speed": 0.0, "note": "parse"}
 
@@ -135,7 +137,8 @@ def main():
         name, api = it.get("name") or "unnamed", it.get("api") or ""
         r = results.get(tag) or {"ok": False, "speed": 0.0, "note": "not-tested"}
         res.append({"name": name, "api": api, "ok": r["ok"],
-                    "speed": r["speed"], "note": r["note"]})
+                    "speed": r["speed"], "note": r["note"],
+                    "ids": r.get("ids") or ""})
         if r["ok"]:
             rank.append({"name": name, "api": api,
                          "key": it.get("key") or "", "speed": r["speed"]})

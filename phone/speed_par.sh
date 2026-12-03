@@ -101,7 +101,13 @@ test_one() {
   SPEED=$(curl -s -A "$UA" --max-time $((TIMEOUT+5)) -r 0-$CAP -o /dev/null -w '%{speed_download}' "$SEG" 2>/dev/null)
   if [ -n "$SPEED" ] && [ "$SPEED" != "0.000" ] && [ "$SPEED" != "0" ]; then
     KB=$(awk -v s="$SPEED" 'BEGIN{printf "%.1f", s/1024}')
-    echo "$NAME|$KB"
+    # 顺手回传首页 20 个 vod_id（内容指纹）：构建侧用它识别"同一库的多个入口"，
+    # 不同站共用上游库时 id 会一样，靠域名/站名判断会误杀，只有内容能作证。
+    IDS=$(echo "$BODY" | tr -d '\r' | grep -o '"vod_id"[[:space:]]*:[[:space:]]*[0-9]*' | head -20 | sed 's/.*:[[:space:]]*//' | sort -n | tr '\n' ',')
+    if [ -z "$IDS" ]; then
+      IDS=$(echo "$BODY" | tr -d '\r' | sed -n 's:.*<id>\([0-9]*\)</id>.*:\1:p' | head -20 | sort -n | tr '\n' ',')
+    fi
+    echo "$NAME|$KB|$IDS"
   else
     echo "$NAME|FAIL|download"
   fi

@@ -80,4 +80,11 @@ https://gh-proxy.com/https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/l
 - 生成顺序固定：`Crawl → Repair api → Normalize config → Apply probe → Speed gate → Fetch categories → Site gate → Fix categories(latest) → Make kids(读 latest 的 categories) → 校验同源`。
 - `make_kids.py` 只允许对主版 `categories` 做“删分类、删站”两种操作：不重排、不补分类、不复活已剔除的空分类；主版 `hide=1` 的站不进儿童版；主版没有分类名单的站无法安全裁剪 → 整站不进儿童版。
 - `kids_parity.py` 作为硬闸门挂在构建里，校验 hide、关键字段、分类子序列，不一致直接构建失败。
+
+**同库入口合并（2026-12-03）**
+
+- 现象：同一个资源库会以多个接口/域名出现在榜单里（`360资源ZZ` 与 `360资源站采集接口` 同为 `360zyzz.com`；`360 采集/360资源/360zy` 同为 `360zy.com` 的三种写法），内容、`vod_id`、分类完全一致，等于用多个席位占住榜前列。
+- 判据只能是**内容指纹**：手机测速时 `speed_par.sh` 顺手把首页 20 个 `vod_id` 写进 `home_results.json` 的 `ids` 字段；构建侧 `dedupe_library.py` 按 Jaccard ≥ 0.85 且共同 id ≥ 8 判同库。按域名/站名会误杀（`api.ukuapi88.com` 上同时挂着 U酷影视、U酷资源、樱花资源三个不同库）。
+- 处理：同库内只留“当前可见且最快”的一条，其余 `hide=1`（可恢复、不删站）；指纹缺失的站不动；每天重算，留下的那条掉线后组内次快当天自动顶上。
+- 顺序：`Speed gate → Dedupe same-library → Fetch categories → Site gate → Fix categories → Build kids → Check kids parity`，儿童版因此自动跟随。
 - 以后任何新规则（新增字段、改排序、改闸门）都必须同时落到两份配置，并同步更新本节。

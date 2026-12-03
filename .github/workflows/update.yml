@@ -124,6 +124,12 @@ jobs:
         # 新源给 1 天宽限；历史数据 3 天有效期；csp 功能源不参与测速
         run: python speed_gate.py latest.json home_speed_rank.json speed_state.json home_results.json probe_state.json || true
 
+      - name: Dedupe same-library entries
+        # 同一个资源库挂多个接口/域名时（360资源ZZ 与 360资源站采集接口、天涯/魔都/暴风/大众/爱蛋 等），
+        # 只让最快的那条留在榜上，其余 hide 可恢复。判据是手机回传的首页 vod_id 内容指纹，
+        # 不按站名/域名——api.ukuapi88.com 上就同时挂着 U酷、樱花几个不同库。
+        run: python dedupe_library.py latest.json home_results.json home_speed_rank.json dedupe_state.json
+
       - name: Fetch site categories
         # 配置里没有分类名，必须现场问接口（api?ac=list 的 class 字段）；
         # 拿到真实分类后 kids 版才能按分类判断，而不是靠站名猜
@@ -194,6 +200,6 @@ jobs:
         # jsDelivr 对 @main 分支有静态缓存（实测能落后 9~10 小时），配置更新后不主动刷新，
         # 用 jsDelivr 地址的客户端会拿到旧配置。
         run: |
-          for f in latest.json kids.json live.txt registry.json test_queue.json home_speed_rank.json site_gate.json; do
+          for f in latest.json kids.json live.txt registry.json test_queue.json home_speed_rank.json site_gate.json dedupe_state.json; do
             curl -fsS --max-time 20 "https://purge.jsdelivr.net/gh/WJS1987/tvbox-auto@main/$f" >/dev/null 2>&1 || true
           done

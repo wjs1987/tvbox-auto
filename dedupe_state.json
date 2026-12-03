@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-03T12:49:39+08:00",
+ "updated": "2026-12-03T22:22:04+08:00",
  "groups": [
   {
    "kept": "360 采集",
    "members": [
     "360 采集",
     "360资源"
-   ]
-  },
-  {
-   "kept": "360资源ZZ",
-   "members": [
-    "360资源ZZ",
-    "360资源站采集接口"
    ]
   },
   {
@@ -35,13 +28,6 @@
     "鸡坤 采集",
     "爱坤联盟资源网采集接口"
    ]
-  },
-  {
-   "kept": "大众",
-   "members": [
-    "大众",
-    "大众资源"
-   ]
   }
  ],
  "hidden": [
@@ -51,13 +37,6 @@
    "kept": "360 采集",
    "speed": 1153.4,
    "kept_speed": 1186.4
-  },
-  {
-   "name": "360资源站采集接口",
-   "api": "https://360zyzz.com/api.php/provide/vod/at/xml/",
-   "kept": "360资源ZZ",
-   "speed": 0.0,
-   "kept_speed": 1163.5
   },
   {
    "name": "森林资源",
@@ -79,13 +58,6 @@
    "kept": "鸡坤 采集",
    "speed": 0.0,
    "kept_speed": 229.9
-  },
-  {
-   "name": "大众资源",
-   "api": "https://cdn.dzzyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "大众",
-   "speed": 0.0,
-   "kept_speed": 211.3
   }
  ]
 }

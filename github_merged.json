@@ -2,6 +2,23 @@
  "name": "GitHub累计发现",
  "sites": [
   {
+   "key": "豆瓣",
+   "name": "豆瓣 • 首页",
+   "type": 3,
+   "api": "csp_Douban",
+   "searchable": 0,
+   "_gh_seen": "2026-12-04"
+  },
+  {
+   "key": "CI演示",
+   "name": "CI演示",
+   "type": 1,
+   "api": "http://127.0.0.1:8099/api.php/provide/vod/",
+   "_gh_key": "127.0.0.1:8099/api.php/provide/vod",
+   "_gh_added": "2026-12-04",
+   "_gh_seen": "2026-12-04"
+  },
+  {
    "key": "哔哩合集",
    "name": "哔哩 • 合集",
    "type": 3,
@@ -1834,14 +1851,6 @@
    "type": 3,
    "_gh_key": "./js/jiujiuliu.js",
    "_gh_added": "2026-11-30",
-   "_gh_seen": "2026-11-30"
-  },
-  {
-   "key": "豆瓣",
-   "name": "豆瓣 • 首页",
-   "type": 3,
-   "api": "csp_Douban",
-   "searchable": 0,
    "_gh_seen": "2026-11-30"
   },
   {
@@ -9442,17 +9451,6 @@
    "searchable": 1,
    "changeable": 1,
    "_gh_key": "csp_wexxpgtvguard",
-   "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-11-29"
-  },
-  {
-   "key": "Wexshandian",
-   "name": "🌺闪电┃秒播🌺",
-   "type": 3,
-   "api": "csp_WexshandianGuard",
-   "searchable": 1,
-   "changeable": 1,
-   "_gh_key": "csp_wexshandianguard",
    "_gh_added": "2026-11-29",
    "_gh_seen": "2026-11-29"
   }

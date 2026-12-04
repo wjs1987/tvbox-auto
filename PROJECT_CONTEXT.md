@@ -103,16 +103,19 @@ https://gh-proxy.com/https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/l
 
 - 结论：小米「自动任务 → 打开应用」在**息屏锁屏下不可能**驱动 Termux 跑脚本。实测 20:10 触发日志：`NewAutoTask: performOperation: com.termux` → Activity `Displayed ... +371ms` → **20 毫秒内被 `STOP_ACTIVITY_ITEM` + `performDestroy` 销毁**，终端会话没建立，`~/.bashrc` 未执行（`~/.bashrc_run.log` 无对应记录）。此前"偶尔能跑"都是"人开过一次 Termux"造成的假象，不是自动任务生效。
 - 现行方案：走 Android **JobScheduler**。Termux 内装 `termux-api` 包（提供 `termux-job-scheduler` 命令），配套装 **Termux:API**（GitHub 版，与 Termux 同签名）。
-- 注册命令（Termux 内执行，job id 固定 1030，周期 15 分钟、重启后仍保留）：
-  `termux-job-scheduler -s $HOME/job_guard.sh --job-id 1030 --period-ms 900000 --persisted true`
+- 注册命令（Termux 内执行，job id 固定 1030，周期 15 分钟、重启后仍保留，**必须带 `--network none`**）：
+  `termux-job-scheduler -s $HOME/job_guard.sh --job-id 1030 --period-ms 900000 --network none --persisted true`
+- 为什么必须 `--network none`（2026-12-04 实测）：默认注册会带上 NET 约束，而熄屏后 Wi-Fi 会被系统掐掉几分钟，约束不满足任务就一直 `READY` 不跑（实测 22:02–22:34 全程未执行）。改成无网络约束后，等网这件事交给 `job_guard.sh` 自己轮询（每 30 秒探一次 `https://api.github.com`，最多等 10 分钟）。
 - `job_guard.sh` 只做判断、不做重活：当前是否落在 **00:30–07:59** 窗口、`.speed_ok` 是否已是今天、`auto_speed.sh` 是否已在跑；三者都满足才 `nohup` 起测速并立即返回。非窗口时间毫秒级退出，不耗电。
 - 三条前置条件（缺任一条，任务会被系统静默取消，日志里查不到报错）：
   1. `Termux:API` 装完必须**启动一次**，否则包保持 `stopped=true`，系统会取消它挂载的全部 Job（2026-12-04 20:47「任务凭空消失」即此因）。
   2. `com.termux.api` 要进 deviceidle 白名单：`cmd deviceidle whitelist +com.termux.api`（`com.termux` 本就在名单里）。
   3. 系统省电设置里不要对 `com.termux` / `com.termux.api` 做「限制后台」。
-  4. 把 `com.termux.api` 的待机桶设为 ACTIVE：`am set-standby-bucket com.termux.api active`。不改这条，MIUI 会在后台把它的 Job 冻结清掉——2026-12-04 21:01 第二次「job 1030 凭空消失」（`stopped=false`、进程存活，非 force-stop）就是 MIUI 冻结所致，`dumpsys jobscheduler` 里只剩一条 `Frozen status uid: 10287 id:1030` 线索。
+  4. **MIUI 省电策略里把「Termux」和「Termux:API」都设成「无限制」**，并允许自启动/后台运行。MIUI 的 `SmartPower` 一旦强停这两个 App，它挂的全部 Job 会被系统静默取消（2026-12-04 22:37 两个 job 在 15 秒内同时消失即此因），日志里查不到任何报错。
+  5. 把 `com.termux.api` 的待机桶设为 ACTIVE：`am set-standby-bucket com.termux.api active`。不改这条，MIUI 会在后台把它的 Job 冻结清掉——2026-12-04 21:01 第二次「job 1030 凭空消失」（`stopped=false`、进程存活，非 force-stop）就是 MIUI 冻结所致，`dumpsys jobscheduler` 里只剩一条 `Frozen status uid: 10287 id:1030` 线索。
 - 实测证据（2026-12-04）：亮屏 20:31:01 执行；**锁屏灭屏** 20:50:39 执行（当时 `mWakefulness=Dozing`）；**强制深度休眠**（`mState=IDLE`）20:51:47 登记、20:51:51 执行，延迟 4 秒。
 - 心跳与自愈（2026-12-04 追加）：`job_guard.sh` 每次被拉起都往 `~/job_guard.log` 写一行 `tick H=.. M=.. ok=..`，这就是"JobScheduler 到底有没有在跑"的唯一硬证据；同时脚本每小时最多重登记一次 job 1030（用 `~/.job_reg_stamp` 限流，避免反复登记形成 20 秒一轮的死循环），MIUI 把 job 清掉后链条能自己接回来。日志超过 200KB 自动截到末 500 行。
+- 长进程必须持唤醒锁（2026-12-04 实测）：锁屏后 MIUI 会把 `com.termux` 进程冻死/清掉（`ActivityManager: Killing com.termux (adj 701): clean_up_mem`），`nohup` 起的长任务在锁屏后 1 分钟内就停（干跑只写出 `beat=1` 就断）。`job_guard.sh` 在拉起前先 `termux-wake-lock`（实测能拿到 `PARTIAL_WAKE_LOCK termux:service-wakelock`，设备不进深度休眠），`auto_speed.sh` 自己收尾时 `termux-wake-unlock`。
 - 执行时长：JobScheduler 只负责"点火"，测速本体是 `nohup` 起的长进程（20–30 分钟），靠 `termux-wake-lock` + 白名单存活。
 - 三重保险：① JobScheduler 每 15 分钟自检（主）；② 人打开 Termux 时 `.bashrc` 在窗口内补跑（辅）；③ GitHub Actions 06:30 兜底（当天已成功则跳过）。
 - 换机 / 重装 Termux 后的恢复顺序：装 Termux → `apt install termux-api` → 装并**启动一次** Termux:API → `cmd deviceidle whitelist +com.termux.api` → `am set-standby-bucket com.termux.api active` → 注册 job 1030 → 次日看 `~/job_guard.log` 有没有连续的 `tick` 行、有没有 `guard_trigger`。

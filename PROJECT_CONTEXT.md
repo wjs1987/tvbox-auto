@@ -110,7 +110,9 @@ https://gh-proxy.com/https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/l
   1. `Termux:API` 装完必须**启动一次**，否则包保持 `stopped=true`，系统会取消它挂载的全部 Job（2026-12-04 20:47「任务凭空消失」即此因）。
   2. `com.termux.api` 要进 deviceidle 白名单：`cmd deviceidle whitelist +com.termux.api`（`com.termux` 本就在名单里）。
   3. 系统省电设置里不要对 `com.termux` / `com.termux.api` 做「限制后台」。
+  4. 把 `com.termux.api` 的待机桶设为 ACTIVE：`am set-standby-bucket com.termux.api active`。不改这条，MIUI 会在后台把它的 Job 冻结清掉——2026-12-04 21:01 第二次「job 1030 凭空消失」（`stopped=false`、进程存活，非 force-stop）就是 MIUI 冻结所致，`dumpsys jobscheduler` 里只剩一条 `Frozen status uid: 10287 id:1030` 线索。
 - 实测证据（2026-12-04）：亮屏 20:31:01 执行；**锁屏灭屏** 20:50:39 执行（当时 `mWakefulness=Dozing`）；**强制深度休眠**（`mState=IDLE`）20:51:47 登记、20:51:51 执行，延迟 4 秒。
+- 心跳与自愈（2026-12-04 追加）：`job_guard.sh` 每次被拉起都往 `~/job_guard.log` 写一行 `tick H=.. M=.. ok=..`，这就是"JobScheduler 到底有没有在跑"的唯一硬证据；同时脚本每小时最多重登记一次 job 1030（用 `~/.job_reg_stamp` 限流，避免反复登记形成 20 秒一轮的死循环），MIUI 把 job 清掉后链条能自己接回来。日志超过 200KB 自动截到末 500 行。
 - 执行时长：JobScheduler 只负责"点火"，测速本体是 `nohup` 起的长进程（20–30 分钟），靠 `termux-wake-lock` + 白名单存活。
 - 三重保险：① JobScheduler 每 15 分钟自检（主）；② 人打开 Termux 时 `.bashrc` 在窗口内补跑（辅）；③ GitHub Actions 06:30 兜底（当天已成功则跳过）。
-- 换机 / 重装 Termux 后的恢复顺序：装 Termux → `apt install termux-api` → 装并**启动一次** Termux:API → `cmd deviceidle whitelist +com.termux.api` → 注册 job 1030 → 次日看 `~/job_guard.log` 是否有 `guard_trigger`。
+- 换机 / 重装 Termux 后的恢复顺序：装 Termux → `apt install termux-api` → 装并**启动一次** Termux:API → `cmd deviceidle whitelist +com.termux.api` → `am set-standby-bucket com.termux.api active` → 注册 job 1030 → 次日看 `~/job_guard.log` 有没有连续的 `tick` 行、有没有 `guard_trigger`。

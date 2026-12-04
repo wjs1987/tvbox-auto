@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:05:48+08:00",
+ "updated": "2026-12-04T23:47:13+08:00",
  "groups": [
   {
    "kept": "红牛资源",
@@ -23,9 +23,9 @@
    ]
   },
   {
-   "kept": "影视 天涯",
+   "kept": "天涯资源",
    "members": [
-    "影视 天涯",
+    "天涯资源",
     "天涯API"
    ]
   },
@@ -37,10 +37,10 @@
    ]
   },
   {
-   "kept": "天涯资源",
+   "kept": "暴风资源2",
    "members": [
-    "天涯资源",
-    "天涯影视资源网采集接口"
+    "暴风资源2",
+    "暴风影视"
    ]
   },
   {
@@ -77,21 +77,21 @@
   {
    "name": "天涯API",
    "api": "https://tyyszyapi.com/api.php/provide/vod",
-   "kept": "影视 天涯",
+   "kept": "天涯资源",
    "speed": 113.4,
    "kept_speed": 115.0
   },
   {
    "name": "非凡资源2",
-   "api": "http://ffzy5.tv/api.php/provide/vod",
+   "api": "https://ffzy5.tv/api.php/provide/vod/",
    "kept": "影视 非凡[直连]",
    "speed": 0.5,
    "kept_speed": 1.7
   },
   {
-   "name": "天涯影视资源网采集接口",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "天涯资源",
+   "name": "暴风影视",
+   "api": "http://by.bfzyapi.com/api.php/provide/vod/at/xml",
+   "kept": "暴风资源2",
    "speed": 0.0,
    "kept_speed": 0.0
   },

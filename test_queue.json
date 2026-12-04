@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-04T17:05:42+08:00",
+ "updated": "2026-12-04T23:47:09+08:00",
  "active_total": 52,
  "new_total": 20,
  "items": [
+  {
+   "name": "[298ms|5] 暴风影视",
+   "api": "http://by.bfzyapi.com/api.php/provide/vod/at/xml",
+   "kind": "active",
+   "key": "src562"
+  },
   {
    "name": "9号资源",
    "api": "http://fhapi9.com/api.php/provide/vod/at/xml/",
@@ -10,10 +16,10 @@
    "key": "src118"
   },
   {
-   "name": "[106ms|荐片] 🦚360┃采集",
+   "name": "[506ms|123] 360资源",
    "api": "https://360zy.com/api.php/provide/vod/",
    "kind": "active",
-   "key": "src491"
+   "key": "src490"
   },
   {
    "name": "[506ms|123] 非凡影视",
@@ -52,16 +58,16 @@
    "key": "src501"
   },
   {
-   "name": "🦊火狐采集",
-   "api": "https://hhzyapi.com/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src115"
-  },
-  {
    "name": "豪华资源网采集接口地址",
    "api": "https://hhzyapi.com/api.php/provide/vod/at/xml/",
    "kind": "active",
    "key": "src384"
+  },
+  {
+   "name": "🎥┃豪华┃资源",
+   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "kind": "active",
+   "key": "src27"
   },
   {
    "name": "速播",
@@ -298,12 +304,6 @@
    "key": "番号资源"
   },
   {
-   "name": "天涯资源",
-   "api": "https://tyyszy.com/api.php/provide/vod/at/xml/",
-   "kind": "active",
-   "key": "src574"
-  },
-  {
    "name": "360资源站采集接口",
    "api": "https://360zyzz.com/api.php/provide/vod/at/xml/",
    "kind": "active",
@@ -332,6 +332,12 @@
    "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
    "kind": "new",
    "key": "src529"
+  },
+  {
+   "name": "天涯资源",
+   "api": "https://tyyszy.com/api.php/provide/vod/at/xml/",
+   "kind": "new",
+   "key": "src574"
   },
   {
    "name": "🍀｜360｜采集",
@@ -428,12 +434,6 @@
    "api": "https://api.yzzy-api.com/inc/api.php",
    "kind": "new",
    "key": "src553"
-  },
-  {
-   "name": "[298ms|5] 暴风影视",
-   "api": "http://by.bfzyapi.com/api.php/provide/vod/at/xml",
-   "kind": "new",
-   "key": "src562"
   }
  ]
 }

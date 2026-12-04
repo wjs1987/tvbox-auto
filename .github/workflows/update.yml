@@ -2,7 +2,7 @@ name: Auto Update TV Config
 
 on:
   schedule:
-    # UTC 22:00 = 北京时间 06:30。这一轮只是"兜底"，放在手机 04:30 回传之后：
+    # UTC 22:00 = 北京时间 06:30。这一轮只是"兜底"，放在手机 00:30 回传之后：
     # 当天已经有成功的构建就由 precheck 直接跳过（几秒钟，不产出第二份提交）；
     # 只有手机没回传、或回传了但 push 没触发成功时，这一轮才真正干活。
     # 不再放在凌晨 3:00 —— 那时手机结果还没到，跑一轮必然是旧数据，纯属浪费。
@@ -82,7 +82,7 @@ jobs:
           python-version: '3.13'
 
       - name: Apply phone home results
-        # 手机 04:30 回传的 home_results.json：更新每个站点的家宽实测状态，
+        # 手机 00:30 回传的 home_results.json：更新每个站点的家宽实测状态，
         # 连续失败的进排除名单（FIFO 上限 1000），list 数据只在仓库里维护，手机不存
         run: python registry.py --apply home_results.json || echo "无回传结果，跳过"
 
@@ -164,7 +164,7 @@ jobs:
         run: python live_backup.py live.txt
 
       - name: Apply live speed results
-        # 手机 04:30 家宽实测的央视/卫视线路结果（live_speed.json）：
+        # 手机 00:30 家宽实测的央视/卫视线路结果（live_speed.json）：
         # 按实测速度排序、剔除实测失败的备线，保证"切线路"切到的都是通的
         run: python apply_live_speed.py live.txt live_speed.json
 

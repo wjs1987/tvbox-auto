@@ -14,7 +14,7 @@
 | 种子配置 | `config/tv.json` | 参数沿用（ads 黑名单等）+ 兜底源 + 直播频道原料 |
 | 主流水线 | `check_sources.py` | 爬取 → 去重 → 测活/测速/试播 → 排序精选 → 写 `latest.json`、`report.md` |
 | 直播整理 | `build_live.py` | 抓 GitHub m3u → 归一化分组 → 多线路合并 → 写 `live.txt` |
-| 定时任务 | `.github/workflows/update.yml` | 主触发为手机 04:30 push（小米自动任务 04:25 打开 Termux）；06:30 兜底，当天已成功则跳过；跑完提交并 purge jsDelivr |
+| 定时任务 | `.github/workflows/update.yml` | 主触发为手机 00:30 测速后 push（Android JobScheduler 定时自检，见文末「手机端定时触发机制」）；06:30 兜底，当天已成功则跳过；跑完提交并 purge jsDelivr |
 | 自托管 jar | `libs/*.png` | `spider.png`（全局 type3）、`pan_spider.png`（磁力站），jsDelivr 分发 |
 
 ## 客户端地址
@@ -98,3 +98,19 @@ https://gh-proxy.com/https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/l
 - 处理：同库内只留“当前可见且最快”的一条，其余 `hide=1`（可恢复、不删站）；指纹缺失的站不动；每天重算，留下的那条掉线后组内次快当天自动顶上。
 - 顺序：`Speed gate → Dedupe same-library → Fetch categories → Site gate → Fix categories → Build kids → Check kids parity`，儿童版因此自动跟随。
 - 以后任何新规则（新增字段、改排序、改闸门）都必须同时落到两份配置，并同步更新本节。
+
+**手机端定时触发机制（2026-12-04 定稿，取代小米「自动任务」）**
+
+- 结论：小米「自动任务 → 打开应用」在**息屏锁屏下不可能**驱动 Termux 跑脚本。实测 20:10 触发日志：`NewAutoTask: performOperation: com.termux` → Activity `Displayed ... +371ms` → **20 毫秒内被 `STOP_ACTIVITY_ITEM` + `performDestroy` 销毁**，终端会话没建立，`~/.bashrc` 未执行（`~/.bashrc_run.log` 无对应记录）。此前"偶尔能跑"都是"人开过一次 Termux"造成的假象，不是自动任务生效。
+- 现行方案：走 Android **JobScheduler**。Termux 内装 `termux-api` 包（提供 `termux-job-scheduler` 命令），配套装 **Termux:API**（GitHub 版，与 Termux 同签名）。
+- 注册命令（Termux 内执行，job id 固定 1030，周期 15 分钟、重启后仍保留）：
+  `termux-job-scheduler -s $HOME/job_guard.sh --job-id 1030 --period-ms 900000 --persisted true`
+- `job_guard.sh` 只做判断、不做重活：当前是否落在 **00:30–07:59** 窗口、`.speed_ok` 是否已是今天、`auto_speed.sh` 是否已在跑；三者都满足才 `nohup` 起测速并立即返回。非窗口时间毫秒级退出，不耗电。
+- 三条前置条件（缺任一条，任务会被系统静默取消，日志里查不到报错）：
+  1. `Termux:API` 装完必须**启动一次**，否则包保持 `stopped=true`，系统会取消它挂载的全部 Job（2026-12-04 20:47「任务凭空消失」即此因）。
+  2. `com.termux.api` 要进 deviceidle 白名单：`cmd deviceidle whitelist +com.termux.api`（`com.termux` 本就在名单里）。
+  3. 系统省电设置里不要对 `com.termux` / `com.termux.api` 做「限制后台」。
+- 实测证据（2026-12-04）：亮屏 20:31:01 执行；**锁屏灭屏** 20:50:39 执行（当时 `mWakefulness=Dozing`）；**强制深度休眠**（`mState=IDLE`）20:51:47 登记、20:51:51 执行，延迟 4 秒。
+- 执行时长：JobScheduler 只负责"点火"，测速本体是 `nohup` 起的长进程（20–30 分钟），靠 `termux-wake-lock` + 白名单存活。
+- 三重保险：① JobScheduler 每 15 分钟自检（主）；② 人打开 Termux 时 `.bashrc` 在窗口内补跑（辅）；③ GitHub Actions 06:30 兜底（当天已成功则跳过）。
+- 换机 / 重装 Termux 后的恢复顺序：装 Termux → `apt install termux-api` → 装并**启动一次** Termux:API → `cmd deviceidle whitelist +com.termux.api` → 注册 job 1030 → 次日看 `~/job_guard.log` 是否有 `guard_trigger`。

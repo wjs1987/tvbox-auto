@@ -11,7 +11,7 @@
 4. 收尾 purge jsDelivr 的 `latest.json` / `live.txt` 缓存
 
 定时：`.github/workflows/update.yml`，`cron: 0 22 * * *`（UTC）= 每天 06:30 北京时间，仅作兜底
-（当天已有成功构建则 precheck 直接跳过）；主触发是手机 04:30 测速后 push，也可以手动 `workflow_dispatch`。
+（当天已有成功构建则 precheck 直接跳过）；主触发是手机 00:30 测速后 push，也可以手动 `workflow_dispatch`。
 
 ## 配置里是什么
 

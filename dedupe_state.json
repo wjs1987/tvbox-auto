@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-04T14:40:45+08:00",
+ "updated": "2026-12-04T17:05:48+08:00",
  "groups": [
+  {
+   "kept": "红牛资源",
+   "members": [
+    "红牛资源",
+    "索尼资源"
+   ]
+  },
   {
    "kept": "鸡坤 采集",
    "members": [
@@ -9,14 +16,50 @@
    ]
   },
   {
-   "kept": "大众",
+   "kept": "魔都 动漫",
    "members": [
-    "大众",
-    "大众资源"
+    "魔都 动漫",
+    "魔都资源"
+   ]
+  },
+  {
+   "kept": "影视 天涯",
+   "members": [
+    "影视 天涯",
+    "天涯API"
+   ]
+  },
+  {
+   "kept": "影视 非凡[直连]",
+   "members": [
+    "影视 非凡[直连]",
+    "非凡资源2"
+   ]
+  },
+  {
+   "kept": "天涯资源",
+   "members": [
+    "天涯资源",
+    "天涯影视资源网采集接口"
+   ]
+  },
+  {
+   "kept": "U酷资源",
+   "members": [
+    "U酷资源",
+    "樱花资源",
+    "U酷影视"
    ]
   }
  ],
  "hidden": [
+  {
+   "name": "索尼资源",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list",
+   "kept": "红牛资源",
+   "speed": 24.0,
+   "kept_speed": 623.1
+  },
   {
    "name": "爱坤联盟资源网采集接口",
    "api": "https://www.jkunzyapi.com/api.php/provide/vod/at/xml/",
@@ -25,11 +68,46 @@
    "kept_speed": 485.2
   },
   {
-   "name": "大众资源",
-   "api": "https://cdn.dzzyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "大众",
+   "name": "魔都资源",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "kept": "魔都 动漫",
+   "speed": 0.5,
+   "kept_speed": 280.4
+  },
+  {
+   "name": "天涯API",
+   "api": "https://tyyszyapi.com/api.php/provide/vod",
+   "kept": "影视 天涯",
+   "speed": 113.4,
+   "kept_speed": 115.0
+  },
+  {
+   "name": "非凡资源2",
+   "api": "http://ffzy5.tv/api.php/provide/vod",
+   "kept": "影视 非凡[直连]",
+   "speed": 0.5,
+   "kept_speed": 1.7
+  },
+  {
+   "name": "天涯影视资源网采集接口",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "天涯资源",
    "speed": 0.0,
-   "kept_speed": 340.5
+   "kept_speed": 0.0
+  },
+  {
+   "name": "樱花资源",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
+   "kept": "U酷资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "U酷影视",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
+   "kept": "U酷资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
   }
  ]
 }

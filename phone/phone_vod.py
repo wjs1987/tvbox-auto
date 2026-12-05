@@ -188,7 +188,7 @@ def main():
     t0 = time.time()
     timed_out = False
     kill_reason = ""
-    outp = os.path.join(tmpd, "stdout.log")
+    outp = os.path.join(HOME, "vod_stdout.log")  # 不能放 speed_parts：speed_par.sh 开头 rm -rf 整个目录
     last_n, last_change = -1, time.time()
     proc = None
     with open(outp, "wb") as fo:

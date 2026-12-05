@@ -33,9 +33,18 @@ fi
 # 每小时最多重登记一次，防 MIUI 把 job 冻结/清掉后链条断掉
 RSTAMP="$HOME/.job_reg_stamp"
 if [ ! -f "$RSTAMP" ] || [ $(( $(date +%s) - $(date -r "$RSTAMP" +%s 2>/dev/null || echo 0) )) -gt 3600 ]; then
-    "$PREFIX/bin/termux-job-scheduler" -s "$HOME/job_guard.sh" --job-id 1030 --period-ms 900000 --network none --persisted true >/dev/null 2>&1
-    touch "$RSTAMP"
-    echo "$(date '+%F %T') re-register job 1030" >> "$LOG"
+    # 重登记必须留痕：以前整段重定向到 /dev/null，失败了也看不出来。
+    # 实测（2026-12-05）PATH 不含 $PREFIX/bin 时，脚本里的 getopt 会走到
+    # toybox 版本，报 "getopt: Unknown option 's'" 直接退出，job 就再也回不来。
+    REG_OUT=$("$PREFIX/bin/termux-job-scheduler" -s "$HOME/job_guard.sh" --job-id 1030 \
+              --period-ms 900000 --network none --persisted true 2>&1)
+    REG_RC=$?
+    if [ $REG_RC -eq 0 ]; then
+        touch "$RSTAMP"
+        echo "$(date '+%F %T') re-register job 1030 ok" >> "$LOG"
+    else
+        echo "$(date '+%F %T') re-register job 1030 FAIL rc=$REG_RC out=$REG_OUT" >> "$LOG"
+    fi
 fi
 
 # 窗口 00:30 - 07:59，其余时间直接退出

@@ -137,3 +137,10 @@ https://gh-proxy.com/https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/l
 - 因此 `auto_speed.sh` 的 `termux-wake-lock` 是必需品（缺了就会这样）；手工通道 `tvtest.sh` 也必须先持锁。
 - 追加看门狗（`phone_vod.py`）：开跑 10 分钟后，若连续 10 分钟没有任何新分片完成，整组 `killpg` 收尾并按 `chunk_*.out` 已落盘部分回传（`partial:true`）。这样即使再次被冻结/某站连接挂死，本轮也只是"少测几站"，不会像 12-04 那样整段点播凭空消失。
 - 已有的兜底：`cmd deviceidle whitelist +com.termux / +com.termux.api`、`am set-standby-bucket com.termux.api active`、MIUI 省电「无限制」。
+
+### 2026-12-05 追查：job 1030 为什么会消失（真因已定位）
+- 症状：`cmd jobscheduler run -f com.termux.api 1030` 报 `Could not find job 1030 in package com.termux.api / user 0`，且 `dumpsys jobscheduler` 里 1030 只剩下历史记录（`onStartJob returned false`），没有注册项。此时自动链条**只剩"打开 Termux"和 crond 两条腿**。
+- 真因：`termux-job-scheduler` 是 bash 脚本，内部用 `getopt ... -s bash` 解析参数。当 **PATH 里没有 `$PREFIX/bin`** 时，`getopt` 会命中 `/system/bin/getopt`（toybox 版，不支持 `-s`），直接报 `getopt: Unknown option 's'` 退出——而 `job_guard.sh` 的老写法把这段重定向进了 `/dev/null`，所以每次"重登记"都是静默失败，job 一旦被 MIUI 清掉就永远回不来（这就是 12-04 两次"凭空消失"后没有自愈的原因）。
+- 修复：① `job_guard.sh` 重登记改捕获 rc 并写日志（成功 `ok`／失败 `FAIL rc= out=`），只有成功才更新时间戳；② `auto_speed.sh`、`run_daily.sh`、`.bashrc` 全部显式 `export PATH=$PREFIX/bin:/system/bin`（缺这行 `termux-wake-lock` 同样会静默失败）；③ `.bashrc` 每次开壳补登记一次 job（幂等，同 id 覆盖）；④ `run_daily.sh`、`bashrc` 纳入仓库（此前只在手机上，换机即丢）。
+- 现场验证（2026-12-05 10:55）：重新注册后 `cmd jobscheduler run -f` 返回 `Running job [FORCED]`，`job_guard.log` 出现 `run_test 钩子命中`；`dumpsys power` 拿到 `PARTIAL_WAKE_LOCK 'termux:service-wakelock' ACQ (uid=10287 pkg=com.termux)`。
+- 结论（息屏）：**持锁后熄屏不影响**。`termux-wake-lock` rc=0 且系统侧确认锁存在，进程不会被冻结；不持锁时实测 10~15 分钟就被整组冻结（见上一节）。

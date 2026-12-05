@@ -1,0 +1,37 @@
+# Termux 打开时做四件事:
+# 1) 记一条开壳日志(方便排查"到底有没有被打开")
+# 2) 拉起 crond(默认 spool 里已装 30 0 的正式任务)
+# 3) 重新登记 job 1030（保命：job 被 MIUI 清掉后，只有这里能把它接回来）
+# 4) 00:30-07:59 被打开且当天还没有成功标记 -> 立即后台跑一次
+export HOME=/data/data/com.termux/files/home
+export PREFIX=/data/data/com.termux/files/usr
+export PATH=$PREFIX/bin:/system/bin
+export LD_LIBRARY_PATH=$PREFIX/lib
+
+H=$((10#$(date +%H)))
+M=$((10#$(date +%M)))
+NOWMIN=$((H * 60 + M))
+echo "$(date '+%F %T') shell_open H=$H M=$M stamp=$(cat "$HOME/.speed_ok" 2>/dev/null)" >> "$HOME/.bashrc_run.log"
+
+if [ -x "$PREFIX/bin/crond" ]; then
+  if ! pgrep -f "crond" >/dev/null 2>&1; then
+    rm -f "$PREFIX/var/run/crond.pid"
+    nohup "$PREFIX/bin/crond" -n -i >/dev/null 2>&1 &
+  fi
+fi
+
+# 每次开壳都补登记一次 job（幂等：同 id 覆盖，不会堆叠）
+if [ -x "$PREFIX/bin/termux-job-scheduler" ]; then
+  OUT=$("$PREFIX/bin/termux-job-scheduler" -s "$HOME/job_guard.sh" --job-id 1030 \
+        --period-ms 900000 --network none --persisted true 2>&1)
+  echo "$(date '+%F %T') job1030_reg rc=$? out=$OUT" >> "$HOME/.bashrc_run.log"
+fi
+
+if [ "$NOWMIN" -ge 30 ] && [ "$NOWMIN" -le 479 ]; then
+  TODAY=$(date +%F)
+  if [ "$(cat "$HOME/.speed_ok" 2>/dev/null)" != "$TODAY" ] \
+     && ! pgrep -f "auto_speed.sh" >/dev/null 2>&1; then
+    echo "$(date '+%F %T') start_auto_speed" >> "$HOME/.bashrc_run.log"
+    nohup "$PREFIX/bin/bash" "$HOME/auto_speed.sh" >/dev/null 2>&1 &
+  fi
+fi

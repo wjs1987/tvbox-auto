@@ -7,6 +7,11 @@
 # 之前是"顺跑不判返回码"，点播阶段超时崩掉也照样往下跑直播，结果只是"点播凭空消失、
 # 日志里看不出异常"。现在谁失败、rc 多少、耗时多久，一行一行都在日志和标记文件里。
 export HOME=/data/data/com.termux/files/home
+export PREFIX=/data/data/com.termux/files/usr
+# PATH 必须显式设：从 crond/job 拉起时继承的 PATH 可能只有 /system/bin，
+# 那样 termux-wake-lock 会 "inaccessible or not found" 静默失败 → 无锁 → 熄屏后被冻结
+export PATH=$PREFIX/bin:/system/bin
+export LD_LIBRARY_PATH=$PREFIX/lib
 cd $HOME
 termux-wake-lock 2>/dev/null
 LOG=auto_speed.log

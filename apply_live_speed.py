@@ -15,6 +15,7 @@ from pathlib import Path
 LIVE = Path(sys.argv[1] if len(sys.argv) > 1 else "live.txt")
 SPEED = Path(sys.argv[2] if len(sys.argv) > 2 else "live_speed.json")
 SKIP_GROUPS = ("更新时间",)
+MIN_MARGIN = 1.3  # 余量下限：实测 kb < 播放码率 1.3 倍 = 隐性卡顿，同档内降一级
 MAX_LINES = 5   # 与 live_backup.py 一致：每台最多 5 条
 
 
@@ -66,7 +67,12 @@ def main():
         unknown = [u for u in members if u not in recs]
         fail = [u for u in members if u in recs and not recs[u].get("ok")]
 
-        ok.sort(key=lambda u: -float(recs[u].get("kb") or 0))
+        def _rank(u):
+            kb = float(recs[u].get("kb") or 0)
+            br = float(recs[u].get("br") or 0)
+            weak = 1 if (br > 0 and kb < br * MIN_MARGIN) else 0
+            return (weak, -kb)
+        ok.sort(key=_rank)
         if ok or unknown:
             new_members = (ok + unknown)[:MAX_LINES]
             dropped = len(fail)

@@ -30,6 +30,7 @@ def _today():
 from pathlib import Path
 
 SPEED_MIN = 200.0         # KB/s；稳态下限（2026-12-03 由 80 上调，12-05 改为稳态口径）
+DROP_WEAK = 0.7            # 掉速比下限：后段/前段 < 0.7 = 越播越慢，同档内降一级
 MIN_SEG = 100.0           # KB/s；最慢分片下限。低于这个值说明"冲一下后会掉到卡顿"
 NEW_SITE_GRACE_DAYS = 1   # 全新源宽限天数（当天还没轮到测，先放行一天）
 KEEP_OK_DAYS = 3          # 历史通过记录有效期（天），超过未复测即隐藏
@@ -324,7 +325,11 @@ def main():
                 held.append((3, i, s))
                 continue
             if d["ok"] and sp >= SPEED_MIN:
-                fast.append((0, -sp, i, s))
+                # 排序口径（2026-12-05 修订）：最慢分片优先，稳态只做同档次键。
+                # speed 与 min 相关系数仅 0.14，按稳态排等于随机排稳定度。
+                _mn = float(mn or sp)
+                _dr = float(d.get("drop") or 1.0)
+                fast.append((0, 0 if _dr >= DROP_WEAK else 1, -_mn, -sp, i, s))
                 okhist[c] = {"speed": sp, "date": today}
                 if s.get("hide") == 1 and c in mine and c not in probed_dead:
                     s.pop("hide", None)
@@ -353,7 +358,7 @@ def main():
             fsp = fam_bad[fam]
         if d is None and fsp is not None:
             if fsp >= SPEED_MIN:
-                fast.append((0, -float(fsp), i, s))
+                fast.append((0, 0, -float(fsp), -float(fsp), i, s))
                 okhist[c] = {"speed": float(fsp), "date": today}
                 if s.get("hide") == 1 and c in mine and c not in probed_dead:
                     s.pop("hide", None)
@@ -372,7 +377,8 @@ def main():
         # 3) 今天没测到，但有历史通过记录且在有效期内
         h = okhist.get(c)
         if h and days_since(h.get("date")) <= KEEP_OK_DAYS:
-            fast.append((1, -float(h.get("speed") or 0), i, s))
+            _h = float(h.get("speed") or 0)
+            fast.append((1, 0, -_h, -_h, i, s))
             expired.append((name, h.get("date")))
             continue
 
@@ -393,8 +399,8 @@ def main():
         reason[c] = "未测到"
         held.append((3, i, s))
 
-    fast.sort(key=lambda x: (x[0], x[1], x[2]))
-    cfg["sites"] = [x[3] for x in fast] + [x[2] for x in grace] + [x[2] for x in feature] + [x[2] for x in held]
+    fast.sort(key=lambda x: (x[0], x[1], x[2], x[3], x[4]))
+    cfg["sites"] = [x[5] for x in fast] + [x[2] for x in grace] + [x[2] for x in feature] + [x[2] for x in held]
 
     alive = {canon(s.get("api")) for s in cfg["sites"] if str(s.get("api") or "").lower().startswith("http")}
     state["hidden"] = sorted(mine & alive)

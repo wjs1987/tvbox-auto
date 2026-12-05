@@ -46,7 +46,7 @@ build_url() {
 
 # 一次下载统计: _curlstat <url> <最长秒> <字节上限> -> "code size tfirst ttotal"
 _curlstat() {
-  curl -s -A "$UA" --connect-timeout 5 --max-time "$2" -r "0-$3" \
+  curl -s -L -A "$UA" --connect-timeout 5 --max-time "$2" -r "0-$3" \
        -o /dev/null -w '%{http_code} %{size_download} %{time_starttransfer} %{time_total}' \
        "$1" 2>/dev/null
 }
@@ -64,8 +64,13 @@ kb_of() {
 list_segs() {
   u="$1"; d=0
   while [ "$d" -lt 3 ]; do
-    txt=$(curl -s -A "$UA" --max-time "$TIMEOUT" "$u" 2>/dev/null)
+    # -L 跟随 302：很多 share 线路本身就是跳转，不跟随会被当成失败；
+    # 同时取 url_effective，相对分片必须基于**最终**地址拼，否则拼出来的路径是错的
+    raw=$(curl -s -L -A "$UA" --max-time "$TIMEOUT" -w '\n@EFF@%{url_effective}' "$u" 2>/dev/null)
+    eff="${raw##*@EFF@}"
+    txt="${raw%@EFF@*}"
     [ -z "$txt" ] && return
+    [ -z "$eff" ] && eff="$u"
     # CDN 有时会把错误页当 200 返回（"upstream connect error..."），不校验会把错误文本
     # 当成分片地址去拼，拼出一串垃圾被判 download 失败。只认含 #EXT 的播放列表。
     case "$txt" in *"#EXT"*) ;; *) return ;; esac
@@ -82,14 +87,14 @@ list_segs() {
         [ -z "$nb" ] && return
         case "$nb" in
           http*) u="$nb" ;;
-          *)     u=$(join_url "$u" "$nb") ;;
+          *)     u=$(join_url "$eff" "$nb") ;;
         esac
         d=$((d+1))
         continue
         ;;
       *)
         printf '%s\n' "$txt" | grep -v '^#' | grep -v '^$' \
-          | while IFS= read -r l; do join_url "$u" "$l"; done
+          | while IFS= read -r l; do join_url "$eff" "$l"; done
         return
         ;;
     esac
@@ -254,7 +259,7 @@ echo "家宽稳态测速（单连接持续吞吐，${WORKERS}路并行；稳态=
 echo "时间: $(date '+%Y-%m-%d %H:%M:%S')" >> "$OUT"
 echo "================================" >> "$OUT"
 cat "$TMPD"/chunk_*.out 2>/dev/null >> "$OUT"
-OK=$(grep -vc FAIL "$OUT" 2>/dev/null || echo 0)
+OK=$(awk -F'|' 'NF>=2 && $2 != "FAIL"' "$OUT" | wc -l)
 echo "================================" >> "$OUT"
 echo "完成: 可测速 $OK / $TOTAL" >> "$OUT"
 echo "汇总完成 → $OUT"

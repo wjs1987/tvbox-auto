@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:07:14+08:00",
+ "updated": "2026-12-05T12:43:05+08:00",
  "excluded_cap": 1000,
  "sites": {
   "xhztv.top/xhz/js/lib/drpy.min.js": {
@@ -29,7 +29,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 127,
+    "ms": 119,
     "play": null,
     "count": 0,
     "count_server": null
@@ -47,7 +47,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 171,
+    "ms": 186,
     "play": true,
     "count": 20,
     "count_server": null
@@ -73,7 +73,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": false,
-    "ms": 189,
+    "ms": 384,
     "play": false,
     "count": 0,
     "count_server": null,
@@ -99,9 +99,9 @@
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
-    "alive": true,
+    "alive": false,
     "ms": 823,
-    "play": null,
+    "play": false,
     "count": 0,
     "count_server": null,
     "note": "ext 不可达"
@@ -115,14 +115,14 @@
   },
   "hhzyapi.com/api.php/provide/vod": {
    "api": "https://hhzyapi.com/api.php/provide/vod/",
-   "name": "🎥┃豪华┃资源",
+   "name": "🦊火狐采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 329,
+    "ms": 91,
     "play": true,
     "count": 20,
     "count_server": null
@@ -135,7 +135,7 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src27",
+   "key": "src115",
    "type": 1
   },
   "suoniapi.com/api.php/provide/vod": {
@@ -147,7 +147,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 146,
+    "ms": 90,
     "play": true,
     "count": 20,
     "count_server": null
@@ -166,14 +166,14 @@
   },
   "tyyszy.com/api.php/provide/vod": {
    "api": "http://tyyszy.com/api.php/provide/vod",
-   "name": "[506ms|123] 天涯资源",
+   "name": "[449ms|123] 天涯资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 173,
+    "ms": 143,
     "play": true,
     "count": 20,
     "count_server": null
@@ -186,7 +186,7 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src582",
+   "key": "src580",
    "type": 1
   },
   "git.yylx.win/https://raw.githubusercontent.com/fantaiying7/ext/refs/heads/main/drpy2.min.js": {
@@ -198,7 +198,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 2186,
+    "ms": 1831,
     "play": null,
     "count": 0,
     "count_server": null,
@@ -211,14 +211,14 @@
   },
   "api.xinlangapi.com/xinlangapi.php/provide/vod": {
    "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
-   "name": "[506ms|123] C K 资源",
+   "name": "[449ms|123] C K 资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 161,
+    "ms": 211,
     "play": true,
     "count": 20,
     "count_server": null
@@ -230,21 +230,21 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src585",
+   "key": "src583",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-11-30"
   },
   "sdzyapi.com/api.php/provide/vod": {
    "api": "http://sdzyapi.com/api.php/provide/vod/",
-   "name": "[506ms|123] 闪电资源",
+   "name": "[449ms|123] 闪电资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 115,
+    "ms": 173,
     "play": true,
     "count": 20,
     "count_server": null
@@ -256,7 +256,7 @@
     "fails": 2,
     "note": "noseg2"
    },
-   "key": "src593",
+   "key": "src591",
    "type": 1,
    "reason": "home-fail:noseg2",
    "excluded_at": "2026-11-30"
@@ -270,7 +270,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 5553,
+    "ms": 8251,
     "play": null,
     "count": 0,
     "count_server": null
@@ -288,7 +288,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 150,
+    "ms": 113,
     "play": true,
     "count": 20,
     "count_server": null
@@ -306,14 +306,14 @@
   },
   "api.zuidapi.com/api.php/provide/vod": {
    "api": "https://api.zuidapi.com/api.php/provide/vod/",
-   "name": "[506ms|123] 最大资源",
+   "name": "[449ms|123] 最大资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 48,
+    "ms": 39,
     "play": true,
     "count": 20,
     "count_server": null
@@ -325,7 +325,7 @@
     "fails": 2,
     "note": "noseg2"
    },
-   "key": "src586",
+   "key": "src584",
    "type": 1,
    "reason": "home-fail:noseg2",
    "excluded_at": "2026-11-30"
@@ -339,7 +339,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 160,
+    "ms": 144,
     "play": true,
     "count": 20,
     "count_server": null
@@ -358,14 +358,14 @@
   },
   "cj.yayazy.net/api.php/provide/vod": {
    "api": "https://cj.yayazy.net/api.php/provide/vod/",
-   "name": "[318ms|我的] 鸭鸭资源",
+   "name": "[214ms|我的] 鸭鸭资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 156,
+    "ms": 119,
     "play": true,
     "count": 20,
     "count_server": null
@@ -377,7 +377,7 @@
     "fails": 2,
     "note": "noseg2"
    },
-   "key": "src578",
+   "key": "src576",
    "type": 1,
    "reason": "home-fail:noseg2",
    "excluded_at": "2026-11-30"
@@ -391,7 +391,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 134,
+    "ms": 158,
     "play": true,
     "count": 20,
     "count_server": null
@@ -417,7 +417,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 307,
+    "ms": 287,
     "play": true,
     "count": 20,
     "count_server": null
@@ -443,7 +443,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 238,
+    "ms": 212,
     "play": true,
     "count": 30,
     "count_server": null
@@ -468,7 +468,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 90,
+    "ms": 84,
     "play": true,
     "count": 20,
     "count_server": null
@@ -486,7 +486,7 @@
   },
   "api.apibdzy.com/api.php/provide/vod": {
    "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-   "name": "百度",
+   "name": "百度资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -507,7 +507,7 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src233",
+   "key": "src292",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -522,7 +522,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 47,
+    "ms": 407,
     "play": true,
     "count": 20,
     "count_server": null
@@ -541,14 +541,14 @@
   },
   "api.ukuapi88.com/api.php/provide/vod": {
    "api": "https://api.ukuapi88.com/api.php/provide/vod/",
-   "name": "[506ms|123] 樱花资源",
+   "name": "[449ms|123] 樱花资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 57,
+    "ms": 47,
     "play": true,
     "count": 20,
     "count_server": null
@@ -561,7 +561,7 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src587",
+   "key": "src585",
    "type": 1
   },
   "caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8": {
@@ -573,7 +573,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 89,
+    "ms": 216,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -594,14 +594,14 @@
   },
   "caiji.dyttzyapi.com/api.php/provide/vod": {
    "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-   "name": "[506ms|123] 电影天堂",
+   "name": "[449ms|123] 电影天堂",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 58,
+    "ms": 93,
     "play": true,
     "count": 20,
     "count_server": null
@@ -613,7 +613,7 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src581",
+   "key": "src579",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-11-30"
@@ -627,7 +627,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 677,
+    "ms": 57,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -655,7 +655,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 90,
+    "ms": 507,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -681,7 +681,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 342,
+    "ms": 298,
     "play": true,
     "count": 20,
     "count_server": null
@@ -699,14 +699,14 @@
   },
   "subocaiji.com/api.php/provide/vod": {
    "api": "https://subocaiji.com/api.php/provide/vod/",
-   "name": "[506ms|123] 速播资源",
+   "name": "[449ms|123] 速播资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 361,
+    "ms": 360,
     "play": true,
     "count": 20,
     "count_server": null
@@ -718,7 +718,7 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src592",
+   "key": "src590",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-11-30"
@@ -732,7 +732,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 320,
+    "ms": 144,
     "play": true,
     "count": 20,
     "count_server": null
@@ -758,7 +758,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 350,
+    "ms": 343,
     "play": true,
     "count": 20,
     "count_server": null
@@ -784,7 +784,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 430,
+    "ms": 358,
     "play": true,
     "count": 20,
     "count_server": null
@@ -802,14 +802,14 @@
   },
   "cj.lziapi.com/api.php/provide/vod": {
    "api": "http://cj.lziapi.com/api.php/provide/vod/",
-   "name": "[506ms|123] 量子资源",
+   "name": "[449ms|123] 量子资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 586,
+    "ms": 782,
     "play": true,
     "count": 20,
     "count_server": null
@@ -821,21 +821,21 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src590",
+   "key": "src588",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-12-02"
   },
   "cj.ffzyapi.com/api.php/provide/vod": {
    "api": "http://cj.ffzyapi.com/api.php/provide/vod/",
-   "name": "[181ms|直播] 🐝非凡资源",
+   "name": "[593ms|直播] 🐝非凡资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 427,
+    "ms": 261,
     "play": true,
     "count": 20,
     "count_server": null
@@ -847,7 +847,7 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src552",
+   "key": "src506",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-11-30"
@@ -861,7 +861,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 229,
+    "ms": 218,
     "play": true,
     "count": 20,
     "count_server": null
@@ -887,7 +887,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 162,
+    "ms": 145,
     "play": true,
     "count": 10,
     "count_server": null,
@@ -913,7 +913,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 118,
+    "ms": 97,
     "play": true,
     "count": 20,
     "count_server": null
@@ -938,7 +938,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 177,
+    "ms": 1208,
     "play": true,
     "count": 20,
     "count_server": null
@@ -957,14 +957,14 @@
   },
   "caiji.maotaizy.cc/api.php/provide/vod": {
    "api": "https://caiji.maotaizy.cc/api.php/provide/vod/",
-   "name": "[506ms|123] 茅台资源",
+   "name": "[449ms|123] 茅台资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 829,
+    "ms": 775,
     "play": true,
     "count": 20,
     "count_server": null
@@ -976,7 +976,7 @@
     "fails": 2,
     "note": "m3u8"
    },
-   "key": "src496",
+   "key": "src581",
    "type": 1,
    "reason": "home-fail:m3u8",
    "excluded_at": "2026-12-02"
@@ -1008,7 +1008,7 @@
   },
   "api.souavzy.vip/api.php/provide/vod": {
    "api": "https://api.souavzy.vip/api.php/provide/vod/",
-   "name": "[105ms|https://clun.top/fun.json] souav | 采集",
+   "name": "[165ms|https://clun.top/fun.json] souav | 采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -1028,7 +1028,7 @@
     "fails": 1,
     "note": "noseg2"
    },
-   "key": "src546",
+   "key": "src549",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -1043,7 +1043,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 533,
+    "ms": 587,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1068,10 +1068,10 @@
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
-    "alive": false,
-    "ms": 149,
-    "play": false,
-    "count": 0,
+    "alive": true,
+    "ms": 390,
+    "play": true,
+    "count": 20,
     "count_server": null,
     "note": "超时/连接失败"
    },
@@ -1096,7 +1096,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 390,
+    "ms": 336,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1143,7 +1143,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 130,
+    "ms": 313,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -1163,14 +1163,14 @@
   },
   "dadiapi.com/api.php": {
    "api": "https://dadiapi.com/api.php",
-   "name": "[86ms|111] 成人01",
+   "name": "[114ms|111] 成人01",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 714,
+    "ms": 696,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1183,7 +1183,7 @@
     "fails": 1,
     "note": "noseg"
    },
-   "key": "src502",
+   "key": "src511",
    "type": 0
   },
   "api.wujinapi.me/api.php/provide/vod/at/xml": {
@@ -1195,7 +1195,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 87,
+    "ms": 146,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1221,7 +1221,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 113,
+    "ms": 112,
     "play": null,
     "count": 0,
     "count_server": null
@@ -1239,7 +1239,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 233,
+    "ms": 217,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1264,7 +1264,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 755,
+    "ms": 503,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1290,7 +1290,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 1028,
+    "ms": 968,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1316,7 +1316,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 90,
+    "ms": 304,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -1344,7 +1344,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 445,
+    "ms": 319,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1369,7 +1369,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 314,
+    "ms": 300,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1394,7 +1394,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 128,
+    "ms": 108,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1420,7 +1420,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 976,
+    "ms": 1649,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -1448,7 +1448,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 113,
+    "ms": 91,
     "play": true,
     "count": 10,
     "count_server": null,
@@ -1475,7 +1475,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 596,
+    "ms": 220,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1493,14 +1493,14 @@
   },
   "360zy.com/api.php/provide/vod": {
    "api": "https://360zy.com/api.php/provide/vod/",
-   "name": "[106ms|荐片] 🦚360┃采集",
+   "name": "[449ms|123] 360资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 1204,
+    "ms": 733,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -1526,7 +1526,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 170,
+    "ms": 123,
     "play": true,
     "count": 10,
     "count_server": null,
@@ -1539,14 +1539,14 @@
   },
   "cj.rycjapi.com/api.php/provide/vod": {
    "api": "https://cj.rycjapi.com/api.php/provide/vod/",
-   "name": "[181ms|直播] 🌼如意┃影视🌼",
+   "name": "[593ms|直播] 🌼如意┃影视🌼",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 865,
+    "ms": 745,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1558,7 +1558,7 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src499",
+   "key": "src516",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-11-30"
@@ -1572,7 +1572,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 138,
+    "ms": 347,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1597,7 +1597,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 94,
+    "ms": 90,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1622,7 +1622,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 848,
+    "ms": 1372,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1648,7 +1648,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 400,
+    "ms": 344,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1673,7 +1673,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 478,
+    "ms": 493,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1700,7 +1700,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 1042,
+    "ms": 1220,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1726,7 +1726,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 297,
+    "ms": 285,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1753,7 +1753,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 673,
+    "ms": 837,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1778,7 +1778,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 530,
+    "ms": 504,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -1831,7 +1831,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 756,
+    "ms": 406,
     "play": true,
     "count": 50,
     "count_server": null,
@@ -1859,7 +1859,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 1344,
+    "ms": 1497,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1884,7 +1884,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 92,
+    "ms": 95,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1910,7 +1910,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 876,
+    "ms": 901,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1936,7 +1936,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 112,
+    "ms": 94,
     "play": true,
     "count": 10,
     "count_server": null,
@@ -1949,14 +1949,14 @@
   },
   "api.wujinapi.me/api.php/provide/vod": {
    "api": "https://api.wujinapi.me/api.php/provide/vod/",
-   "name": "[506ms|123] 无尽资源",
+   "name": "[449ms|123] 无尽资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 68,
+    "ms": 67,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1968,7 +1968,7 @@
     "fails": 2,
     "note": "noseg2"
    },
-   "key": "src588",
+   "key": "src586",
    "type": 1,
    "reason": "home-fail:noseg2",
    "excluded_at": "2026-11-30"
@@ -1982,7 +1982,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 8889,
+    "ms": 786,
     "play": true,
     "count": 50,
     "count_server": null
@@ -2008,7 +2008,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 537,
+    "ms": 450,
     "play": true,
     "count": 50,
     "count_server": null
@@ -2034,7 +2034,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 890,
+    "ms": 868,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2060,7 +2060,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 141,
+    "ms": 123,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2080,14 +2080,14 @@
   },
   "api.wsyzy.net/api.php/provide/vod": {
    "api": "https://api.wsyzy.net/api.php/provide/vod",
-   "name": "[181ms|直播] 👖裤佬丨采集",
+   "name": "[593ms|直播] 👖裤佬丨采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 252,
+    "ms": 200,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2099,7 +2099,7 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src494",
+   "key": "src492",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-12-03"
@@ -2113,7 +2113,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 997,
+    "ms": 1302,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2132,14 +2132,14 @@
   },
   "caiji.diyizy.net/api.php/provide/vod": {
    "api": "https://caiji.diyizy.net/api.php/provide/vod/",
-   "name": "[1405ms|xn--6orr3pi6g9uu] 第一┃资源",
+   "name": "[1188ms|xn--6orr3pi6g9uu] 第一┃资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 227,
+    "ms": 165,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2152,7 +2152,7 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src498",
+   "key": "src494",
    "type": 1
   },
   "aosikazy.com/api.php/provide/vod/at/xml": {
@@ -2164,7 +2164,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 255,
+    "ms": 207,
     "play": true,
     "count": 50,
     "count_server": null
@@ -2189,7 +2189,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 2910,
+    "ms": 3087,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2208,14 +2208,14 @@
   },
   "jkunzyapi.com/api.php/provide/vod": {
    "api": "https://jkunzyapi.com/api.php/provide/vod/",
-   "name": "[105ms|https://clun.top/fun.json] 鸡坤 | 采集",
+   "name": "[165ms|https://clun.top/fun.json] 鸡坤 | 采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 107,
+    "ms": 89,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2228,7 +2228,7 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src497",
+   "key": "src495",
    "type": 1
   },
   "lbapi9.com/api.php/provide/vod": {
@@ -2240,7 +2240,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 682,
+    "ms": 306,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2267,7 +2267,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 248,
+    "ms": 212,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2285,14 +2285,14 @@
   },
   "api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml": {
    "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
-   "name": "[298ms|5] 非凡影视",
+   "name": "[211ms|5] 非凡影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "new",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 900,
+    "ms": 154,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2305,7 +2305,7 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src561",
+   "key": "src508",
    "type": 0
   },
   "caiji.maotaizy.cc/api.php/provide/vod/at/xml": {
@@ -2317,7 +2317,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 1854,
+    "ms": 2340,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2334,14 +2334,14 @@
   },
   "www.mdzyapi.com/api.php/provide/vod": {
    "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-   "name": "[506ms|123] 魔都资源",
+   "name": "[214ms|我的] 魔都资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 351,
+    "ms": 300,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -2355,19 +2355,19 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src510",
+   "key": "src502",
    "type": 1
   },
   "ffzy5.tv/api.php/provide/vod": {
    "api": "https://ffzy5.tv/api.php/provide/vod/",
-   "name": "[506ms|123] 非凡影视",
+   "name": "[214ms|我的] 非凡资源2",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 519,
+    "ms": 77,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2380,19 +2380,19 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src583",
+   "key": "src500",
    "type": 1
   },
   "api.heiapi.cc/api.php/provide/vod": {
    "api": "https://api.heiapi.cc/api.php/provide/vod/",
-   "name": "[105ms|https://clun.top/fun.json] 嘿嘿 | 采集",
+   "name": "[165ms|https://clun.top/fun.json] 嘿嘿 | 采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 439,
+    "ms": 455,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2404,21 +2404,21 @@
     "fails": 2,
     "note": "m3u8"
    },
-   "key": "src506",
+   "key": "src501",
    "type": 1,
    "reason": "home-fail:m3u8",
    "excluded_at": "2026-11-30"
   },
   "api.ffzyapi.com/api.php/provide/vod": {
    "api": "http://api.ffzyapi.com/api.php/provide/vod/?ac=list",
-   "name": "非凡资源",
+   "name": "[214ms|我的] 非凡资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 168,
+    "ms": 305,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2431,19 +2431,19 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src501",
+   "key": "src504",
    "type": 1
   },
   "api.huosuapi.cc/api.php/provide/vod": {
    "api": "https://api.huosuapi.cc/api.php/provide/vod/",
-   "name": "[105ms|https://clun.top/fun.json] 火速 | 采集",
+   "name": "[165ms|https://clun.top/fun.json] 火速 | 采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 208,
+    "ms": 230,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2455,21 +2455,21 @@
     "fails": 2,
     "note": "m3u8"
    },
-   "key": "src508",
+   "key": "src507",
    "type": 1,
    "reason": "home-fail:m3u8",
    "excluded_at": "2026-11-30"
   },
   "ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json": {
    "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
-   "name": "[1755ms|金鹰] 🥣爱坤┃影视",
+   "name": "[2085ms|金鹰] 🥣爱坤┃影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 121,
+    "ms": 82,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2481,21 +2481,21 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src520",
+   "key": "src517",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-11-30"
   },
   "ikunzyapi.com/api.php/provide/vod/from/ikm3u8": {
    "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
-   "name": "[76ms|我] IK",
+   "name": "[136ms|我] IK",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 86,
+    "ms": 102,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2507,7 +2507,7 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src522",
+   "key": "src510",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-11-30"
@@ -2521,7 +2521,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 272,
+    "ms": 216,
     "play": true,
     "count": 50,
     "count_server": null
@@ -2540,14 +2540,14 @@
   },
   "api.xinlangapi.com/xinlangapi.php/provide/vod/at/xml": {
    "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/at/xml/",
-   "name": "[79ms|apple] 新浪资源",
+   "name": "[136ms|apple] 新浪资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "new",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 656,
+    "ms": 671,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2559,19 +2559,19 @@
     "fails": 1,
     "note": "list"
    },
-   "key": "src523",
+   "key": "src524",
    "type": 0
   },
   "api.1080zyku.com/inc/apijson.php": {
    "api": "https://api.1080zyku.com/inc/apijson.php",
-   "name": "[1755ms|金鹰] 🍎高清┃2K",
+   "name": "[2085ms|金鹰] 🍎高清┃2K",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 290,
+    "ms": 360,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2597,7 +2597,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 2467,
+    "ms": 985,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -2617,14 +2617,14 @@
   },
   "dadiapi.com/apple_m3u8.php": {
    "api": "https://dadiapi.com/apple_m3u8.php",
-   "name": "[79ms|apple] 🔞大地av",
+   "name": "[136ms|apple] 🔞大地av",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "new",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 931,
+    "ms": 988,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2637,19 +2637,19 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src501",
+   "key": "src515",
    "type": 0
   },
   "tyyszyapi.com/api.php/provide/vod/at": {
    "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-   "name": "[79ms|apple] 天涯资源",
+   "name": "[136ms|apple] 天涯资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "new",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 139,
+    "ms": 149,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2662,19 +2662,19 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src529",
+   "key": "src531",
    "type": 1
   },
   "api.ukuapi88.com/api.php/provide/vod/at/xmlsea": {
    "api": "https://api.ukuapi88.com/api.php/provide/vod/at/xmlsea",
-   "name": "[318ms|我的] U酷资源",
+   "name": "[214ms|我的] U酷资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 88,
+    "ms": 66,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2687,19 +2687,19 @@
     "fails": 1,
     "note": "download"
    },
-   "key": "src565",
+   "key": "src564",
    "type": 0
   },
   "naixxzy.com/api.php/provide/vod": {
    "api": "https://naixxzy.com/api.php/provide/vod/",
-   "name": "[105ms|https://clun.top/fun.json] 奶香 | 采集",
+   "name": "[165ms|https://clun.top/fun.json] 奶香 | 采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 8255,
+    "ms": 221,
     "play": true,
     "count": 50,
     "count_server": null
@@ -2711,21 +2711,21 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src495",
+   "key": "src496",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-11-30"
   },
   "lbapi9.com/api.php/provide/vod/at/xml": {
    "api": "https://lbapi9.com/api.php/provide/vod/at/xml/",
-   "name": "[79ms|apple] 🔞乐播",
+   "name": "[136ms|apple] 🔞乐播",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 461,
+    "ms": 441,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2737,21 +2737,21 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src503",
+   "key": "src514",
    "type": 0,
    "reason": "home-fail:list",
    "excluded_at": "2026-11-30"
   },
   "cj.lziapi.com/api.php/provide/vod/from/lzm3u8/at/xml": {
    "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/at/xml/",
-   "name": "[298ms|5] 量子影视",
+   "name": "[211ms|5] 量子影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "new",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 965,
+    "ms": 1172,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2768,14 +2768,14 @@
   },
   "api.niuniuzy.me/api.php/provide/vod/at/xml": {
    "api": "https://api.niuniuzy.me/api.php/provide/vod/at/xml",
-   "name": "[318ms|我的] 牛牛资源",
+   "name": "[214ms|我的] 牛牛资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 137,
+    "ms": 107,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2787,21 +2787,21 @@
     "fails": 2,
     "note": "noseg2"
    },
-   "key": "src572",
+   "key": "src570",
    "type": 0,
    "reason": "home-fail:noseg2",
    "excluded_at": "2026-11-30"
   },
   "shandianzy.com/api.php/provide/vod/at/xml": {
    "api": "https://shandianzy.com/api.php/provide/vod/at/xml",
-   "name": "[318ms|我的] 闪电资源",
+   "name": "[214ms|我的] 闪电资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 490,
+    "ms": 203,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2813,28 +2813,28 @@
     "fails": 2,
     "note": "m3u8"
    },
-   "key": "src573",
+   "key": "src571",
    "type": 0,
    "reason": "home-fail:m3u8",
    "excluded_at": "2026-12-03"
   },
   "api.okzyw.net/api.php/provide/vod/from/okm3u8/at/xml": {
    "api": "http://api.okzyw.net/api.php/provide/vod/from/okm3u8/at/xml",
-   "name": "[318ms|我的] OK资源",
+   "name": "[214ms|我的] OK资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
-    "alive": false,
-    "ms": 444,
-    "play": false,
-    "count": 0,
+    "alive": true,
+    "ms": 373,
+    "play": true,
+    "count": 20,
     "count_server": null,
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src564",
+   "key": "src563",
    "type": 0,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -2842,14 +2842,14 @@
   },
   "yayazy2.com/api.php/provide/vod/at/xml": {
    "api": "https://yayazy2.com/api.php/provide/vod/at/xml",
-   "name": "[318ms|我的] 鸭鸭资源2",
+   "name": "[214ms|我的] 鸭鸭资源2",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 200,
+    "ms": 177,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2861,21 +2861,21 @@
     "fails": 2,
     "note": "m3u8"
    },
-   "key": "src579",
+   "key": "src577",
    "type": 0,
    "reason": "home-fail:m3u8",
    "excluded_at": "2026-12-03"
   },
   "tyyszyapi.com/api.php/provide/vod": {
    "api": "https://tyyszyapi.com/api.php/provide/vod",
-   "name": "[318ms|我的] 天涯API",
+   "name": "[214ms|我的] 天涯API",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 189,
+    "ms": 152,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2888,19 +2888,19 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src575",
+   "key": "src573",
    "type": 1
   },
   "api.wujinapi.com/api.php/provide/vod": {
    "api": "https://api.wujinapi.com/api.php/provide/vod/",
-   "name": "[318ms|我的] 无尽COM",
+   "name": "[214ms|我的] 无尽COM",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 104,
+    "ms": 84,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2912,21 +2912,21 @@
     "fails": 2,
     "note": "noseg2"
    },
-   "key": "src577",
+   "key": "src575",
    "type": 1,
    "reason": "home-fail:noseg2",
    "excluded_at": "2026-11-30"
   },
   "api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml": {
    "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
-   "name": "[298ms|5] U酷影视",
+   "name": "[211ms|5] U酷影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 75,
+    "ms": 74,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2944,14 +2944,14 @@
   },
   "api.wujinapi.cc/api.php/provide/vod": {
    "api": "https://api.wujinapi.cc/api.php/provide/vod",
-   "name": "[318ms|我的] 无尽CC",
+   "name": "[214ms|我的] 无尽CC",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 89,
+    "ms": 155,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2963,21 +2963,21 @@
     "fails": 2,
     "note": "m3u8"
    },
-   "key": "src576",
+   "key": "src574",
    "type": 1,
    "reason": "home-fail:m3u8",
    "excluded_at": "2026-11-30"
   },
   "caiji.kuaichezy.org/api.php/provide/vod": {
    "api": "https://caiji.kuaichezy.org/api.php/provide/vod/?ac=list",
-   "name": "[318ms|我的] 快车资源",
+   "name": "[214ms|我的] 快车资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 165,
+    "ms": 141,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2989,21 +2989,21 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src571",
+   "key": "src569",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-12-03"
   },
   "api.ukuapi.com/api.php/provide/vod": {
    "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
-   "name": "[85ms|vv] 影视 • 尤酷[直连]",
+   "name": "[143ms|vv] 影视 • 尤酷[直连]",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 190,
+    "ms": 147,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3015,7 +3015,7 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src545",
+   "key": "src547",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-11-30"
@@ -3029,7 +3029,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 852,
+    "ms": 1922,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3047,14 +3047,14 @@
   },
   "shayuapi.com/api.php/seacms/vod/at/xml": {
    "api": "https://shayuapi.com/api.php/Seacms/vod/at/xml/",
-   "name": "[79ms|apple] 🔞鲨鱼影视",
+   "name": "[136ms|apple] 🔞鲨鱼影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "new",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 1035,
+    "ms": 1051,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3066,19 +3066,19 @@
     "fails": 1,
     "note": "list"
    },
-   "key": "src504",
+   "key": "src520",
    "type": 0
   },
   "aosikazy.com/api.php/provide/vod": {
    "api": "https://aosikazy.com/api.php/provide/vod/",
-   "name": "[105ms|https://clun.top/fun.json] 奥斯卡 | 采集",
+   "name": "[165ms|https://clun.top/fun.json] 奥斯卡 | 采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 214,
+    "ms": 200,
     "play": true,
     "count": 50,
     "count_server": null
@@ -3091,19 +3091,19 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src515",
+   "key": "src521",
    "type": 1
   },
   "api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/at/json": {
    "api": "https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/at/json",
-   "name": "[298ms|5] 牛牛影视",
+   "name": "[211ms|5] 牛牛影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "new",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 369,
+    "ms": 283,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3120,14 +3120,14 @@
   },
   "api.yzzy-api.com/inc/api.php/provide/vod/at/xml": {
    "api": "https://api.yzzy-api.com/inc/api.php/provide/vod/at/xml",
-   "name": "[298ms|5] 柚子影视",
+   "name": "[211ms|5] 柚子影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "new",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 298,
+    "ms": 261,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3144,14 +3144,14 @@
   },
   "subocaiji.com/api.php/provide/vod/from/subyun/at/json": {
    "api": "https://subocaiji.com/api.php/provide/vod/from/subyun/at/json",
-   "name": "[318ms|我的] 速播资源",
+   "name": "[214ms|我的] 速播资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "new",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 391,
+    "ms": 438,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3163,19 +3163,19 @@
     "fails": 1,
     "note": "list"
    },
-   "key": "src574",
+   "key": "src572",
    "type": 1
   },
   "www.jingpinx.com/api.php/provide/vod": {
    "api": "https://www.jingpinx.com/api.php/provide/vod/",
-   "name": "[105ms|https://clun.top/fun.json] 精品 | 采集",
+   "name": "[165ms|https://clun.top/fun.json] 精品 | 采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 971,
+    "ms": 934,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3187,21 +3187,21 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src517",
+   "key": "src548",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-11-30"
   },
   "apilj.com/api.php/provide/vod": {
    "api": "https://apilj.com/api.php/provide/vod/",
-   "name": "[105ms|https://clun.top/fun.json] 辣椒 | 采集",
+   "name": "[165ms|https://clun.top/fun.json] 辣椒 | 采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 701,
+    "ms": 791,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3213,14 +3213,14 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src500",
+   "key": "src513",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-11-30"
   },
   "api.souavzy.vip/api.php/provide/vod/at/json": {
    "api": "https://api.souavzy.vip/api.php/provide/vod/at/json",
-   "name": "[105ms|https://clun.top/fun.json] AV | 采集",
+   "name": "[165ms|https://clun.top/fun.json] AV | 采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -3234,7 +3234,7 @@
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src547",
+   "key": "src550",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -3242,14 +3242,14 @@
   },
   "www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js": {
    "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
-   "name": "[77ms|noimank] 💥豆瓣",
+   "name": "[117ms|noimank] 💥豆瓣",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 148,
+    "ms": 220,
     "play": null,
     "count": 0,
     "count_server": null,
@@ -3262,7 +3262,7 @@
     "fails": 2,
     "note": "noplay"
    },
-   "key": "src607",
+   "key": "src670",
    "type": 3,
    "gh_fails": 2,
    "reason": "home-fail:noplay",
@@ -3270,14 +3270,14 @@
   },
   "gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js": {
    "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "name": "[77ms|noimank] 💥360",
+   "name": "[117ms|noimank] 💥360",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 145,
+    "ms": 82,
     "play": null,
     "count": 0,
     "count_server": null
@@ -3289,21 +3289,21 @@
     "fails": 2,
     "note": "noplay"
    },
-   "key": "src625",
+   "key": "src688",
    "type": 3,
    "reason": "home-fail:noplay",
    "excluded_at": "2026-11-30"
   },
   "xsd.sdzyapi.com/api.php/provide/vod": {
    "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
-   "name": "[318ms|我的] 索尼-闪电",
+   "name": "[214ms|我的] 索尼-闪电",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "new",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 166,
+    "ms": 171,
     "play": null,
     "count": 20,
     "count_server": null
@@ -3315,7 +3315,7 @@
     "fails": 1,
     "note": "list"
    },
-   "key": "src805",
+   "key": "src759",
    "type": 4
   },
   "pan.szfx.top/down.php/08343ea7d5d8d12da1c16f9ccf03040d.js": {
@@ -3338,14 +3338,14 @@
   },
   "api.yzzy-api.com/inc/api.php": {
    "api": "https://api.yzzy-api.com/inc/api.php",
-   "name": "[181ms|直播] 🍊柚子资源",
+   "name": "[593ms|直播] 🍊柚子资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "new",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 515,
+    "ms": 283,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3357,12 +3357,12 @@
     "fails": 1,
     "note": "list"
    },
-   "key": "src553",
+   "key": "src593",
    "type": 0
   },
   "fastlink.cokey.xyz/f/opjvi9/appfox.min.js": {
    "api": "https://fastlink.cokey.xyz/f/oPJvI9/Appfox.min.js",
-   "name": "[181ms|直播] 咕噜映画 | APP",
+   "name": "[593ms|直播] 咕噜映画 | APP",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "new",
@@ -3375,19 +3375,19 @@
     "count_server": null
    },
    "home": {},
-   "key": "src735",
+   "key": "src866",
    "type": 3
   },
   "okzyw.cc/api.php/provide/vod": {
    "api": "https://okzyw.cc/api.php/provide/vod/",
-   "name": "[1405ms|xn--6orr3pi6g9uu] ok┃资源",
+   "name": "[1188ms|xn--6orr3pi6g9uu] ok┃资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 192,
+    "ms": 165,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -3408,14 +3408,14 @@
   },
   "bf.xoxowin86cisyap.com/api.php/provide/vod": {
    "api": "http://bf.xoxowin86cisyap.com/api.php/provide/vod",
-   "name": "[318ms|我的] 暴风资源2",
+   "name": "[214ms|我的] 暴风资源2",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "new",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 560,
+    "ms": 641,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3428,19 +3428,19 @@
     "note": "noseg",
     "speed": 405.8
    },
-   "key": "src567",
+   "key": "src566",
    "type": 1
   },
   "www.heiliaozyapi.com/api.php/provide/vod": {
    "api": "https://www.heiliaozyapi.com/api.php/provide/vod/",
-   "name": "[79ms|apple] 黑料",
+   "name": "[136ms|apple] 黑料",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 771,
+    "ms": 834,
     "play": true,
     "count": 50,
     "count_server": null,
@@ -3454,7 +3454,7 @@
     "fails": 2,
     "note": "m3u8"
    },
-   "key": "src534",
+   "key": "src536",
    "type": 1,
    "gh_fails": 1,
    "reason": "home-fail:m3u8",
@@ -3462,14 +3462,14 @@
   },
   "subocj.com/api.php/provide/vod": {
    "api": "https://subocj.com/api.php/provide/vod/",
-   "name": "[1405ms|xn--6orr3pi6g9uu] 速播┃资源",
+   "name": "[1188ms|xn--6orr3pi6g9uu] 速播┃资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 141,
+    "ms": 452,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -3488,7 +3488,7 @@
   },
   "file.icve.com.cn/file_doc/249/899/3e7e0c8a023b624cec6bdcc200f06f02.js": {
    "api": "https://file.icve.com.cn/file_doc/249/899/3E7E0C8A023B624CEC6BDCC200F06F02.js",
-   "name": "[298ms|5] 芒果TV[追剧]",
+   "name": "[211ms|5] 芒果TV[追剧]",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -3508,7 +3508,7 @@
     "fails": 1,
     "note": "noplay"
    },
-   "key": "src756",
+   "key": "src739",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -3516,14 +3516,14 @@
   },
   "api.maoyanapi.top/api.php/provide/vod/from/mym3u8/at/json": {
    "api": "https://api.maoyanapi.top/api.php/provide/vod/from/mym3u8/at/json",
-   "name": "[298ms|5] 猫眼影视",
+   "name": "[211ms|5] 猫眼影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 684,
+    "ms": 750,
     "play": true,
     "count": 30,
     "count_server": null,
@@ -3536,7 +3536,7 @@
     "fails": 2,
     "note": "m3u8"
    },
-   "key": "src514",
+   "key": "src499",
    "type": 1,
    "gh_fails": 1,
    "reason": "home-fail:m3u8",
@@ -3544,14 +3544,14 @@
   },
   "nn.4688888.xyz/js/drpy2.min.js": {
    "api": "http://nn.4688888.xyz/js/drpy2.min.js",
-   "name": "[181ms|直播] 哔哩｜X",
+   "name": "[593ms|直播] 哔哩｜X",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 960,
+    "ms": 822,
     "play": null,
     "count": 0,
     "count_server": null
@@ -3563,21 +3563,21 @@
     "fails": 2,
     "note": "noplay"
    },
-   "key": "src720",
+   "key": "src851",
    "type": 3,
    "reason": "home-fail:noplay",
    "excluded_at": "2026-11-30"
   },
   "pan.vma.cc/pan/down.php/ec67b9045d393737f073d2c9365533f0.js": {
    "api": "https://pan.vma.cc/pan/down.php/ec67b9045d393737f073d2c9365533f0.js",
-   "name": "[181ms|直播] 采集｜合集",
+   "name": "[593ms|直播] 采集｜合集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 487,
+    "ms": 335,
     "play": null,
     "count": 0,
     "count_server": null
@@ -3589,21 +3589,21 @@
     "fails": 2,
     "note": "noplay"
    },
-   "key": "src738",
+   "key": "src869",
    "type": 3,
    "reason": "home-fail:noplay",
    "excluded_at": "2026-11-30"
   },
   "ww96.taiee.xyz/api.php/provide/vod": {
    "api": "https://ww96.taiee.xyz/api.php/provide/vod/",
-   "name": "[1405ms|xn--6orr3pi6g9uu] 极速┃零一",
+   "name": "[1188ms|xn--6orr3pi6g9uu] 极速┃零一",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 132,
+    "ms": 117,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3622,14 +3622,14 @@
   },
   "file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js": {
    "api": "https://file.zhangyichi.dev/uploads/695cb6347d0b1_1767683636.js",
-   "name": "[776ms|软件] 腾腾｜视频",
+   "name": "[676ms|软件] 腾腾｜视频",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 225,
+    "ms": 334,
     "play": null,
     "count": 0,
     "count_server": null
@@ -3641,21 +3641,21 @@
     "fails": 2,
     "note": "noplay"
    },
-   "key": "src987",
+   "key": "src940",
    "type": 3,
    "reason": "home-fail:noplay",
    "excluded_at": "2026-11-30"
   },
   "api.maoyanapi.top/api.php/provide/vod": {
    "api": "https://api.maoyanapi.top/api.php/provide/vod",
-   "name": "[318ms|我的] 猫眼资源",
+   "name": "[214ms|我的] 猫眼资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 649,
+    "ms": 745,
     "play": true,
     "count": 30,
     "count_server": null,
@@ -3668,7 +3668,7 @@
     "fails": 2,
     "note": "m3u8"
    },
-   "key": "src513",
+   "key": "src498",
    "type": 1,
    "gh_fails": 1,
    "reason": "home-fail:m3u8",
@@ -3676,14 +3676,14 @@
   },
   "gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/ext/refs/heads/main/drpy2.min.js": {
    "api": "https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-   "name": "[1405ms|xn--6orr3pi6g9uu] 儿童📚启蒙",
+   "name": "[976ms|https://www.ls660.com/TV/feimao.json] 📚┃儿童┃启蒙",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 746,
+    "ms": 599,
     "play": null,
     "count": 0,
     "count_server": null,
@@ -3696,7 +3696,7 @@
     "fails": 2,
     "note": "noplay"
    },
-   "key": "src1005",
+   "key": "src998",
    "type": 3,
    "gh_fails": 1,
    "reason": "home-fail:noplay",
@@ -3704,16 +3704,16 @@
   },
   "api.juliang.live/api/provide/vod/at/xml": {
    "api": "https://api.juliang.live/api/provide/vod/at/xml/",
-   "name": "[79ms|apple] 巨量资源网",
+   "name": "[136ms|apple] 巨量资源网",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 1449,
+    "ms": 3316,
     "play": true,
-    "count": 20,
+    "count": 4,
     "count_server": null
    },
    "home": {
@@ -3724,19 +3724,19 @@
     "note": "",
     "speed": 392.9
    },
-   "key": "src512",
+   "key": "src528",
    "type": 0
   },
   "by.bfzyapi.com/api.php/provide/vod/at/xml": {
    "api": "http://by.bfzyapi.com/api.php/provide/vod/at/xml",
-   "name": "[298ms|5] 暴风影视",
+   "name": "[211ms|5] 暴风影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "new",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 883,
+    "ms": 1238,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3748,19 +3748,19 @@
     "fails": 1,
     "note": "list"
    },
-   "key": "src562",
+   "key": "src561",
    "type": 0
   },
   "bfzy2.tv/api.php/provide/vod": {
    "api": "https://bfzy2.tv/api.php/provide/vod/",
-   "name": "[1405ms|xn--6orr3pi6g9uu] 暴风┃资源",
+   "name": "[1188ms|xn--6orr3pi6g9uu] 暴风┃资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 442,
+    "ms": 272,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3780,14 +3780,14 @@
   },
   "lovedan.net/api.php/provide/vod": {
    "api": "https://lovedan.net/api.php/provide/vod",
-   "name": "[318ms|我的] 爱蛋资源",
+   "name": "[214ms|我的] 爱蛋资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 799,
+    "ms": 2223,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -3800,7 +3800,7 @@
     "fails": 2,
     "note": "noseg2"
    },
-   "key": "src566",
+   "key": "src565",
    "type": 1,
    "gh_fails": 4,
    "reason": "home-fail:noseg2",
@@ -3808,14 +3808,14 @@
   },
   "360zyzz.com/api.php/provide/vod": {
    "api": "https://360zyzz.com/api.php/provide/vod",
-   "name": "[318ms|我的] 360资源ZZ",
+   "name": "[214ms|我的] 360资源ZZ",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 101,
+    "ms": 197,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3828,19 +3828,19 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src519",
+   "key": "src523",
    "type": 1
   },
   "caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/json": {
    "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/json",
-   "name": "[298ms|5] 茅台影视",
+   "name": "[211ms|5] 茅台影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "new",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 941,
+    "ms": 1292,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3851,14 +3851,14 @@
   },
   "www.qlys.cc/api.php/provide/vod": {
    "api": "https://www.qlys.cc/api.php/provide/vod/",
-   "name": "[1405ms|xn--6orr3pi6g9uu] 麒麟┃影音",
+   "name": "[1188ms|xn--6orr3pi6g9uu] 麒麟┃影音",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "new",
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 919,
+    "ms": 1065,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3876,7 +3876,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 1014,
+    "ms": 1013,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3894,7 +3894,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 893,
+    "ms": 892,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3912,7 +3912,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 216,
+    "ms": 181,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3961,10 +3961,10 @@
    "status": "ok",
    "gh": {
     "checked": "2026-12-05",
-    "alive": true,
+    "alive": false,
     "ms": 137,
-    "play": true,
-    "count": 20,
+    "play": false,
+    "count": 0,
     "count_server": null,
     "note": "超时/连接失败"
    },
@@ -3988,7 +3988,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 815,
+    "ms": 705,
     "play": true,
     "count": 20,
     "count_server": null
@@ -4013,7 +4013,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 908,
+    "ms": 915,
     "play": true,
     "count": 20,
     "count_server": null
@@ -4038,7 +4038,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 751,
+    "ms": 801,
     "play": true,
     "count": 20,
     "count_server": null
@@ -4064,7 +4064,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 1133,
+    "ms": 2232,
     "play": true,
     "count": 20,
     "count_server": null
@@ -4089,7 +4089,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 1976,
+    "ms": 1761,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -4288,7 +4288,7 @@
   },
   "api.guangsuapi.com/api.php/provide/vod": {
    "api": "https://api.guangsuapi.com/api.php/provide/vod/",
-   "name": "[79ms|apple] 🎀光速┃采集",
+   "name": "[136ms|apple] 🎀光速┃采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -4298,11 +4298,11 @@
     "play": true,
     "count": 20,
     "note": "超时/连接失败",
-    "ms": 99,
+    "ms": 74,
     "count_server": null
    },
    "home": {},
-   "key": "src531",
+   "key": "src533",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -4320,7 +4320,7 @@
     "play": true,
     "count": 20,
     "note": "超时/连接失败",
-    "ms": 125,
+    "ms": 87,
     "count_server": null
    },
    "home": {},
@@ -4612,7 +4612,7 @@
   },
   "www.huyaapi.com/api.php/provide/vod": {
    "api": "https://www.huyaapi.com/api.php/provide/vod/",
-   "name": "[506ms|123] 虎牙资源",
+   "name": "[449ms|123] 虎牙资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -4622,11 +4622,11 @@
     "play": true,
     "count": 20,
     "note": "超时/连接失败",
-    "ms": 458,
+    "ms": 88,
     "count_server": null
    },
    "home": {},
-   "key": "src589",
+   "key": "src587",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -4644,7 +4644,7 @@
     "play": true,
     "count": 20,
     "note": "超时/连接失败",
-    "ms": 88,
+    "ms": 90,
     "count_server": null
    },
    "home": {},
@@ -4696,7 +4696,7 @@
   },
   "p2100.net/api.php/provide/vod": {
    "api": "https://p2100.net/api.php/provide/vod/",
-   "name": "[298ms|5] 飘零影视",
+   "name": "[211ms|5] 飘零影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -4876,7 +4876,7 @@
   },
   "api.wwzy.tv/api.php/provide/vod": {
    "api": "https://api.wwzy.tv/api.php/provide/vod/",
-   "name": "[79ms|apple] 旺旺资源",
+   "name": "[136ms|apple] 旺旺资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -4888,7 +4888,7 @@
     "note": "内容非 XML/JSON"
    },
    "home": {},
-   "key": "src528",
+   "key": "src530",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -5366,7 +5366,7 @@
     "play": true,
     "count": 20,
     "note": "超时/连接失败",
-    "ms": 52,
+    "ms": 371,
     "count_server": null
    },
    "home": {},
@@ -5427,7 +5427,7 @@
     "alive": false,
     "play": false,
     "count": 0,
-    "note": "内容非 XML/JSON"
+    "note": "超时/连接失败"
    },
    "home": {},
    "key": "src347",
@@ -5728,7 +5728,7 @@
     "play": true,
     "count": 20,
     "note": "超时/连接失败",
-    "ms": 69,
+    "ms": 427,
     "count_server": null
    },
    "home": {},
@@ -6240,7 +6240,7 @@
   },
   "jyzyapi.com/provide/vod/from/jinyingm3u8/at/xml": {
    "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/xml/",
-   "name": "[298ms|5] 金鹰影视",
+   "name": "[211ms|5] 金鹰影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6250,11 +6250,11 @@
     "play": true,
     "count": 20,
     "note": "超时/连接失败",
-    "ms": 44,
+    "ms": 376,
     "count_server": null
    },
    "home": {},
-   "key": "src516",
+   "key": "src518",
    "type": 0,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6262,7 +6262,7 @@
   },
   "www.msnii.com/api/xml.php": {
    "api": "https://www.msnii.com/api/xml.php",
-   "name": "[79ms|apple] 美少女资源(已修复)",
+   "name": "[114ms|111] 美少女",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6274,7 +6274,7 @@
     "note": "XML + 播放链接无效"
    },
    "home": {},
-   "key": "src521",
+   "key": "src522",
    "type": 0,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6282,27 +6282,7 @@
   },
   "www.xrbsp.com/api/xml.php": {
    "api": "https://www.xrbsp.com/api/xml.php",
-   "name": "[79ms|apple] 淫水机资源(已修复)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "XML + 播放链接无效"
-   },
-   "home": {},
-   "key": "src511",
-   "type": 0,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "www.gdlsp.com/api/xml.php": {
-   "api": "https://www.gdlsp.com/api/xml.php",
-   "name": "[79ms|apple] 香奶儿资源(已修复)",
+   "name": "[114ms|111] 淫水机",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6320,9 +6300,29 @@
    "reason": "gh-unreachable",
    "excluded_at": "2026-11-29"
   },
+  "www.gdlsp.com/api/xml.php": {
+   "api": "https://www.gdlsp.com/api/xml.php",
+   "name": "[114ms|111] 香奶儿",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "XML + 播放链接无效"
+   },
+   "home": {},
+   "key": "src519",
+   "type": 0,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
   "91md.me/api.php/provide/vod": {
    "api": "https://91md.me/api.php/provide/vod/",
-   "name": "[79ms|apple] *91麻豆",
+   "name": "[136ms|apple] *91麻豆",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6332,11 +6332,11 @@
     "play": true,
     "count": 30,
     "note": "JSON + 播放链接无效",
-    "ms": 334,
+    "ms": 91,
     "count_server": null
    },
    "home": {},
-   "key": "src518",
+   "key": "src493",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6344,7 +6344,7 @@
   },
   "jszyapi.com/api.php/provide/vod/at/json": {
    "api": "https://jszyapi.com/api.php/provide/vod/at/json",
-   "name": "[79ms|apple] 极速资源",
+   "name": "[136ms|apple] 极速资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6356,7 +6356,7 @@
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src526",
+   "key": "src527",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6364,7 +6364,7 @@
   },
   "www.pgxdy.com/api/xml.php": {
    "api": "https://www.pgxdy.com/api/xml.php",
-   "name": "[79ms|apple] 黄AV资源(已修复)",
+   "name": "[114ms|111] 黄AV",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6404,7 +6404,7 @@
   },
   "www.kxgav.com/api/xml.php": {
    "api": "https://www.kxgav.com/api/xml.php",
-   "name": "[79ms|apple] 白嫖资源(已修复)",
+   "name": "[114ms|111] 白嫖",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6416,7 +6416,7 @@
     "note": "XML + 播放链接无效"
    },
    "home": {},
-   "key": "src492",
+   "key": "src497",
    "type": 0,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6424,7 +6424,7 @@
   },
   "caiji.dbzy5.com/api.php/provide/vod/at/josn": {
    "api": "https://caiji.dbzy5.com/api.php/provide/vod/at/josn/",
-   "name": "[79ms|apple] 豆瓣资源",
+   "name": "[136ms|apple] 豆瓣资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6436,7 +6436,7 @@
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src527",
+   "key": "src529",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6444,7 +6444,27 @@
   },
   "www.xiangjiaozyw.com/api.php/provide/vod/at/xml": {
    "api": "https://www.xiangjiaozyw.com/api.php/provide/vod/at/xml/",
-   "name": "[79ms|apple] 香蕉资源",
+   "name": "[136ms|apple] 香蕉资源",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src534",
+   "type": 0,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "collect.wolongzy.cc/api.php/provide/vod": {
+   "api": "https://collect.wolongzy.cc/api.php/provide/vod/",
+   "name": "[136ms|apple] 卧龙资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6457,26 +6477,6 @@
    },
    "home": {},
    "key": "src532",
-   "type": 0,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "collect.wolongzy.cc/api.php/provide/vod": {
-   "api": "https://collect.wolongzy.cc/api.php/provide/vod/",
-   "name": "[79ms|apple] 卧龙资源",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src530",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6484,27 +6484,7 @@
   },
   "91jpzyw.com/api.php/provide/vod/at/json": {
    "api": "https://91jpzyw.com/api.php/provide/vod/at/json",
-   "name": "[79ms|apple] 91精品",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src533",
-   "type": 1,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "api.apilyzy.com/api.php/provide/vod/at/xml": {
-   "api": "https://api.apilyzy.com/api.php/provide/vod/at/xml/",
-   "name": "[79ms|apple] 🔞花椒资源",
+   "name": "[136ms|apple] 91精品",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6517,74 +6497,14 @@
    },
    "home": {},
    "key": "src535",
-   "type": 0,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "caiji.naichaapi.com/inc/api.php": {
-   "api": "https://caiji.naichaapi.com/inc/api.php",
-   "name": "[79ms|apple] 奶茶资源(已修复)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src541",
-   "type": 0,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "api.yikanapi.com/api.php/provide/vod": {
-   "api": "https://api.yikanapi.com/api.php/provide/vod/",
-   "name": "[79ms|apple] 🔞易看资源",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src543",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
    "excluded_at": "2026-11-29"
   },
-  "kkzy.me/api.php/provide/vod": {
-   "api": "https://kkzy.me/api.php/provide/vod/",
-   "name": "[79ms|apple] 成人51",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src538",
-   "type": 1,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "lbapiby.com/api.php/provide/vod/at/xml": {
-   "api": "http://lbapiby.com/api.php/provide/vod/at/xml",
-   "name": "[79ms|apple] AIvin",
+  "api.apilyzy.com/api.php/provide/vod/at/xml": {
+   "api": "https://api.apilyzy.com/api.php/provide/vod/at/xml/",
+   "name": "[136ms|apple] 🔞花椒资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6602,9 +6522,49 @@
    "reason": "gh-unreachable",
    "excluded_at": "2026-11-29"
   },
-  "www.afasu.com/api/xml.php": {
-   "api": "https://www.afasu.com/api/xml.php",
-   "name": "[79ms|apple] 小湿妹资源(已修复)",
+  "caiji.naichaapi.com/inc/api.php": {
+   "api": "https://caiji.naichaapi.com/inc/api.php",
+   "name": "[136ms|apple] 奶茶资源(已修复)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src543",
+   "type": 0,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "api.yikanapi.com/api.php/provide/vod": {
+   "api": "https://api.yikanapi.com/api.php/provide/vod/",
+   "name": "[136ms|apple] 🔞易看资源",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src545",
+   "type": 1,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "kkzy.me/api.php/provide/vod": {
+   "api": "https://kkzy.me/api.php/provide/vod/",
+   "name": "[136ms|apple] 成人51",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6617,6 +6577,46 @@
    },
    "home": {},
    "key": "src540",
+   "type": 1,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "lbapiby.com/api.php/provide/vod/at/xml": {
+   "api": "http://lbapiby.com/api.php/provide/vod/at/xml",
+   "name": "[136ms|apple] AIvin",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src539",
+   "type": 0,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "www.afasu.com/api/xml.php": {
+   "api": "https://www.afasu.com/api/xml.php",
+   "name": "[136ms|apple] 小湿妹资源(已修复)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src542",
    "type": 0,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6684,7 +6684,27 @@
   },
   "caiji.dbzy5.com/api.php/provide/vod/from/dbm3u8/at/json": {
    "api": "https://caiji.dbzy5.com/api.php/provide/vod/from/dbm3u8/at/json/",
-   "name": "[318ms|我的] 豆瓣采集2",
+   "name": "[214ms|我的] 豆瓣采集2",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src567",
+   "type": 1,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "caiji.dbzy5.com/api.php/provide/vod/at/json": {
+   "api": "https://caiji.dbzy5.com/api.php/provide/vod/at/json/",
+   "name": "[214ms|我的] 豆瓣采集3",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6702,29 +6722,9 @@
    "reason": "gh-unreachable",
    "excluded_at": "2026-11-29"
   },
-  "caiji.dbzy5.com/api.php/provide/vod/at/json": {
-   "api": "https://caiji.dbzy5.com/api.php/provide/vod/at/json/",
-   "name": "[318ms|我的] 豆瓣采集3",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src569",
-   "type": 1,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
   "wolongzyw.com/api.php/provide/vod": {
    "api": "https://wolongzyw.com/api.php/provide/vod/?ac=list",
-   "name": "[85ms|vv] 影视 • 卧龙资源[直连]",
+   "name": "[143ms|vv] 影视 • 卧龙资源[直连]",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6736,7 +6736,7 @@
     "note": "内容非 XML/JSON"
    },
    "home": {},
-   "key": "src544",
+   "key": "src546",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6744,7 +6744,7 @@
   },
   "caiji.dbzy5.com/api.php/provide/vod/from/dbm3u8/at/xml": {
    "api": "https://caiji.dbzy5.com/api.php/provide/vod/from/dbm3u8/at/xml/",
-   "name": "[298ms|5] 豆瓣影视",
+   "name": "[211ms|5] 豆瓣影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6764,7 +6764,7 @@
   },
   "www.888dav.com/api.php/provide/vod": {
    "api": "https://www.888dav.com/api.php/provide/vod/",
-   "name": "[105ms|https://clun.top/fun.json] *抖阴 | 采集",
+   "name": "[165ms|https://clun.top/fun.json] *抖阴 | 采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6776,7 +6776,7 @@
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src548",
+   "key": "src551",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6784,7 +6784,7 @@
   },
   "mgzyz1.com/api.php/provide/vod": {
    "api": "https://mgzyz1.com/api.php/provide/vod/",
-   "name": "[105ms|https://clun.top/fun.json] 芒果 | 采集",
+   "name": "[165ms|https://clun.top/fun.json] 芒果 | 采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6796,7 +6796,7 @@
     "note": "内容非 XML/JSON"
    },
    "home": {},
-   "key": "src549",
+   "key": "src552",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6804,7 +6804,7 @@
   },
   "523zyw.me/inc/apijson_vod.php": {
    "api": "https://523zyw.me/inc/apijson_vod.php",
-   "name": "[105ms|https://clun.top/fun.json] 523 | 采集",
+   "name": "[165ms|https://clun.top/fun.json] 523 | 采集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6816,7 +6816,7 @@
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src550",
+   "key": "src553",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6824,7 +6824,7 @@
   },
   "zjuba.vip/api.php/provide/vod": {
    "api": "https://zjuba.vip/api.php/provide/vod",
-   "name": "[318ms|我的] 追剧吧",
+   "name": "[214ms|我的] 追剧吧",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6836,7 +6836,7 @@
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src580",
+   "key": "src578",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6844,7 +6844,7 @@
   },
   "dbzy.tv/api.php/provide/vod": {
    "api": "https://dbzy.tv/api.php/provide/vod/?ac=list",
-   "name": "[506ms|123] 豆瓣资源",
+   "name": "[449ms|123] 豆瓣资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6856,7 +6856,7 @@
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src584",
+   "key": "src582",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6864,7 +6864,7 @@
   },
   "api.tiankongapi.com/api.php/provide/vod": {
    "api": "https://api.tiankongapi.com/api.php/provide/vod/",
-   "name": "[1755ms|金鹰] 🔮星空┃影视",
+   "name": "[2085ms|金鹰] 🔮星空┃影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6884,7 +6884,7 @@
   },
   "gqc4.top/api.php/provide/vod": {
    "api": "https://gqc4.top/api.php/provide/vod/",
-   "name": "[1405ms|xn--6orr3pi6g9uu] 共共┃青春",
+   "name": "[1188ms|xn--6orr3pi6g9uu] 共共┃青春",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6904,7 +6904,7 @@
   },
   "www.xyba.cn/api.php/provide/vod/at/xml": {
    "api": "http://www.xyba.cn/api.php/provide/vod/at/xml/",
-   "name": "[298ms|5] 点播源",
+   "name": "[211ms|5] 点播源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6916,7 +6916,7 @@
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src563",
+   "key": "src562",
    "type": 0,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6924,7 +6924,7 @@
   },
   "ghp.ci/raw.githubusercontent.com/fantaiying7/ext/refs/heads/main/drpy2.min.js": {
    "api": "https://ghp.ci/raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-   "name": "[76ms|我] 儿童┃启蒙",
+   "name": "[136ms|我] 儿童┃启蒙",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6936,7 +6936,7 @@
     "note": "ext 不可达"
    },
    "home": {},
-   "key": "src605",
+   "key": "src691",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6944,7 +6944,7 @@
   },
   "ghfast.top/https://raw.githubusercontent.com/fgblh/hkl/refs/heads/main/jar_js/西瓜影视.js": {
    "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/jar_js/西瓜影视.js",
-   "name": "[298ms|5] 西瓜影视.js",
+   "name": "[211ms|5] 西瓜影视.js",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6956,7 +6956,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src764",
+   "key": "src747",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6964,7 +6964,7 @@
   },
   "ghfast.top/https://raw.githubusercontent.com/fgblh/hkl/refs/heads/main/jar_js/拾光影视.js": {
    "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/jar_js/拾光影视.js",
-   "name": "[298ms|5] 🐬拾光影视.js[追剧]",
+   "name": "[211ms|5] 🐬拾光影视.js[追剧]",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6976,7 +6976,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src765",
+   "key": "src748",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -6984,7 +6984,7 @@
   },
   "ghfast.top/https://raw.githubusercontent.com/fgblh/hkl/refs/heads/main/jar_js/片库.js": {
    "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/jar_js/片库.js",
-   "name": "[298ms|5] 片库",
+   "name": "[211ms|5] 片库",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -6996,7 +6996,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src766",
+   "key": "src749",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7004,7 +7004,7 @@
   },
   "ghfast.top/https://raw.githubusercontent.com/fgblh/hkl/refs/heads/main/jar_js/枫叶影院.js": {
    "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/jar_js/枫叶影院.js",
-   "name": "[298ms|5] 枫叶影院",
+   "name": "[211ms|5] 枫叶影院",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7016,7 +7016,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src767",
+   "key": "src750",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7024,7 +7024,7 @@
   },
   "ghfast.top/https://raw.githubusercontent.com/fgblh/hkl/refs/heads/main/py/共青春影院.py": {
    "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/共青春影院.py",
-   "name": "[298ms|5] 共青春影院",
+   "name": "[211ms|5] 共青春影院",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7036,7 +7036,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src768",
+   "key": "src751",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7044,7 +7044,7 @@
   },
   "ghfast.top/https://raw.githubusercontent.com/fgblh/hkl/refs/heads/main/py/枝枝影视.py": {
    "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/枝枝影视.py",
-   "name": "[298ms|5] 枝枝影视",
+   "name": "[211ms|5] 枝枝影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7056,7 +7056,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src769",
+   "key": "src752",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7064,7 +7064,7 @@
   },
   "ghfast.top/https://raw.githubusercontent.com/fgblh/hkl/refs/heads/main/py/柯南影视.py": {
    "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/柯南影视.py",
-   "name": "[298ms|5] 柯南影视",
+   "name": "[211ms|5] 柯南影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7076,7 +7076,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src770",
+   "key": "src753",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7084,7 +7084,7 @@
   },
   "ghfast.top/https://raw.githubusercontent.com/fgblh/hkl/refs/heads/main/py/太乙影视.py": {
    "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/太乙影视.py",
-   "name": "[298ms|5] 太乙影视",
+   "name": "[211ms|5] 太乙影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7096,7 +7096,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src771",
+   "key": "src754",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7104,7 +7104,7 @@
   },
   "ghfast.top/https://raw.githubusercontent.com/fgblh/hkl/refs/heads/main/py/悟空影视.py": {
    "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/悟空影视.py",
-   "name": "[298ms|5] 悟空影视",
+   "name": "[211ms|5] 悟空影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7116,7 +7116,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src772",
+   "key": "src755",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7124,7 +7124,7 @@
   },
   "ghfast.top/https://raw.githubusercontent.com/fgblh/hkl/refs/heads/main/py/神马影视.py": {
    "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/神马影视.py",
-   "name": "[298ms|5] 神马影视",
+   "name": "[211ms|5] 神马影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7136,7 +7136,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src773",
+   "key": "src756",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7144,7 +7144,7 @@
   },
   "raw.githubusercontent.com/fish2018/lib/main/js/dr_py/js/sebo.js": {
    "api": "https://raw.githubusercontent.com/fish2018/lib/main/js/dr_py/js/sebo.js",
-   "name": "[105ms|https://clun.top/fun.json] 色播[js]",
+   "name": "[165ms|https://clun.top/fun.json] 色播[js]",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7156,7 +7156,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src696",
+   "key": "src725",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7164,7 +7164,7 @@
   },
   "raw.githubusercontent.com/fish2018/lib/main/py/py_lav.py": {
    "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_lav.py",
-   "name": "[105ms|https://clun.top/fun.json] lav",
+   "name": "[165ms|https://clun.top/fun.json] lav",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7176,7 +7176,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src698",
+   "key": "src727",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7184,7 +7184,7 @@
   },
   "raw.githubusercontent.com/fish2018/lib/main/py/py_xhm.py": {
    "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_Xhm.py",
-   "name": "[105ms|https://clun.top/fun.json] xhm",
+   "name": "[165ms|https://clun.top/fun.json] xhm",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7196,7 +7196,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src699",
+   "key": "src728",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7204,7 +7204,7 @@
   },
   "raw.githubusercontent.com/fish2018/lib/main/py/py_phb.py": {
    "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_Phb.py",
-   "name": "[105ms|https://clun.top/fun.json] py_Phb",
+   "name": "[165ms|https://clun.top/fun.json] py_Phb",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7216,7 +7216,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src700",
+   "key": "src729",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7224,7 +7224,7 @@
   },
   "raw.githubusercontent.com/fish2018/lib/main/py/py_推特.py": {
    "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_推特.py",
-   "name": "[105ms|https://clun.top/fun.json] 推特",
+   "name": "[165ms|https://clun.top/fun.json] 推特",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7236,7 +7236,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src701",
+   "key": "src730",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7244,7 +7244,7 @@
   },
   "git.yylx.win/raw.githubusercontent.com/pizazzgy/newtvbox/main/movie/py/xydj.py": {
    "api": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/XYDJ.py",
-   "name": "[181ms|直播] 星牙┃短剧",
+   "name": "[593ms|直播] 星牙┃短剧",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7256,7 +7256,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src710",
+   "key": "src842",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7264,7 +7264,7 @@
   },
   "fastlink.cokey.xyz/f/xb4oik/acfun.py": {
    "api": "https://fastlink.cokey.xyz/f/XB4Oik/Acfun.py",
-   "name": "[181ms|直播] Acfun",
+   "name": "[593ms|直播] Acfun",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7276,7 +7276,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src712",
+   "key": "src843",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7284,7 +7284,7 @@
   },
   "cjhwba.com/api.php/provide/vod": {
    "api": "https://cjhwba.com/api.php/provide/vod/?ac=list",
-   "name": "[1755ms|金鹰] 🥘微吧┃影视",
+   "name": "[2085ms|金鹰] 🥘微吧┃影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7304,7 +7304,7 @@
   },
   "pan.29o.cn/down.php/2897f8eeef055ff1cde206111571d8fd.py": {
    "api": "https://pan.29o.cn/down.php/2897f8eeef055ff1cde206111571d8fd.py",
-   "name": "[181ms|直播] ️​雷子",
+   "name": "[593ms|直播] ️​雷子",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7316,7 +7316,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src714",
+   "key": "src845",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7324,7 +7324,7 @@
   },
   "www.acfuns.net/api.php/provide/vod": {
    "api": "https://www.acfuns.net/api.php/provide/vod",
-   "name": "[318ms|我的] AcFuns",
+   "name": "[214ms|我的] AcFuns",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7336,7 +7336,7 @@
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src804",
+   "key": "src758",
    "type": 4,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7344,7 +7344,7 @@
   },
   "gh-proxy.org/https://raw.github.com/tly824/tvboxx/master/js/drpy2.min.js": {
    "api": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/drpy2.min.js",
-   "name": "[298ms|5] 腾讯视频",
+   "name": "[211ms|5] 腾讯视频",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7356,7 +7356,7 @@
     "note": "ext 不可达"
    },
    "home": {},
-   "key": "src755",
+   "key": "src738",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7364,7 +7364,7 @@
   },
   "fastlink.cokey.xyz/f/5rmnud/jieyingshi.py": {
    "api": "https://fastlink.cokey.xyz/f/5rMnUd/jieyingshi.py",
-   "name": "[181ms|直播] 界影",
+   "name": "[593ms|直播] 界影",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7376,7 +7376,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src717",
+   "key": "src848",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7384,7 +7384,7 @@
   },
   "fastlink.cokey.xyz/f/agjehm/%e9%87%91%e7%89%8c%e5%bd%b1%e9%99%a2.js": {
    "api": "https://fastlink.cokey.xyz/f/AGJeHm/%E9%87%91%E7%89%8C%E5%BD%B1%E9%99%A2.js",
-   "name": "[181ms|直播] 🥇金牌｜影视",
+   "name": "[593ms|直播] 🥇金牌｜影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7396,7 +7396,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src718",
+   "key": "src849",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7404,7 +7404,7 @@
   },
   "gh-proxy.org/https://raw.github.com/tly824/tvbox/master/lib/drpy2.min.js": {
    "api": "https://gh-proxy.org/https://raw.github.com/tly824/tvbox/master/lib/drpy2.min.js",
-   "name": "[298ms|5] 钛金影视",
+   "name": "[211ms|5] 钛金影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7414,266 +7414,6 @@
     "play": false,
     "count": 0,
     "note": "ext 不可达"
-   },
-   "home": {},
-   "key": "src754",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "rihou.cc:88/js/drpy2.min.js": {
-   "api": "http://rihou.cc:88/js/drpy2.min.js",
-   "name": "[181ms|直播] 🐧腾腾┃JX",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "ext 不可达"
-   },
-   "home": {},
-   "key": "src719",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "fastlink.cokey.xyz/f/aoxwum/%e9%ac%bc%e7%89%87%e4%b9%8b%e5%ae%b6.js": {
-   "api": "https://fastlink.cokey.xyz/f/AOxWum/%E9%AC%BC%E7%89%87%E4%B9%8B%E5%AE%B6.js",
-   "name": "[181ms|直播] 鬼片之家",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "type3 无 ext"
-   },
-   "home": {},
-   "key": "src721",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "nn.4688888.xyz/py/短剧聚合.py": {
-   "api": "http://nn.4688888.xyz/py/短剧聚合.py",
-   "name": "[181ms|直播] 聚合剧➋",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "type3 无 ext"
-   },
-   "home": {},
-   "key": "src722",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "gh-proxy.org/https://raw.github.com/tly824/hipy-server/master/app/t4/files/drpy_libs/drpy2.min.js": {
-   "api": "https://gh-proxy.org/https://raw.github.com/tly824/hipy-server/master/app/t4/files/drpy_libs/drpy2.min.js",
-   "name": "[298ms|5] 腾云驾雾[官](drpy_t3)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "ext 不可达"
-   },
-   "home": {},
-   "key": "src774",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "gh-proxy.com/https://raw.githubusercontent.com/iy-cpu/iy/main/lib/drpy2.min.js": {
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
-   "name": "[181ms|直播] 路漫漫",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "ext 不可达"
-   },
-   "home": {},
-   "key": "src715",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "mpimg.cn/down.php/0338609bd59d7b27226f5a269ec97936.js": {
-   "api": "https://mpimg.cn/down.php/0338609bd59d7b27226f5a269ec97936.js",
-   "name": "[181ms|直播] 👖裤佬丨永乐丨JS",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "type3 无 ext"
-   },
-   "home": {},
-   "key": "src727",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "mpimg.cn/down.php/4440a9a56b6d222647a856452eefb21a.py": {
-   "api": "https://mpimg.cn/down.php/4440a9a56b6d222647a856452eefb21a.py",
-   "name": "[181ms|直播] 👖裤佬丨界影丨PY",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "type3 无 ext"
-   },
-   "home": {},
-   "key": "src728",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "mpimg.cn/down.php/40d30fe3d9671e0d700f1c272bb20aaa.js": {
-   "api": "https://mpimg.cn/down.php/40d30fe3d9671e0d700f1c272bb20aaa.js",
-   "name": "[181ms|直播] 👖裤佬丨Emby丨JS",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "type3 无 ext"
-   },
-   "home": {},
-   "key": "src729",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "17264.kstore.space/emby.js": {
-   "api": "https://17264.kstore.space/Emby.js",
-   "name": "[181ms|直播] Emby丨JS",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "type3 无 ext"
-   },
-   "home": {},
-   "key": "src730",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "mpimg.cn/down.php/2dfd46b7b542f1f4ac34e0af4ec5549b.py": {
-   "api": "https://mpimg.cn/down.php/2dfd46b7b542f1f4ac34e0af4ec5549b.py",
-   "name": "[181ms|直播] 👖裤佬丨央视丨PY",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "type3 无 ext"
-   },
-   "home": {},
-   "key": "src731",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "mpimg.cn/down.php/48e9d346cdf6da376c53136693bec95a.py": {
-   "api": "https://mpimg.cn/down.php/48e9d346cdf6da376c53136693bec95a.py",
-   "name": "[181ms|直播] 👖裤佬丨七星丨短剧",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "type3 无 ext"
-   },
-   "home": {},
-   "key": "src732",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "mpimg.cn/down.php/64822fa89d2b95024b3d621b379dc166.py": {
-   "api": "https://mpimg.cn/down.php/64822fa89d2b95024b3d621b379dc166.py",
-   "name": "[181ms|直播] 👀耐看┃",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "type3 无 ext"
-   },
-   "home": {},
-   "key": "src736",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "rihou.cc:88/js/星辰影院.js": {
-   "api": "http://rihou.cc:88/js/星辰影院.js",
-   "name": "[181ms|直播] 🪐星辰",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "type3 无 ext"
    },
    "home": {},
    "key": "src737",
@@ -7682,69 +7422,9 @@
    "reason": "gh-unreachable",
    "excluded_at": "2026-11-29"
   },
-  "17264.kstore.space/人人影视.py": {
-   "api": "https://17264.kstore.space/人人影视.py",
-   "name": "[181ms|直播] ♨️人人｜影视",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "type3 无 ext"
-   },
-   "home": {},
-   "key": "src739",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "git.yylx.win/raw.githubusercontent.com/pizazzgy/newtvbox/main/movie/py/jwdj.py": {
-   "api": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/JWDJ.py",
-   "name": "[181ms|直播] 剧王｜短剧",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "type3 无 ext"
-   },
-   "home": {},
-   "key": "src741",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "mpimg.cn/down.php/fd932d46caef0995cb0b6936f0413946.py": {
-   "api": "https://mpimg.cn/down.php/fd932d46caef0995cb0b6936f0413946.py",
-   "name": "[181ms|直播] 七猫｜短剧",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "type3 无 ext"
-   },
-   "home": {},
-   "key": "src742",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js": {
-   "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
-   "name": "[181ms|直播] 金牌影视[js]",
+  "rihou.cc:88/js/drpy2.min.js": {
+   "api": "http://rihou.cc:88/js/drpy2.min.js",
+   "name": "[593ms|直播] 🐧腾腾┃JX",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7756,7 +7436,327 @@
     "note": "ext 不可达"
    },
    "home": {},
-   "key": "src753",
+   "key": "src850",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "fastlink.cokey.xyz/f/aoxwum/%e9%ac%bc%e7%89%87%e4%b9%8b%e5%ae%b6.js": {
+   "api": "https://fastlink.cokey.xyz/f/AOxWum/%E9%AC%BC%E7%89%87%E4%B9%8B%E5%AE%B6.js",
+   "name": "[593ms|直播] 鬼片之家",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "type3 无 ext"
+   },
+   "home": {},
+   "key": "src852",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "nn.4688888.xyz/py/短剧聚合.py": {
+   "api": "http://nn.4688888.xyz/py/短剧聚合.py",
+   "name": "[593ms|直播] 聚合剧➋",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "type3 无 ext"
+   },
+   "home": {},
+   "key": "src853",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "gh-proxy.org/https://raw.github.com/tly824/hipy-server/master/app/t4/files/drpy_libs/drpy2.min.js": {
+   "api": "https://gh-proxy.org/https://raw.github.com/tly824/hipy-server/master/app/t4/files/drpy_libs/drpy2.min.js",
+   "name": "[211ms|5] 腾云驾雾[官](drpy_t3)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "ext 不可达"
+   },
+   "home": {},
+   "key": "src757",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "gh-proxy.com/https://raw.githubusercontent.com/iy-cpu/iy/main/lib/drpy2.min.js": {
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
+   "name": "[593ms|直播] 路漫漫",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "ext 不可达"
+   },
+   "home": {},
+   "key": "src846",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "mpimg.cn/down.php/0338609bd59d7b27226f5a269ec97936.js": {
+   "api": "https://mpimg.cn/down.php/0338609bd59d7b27226f5a269ec97936.js",
+   "name": "[593ms|直播] 👖裤佬丨永乐丨JS",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "type3 无 ext"
+   },
+   "home": {},
+   "key": "src858",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "mpimg.cn/down.php/4440a9a56b6d222647a856452eefb21a.py": {
+   "api": "https://mpimg.cn/down.php/4440a9a56b6d222647a856452eefb21a.py",
+   "name": "[593ms|直播] 👖裤佬丨界影丨PY",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "type3 无 ext"
+   },
+   "home": {},
+   "key": "src859",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "mpimg.cn/down.php/40d30fe3d9671e0d700f1c272bb20aaa.js": {
+   "api": "https://mpimg.cn/down.php/40d30fe3d9671e0d700f1c272bb20aaa.js",
+   "name": "[593ms|直播] 👖裤佬丨Emby丨JS",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "type3 无 ext"
+   },
+   "home": {},
+   "key": "src860",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "17264.kstore.space/emby.js": {
+   "api": "https://17264.kstore.space/Emby.js",
+   "name": "[593ms|直播] Emby丨JS",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "type3 无 ext"
+   },
+   "home": {},
+   "key": "src861",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "mpimg.cn/down.php/2dfd46b7b542f1f4ac34e0af4ec5549b.py": {
+   "api": "https://mpimg.cn/down.php/2dfd46b7b542f1f4ac34e0af4ec5549b.py",
+   "name": "[593ms|直播] 👖裤佬丨央视丨PY",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "type3 无 ext"
+   },
+   "home": {},
+   "key": "src862",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "mpimg.cn/down.php/48e9d346cdf6da376c53136693bec95a.py": {
+   "api": "https://mpimg.cn/down.php/48e9d346cdf6da376c53136693bec95a.py",
+   "name": "[593ms|直播] 👖裤佬丨七星丨短剧",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "type3 无 ext"
+   },
+   "home": {},
+   "key": "src863",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "mpimg.cn/down.php/64822fa89d2b95024b3d621b379dc166.py": {
+   "api": "https://mpimg.cn/down.php/64822fa89d2b95024b3d621b379dc166.py",
+   "name": "[593ms|直播] 👀耐看┃",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "type3 无 ext"
+   },
+   "home": {},
+   "key": "src867",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "rihou.cc:88/js/星辰影院.js": {
+   "api": "http://rihou.cc:88/js/星辰影院.js",
+   "name": "[593ms|直播] 🪐星辰",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "type3 无 ext"
+   },
+   "home": {},
+   "key": "src868",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "17264.kstore.space/人人影视.py": {
+   "api": "https://17264.kstore.space/人人影视.py",
+   "name": "[593ms|直播] ♨️人人｜影视",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "type3 无 ext"
+   },
+   "home": {},
+   "key": "src870",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "git.yylx.win/raw.githubusercontent.com/pizazzgy/newtvbox/main/movie/py/jwdj.py": {
+   "api": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/JWDJ.py",
+   "name": "[593ms|直播] 剧王｜短剧",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "type3 无 ext"
+   },
+   "home": {},
+   "key": "src872",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "mpimg.cn/down.php/fd932d46caef0995cb0b6936f0413946.py": {
+   "api": "https://mpimg.cn/down.php/fd932d46caef0995cb0b6936f0413946.py",
+   "name": "[593ms|直播] 七猫｜短剧",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "type3 无 ext"
+   },
+   "home": {},
+   "key": "src873",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js": {
+   "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
+   "name": "[593ms|直播] 金牌影视[js]",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "ext 不可达"
+   },
+   "home": {},
+   "key": "src884",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7764,7 +7764,7 @@
   },
   "catbox.n13.club/18/人人影视.php": {
    "api": "https://catbox.n13.club/18/人人影视.php",
-   "name": "[376ms|00000] 人人影视",
+   "name": "[335ms|00000] 人人影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7776,7 +7776,7 @@
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src807",
+   "key": "src776",
    "type": 4,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -7784,7 +7784,527 @@
   },
   "catbox.n13.club/t9/qingting.php": {
    "api": "https://catbox.n13.club/t9/qingting.php",
-   "name": "[376ms|00000] 音乐-蜻蜓-点我切换线路-(公众号老猫迷)",
+   "name": "[335ms|00000] 音乐-蜻蜓-点我切换线路-(公众号老猫迷)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src775",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/18/央视影视.php": {
+   "api": "https://catbox.n13.club/18/央视影视.php",
+   "name": "[335ms|00000] 央视影视",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src778",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/guipian360.php": {
+   "api": "https://catbox.n13.club/ai/guipian360.php",
+   "name": "[335ms|00000] 影视-鬼片之家(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src777",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/喜福短剧.php": {
+   "api": "https://catbox.n13.club/ai/喜福短剧.php",
+   "name": "[335ms|00000] 喜福短剧",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src780",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/18/影探影视.php": {
+   "api": "https://catbox.n13.club/18/影探影视.php",
+   "name": "[335ms|00000] 影探影视",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src779",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/甜圈短剧.php": {
+   "api": "https://catbox.n13.club/ai/甜圈短剧.php",
+   "name": "[335ms|00000] 甜圈短剧",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src781",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/枫叶音乐.php": {
+   "api": "https://catbox.n13.club/ai/枫叶音乐.php",
+   "name": "[335ms|00000] 枫叶音乐",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src782",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/优兔app.php": {
+   "api": "https://catbox.n13.club/ai/优兔APP.php",
+   "name": "[335ms|00000] 影视-优兔APP(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src784",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/七壹app.php": {
+   "api": "https://catbox.n13.club/ai/七壹APP.php",
+   "name": "[335ms|00000] 影视-七壹APP(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src783",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/橘子app.php": {
+   "api": "https://catbox.n13.club/ai/橘子APP.php",
+   "name": "[335ms|00000] 影视-橘子APP(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src787",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/小猪app.php": {
+   "api": "https://catbox.n13.club/ai/小猪APP.php",
+   "name": "[335ms|00000] 影视-小猪APP(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src785",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/段友app.php": {
+   "api": "https://catbox.n13.club/ai/段友APP.php",
+   "name": "[335ms|00000] 影视-段友APP(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src788",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/数字app.php": {
+   "api": "https://catbox.n13.club/ai/数字APP.php",
+   "name": "[335ms|00000] 影视-数字APP(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src786",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/灵虎app.php": {
+   "api": "https://catbox.n13.club/ai/灵虎APP.php",
+   "name": "[335ms|00000] 影视-灵虎APP(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src790",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/王子app.php": {
+   "api": "https://catbox.n13.club/ai/王子APP.php",
+   "name": "[335ms|00000] 影视-王子APP(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src792",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/老鹰app.php": {
+   "api": "https://catbox.n13.club/ai/老鹰APP.php",
+   "name": "[335ms|00000] 影视-老鹰APP(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src794",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/火猫app.php": {
+   "api": "https://catbox.n13.club/ai/火猫APP.php",
+   "name": "[335ms|00000] 影视-火猫APP(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src789",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/缘梦app.php": {
+   "api": "https://catbox.n13.club/ai/缘梦APP.php",
+   "name": "[335ms|00000] 影视-缘梦APP(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src793",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/爱盈app.php": {
+   "api": "https://catbox.n13.club/ai/爱盈APP.php",
+   "name": "[335ms|00000] 影视-爱盈APP(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src791",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/蓝鹰app.php": {
+   "api": "https://catbox.n13.club/ai/蓝鹰APP.php",
+   "name": "[335ms|00000] 影视-蓝鹰APP(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src795",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/t9/mvzb.php": {
+   "api": "https://catbox.n13.club/t9/mvzb.php",
+   "name": "[335ms|00000] 音乐-MV(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src799",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/金牌app.php": {
+   "api": "https://catbox.n13.club/ai/金牌APP.php",
+   "name": "[335ms|00000] 影视-金牌APP(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src796",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/驿站app.php": {
+   "api": "https://catbox.n13.club/ai/驿站APP.php",
+   "name": "[335ms|00000] 影视-驿站APP(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src797",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/飞流影视.php": {
+   "api": "https://catbox.n13.club/ai/飞流影视.php",
+   "name": "[335ms|00000] 直播-飞流(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src800",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/ai/黑猫app.php": {
+   "api": "https://catbox.n13.club/ai/黑猫APP.php",
+   "name": "[335ms|00000] 影视-黑猫APP(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src798",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/t9/jianpian2.php": {
+   "api": "https://catbox.n13.club/t9/jianpian2.php",
+   "name": "[335ms|00000] 影视-荐片2(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src802",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/t9/哇哇影视.php": {
+   "api": "https://catbox.n13.club/t9/哇哇影视.php",
+   "name": "[335ms|00000] 影视-哇哇(T4)",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7802,9 +8322,89 @@
    "reason": "gh-unreachable",
    "excluded_at": "2026-11-29"
   },
-  "catbox.n13.club/18/央视影视.php": {
-   "api": "https://catbox.n13.club/18/央视影视.php",
-   "name": "[376ms|00000] 央视影视",
+  "catbox.n13.club/t9/aha.php": {
+   "api": "https://catbox.n13.club/t9/aha.php",
+   "name": "[335ms|00000] 音乐-啊哈(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src801",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/t9/金牌影视.php": {
+   "api": "https://catbox.n13.club/t9/金牌影视.php",
+   "name": "[335ms|00000] 影视-金牌(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src805",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/t9/jinpai.php": {
+   "api": "https://catbox.n13.club/t9/jinpai.php",
+   "name": "[335ms|00000] 影视-金牌(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src803",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/t9/huaxiaozhu.php": {
+   "api": "https://catbox.n13.club/t9/huaxiaozhu.php",
+   "name": "[335ms|00000] 影视-花小猪(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src804",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/t9/mifun.php": {
+   "api": "https://catbox.n13.club/t9/mifun.php",
+   "name": "[335ms|00000] 影视-米饭(T4)",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7822,49 +8422,9 @@
    "reason": "gh-unreachable",
    "excluded_at": "2026-11-29"
   },
-  "catbox.n13.club/ai/guipian360.php": {
-   "api": "https://catbox.n13.club/ai/guipian360.php",
-   "name": "[376ms|00000] 影视-鬼片之家(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src808",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/ai/喜福短剧.php": {
-   "api": "https://catbox.n13.club/ai/喜福短剧.php",
-   "name": "[376ms|00000] 喜福短剧",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src811",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/18/影探影视.php": {
-   "api": "https://catbox.n13.club/18/影探影视.php",
-   "name": "[376ms|00000] 影探影视",
+  "catbox.n13.club/t9/caiji.php": {
+   "api": "https://catbox.n13.club/t9/caiji.php",
+   "name": "[335ms|00000] 影视-采集(T4)",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7882,9 +8442,69 @@
    "reason": "gh-unreachable",
    "excluded_at": "2026-11-29"
   },
-  "catbox.n13.club/ai/甜圈短剧.php": {
-   "api": "https://catbox.n13.club/ai/甜圈短剧.php",
-   "name": "[376ms|00000] 甜圈短剧",
+  "catbox.n13.club/ai/斗鱼直播.php": {
+   "api": "https://catbox.n13.club/ai/斗鱼直播.php",
+   "name": "[335ms|00000] 直播-斗鱼(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src807",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/t9/huya.php": {
+   "api": "https://catbox.n13.club/t9/huya.php",
+   "name": "[335ms|00000] 影视-虎牙经典(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src811",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/t9/hg.php": {
+   "api": "https://catbox.n13.club/t9/hg.php",
+   "name": "[335ms|00000] 影视-HG(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src808",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/t9/yylb.php": {
+   "api": "https://catbox.n13.club/t9/yylb.php",
+   "name": "[335ms|00000] 影视-YY轮播(T4)",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7902,9 +8522,9 @@
    "reason": "gh-unreachable",
    "excluded_at": "2026-11-29"
   },
-  "catbox.n13.club/ai/枫叶音乐.php": {
-   "api": "https://catbox.n13.club/ai/枫叶音乐.php",
-   "name": "[376ms|00000] 枫叶音乐",
+  "catbox.n13.club/t9/suishenting.php": {
+   "api": "https://catbox.n13.club/t9/suishenting.php",
+   "name": "[335ms|00000] 其他-随身听(T4)",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7922,49 +8542,9 @@
    "reason": "gh-unreachable",
    "excluded_at": "2026-11-29"
   },
-  "catbox.n13.club/ai/优兔app.php": {
-   "api": "https://catbox.n13.club/ai/优兔APP.php",
-   "name": "[376ms|00000] 影视-优兔APP(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src815",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/ai/七壹app.php": {
-   "api": "https://catbox.n13.club/ai/七壹APP.php",
-   "name": "[376ms|00000] 影视-七壹APP(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src814",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/ai/橘子app.php": {
-   "api": "https://catbox.n13.club/ai/橘子APP.php",
-   "name": "[376ms|00000] 影视-橘子APP(T4)",
+  "catbox.n13.club/t9/tangdou.php": {
+   "api": "https://catbox.n13.club/t9/tangdou.php",
+   "name": "[335ms|00000] 音乐-糖豆(T4)",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -7982,389 +8562,9 @@
    "reason": "gh-unreachable",
    "excluded_at": "2026-11-29"
   },
-  "catbox.n13.club/ai/小猪app.php": {
-   "api": "https://catbox.n13.club/ai/小猪APP.php",
-   "name": "[376ms|00000] 影视-小猪APP(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src816",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/ai/段友app.php": {
-   "api": "https://catbox.n13.club/ai/段友APP.php",
-   "name": "[376ms|00000] 影视-段友APP(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src819",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/ai/数字app.php": {
-   "api": "https://catbox.n13.club/ai/数字APP.php",
-   "name": "[376ms|00000] 影视-数字APP(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src817",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/ai/灵虎app.php": {
-   "api": "https://catbox.n13.club/ai/灵虎APP.php",
-   "name": "[376ms|00000] 影视-灵虎APP(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src821",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/ai/王子app.php": {
-   "api": "https://catbox.n13.club/ai/王子APP.php",
-   "name": "[376ms|00000] 影视-王子APP(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src823",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/ai/老鹰app.php": {
-   "api": "https://catbox.n13.club/ai/老鹰APP.php",
-   "name": "[376ms|00000] 影视-老鹰APP(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src825",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/ai/火猫app.php": {
-   "api": "https://catbox.n13.club/ai/火猫APP.php",
-   "name": "[376ms|00000] 影视-火猫APP(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src820",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/ai/缘梦app.php": {
-   "api": "https://catbox.n13.club/ai/缘梦APP.php",
-   "name": "[376ms|00000] 影视-缘梦APP(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src824",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/ai/爱盈app.php": {
-   "api": "https://catbox.n13.club/ai/爱盈APP.php",
-   "name": "[376ms|00000] 影视-爱盈APP(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src822",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/ai/蓝鹰app.php": {
-   "api": "https://catbox.n13.club/ai/蓝鹰APP.php",
-   "name": "[376ms|00000] 影视-蓝鹰APP(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src826",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/t9/mvzb.php": {
-   "api": "https://catbox.n13.club/t9/mvzb.php",
-   "name": "[376ms|00000] 音乐-MV(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src830",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/ai/金牌app.php": {
-   "api": "https://catbox.n13.club/ai/金牌APP.php",
-   "name": "[376ms|00000] 影视-金牌APP(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src827",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/ai/驿站app.php": {
-   "api": "https://catbox.n13.club/ai/驿站APP.php",
-   "name": "[376ms|00000] 影视-驿站APP(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src828",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/ai/飞流影视.php": {
-   "api": "https://catbox.n13.club/ai/飞流影视.php",
-   "name": "[376ms|00000] 直播-飞流(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src831",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/ai/黑猫app.php": {
-   "api": "https://catbox.n13.club/ai/黑猫APP.php",
-   "name": "[376ms|00000] 影视-黑猫APP(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src829",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/t9/jianpian2.php": {
-   "api": "https://catbox.n13.club/t9/jianpian2.php",
-   "name": "[376ms|00000] 影视-荐片2(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src833",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/t9/哇哇影视.php": {
-   "api": "https://catbox.n13.club/t9/哇哇影视.php",
-   "name": "[376ms|00000] 影视-哇哇(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src837",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/t9/aha.php": {
-   "api": "https://catbox.n13.club/t9/aha.php",
-   "name": "[376ms|00000] 音乐-啊哈(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src832",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/t9/金牌影视.php": {
-   "api": "https://catbox.n13.club/t9/金牌影视.php",
-   "name": "[376ms|00000] 影视-金牌(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src836",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/t9/jinpai.php": {
-   "api": "https://catbox.n13.club/t9/jinpai.php",
-   "name": "[376ms|00000] 影视-金牌(T4)",
+  "catbox.n13.club/t9/bili.php": {
+   "api": "https://catbox.n13.club/t9/bili.php?id=2024",
+   "name": "[335ms|00000] B站-球类合集(T4)",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -8382,9 +8582,89 @@
    "reason": "gh-unreachable",
    "excluded_at": "2026-11-29"
   },
-  "catbox.n13.club/t9/huaxiaozhu.php": {
-   "api": "https://catbox.n13.club/t9/huaxiaozhu.php",
-   "name": "[376ms|00000] 影视-花小猪(T4)",
+  "catbox.n13.club/t9/cntv.php": {
+   "api": "https://catbox.n13.club/t9/cntv.php",
+   "name": "[335ms|00000] 其他-央视2(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src816",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/t9/jijiu.php": {
+   "api": "https://catbox.n13.club/t9/jijiu.php",
+   "name": "[335ms|00000] 其他-急救(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src815",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/t9/beilehu.php": {
+   "api": "https://catbox.n13.club/t9/beilehu.php",
+   "name": "[335ms|00000] 儿童-贝乐虎(T4)",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "超时/连接失败"
+   },
+   "home": {},
+   "key": "src817",
+   "type": 4,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "www.yingm.cc/dm/js/drpy.min.js": {
+   "api": "https://www.yingm.cc/dm/js/drpy.min.js",
+   "name": "[593ms|直播] 🌾去看动漫",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "ext 不可达"
+   },
+   "home": {},
+   "key": "src847",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "catbox.n13.club/t9/xuexi.php": {
+   "api": "https://catbox.n13.club/t9/xuexi.php",
+   "name": "[335ms|00000] 线路|学习(T4)",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -8402,289 +8682,9 @@
    "reason": "gh-unreachable",
    "excluded_at": "2026-11-29"
   },
-  "catbox.n13.club/t9/mifun.php": {
-   "api": "https://catbox.n13.club/t9/mifun.php",
-   "name": "[376ms|00000] 影视-米饭(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src840",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/t9/caiji.php": {
-   "api": "https://catbox.n13.club/t9/caiji.php",
-   "name": "[376ms|00000] 影视-采集(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src841",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/ai/斗鱼直播.php": {
-   "api": "https://catbox.n13.club/ai/斗鱼直播.php",
-   "name": "[376ms|00000] 直播-斗鱼(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src838",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/t9/huya.php": {
-   "api": "https://catbox.n13.club/t9/huya.php",
-   "name": "[376ms|00000] 影视-虎牙经典(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src842",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/t9/hg.php": {
-   "api": "https://catbox.n13.club/t9/hg.php",
-   "name": "[376ms|00000] 影视-HG(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src839",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/t9/yylb.php": {
-   "api": "https://catbox.n13.club/t9/yylb.php",
-   "name": "[376ms|00000] 影视-YY轮播(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src843",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/t9/suishenting.php": {
-   "api": "https://catbox.n13.club/t9/suishenting.php",
-   "name": "[376ms|00000] 其他-随身听(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src844",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/t9/tangdou.php": {
-   "api": "https://catbox.n13.club/t9/tangdou.php",
-   "name": "[376ms|00000] 音乐-糖豆(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src849",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/t9/bili.php": {
-   "api": "https://catbox.n13.club/t9/bili.php?id=2024",
-   "name": "[376ms|00000] B站-中医(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src864",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/t9/cntv.php": {
-   "api": "https://catbox.n13.club/t9/cntv.php",
-   "name": "[376ms|00000] 其他-央视2(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src847",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/t9/jijiu.php": {
-   "api": "https://catbox.n13.club/t9/jijiu.php",
-   "name": "[376ms|00000] 其他-急救(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src846",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/t9/beilehu.php": {
-   "api": "https://catbox.n13.club/t9/beilehu.php",
-   "name": "[376ms|00000] 儿童-贝乐虎(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src848",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "www.yingm.cc/dm/js/drpy.min.js": {
-   "api": "https://www.yingm.cc/dm/js/drpy.min.js",
-   "name": "[181ms|直播] 🌾去看动漫",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "ext 不可达"
-   },
-   "home": {},
-   "key": "src716",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "catbox.n13.club/t9/xuexi.php": {
-   "api": "https://catbox.n13.club/t9/xuexi.php",
-   "name": "[376ms|00000] 线路|学习(T4)",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "超时/连接失败"
-   },
-   "home": {},
-   "key": "src866",
-   "type": 4,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
   "gh-proxy.com/https://raw.githubusercontent.com/tushen6/tomorrow/refs/heads/master/py/短剧聚合2.py": {
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/Tomorrow/refs/heads/master/py/短剧聚合2.py",
-   "name": "[7091ms|2] 短剧丨聚合短剧",
+   "name": "[5317ms|2] 短剧丨聚合短剧",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -8696,7 +8696,7 @@
     "note": "type3 无 ext"
    },
    "home": {},
-   "key": "src1048",
+   "key": "src1046",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -8704,7 +8704,47 @@
   },
   "gitee.com/fuleishu/fulei/raw/master/json/爱听音乐.py": {
    "api": "https://gitee.com/fuleishu/fulei/raw/master/json/爱听音乐.py",
-   "name": "[7091ms|2] 爱听｜音乐歌曲",
+   "name": "[5317ms|2] 爱听｜音乐歌曲",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "type3 无 ext"
+   },
+   "home": {},
+   "key": "src1049",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "gitee.com/fuleishu/fulei/raw/master/json/网络直播.py": {
+   "api": "https://gitee.com/fuleishu/fulei/raw/master/json/网络直播.py",
+   "name": "[5317ms|2] 网络｜直播合集",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
+   "status": "excluded",
+   "gh": {
+    "checked": "2026-12-05",
+    "alive": false,
+    "play": false,
+    "count": 0,
+    "note": "type3 无 ext"
+   },
+   "home": {},
+   "key": "src1050",
+   "type": 3,
+   "gh_fails": 5,
+   "reason": "gh-unreachable",
+   "excluded_at": "2026-11-29"
+  },
+  "gitee.com/fuleishu/fulei/raw/master/json/哔哩直播.py": {
+   "api": "https://gitee.com/fuleishu/fulei/raw/master/json/哔哩直播.py",
+   "name": "[5317ms|2] 哔哩｜直播合集",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -8722,49 +8762,9 @@
    "reason": "gh-unreachable",
    "excluded_at": "2026-11-29"
   },
-  "gitee.com/fuleishu/fulei/raw/master/json/网络直播.py": {
-   "api": "https://gitee.com/fuleishu/fulei/raw/master/json/网络直播.py",
-   "name": "[7091ms|2] 网络｜直播合集",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "type3 无 ext"
-   },
-   "home": {},
-   "key": "src1052",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
-  "gitee.com/fuleishu/fulei/raw/master/json/哔哩直播.py": {
-   "api": "https://gitee.com/fuleishu/fulei/raw/master/json/哔哩直播.py",
-   "name": "[7091ms|2] 哔哩｜直播合集",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
-   "status": "excluded",
-   "gh": {
-    "checked": "2026-12-05",
-    "alive": false,
-    "play": false,
-    "count": 0,
-    "note": "type3 无 ext"
-   },
-   "home": {},
-   "key": "src1053",
-   "type": 3,
-   "gh_fails": 5,
-   "reason": "gh-unreachable",
-   "excluded_at": "2026-11-29"
-  },
   "catbox.n13.club/t4/heihu.php": {
    "api": "https://catbox.n13.club/t4/heihu.php",
-   "name": "[1755ms|金鹰] 🐻黑狐┃影视",
+   "name": "[2085ms|金鹰] 🐻黑狐┃影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -8776,7 +8776,7 @@
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src1009",
+   "key": "src1013",
    "type": 4,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -9304,7 +9304,7 @@
   },
   "so.yinpai.xyz/api.php": {
    "api": "https://so.yinpai.xyz/api.php?type=uc",
-   "name": "[7091ms|2] 123┃网盘搜索",
+   "name": "[5317ms|2] 迅雷┃网盘搜索",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -9915,7 +9915,7 @@
     "alive": false,
     "play": false,
     "count": 0,
-    "note": "超时/连接失败"
+    "note": "内容非 XML/JSON"
    },
    "home": {},
    "key": "src98",
@@ -9956,7 +9956,7 @@
     "play": true,
     "count": 30,
     "note": "JSON + 播放链接无效",
-    "ms": 91,
+    "ms": 204,
     "count_server": null
    },
    "home": {},
@@ -10068,7 +10068,7 @@
   },
   "pan.szfx.top/down.php/56ac2028f2dd8336dccad017927cbef1.py": {
    "api": "https://pan.szfx.top/down.php/56ac2028f2dd8336dccad017927cbef1.py",
-   "name": "[181ms|直播] 还行吧",
+   "name": "[593ms|直播] 还行吧",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -10080,7 +10080,7 @@
     "note": "ext 不可达"
    },
    "home": {},
-   "key": "src713",
+   "key": "src844",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -10148,7 +10148,7 @@
   },
   "pan.szfx.top/down.php/540e0c721a30390c4f5d2d77b8286905.py": {
    "api": "https://pan.szfx.top/down.php/540e0c721a30390c4f5d2d77b8286905.py",
-   "name": "[181ms|直播] ♨️皮虾｜皮皮",
+   "name": "[593ms|直播] ♨️皮虾｜皮皮",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -10160,7 +10160,7 @@
     "note": "ext 不可达"
    },
    "home": {},
-   "key": "src740",
+   "key": "src871",
    "type": 3,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -10188,7 +10188,7 @@
   },
   "zhangqun1818.serv00.net/zh/2242.php": {
    "api": "http://zhangqun1818.serv00.net/zh/2242.php",
-   "name": "[181ms|直播] 老张影视",
+   "name": "[593ms|直播] 老张影视",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -10200,7 +10200,7 @@
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src724",
+   "key": "src855",
    "type": 4,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -10208,7 +10208,7 @@
   },
   "zhangqun1818.serv00.net/zh/2243.php": {
    "api": "http://zhangqun1818.serv00.net/zh/2243.php",
-   "name": "[181ms|直播] 影视播放",
+   "name": "[593ms|直播] 影视播放",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -10220,7 +10220,7 @@
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src725",
+   "key": "src856",
    "type": 4,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -10228,7 +10228,7 @@
   },
   "zhangqun1818.serv00.net/cj/cjjh.php": {
    "api": "http://zhangqun1818.serv00.net/cj/cjjh.php",
-   "name": "[181ms|直播] 采集集合+",
+   "name": "[593ms|直播] 采集集合+",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-05",
    "status": "excluded",
@@ -10242,7 +10242,7 @@
     "count_server": null
    },
    "home": {},
-   "key": "src723",
+   "key": "src854",
    "type": 4,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -10599,7 +10599,7 @@
     "alive": false,
     "play": false,
     "count": 0,
-    "note": "内容非 XML/JSON"
+    "note": "超时/连接失败"
    },
    "home": {},
    "key": "src89",
@@ -10715,7 +10715,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 496,
+    "ms": 520,
     "play": true,
     "count": 20,
     "count_server": null
@@ -10740,7 +10740,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 206,
+    "ms": 128,
     "play": true,
     "count": 20,
     "count_server": null
@@ -10758,7 +10758,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 215,
+    "ms": 167,
     "play": true,
     "count": 20,
     "count_server": null
@@ -10784,7 +10784,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 267,
+    "ms": 304,
     "play": true,
     "count": 20,
     "count_server": null
@@ -10802,7 +10802,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 1148,
+    "ms": 1268,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -10822,7 +10822,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 598,
+    "ms": 522,
     "play": true,
     "count": 20,
     "count_server": null
@@ -10848,7 +10848,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 469,
+    "ms": 414,
     "play": true,
     "count": 20,
     "count_server": null
@@ -10899,7 +10899,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 880,
+    "ms": 796,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -10927,7 +10927,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 867,
+    "ms": 1110,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -10953,7 +10953,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 1275,
+    "ms": 1383,
     "play": true,
     "count": 20,
     "count_server": null
@@ -10971,9 +10971,9 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 354,
+    "ms": 323,
     "play": true,
-    "count": 9,
+    "count": 11,
     "count_server": null
    },
    "home": {},
@@ -11148,8 +11148,8 @@
    "status": "new",
    "gh": {
     "checked": "2026-12-05",
-    "alive": true,
-    "play": null,
+    "alive": false,
+    "play": false,
     "count": 0,
     "note": "ext 不可达",
     "ms": 873,
@@ -11158,7 +11158,7 @@
    "home": {},
    "key": "腾讯弹幕",
    "type": 3,
-   "gh_fails": 1
+   "gh_fails": 2
   },
   "11405.kstore.space/xiaye/js/华数tv.py": {
    "api": "https://11405.kstore.space/xiaye/js/华数TV.py",
@@ -13964,7 +13964,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 138,
+    "ms": 111,
     "play": true,
     "count": 20,
     "count_server": null
@@ -14350,7 +14350,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 740,
+    "ms": 717,
     "play": true,
     "count": 20,
     "count_server": null
@@ -14937,7 +14937,7 @@
    "gh": {
     "checked": "2026-12-05",
     "alive": true,
-    "ms": 1176,
+    "ms": 1252,
     "play": true,
     "count": 20,
     "count_server": null

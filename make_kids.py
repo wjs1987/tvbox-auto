@@ -65,6 +65,7 @@ PAN_ALLOW = {
     "csp_WebDAVGuard",         # WebDav DIY
     "csp_AListGuard",          # Alist DIY
     "csp_DiyVodGuard",         # Vod DIY
+    "csp_PanConfigGuard",       # 配置 中心（网盘账号/坚果云登录入口）
 }
 
 

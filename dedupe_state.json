@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-05T12:43:38+08:00",
+ "updated": "2026-12-05T14:00:17+08:00",
  "groups": [
+  {
+   "kept": "360资源",
+   "members": [
+    "360资源",
+    "360 采集"
+   ]
+  },
   {
    "kept": "红牛资源",
    "members": [
@@ -12,8 +19,15 @@
    "kept": "非凡资源",
    "members": [
     "非凡资源",
-    "非凡影视",
+    "非凡资源2",
     "影视 非凡[直连]"
+   ]
+  },
+  {
+   "kept": "天涯API",
+   "members": [
+    "天涯API",
+    "天涯资源"
    ]
   },
   {
@@ -26,6 +40,13 @@
  ],
  "hidden": [
   {
+   "name": "360 采集",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "kept": "360资源",
+   "speed": 2308.7,
+   "kept_speed": 3549.6
+  },
+  {
    "name": "索尼资源",
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list",
    "kept": "红牛资源",
@@ -33,8 +54,8 @@
    "kept_speed": 1215.1
   },
   {
-   "name": "非凡影视",
-   "api": "http://ffzy5.tv/api.php/provide/vod/?ac=list",
+   "name": "非凡资源2",
+   "api": "http://ffzy5.tv/api.php/provide/vod",
    "kept": "非凡资源",
    "speed": 888.6,
    "kept_speed": 1074.4
@@ -45,6 +66,13 @@
    "kept": "非凡资源",
    "speed": 860.4,
    "kept_speed": 1074.4
+  },
+  {
+   "name": "天涯资源",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "kept": "天涯API",
+   "speed": 658.2,
+   "kept_speed": 672.9
   },
   {
    "name": "魔都 动漫",

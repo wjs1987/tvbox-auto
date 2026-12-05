@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:47:13+08:00",
+ "updated": "2026-12-05T01:10:19+08:00",
  "groups": [
   {
    "kept": "红牛资源",
@@ -33,14 +33,7 @@
    "kept": "影视 非凡[直连]",
    "members": [
     "影视 非凡[直连]",
-    "非凡资源2"
-   ]
-  },
-  {
-   "kept": "暴风资源2",
-   "members": [
-    "暴风资源2",
-    "暴风影视"
+    "非凡影视"
    ]
   },
   {
@@ -82,18 +75,11 @@
    "kept_speed": 115.0
   },
   {
-   "name": "非凡资源2",
-   "api": "https://ffzy5.tv/api.php/provide/vod/",
+   "name": "非凡影视",
+   "api": "http://ffzy5.tv/api.php/provide/vod/?ac=list",
    "kept": "影视 非凡[直连]",
    "speed": 0.5,
    "kept_speed": 1.7
-  },
-  {
-   "name": "暴风影视",
-   "api": "http://by.bfzyapi.com/api.php/provide/vod/at/xml",
-   "kept": "暴风资源2",
-   "speed": 0.0,
-   "kept_speed": 0.0
   },
   {
    "name": "樱花资源",

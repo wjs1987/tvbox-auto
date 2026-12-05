@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-05T02:58:14+08:00",
+ "updated": "2026-12-05T03:07:17+08:00",
  "groups": [
   {
    "kept": "360资源",
    "members": [
     "360资源",
-    "360 采集"
+    "360 采集",
+    "360zy"
    ]
   },
   {
@@ -34,8 +35,7 @@
    "kept": "天涯API",
    "members": [
     "天涯API",
-    "天涯资源",
-    "天涯影视资源网采集接口"
+    "天涯资源"
    ]
   },
   {
@@ -51,19 +51,19 @@
     "魔都资源",
     "魔都 动漫"
    ]
-  },
-  {
-   "kept": "subozy",
-   "members": [
-    "subozy",
-    "速播 资源"
-   ]
   }
  ],
  "hidden": [
   {
    "name": "360 采集",
-   "api": "https://360zy.com/api.php/seaxml/vod/at/xml/",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "kept": "360资源",
+   "speed": 2308.7,
+   "kept_speed": 3549.6
+  },
+  {
+   "name": "360zy",
+   "api": "https://360zy.com/api.php/provide/vod/from/360zy/at/xml/",
    "kept": "360资源",
    "speed": 0.0,
    "kept_speed": 3549.6
@@ -104,13 +104,6 @@
    "kept_speed": 672.9
   },
   {
-   "name": "天涯影视资源网采集接口",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "天涯API",
-   "speed": 0.0,
-   "kept_speed": 672.9
-  },
-  {
    "name": "奥斯卡资源API采集接口大全",
    "api": "https://aosikazy.com/api.php/provide/vod/at/xml/",
    "kept": "奥斯卡 采集",
@@ -123,13 +116,6 @@
    "kept": "魔都资源",
    "speed": 501.5,
    "kept_speed": 505.1
-  },
-  {
-   "name": "速播 资源",
-   "api": "https://subocj.com/api.php/provide/vod/at/xml/",
-   "kept": "subozy",
-   "speed": 0.0,
-   "kept_speed": 0.0
   }
  ]
 }

@@ -1,629 +1,726 @@
 {
- "updated": "2026-12-04T06:49:04+08:00",
+ "updated": "2026-12-05T10:15:03+08:00",
  "results": [
   {
-   "name": "[1358ms|xn--6orr3pi6g9uu] ok┃资源",
-   "api": "https://okzyw.cc/api.php/provide/vod/",
-   "ok": false,
-   "speed": 0.0,
-   "note": "noseg2",
-   "ids": ""
-  },
-  {
-   "name": "[476ms|直播] 👖裤佬丨采集",
-   "api": "https://api.wsyzy.net/api.php/provide/vod",
-   "ok": false,
-   "speed": 0.0,
-   "note": "list",
-   "ids": ""
-  },
-  {
-   "name": "[335ms|我的] 闪电资源",
-   "api": "https://shandianzy.com/api.php/provide/vod/at/xml",
-   "ok": false,
-   "speed": 0.0,
-   "note": "m3u8",
-   "ids": ""
-  },
-  {
-   "name": "艾旦 | 采集",
-   "api": "https://www.lovedan.net/api.php/provide/vod/",
-   "ok": false,
-   "speed": 0.0,
-   "note": "noseg2",
-   "ids": ""
-  },
-  {
-   "name": "[335ms|我的] 快车资源",
-   "api": "https://caiji.kuaichezy.org/api.php/provide/vod/?ac=list",
-   "ok": false,
-   "speed": 0.0,
-   "note": "list",
-   "ids": ""
-  },
-  {
-   "name": "暴风资源2",
-   "api": "http://bf.xoxowin86cisyap.com/api.php/provide/vod/at/xml/",
+   "name": "9号资源",
+   "api": "http://fhapi9.com/api.php/provide/vod/at/xml/",
    "ok": true,
-   "speed": 343.7,
+   "speed": 170.8,
    "note": "",
-   "ids": "175354"
+   "ids": "247360",
+   "min": 82.6,
+   "drop": 0.8
   },
   {
-   "name": "[55ms|我] 荐片P2P",
-   "api": "https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js",
+   "name": "[298ms|5] 暴风影视",
+   "api": "http://by.bfzyapi.com/api.php/provide/vod/at/xml",
    "ok": false,
    "speed": 0.0,
-   "note": "noplay",
-   "ids": ""
+   "note": "list",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
   },
   {
-   "name": "[335ms|我的] 爱蛋资源",
-   "api": "https://lovedan.net/api.php/provide/vod",
-   "ok": false,
-   "speed": 0.0,
-   "note": "noseg2",
-   "ids": ""
+   "name": "[106ms|荐片] 🦚360┃采集",
+   "api": "https://360zy.com/api.php/provide/vod/",
+   "ok": true,
+   "speed": 3549.6,
+   "note": "",
+   "ids": "105423,105485,106880,106944,107422,107932,108363,108893,108915,108957,109371,109375,109436,109438,110240,110315,110914,111262,111263,111264",
+   "min": 887.1,
+   "drop": 1.34
   },
   {
-   "name": "[335ms|我的] 鸭鸭资源2",
-   "api": "https://yayazy2.com/api.php/provide/vod/at/xml",
-   "ok": false,
-   "speed": 0.0,
-   "note": "m3u8",
-   "ids": ""
+   "name": "[506ms|123] 魔都资源",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "ok": true,
+   "speed": 505.1,
+   "note": "",
+   "ids": "89451,89514,90574,90912,90990,91682,92049,92052,92086,92406,92408,92411,92459,93051,93116,93500,93611,93886,93894,93895",
+   "min": 396.5,
+   "drop": 1.06
   },
   {
-   "name": "[498ms|123] 非凡影视",
+   "name": "[506ms|123] 非凡影视",
    "api": "https://ffzy5.tv/api.php/provide/vod/",
    "ok": true,
-   "speed": 0.5,
+   "speed": 888.6,
    "note": "",
-   "ids": "9155,62151,98459,98985,98986,99100,99593,99594,99724,99726,99728,99995,100350,100437,100462,100467,100560,100694,100695,100696"
+   "ids": "95691,98485,98487,98681,98979,99415,99552,99608,99613,99752,99811,99833,100144,100260,100380,100710,100711,100712,100713,100714",
+   "min": 265.6,
+   "drop": 1.07
   },
   {
-   "name": "[335ms|我的] 非凡资源",
-   "api": "http://api.ffzyapi.com/api.php/provide/vod/?ac=list",
+   "name": "天涯影视资源网采集接口",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
    "ok": true,
-   "speed": 2.2,
+   "speed": 549.2,
    "note": "",
-   "ids": "9155,62151,98459,98985,98986,99100,99593,99594,99724,99726,99728,99995,100350,100437,100462,100467,100560,100694,100695,100696"
+   "ids": "78099",
+   "min": 366.4,
+   "drop": 1.02
   },
   {
-   "name": "[1358ms|xn--6orr3pi6g9uu] 速播┃资源",
+   "name": "[1405ms|xn--6orr3pi6g9uu] 速播┃资源",
    "api": "https://subocj.com/api.php/provide/vod/",
    "ok": true,
-   "speed": 1.5,
+   "speed": 595.4,
    "note": "",
-   "ids": "49908,117668,156950,159909,160350,160437,161057,162206,162377,163052,164809,165685,166248,166249,166250,166251,166252,166253,166254,166255"
+   "ids": "119515,161151,162469,163133,163135,164012,164110,164539,164814,165142,165768,166332,166333,166334,166335,166336,166337,166338,166339,166340",
+   "min": 472.5,
+   "drop": 1.07
   },
   {
    "name": "影视 | 非凡[直连]",
    "api": "http://ffzy.tv/api.php/provide/vod/",
    "ok": true,
-   "speed": 1.7,
+   "speed": 860.4,
    "note": "",
-   "ids": "9155,62151,98459,98985,98986,99100,99593,99594,99724,99726,99728,99995,100350,100437,100462,100467,100560,100694,100695,100696"
+   "ids": "95691,98485,98487,98681,98979,99415,99552,99608,99613,99752,99811,99833,100144,100260,100380,100710,100711,100712,100713,100714",
+   "min": 283.1,
+   "drop": 0.95
+  },
+  {
+   "name": "非凡资源",
+   "api": "http://api.ffzyapi.com/api.php/provide/vod/?ac=list",
+   "ok": true,
+   "speed": 1074.4,
+   "note": "",
+   "ids": "95691,98485,98487,98681,98979,99415,99552,99608,99613,99752,99811,99833,100144,100260,100380,100710,100711,100712,100713,100714",
+   "min": 251.4,
+   "drop": 1.41
   },
   {
    "name": "豪华资源网采集接口地址",
    "api": "https://hhzyapi.com/api.php/provide/vod/at/xml/",
-   "ok": true,
-   "speed": 2.5,
-   "note": "",
-   "ids": "185696"
+   "ok": false,
+   "speed": 0.0,
+   "note": "download",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
   },
   {
    "name": "🦊火狐采集",
    "api": "https://hhzyapi.com/api.php/provide/vod/",
    "ok": true,
-   "speed": 2.5,
+   "speed": 591.0,
    "note": "",
-   "ids": "71602,138792,176372,179332,179773,179861,180483,181655,181825,182499,184255,185132,185696,185697,185698,185699,185700,185701,185702,185703"
+   "ids": "105739,180576,181917,182579,182581,183458,183556,183985,184261,184588,185215,185780,185781,185782,185783,185784,185785,185786,185787,185788",
+   "min": 350.7,
+   "drop": 1.16
   },
   {
    "name": "速播",
    "api": "https://subocj.com/api.php/provide/vod/from/subyun/at/json",
-   "ok": true,
-   "speed": 2.9,
-   "note": "",
-   "ids": "49908,117668,156950,159909,160350,160437,161057,162206,162377,163052,164809,165685,166248,166249,166250,166251,166252,166253,166254,166255"
+   "ok": false,
+   "speed": 0.0,
+   "note": "download",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
   },
   {
    "name": "🐝金鹰资源",
    "api": "http://jinyingzy.com/provide/vod",
    "ok": false,
    "speed": 0.0,
-   "note": "download",
-   "ids": ""
+   "note": "noseg",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
   },
   {
-   "name": "[335ms|我的] U酷资源",
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/at/xmlsea",
-   "ok": true,
-   "speed": 4.6,
-   "note": "",
-   "ids": "76704"
-  },
-  {
-   "name": "[498ms|123] 樱花资源",
+   "name": "[506ms|123] 樱花资源",
    "api": "https://api.ukuapi88.com/api.php/provide/vod/",
-   "ok": false,
-   "speed": 0.0,
-   "note": "download",
-   "ids": ""
+   "ok": true,
+   "speed": 508.9,
+   "note": "",
+   "ids": "73942,73962,73964,74334,74409,75003,75374,75669,75823,76021,76468,76768,76769,76770,76771,76772,76773,76774,76775,76776",
+   "min": 216.7,
+   "drop": 1.32
   },
   {
    "name": "黄色仓库",
    "api": "https://hsckzy.vip/api.php/provide/vod/",
    "ok": true,
-   "speed": 4.2,
+   "speed": 554.4,
    "note": "",
-   "ids": "90954,90955,90956,90957,90958,90959,90960,90961,90962,90963,90964,90965,90966,90967,90968,90969,90970,90971,90972,90973"
-  },
-  {
-   "name": "黄色仓库资源采集网采集接口",
-   "api": "https://hsckzy888.com/api.php/provide/vod/at/xml/",
-   "ok": true,
-   "speed": 5.9,
-   "note": "",
-   "ids": "90967"
-  },
-  {
-   "name": "🥑┃量子┃资源",
-   "api": "https://lzizy1.com/api.php/provide/vod/",
-   "ok": true,
-   "speed": 16.7,
-   "note": "",
-   "ids": "144595,159177,160198,160311,160315,160318,160325,160533,161187,161759,163032,165163,165317,166116,168101,168233,169423,169424,169425,169426"
-  },
-  {
-   "name": "hongniuzy",
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/at/xml/",
-   "ok": true,
-   "speed": 13.2,
-   "note": "",
-   "ids": "201658"
-  },
-  {
-   "name": "[1358ms|xn--6orr3pi6g9uu] 第一┃资源",
-   "api": "https://caiji.diyizy.net/api.php/provide/vod/",
-   "ok": true,
-   "speed": 289.3,
-   "note": "",
-   "ids": "1969,1976,1977,1985,2038,2069,2080,2084,2085,2091,48197,52784,53140,53382,53634,53901,53908,53949,54176,54221"
-  },
-  {
-   "name": "百度",
-   "api": "https://api.apibdzy.com/api.php/provide/vod/at/xml/",
-   "ok": true,
-   "speed": 301.5,
-   "note": "",
-   "ids": "1710,52468"
-  },
-  {
-   "name": "百花资源",
-   "api": "https://bhziyuan.com/api.php/provide/vod/",
-   "ok": true,
-   "speed": 207.4,
-   "note": "",
-   "ids": "16523,16524,16525,16526,16527,16528,16529,16530,16531,16532,16533,16534,16535,16536,16537,16538,16539,16540,16541,16542"
-  },
-  {
-   "name": "subozy",
-   "api": "https://subocj.com/api.php/provide/vod/from/subm3u8/at/xml/",
-   "ok": true,
-   "speed": 517.2,
-   "note": "",
-   "ids": "117668,159909,161057,166248,166255"
-  },
-  {
-   "name": "奥斯卡资源API采集接口大全",
-   "api": "https://aosikazy.com/api.php/provide/vod/at/xml/",
-   "ok": true,
-   "speed": 136.7,
-   "note": "",
-   "ids": "454460"
-  },
-  {
-   "name": "[106ms|https://clun.top/fun.json] 奥斯卡 | 采集",
-   "api": "https://aosikazy.com/api.php/provide/vod/",
-   "ok": true,
-   "speed": 154.7,
-   "note": "",
-   "ids": "454490,454491,454492,454493,454494,454495,454496,454497,454498,454499,454500,454501,454502,454503,454504,454505,454506,454507,454508,454509"
-  },
-  {
-   "name": "CK资源采集接口",
-   "api": "https://ckzy.me/api.php/provide/vod/at/xml/",
-   "ok": true,
-   "speed": 85.8,
-   "note": "",
-   "ids": "33174"
-  },
-  {
-   "name": "大众",
-   "api": "https://cdn.dzzyapi.com/api.php/provide/vod/?ac=list",
-   "ok": true,
-   "speed": 340.5,
-   "note": "",
-   "ids": "28070,28071,28072,28073,28077,28078,28079,28080,28081,28082,28083,28084,28085,28086,28087,28093,28094,28095,28096,28097"
-  },
-  {
-   "name": "[498ms|123] 天涯资源",
-   "api": "http://tyyszy.com/api.php/provide/vod",
-   "ok": true,
-   "speed": 115.0,
-   "note": "",
-   "ids": "11,13,14,17,18,147,154,156,175,181,32580,67656,71158,73052,73430,73922,75938,76507,77749,77804"
-  },
-  {
-   "name": "[335ms|我的] 魔都资源",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-   "ok": true,
-   "speed": 0.5,
-   "note": "",
-   "ids": "9299,85826,87916,87917,89654,90529,90921,90923,91674,91992,92288,92660,93059,93382,93440,93826,93827,93828,93829,93830"
-  },
-  {
-   "name": "番号资源(卡切)",
-   "api": "http://fhapi9.com/api.php/provide/vod/at/json",
-   "ok": true,
-   "speed": 681.7,
-   "note": "",
-   "ids": "247282,247283,247284,247285,247286,247287,247288,247289,247290,247291,247292,247293,247294,247295,247296,247297,247298,247299,247300,247301"
-  },
-  {
-   "name": "[300ms|5] U酷影视",
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
-   "ok": false,
-   "speed": 0.0,
-   "note": "noseg2",
-   "ids": ""
-  },
-  {
-   "name": "爱坤联盟资源网采集接口",
-   "api": "https://www.jkunzyapi.com/api.php/provide/vod/at/xml/",
-   "ok": true,
-   "speed": 533.6,
-   "note": "",
-   "ids": "136572"
+   "ids": "90975,90977,90980,90982,90989,91030,91032,91033,91059,91060,91061,91062,91063,91064,91067,91068,91069,91070,91074,91075",
+   "min": 327.2,
+   "drop": 1.22
   },
   {
    "name": "🕹️淘片┃采集",
    "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
    "ok": true,
-   "speed": 4.2,
+   "speed": 1031.3,
    "note": "",
-   "ids": "1540025,1540033,1540037,1540038,1540047,1540049,1540050,1540064,1540066,1540067,1540069,1540070,1540071,1540083,1540086,1540091,1540117,1540119,1540120,1540121"
+   "ids": "1540025,1540033,1540037,1540038,1540047,1540049,1540050,1540064,1540066,1540067,1540069,1540070,1540071,1540083,1540086,1540091,1540117,1540119,1540120,1540121",
+   "min": 734.4,
+   "drop": 0.85
   },
   {
-   "name": "[1358ms|xn--6orr3pi6g9uu] 暴风┃资源",
-   "api": "https://bfzy2.tv/api.php/provide/vod/",
-   "ok": false,
-   "speed": 0.0,
-   "note": "list",
-   "ids": ""
-  },
-  {
-   "name": "魔都动漫资源采集网采集接口",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
-   "ok": true,
-   "speed": 367.1,
-   "note": "",
-   "ids": "87916"
-  },
-  {
-   "name": "番号资源",
-   "api": "http://fhapi9.com/api.php/provide/vod/",
-   "ok": false,
-   "speed": 0.0,
-   "note": "noplay",
-   "ids": ""
-  },
-  {
-   "name": "[335ms|我的] 天涯API",
-   "api": "https://tyyszyapi.com/api.php/provide/vod",
-   "ok": true,
-   "speed": 113.4,
-   "note": "",
-   "ids": "11,13,14,17,18,147,154,156,175,181,32580,67656,71158,73052,73430,73922,75938,76507,77749,77804"
-  },
-  {
-   "name": "[93ms|apple] 巨量资源网",
-   "api": "https://api.juliang.live/api/provide/vod/at/xml/",
-   "ok": true,
-   "speed": 277.8,
-   "note": "",
-   "ids": "648944507424866808"
-  },
-  {
-   "name": "天涯影视资源网采集接口",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
-   "ok": true,
-   "speed": 0.6,
-   "note": "",
-   "ids": "71158"
-  },
-  {
-   "name": "[106ms|https://clun.top/fun.json] 鸡坤 | 采集",
-   "api": "https://jkunzyapi.com/api.php/provide/vod/",
-   "ok": true,
-   "speed": 485.2,
-   "note": "",
-   "ids": "136572,136573,136574,136575,136576,136577,136578,136579,136580,136581,136582,136583,136584,136585,136586,136587,136588,136589,136590,136591"
-  },
-  {
-   "name": "[73ms|111] 成人01",
-   "api": "https://dadiapi.com/api.php",
-   "ok": true,
-   "speed": 646.3,
-   "note": "",
-   "ids": "294975"
-  },
-  {
-   "name": "森林资源",
-   "api": "https://slapibf.com/api.php/provide/vod/",
-   "ok": false,
-   "speed": 0.0,
-   "note": "noplay",
-   "ids": ""
-  },
-  {
-   "name": "🚀深林",
-   "api": "https://slapibf.com/api.php/provide/vod/at/json",
-   "ok": true,
-   "speed": 679.6,
-   "note": "",
-   "ids": "300088,300089,300090,300091,300092,300093,300094,300095,300096,300097,300098,300099,300100,300101,300102,300103,300104,300105,300106,300107"
-  },
-  {
-   "name": "大奶子资源",
-   "api": "https://apidanaizi.com/api.php/provide/vod/",
-   "ok": true,
-   "speed": 550.6,
-   "note": "",
-   "ids": "159098,159099,159100,159101,159102,159103,159104,159105,159106,159107,159108,159109,159110,159111,159112,159113,159114,159115,159116,159117"
-  },
-  {
-   "name": "155资源站采集接口",
-   "api": "https://155api.com/api.php/provide/vod/at/xml/",
-   "ok": true,
-   "speed": 645.1,
-   "note": "",
-   "ids": "197161"
-  },
-  {
-   "name": "155资源",
-   "api": "https://155api.com/api.php/provide/vod/",
-   "ok": true,
-   "speed": 496.5,
-   "note": "",
-   "ids": "197161,197162,197163,197164,197165,197166,197167,197168,197169,197170,197171,197172,197173,197174,197175,197176,197177,197178,197179,197180"
-  },
-  {
-   "name": "红牛资源",
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
-   "ok": true,
-   "speed": 623.1,
-   "note": "",
-   "ids": "81731,153437,192334,195293,195735,195824,196444,197616,197786,198459,200216,201094,201658,201659,201660,201661,201662,201663,201664,201665"
-  },
-  {
-   "name": "🤣魔都┃动漫",
-   "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
-   "ok": true,
-   "speed": 280.4,
-   "note": "",
-   "ids": "9299,85826,87916,87917,89654,90529,90921,90923,91674,91992,92288,92660,93059,93382,93440,93826,93827,93828,93829,93830"
-  },
-  {
-   "name": "360资源站采集接口",
-   "api": "https://360zyzz.com/api.php/provide/vod/at/xml/",
+   "name": "[318ms|我的] U酷资源",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/at/xmlsea",
    "ok": false,
    "speed": 0.0,
    "note": "download",
-   "ids": ""
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
+  },
+  {
+   "name": "黄色仓库资源采集网采集接口",
+   "api": "https://hsckzy888.com/api.php/provide/vod/at/xml/",
+   "ok": true,
+   "speed": 16.9,
+   "note": "",
+   "ids": "91030",
+   "min": 16.9,
+   "drop": 1.0
+  },
+  {
+   "name": "hongniuzy",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/at/xml/",
+   "ok": false,
+   "speed": 0.0,
+   "note": "download",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
+  },
+  {
+   "name": "🥑┃量子┃资源",
+   "api": "https://lzizy1.com/api.php/provide/vod/",
+   "ok": true,
+   "speed": 3940.0,
+   "note": "",
+   "ids": "146687,166244,169634,169635,169636,169637,169638,169639,169640,169641,169642,169643,169644,169645,169646,169647,169648,169649,169650,169651",
+   "min": 1788.3,
+   "drop": 1.17
   },
   {
    "name": "360zy",
    "api": "https://360zy.com/api.php/provide/vod/from/360zy/at/xml/",
    "ok": true,
-   "speed": 40.7,
+   "speed": 4530.0,
    "note": "",
-   "ids": "111186"
+   "ids": "111262",
+   "min": 1774.9,
+   "drop": 1.81
   },
   {
-   "name": "[97ms|荐片] 🦚360┃采集",
-   "api": "https://360zy.com/api.php/provide/vod/",
+   "name": "CK资源采集接口",
+   "api": "https://ckzy.me/api.php/provide/vod/at/xml/",
    "ok": true,
-   "speed": 0.1,
+   "speed": 589.6,
    "note": "",
-   "ids": "74248,101006,103351,103352,105668,106808,107337,107339,108348,108821,109228,109707,110243,110648,110710,111186,111187,111188,111189,111190"
+   "ids": "33177",
+   "min": 313.9,
+   "drop": 1.47
   },
   {
-   "name": "🍀｜360｜采集",
-   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "name": "[318ms|我的] 天涯API",
+   "api": "https://tyyszyapi.com/api.php/provide/vod",
    "ok": true,
-   "speed": 4037.1,
+   "speed": 672.9,
    "note": "",
-   "ids": "74248,101006,103351,103352,105668,106808,107337,107339,108348,108821,109228,109707,110243,110648,110710,111186,111187,111188,111189,111190"
+   "ids": "73109,73114,73480,73755,73773,74011,75938,77064,78099,78100,78101,78102,78103,78104,78105,78106,78107,78108,78109,78110",
+   "min": 441.8,
+   "drop": 1.37
   },
   {
-   "name": "iqiyizy",
-   "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
+   "name": "[506ms|123] 天涯资源",
+   "api": "http://tyyszy.com/api.php/provide/vod",
    "ok": true,
-   "speed": 664.1,
+   "speed": 413.9,
    "note": "",
-   "ids": "86703"
+   "ids": "73109,73114,73480,73755,73773,74011,75938,77064,78099,78100,78101,78102,78103,78104,78105,78106,78107,78108,78109,78110",
+   "min": 8.3,
+   "drop": 1.07
   },
   {
-   "name": "[335ms|我的] 360资源ZZ",
-   "api": "https://360zyzz.com/api.php/provide/vod",
-   "ok": true,
-   "speed": 3679.8,
-   "note": "",
-   "ids": "74248,100944,103469,103470,105582,106713,107240,107243,108246,108713,109119,109594,110130,110463,110530,110592,111065,111066,111067,111068"
-  },
-  {
-   "name": "非凡资源网采集接口",
-   "api": "http://api.ffzyapi.com/api.php/provide/vod/at/xml/",
-   "ok": true,
-   "speed": 2.4,
-   "note": "",
-   "ids": "98459,99593,99724,99726,99728,100350,100437,100560,100694,100696"
-  },
-  {
-   "name": "[300ms|5] 非凡影视",
-   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
-   "ok": true,
-   "speed": 542.6,
-   "note": "",
-   "ids": "100437"
-  },
-  {
-   "name": "[93ms|apple] 天涯资源",
+   "name": "[79ms|apple] 天涯资源",
    "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
    "ok": true,
-   "speed": 116.8,
+   "speed": 658.2,
    "note": "",
-   "ids": "11,13,14,17,18,147,154,156,175,181,32580,67656,71158,73052,73430,73922,75938,76507,77749,77804"
+   "ids": "73109,73114,73480,73755,73773,74011,75938,77064,78099,78100,78101,78102,78103,78104,78105,78106,78107,78108,78109,78110",
+   "min": 564.0,
+   "drop": 1.04
   },
   {
-   "name": "[335ms|我的] 暴风资源2",
+   "name": "奥斯卡资源API采集接口大全",
+   "api": "https://aosikazy.com/api.php/provide/vod/at/xml/",
+   "ok": true,
+   "speed": 425.6,
+   "note": "",
+   "ids": "454557",
+   "min": 317.7,
+   "drop": 0.97
+  },
+  {
+   "name": "[105ms|https://clun.top/fun.json] 奥斯卡 | 采集",
+   "api": "https://aosikazy.com/api.php/provide/vod/",
+   "ok": true,
+   "speed": 517.9,
+   "note": "",
+   "ids": "454587,454588,454589,454590,454591,454592,454593,454594,454595,454596,454597,454598,454599,454600,454601,454602,454603,454604,454605,454606",
+   "min": 429.9,
+   "drop": 0.97
+  },
+  {
+   "name": "百花资源",
+   "api": "https://bhziyuan.com/api.php/provide/vod/",
+   "ok": true,
+   "speed": 178.4,
+   "note": "",
+   "ids": "16543,16544,16545,16546,16547,16548,16549,16550,16551,16552,16553,16554,16555,16556,16557,16558,16559,16560,16561,16562",
+   "min": 115.5,
+   "drop": 1.27
+  },
+  {
+   "name": "[79ms|apple] 巨量资源网",
+   "api": "https://api.juliang.live/api/provide/vod/at/xml/",
+   "ok": true,
+   "speed": 392.9,
+   "note": "",
+   "ids": "649068177384472967",
+   "min": 202.9,
+   "drop": 0.96
+  },
+  {
+   "name": "🤣魔都┃动漫",
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
+   "ok": true,
+   "speed": 501.5,
+   "note": "",
+   "ids": "89451,89514,90574,90912,90990,91682,92049,92052,92086,92406,92408,92411,92459,93051,93116,93500,93611,93886,93894,93895",
+   "min": 366.0,
+   "drop": 1.13
+  },
+  {
+   "name": "[1405ms|xn--6orr3pi6g9uu] 第一┃资源",
+   "api": "https://caiji.diyizy.net/api.php/provide/vod/",
+   "ok": true,
+   "speed": 451.0,
+   "note": "",
+   "ids": "52832,53189,53908,54381,54557,54558,54559,54560,54561,54562,54563,54564,54565,54566,54567,54568,54569,54570,54571,54572",
+   "min": 370.4,
+   "drop": 1.04
+  },
+  {
+   "name": "百度",
+   "api": "https://api.apibdzy.com/api.php/provide/vod/at/xml/",
+   "ok": true,
+   "speed": 609.0,
+   "note": "",
+   "ids": "52655",
+   "min": 483.0,
+   "drop": 1.14
+  },
+  {
+   "name": "大众",
+   "api": "https://cdn.dzzyapi.com/api.php/provide/vod/?ac=list",
+   "ok": false,
+   "speed": 0.0,
+   "note": "list",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
+  },
+  {
+   "name": "魔都动漫资源采集网采集接口",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
+   "ok": true,
+   "speed": 510.9,
+   "note": "",
+   "ids": "93500",
+   "min": 283.0,
+   "drop": 0.82
+  },
+  {
+   "name": "[298ms|5] U酷影视",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
+   "ok": true,
+   "speed": 378.7,
+   "note": "",
+   "ids": "76768",
+   "min": 282.9,
+   "drop": 1.21
+  },
+  {
+   "name": "[318ms|我的] 暴风资源2",
    "api": "http://bf.xoxowin86cisyap.com/api.php/provide/vod",
-   "ok": true,
-   "speed": 405.8,
-   "note": "",
-   "ids": "154255,168149,171969,175354,175355,175356,175357,175358,175359,175360,175361,175362,175363,175364,175365,175366,175367,175368,175369,175370"
+   "ok": false,
+   "speed": 0.0,
+   "note": "noseg",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
   },
   {
-   "name": "U酷影视",
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/json",
-   "ok": true,
-   "speed": 8.7,
-   "note": "",
-   "ids": "71631,73644,73761,73844,73883,74229,75354,76362,76535,76704,76705,76706,76707,76708,76709,76710,76711,76712,76713,76714"
-  },
-  {
-   "name": "360资源",
-   "api": "https://360zy.com/api.php/provide/vod/at/json",
-   "ok": true,
-   "speed": 513.3,
-   "note": "",
-   "ids": "74248,101006,103351,103352,105668,106808,107337,107339,108348,108821,109228,109707,110243,110648,110710,111186,111187,111188,111189,111190"
-  },
-  {
-   "name": "🎥┃红牛┃资源",
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-   "ok": true,
-   "speed": 24.0,
-   "note": "",
-   "ids": "81731,153437,192334,195293,195735,195824,196444,197616,197786,198459,200216,201094,201658,201659,201660,201661,201662,201663,201664,201665"
-  },
-  {
-   "name": "电影天堂采集综合资源接口",
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/xml/",
+   "name": "[1405ms|xn--6orr3pi6g9uu] 暴风┃资源",
+   "api": "https://bfzy2.tv/api.php/provide/vod/",
    "ok": false,
    "speed": 0.0,
    "note": "list",
-   "ids": ""
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
   },
   {
-   "name": "ikun资源网采集接口",
-   "api": "https://ikunzyapi.com/api.php/provide/vod/at/xml/",
-   "ok": false,
-   "speed": 0.0,
-   "note": "list",
-   "ids": ""
+   "name": "[105ms|https://clun.top/fun.json] 鸡坤 | 采集",
+   "api": "https://jkunzyapi.com/api.php/provide/vod/",
+   "ok": true,
+   "speed": 529.3,
+   "note": "",
+   "ids": "136572,136573,136574,136575,136576,136577,136578,136579,136580,136581,136582,136583,136584,136585,136586,136587,136588,136589,136590,136591",
+   "min": 409.4,
+   "drop": 0.97
+  },
+  {
+   "name": "155资源",
+   "api": "https://155api.com/api.php/provide/vod/",
+   "ok": true,
+   "speed": 289.8,
+   "note": "",
+   "ids": "197239,197240,197241,197242,197243,197244,197245,197246,197247,197248,197249,197250,197251,197252,197253,197254,197255,197256,197257,197258",
+   "min": 161.0,
+   "drop": 0.9
+  },
+  {
+   "name": "subozy",
+   "api": "https://subocj.com/api.php/provide/vod/from/subm3u8/at/xml/",
+   "ok": true,
+   "speed": 490.3,
+   "note": "",
+   "ids": "166332",
+   "min": 220.2,
+   "drop": 0.82
+  },
+  {
+   "name": "爱坤联盟资源网采集接口",
+   "api": "https://www.jkunzyapi.com/api.php/provide/vod/at/xml/",
+   "ok": true,
+   "speed": 168.5,
+   "note": "",
+   "ids": "136572",
+   "min": 133.9,
+   "drop": 0.86
+  },
+  {
+   "name": "大奶子资源",
+   "api": "https://apidanaizi.com/api.php/provide/vod/",
+   "ok": true,
+   "speed": 322.6,
+   "note": "",
+   "ids": "159388,159389,159390,159391,159392,159393,159394,159395,159396,159397,159398,159399,159400,159401,159402,159403,159404,159405,159406,159407",
+   "min": 186.9,
+   "drop": 1.37
   },
   {
    "name": "杏吧资源站采集接口",
    "api": "https://xingba222.com/api.php/provide/vod/at/xml/",
    "ok": true,
-   "speed": 580.0,
+   "speed": 670.2,
    "note": "",
-   "ids": "161031"
+   "ids": "161226",
+   "min": 151.4,
+   "drop": 1.25
   },
   {
-   "name": "丫丫资源网采集接口",
-   "api": "https://cj.yayazy.net/api.php/provide/vod/at/xml/",
-   "ok": false,
-   "speed": 0.0,
-   "note": "m3u8",
-   "ids": ""
+   "name": "红牛资源",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
+   "ok": true,
+   "speed": 1215.1,
+   "note": "",
+   "ids": "153659,196537,197878,198540,198542,199419,199515,199946,200221,200550,201741,201742,201743,201744,201745,201746,201747,201748,201749,201750",
+   "min": 738.1,
+   "drop": 1.18
   },
   {
-   "name": "魔都资源",
-   "api": "https://www.moduzy.com/api.php/provide/vod/",
-   "ok": false,
-   "speed": 0.0,
-   "note": "list",
-   "ids": ""
+   "name": "155资源站采集接口",
+   "api": "https://155api.com/api.php/provide/vod/at/xml/",
+   "ok": true,
+   "speed": 150.3,
+   "note": "",
+   "ids": "197239",
+   "min": 91.3,
+   "drop": 1.02
   },
   {
-   "name": "暴风资源网采集接口",
-   "api": "https://bfzyapi.com/api.php/provide/vod/at/xml/",
+   "name": "[86ms|111] 成人01",
+   "api": "https://dadiapi.com/api.php",
    "ok": false,
    "speed": 0.0,
-   "note": "list",
-   "ids": ""
+   "note": "noseg",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
   },
   {
-   "name": "番茄资源采集接口",
-   "api": "https://fqzy.me//api.php/provide/vod/at/xml/",
-   "ok": false,
-   "speed": 0.0,
-   "note": "noseg2",
-   "ids": ""
+   "name": "iqiyizy",
+   "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
+   "ok": true,
+   "speed": 385.6,
+   "note": "",
+   "ids": "86480",
+   "min": 32.7,
+   "drop": 0.55
   },
   {
-   "name": "森林资源网采集接口",
-   "api": "https://slapibf.com/api.php/provide/vod/at/xml/",
-   "ok": false,
-   "speed": 0.0,
-   "note": "m3u8",
-   "ids": ""
+   "name": "🚀深林",
+   "api": "https://slapibf.com/api.php/provide/vod/at/json",
+   "ok": true,
+   "speed": 277.2,
+   "note": "",
+   "ids": "300240,300241,300242,300243,300244,300245,300246,300247,300248,300249,300250,300251,300252,300253,300254,300255,300256,300257,300258,300259",
+   "min": 164.4,
+   "drop": 1.14
   },
   {
-   "name": "索尼┃资源",
-   "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
-   "ok": false,
-   "speed": 0.0,
-   "note": "list",
-   "ids": ""
+   "name": "番号资源(卡切)",
+   "api": "http://fhapi9.com/api.php/provide/vod/at/json",
+   "ok": true,
+   "speed": 244.2,
+   "note": "",
+   "ids": "247369,247370,247371,247372,247373,247374,247375,247376,247377,247378,247379",
+   "min": 194.7,
+   "drop": 0.98
   },
   {
-   "name": "辣椒资源网采集接口",
-   "api": "https://apilj.com/api.php/provide/vod/at/xml/",
-   "ok": false,
-   "speed": 0.0,
-   "note": "list",
-   "ids": ""
+   "name": "360资源站采集接口",
+   "api": "https://360zyzz.com/api.php/provide/vod/at/xml/",
+   "ok": true,
+   "speed": 3567.1,
+   "note": "",
+   "ids": "109322",
+   "min": 3100.0,
+   "drop": 1.01
   },
   {
-   "name": "桃花资源采集网采集接口",
-   "api": "https://thzy1.me/api.php/provide/vod/at/xml/",
-   "ok": false,
-   "speed": 0.0,
-   "note": "noseg2",
-   "ids": ""
+   "name": "[318ms|我的] 360资源ZZ",
+   "api": "https://360zyzz.com/api.php/provide/vod",
+   "ok": true,
+   "speed": 2990.1,
+   "note": "",
+   "ids": "105335,105402,106783,106850,107322,107830,108258,108784,108820,108840,109257,109263,109322,109326,110124,110202,110665,110797,111138,111139",
+   "min": 2206.5,
+   "drop": 0.91
   },
   {
-   "name": "如意资源网采集接口",
-   "api": "https://cj.rycjapi.com/api.php/provide/vod/at/xml/",
+   "name": "🍀｜360｜采集",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "ok": true,
+   "speed": 2308.7,
+   "note": "",
+   "ids": "105423,105485,106880,106944,107422,107932,108363,108893,108915,108957,109371,109375,109436,109438,110240,110315,110914,111262,111263,111264",
+   "min": 1918.6,
+   "drop": 0.78
+  },
+  {
+   "name": "🎥┃红牛┃资源",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "ok": true,
+   "speed": 987.0,
+   "note": "",
+   "ids": "153659,196537,197878,198540,198542,199419,199515,199946,200221,200550,201741,201742,201743,201744,201745,201746,201747,201748,201749,201750",
+   "min": 666.5,
+   "drop": 0.85
+  },
+  {
+   "name": "非凡资源网采集接口",
+   "api": "http://api.ffzyapi.com/api.php/provide/vod/at/xml/",
    "ok": false,
    "speed": 0.0,
-   "note": "list",
-   "ids": ""
+   "note": "download",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
+  },
+  {
+   "name": "[298ms|5] 非凡影视",
+   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
+   "ok": true,
+   "speed": 803.2,
+   "note": "",
+   "ids": "99608",
+   "min": 376.6,
+   "drop": 0.86
   },
   {
    "name": "天涯资源",
    "api": "https://tyyszy.com/api.php/provide/vod/at/xml/",
    "ok": true,
-   "speed": 694.3,
+   "speed": 701.9,
    "note": "",
-   "ids": "71158"
+   "ids": "78099",
+   "min": 413.6,
+   "drop": 1.4
+  },
+  {
+   "name": "U酷影视",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/json",
+   "ok": true,
+   "speed": 416.2,
+   "note": "",
+   "ids": "73942,73962,73964,74334,74409,75003,75374,75669,75823,76021,76468,76768,76769,76770,76771,76772,76773,76774,76775,76776",
+   "min": 243.1,
+   "drop": 0.9
+  },
+  {
+   "name": "360资源",
+   "api": "https://360zy.com/api.php/provide/vod/at/json",
+   "ok": true,
+   "speed": 3793.8,
+   "note": "",
+   "ids": "105423,105485,106880,106944,107422,107932,108363,108893,108915,108957,109371,109375,109436,109438,110240,110315,110914,111262,111263,111264",
+   "min": 2816.1,
+   "drop": 1.11
+  },
+  {
+   "name": "暴风资源2",
+   "api": "http://bf.xoxowin86cisyap.com/api.php/provide/vod/at/xml/",
+   "ok": true,
+   "speed": 265.3,
+   "note": "",
+   "ids": "175498",
+   "min": 194.6,
+   "drop": 1.11
+  },
+  {
+   "name": "玉兔资源",
+   "api": "https://apiyutu.com/api.php/provide/vod/",
+   "ok": true,
+   "speed": 290.7,
+   "note": "",
+   "ids": "342525,342526,342527,342528,342529,342530,342531,342532,342533,342534",
+   "min": 131.9,
+   "drop": 1.15
+  },
+  {
+   "name": "茅台资源站采集接口",
+   "api": "https://caiji.maotaizy.cc/api.php/provide/vod/at/xml/",
+   "ok": false,
+   "speed": 0.0,
+   "note": "noseg",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
+  },
+  {
+   "name": "[79ms|apple] 新浪资源",
+   "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/at/xml/",
+   "ok": false,
+   "speed": 0.0,
+   "note": "list",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
+  },
+  {
+   "name": "爱奇艺资源站采集接口",
+   "api": "https://www.iqiyizyapi.com/api.php/provide/vod/at/xml/",
+   "ok": true,
+   "speed": 640.9,
+   "note": "",
+   "ids": "86480",
+   "min": 509.9,
+   "drop": 1.17
+  },
+  {
+   "name": "[79ms|apple] 🔞大地av",
+   "api": "https://dadiapi.com/apple_m3u8.php",
+   "ok": true,
+   "speed": 132.7,
+   "note": "",
+   "ids": "295053",
+   "min": 87.3,
+   "drop": 0.9
+  },
+  {
+   "name": "[298ms|5] 量子影视",
+   "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/at/xml/",
+   "ok": false,
+   "speed": 0.0,
+   "note": "list",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
+  },
+  {
+   "name": "爱奇艺资源",
+   "api": "https://iqiyizyapi.com/api.php/provide/vod/",
+   "ok": true,
+   "speed": 539.7,
+   "note": "",
+   "ids": "83217,83218,84924,86480,86773,87144,87500,87508,87547,87864,87868,87870,87919,88568,88949,88951,89341,89342,89343,89344",
+   "min": 417.2,
+   "drop": 0.95
+  },
+  {
+   "name": "[79ms|apple] 🔞鲨鱼影视",
+   "api": "https://shayuapi.com/api.php/Seacms/vod/at/xml/",
+   "ok": false,
+   "speed": 0.0,
+   "note": "list",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
+  },
+  {
+   "name": "[298ms|5] 牛牛影视",
+   "api": "https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/at/json",
+   "ok": false,
+   "speed": 0.0,
+   "note": "noseg",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
+  },
+  {
+   "name": "[298ms|5] 柚子影视",
+   "api": "https://api.yzzy-api.com/inc/api.php/provide/vod/at/xml",
+   "ok": false,
+   "speed": 0.0,
+   "note": "list",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
+  },
+  {
+   "name": "[318ms|我的] 速播资源",
+   "api": "https://subocaiji.com/api.php/provide/vod/from/subyun/at/json",
+   "ok": false,
+   "speed": 0.0,
+   "note": "list",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
+  },
+  {
+   "name": "[318ms|我的] 索尼-闪电",
+   "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
+   "ok": false,
+   "speed": 0.0,
+   "note": "list",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
+  },
+  {
+   "name": "[181ms|直播] 🍊柚子资源",
+   "api": "https://api.yzzy-api.com/inc/api.php",
+   "ok": false,
+   "speed": 0.0,
+   "note": "list",
+   "ids": "",
+   "min": 0.0,
+   "drop": 1.0
   }
- ]
+ ],
+ "partial": false
 }

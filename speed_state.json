@@ -2,7 +2,6 @@
  "updated": "2026-12-04T06:49:04+08:00",
  "hidden": [
   "360zy.com/api.php/provide/vod",
-  "360zy.com/api.php/provide/vod/at/xml",
   "360zy.com/api.php/provide/vod/from/360zy/at/xml",
   "360zyzz.com/api.php/provide/vod/at/xml",
   "aosikazy.com/api.php/provide/vod",
@@ -33,7 +32,7 @@
  ],
  "seen": {
   "cdn.dzzyapi.com/api.php/provide/vod/at/xml": "2026-12-03",
-  "360zy.com/api.php/provide/vod/at/xml": "2026-12-04"
+  "by.bfzyapi.com/api.php/provide/vod/at/xml": "2026-12-05"
  },
  "ok": {
   "360zyzz.com/api.php/provide/vod": {
@@ -231,6 +230,14 @@
   "fhapi9.com/api.php/provide/vod/at/xml": {
    "speed": 682.0,
    "date": "2026-12-05"
+  },
+  "360zy.com/api.php/seaxml/vod": {
+   "speed": 4037.1,
+   "date": "2026-12-04"
+  },
+  "tyyszyapi.com/api.php/provide/vod/at": {
+   "speed": 116.8,
+   "date": "2026-12-04"
   }
  },
  "reason": {
@@ -261,7 +268,6 @@
   "360zyzz.com/api.php/provide/vod/at/xml": "播放失败(download)",
   "360zy.com/api.php/provide/vod/from/360zy/at/xml": "速度41KB/s",
   "www.hongniuzy2.com/api.php/provide/vod": "速度24KB/s",
-  "360zy.com/api.php/provide/vod": "速度0KB/s",
-  "360zy.com/api.php/provide/vod/at/xml": "未测到"
+  "360zy.com/api.php/provide/vod": "速度0KB/s"
  }
 }

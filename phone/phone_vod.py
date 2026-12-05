@@ -13,9 +13,12 @@
 2. 结果优先从 speed_par.sh 的分片增量文件（$HOME/speed_parts/chunk_*.out）读取，
    这样即使外层超时杀掉进程，已完成的分片结果也不丢。
 3. 携带稳态口径的三个新字段：speed=稳态、min=最慢分片、drop=掉速比。
+4. 卡死看门狗：连续 10 分钟没有任何新分片完成（系统冻结 Termux、或某站连接挂死）
+   就整组杀掉并按已落盘的部分回传。实测 MIUI 会在熄屏后冻结 Termux 进程，
+   表现就是 curl 停在原地不动、整轮永不结束。
 """
 import glob
-import json, os, subprocess, sys, time, base64, ssl, urllib.request, urllib.error
+import json, os, signal, subprocess, sys, time, base64, ssl, urllib.request, urllib.error
 
 def _load_token():
     t = os.environ.get("GH_TOKEN")
@@ -34,6 +37,8 @@ HOME = "/data/data/com.termux/files/home"
 
 VOD_TIMEOUT = 3600      # 单轮点播最长等待（秒）；务必 > speed_par.sh 自己的 50 分钟等待上限
 VOD_WORKERS = "3"       # 稳态测量必须低并发：8 路同拉会互相抢带宽，测出来全都偏慢
+STALL_GRACE = 600       # 开跑 10 分钟后才开始检查"是否还有进展"
+STALL_KILL = 600        # 连续 10 分钟没有任何新分片完成 -> 判定卡死，强制收尾
 
 CTX = ssl.create_default_context()
 OPENER = urllib.request.build_opener(
@@ -98,6 +103,17 @@ def collect_lines(tmpd, rpath):
     if not lines and os.path.exists(rpath):
         lines = open(rpath, encoding="utf-8", errors="ignore").read().splitlines()
     return lines
+
+
+def progress_lines(tmpd):
+    """已完成的结果行数（分片 .out 增量落盘），看门狗据此判断"还有没有进展"。"""
+    n = 0
+    for fn in glob.glob(os.path.join(tmpd, "chunk_*.out")):
+        try:
+            n += sum(1 for _ in open(fn, encoding="utf-8", errors="ignore"))
+        except Exception:
+            pass
+    return n
 
 
 def parse_results(lines):
@@ -171,20 +187,48 @@ def main():
     env = dict(os.environ, SPEED_TMPD=tmpd)
     t0 = time.time()
     timed_out = False
+    kill_reason = ""
+    outp = os.path.join(tmpd, "stdout.log")
+    last_n, last_change = -1, time.time()
+    proc = None
+    with open(outp, "wb") as fo:
+        proc = subprocess.Popen(["sh", os.path.join(HOME, "speed_par.sh"),
+                                 qpath, rpath, VOD_WORKERS],
+                                env=env, stdout=fo, stderr=subprocess.STDOUT,
+                                start_new_session=True)
+        while proc.poll() is None:
+            time.sleep(20)
+            n = progress_lines(tmpd)
+            if n != last_n:                      # 有新分片/新站完成 -> 刷新计时
+                last_n, last_change = n, time.time()
+            el = time.time() - t0
+            if el > VOD_TIMEOUT:
+                kill_reason = "超过 %d 秒仍未测完" % VOD_TIMEOUT
+                break
+            if el > STALL_GRACE and time.time() - last_change > STALL_KILL:
+                kill_reason = "连续 %d 分钟没有任何新结果（疑似被系统冻结或网络卡死）" % (STALL_KILL // 60)
+                break
+        if proc.poll() is None:                  # 到点仍未退出：整组杀掉，只收拾已落盘的分片
+            timed_out = True
+            print("[点播] %s，杀人收尾，转用已落盘的分片结果（部分回传）" % kill_reason)
+            for sig in (signal.SIGTERM, signal.SIGKILL):
+                try:
+                    os.killpg(os.getpgid(proc.pid), sig)
+                except Exception:
+                    pass
+                try:
+                    proc.wait(timeout=5)
+                    break
+                except Exception:
+                    pass
+        rc = proc.returncode
+        if rc not in (0, None) and not timed_out:
+            print("[点播] speed_par.sh 退出码 %s" % rc)
     try:
-        p = subprocess.run(["sh", os.path.join(HOME, "speed_par.sh"),
-                            qpath, rpath, VOD_WORKERS],
-                           env=env, capture_output=True, timeout=VOD_TIMEOUT)
-        out = (p.stdout or b"").decode("utf-8", "ignore")
+        out = open(outp, encoding="utf-8", errors="ignore").read()
         print(out[-1500:])
-        if p.returncode != 0:
-            print("[点播] speed_par.sh 退出码 %s" % p.returncode)
-    except subprocess.TimeoutExpired as e:
-        # 关键兜底：超时不再让整轮结果消失，改为"解析已经测完的部分照常推送"
-        timed_out = True
-        out = (e.stdout or b"").decode("utf-8", "ignore") if e.stdout else ""
-        print(out[-1500:])
-        print("[点播] 超过 %d 秒仍未测完，转用已落盘的分片结果（部分回传）" % VOD_TIMEOUT)
+    except Exception:
+        pass
 
     results = parse_results(collect_lines(tmpd, rpath))
 

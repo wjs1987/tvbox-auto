@@ -19,6 +19,17 @@ if [ "$(wc -c < "$LOG" 2>/dev/null || echo 0)" -gt 204800 ]; then
     tail -n 500 "$LOG" > "$LOG.tmp" 2>/dev/null && mv "$LOG.tmp" "$LOG"
 fi
 
+# 远程自检钩子（应急通道）：存在 ~/.run_test 就后台跑一次 ~/tvtest.sh，随后退出。
+# 用途：电脑侧 adb 触发「am start Termux + cmd jobscheduler run -f com.termux.api 1030」，
+# 让脚本在 Termux 应用进程（有网络权限）里跑，不必等 00:30 窗口。
+# run-as 起的进程没有网络权限，am startservice 又缺 RUN_COMMAND 权限，这是唯一可用的通道。
+if [ -f "$HOME/.run_test" ]; then
+    rm -f "$HOME/.run_test"
+    echo "$(date '+%F %T') run_test 钩子命中，后台执行 tvtest.sh" >> "$LOG"
+    nohup bash "$HOME/tvtest.sh" >/dev/null 2>&1 &
+    exit 0
+fi
+
 # 每小时最多重登记一次，防 MIUI 把 job 冻结/清掉后链条断掉
 RSTAMP="$HOME/.job_reg_stamp"
 if [ ! -f "$RSTAMP" ] || [ $(( $(date +%s) - $(date -r "$RSTAMP" +%s 2>/dev/null || echo 0) )) -gt 3600 ]; then

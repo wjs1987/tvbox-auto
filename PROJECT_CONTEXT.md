@@ -131,3 +131,9 @@ https://gh-proxy.com/https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/l
 - 执行时长：JobScheduler 只负责"点火"，测速本体是 `nohup` 起的长进程（20–30 分钟），靠 `termux-wake-lock` + 白名单存活。
 - 三重保险：① JobScheduler 每 15 分钟自检（主）；② 人打开 Termux 时 `.bashrc` 在窗口内补跑（辅）；③ GitHub Actions 06:30 兜底（当天已成功则跳过）。
 - 换机 / 重装 Termux 后的恢复顺序：装 Termux → `apt install termux-api` → 装并**启动一次** Termux:API → `cmd deviceidle whitelist +com.termux.api` → `am set-standby-bucket com.termux.api active` → 注册 job 1030 → 次日看 `~/job_guard.log` 有没有连续的 `tick` 行、有没有 `guard_trigger`。
+
+### 手机测速：冻结卡死的兜底（2026-12-05）
+- 实测证据：09:47 起的全量测速（未持唤醒锁的手工通道 `tvtest.sh`）在 **10:02 前后整组进程被冻结**——`ps` 里 curl 停在 `--max-time 12` 的请求上却 8 分钟不动、`chunk_*.out` 行数卡在 63/72；执行 `am start -n com.termux/.HomeActivity` 把 App 拉到前台后立刻恢复，2 分钟补完剩下 9 站。结论：**MIUI 冻结的是整个进程组，`--max-time` 也照样停摆**。
+- 因此 `auto_speed.sh` 的 `termux-wake-lock` 是必需品（缺了就会这样）；手工通道 `tvtest.sh` 也必须先持锁。
+- 追加看门狗（`phone_vod.py`）：开跑 10 分钟后，若连续 10 分钟没有任何新分片完成，整组 `killpg` 收尾并按 `chunk_*.out` 已落盘部分回传（`partial:true`）。这样即使再次被冻结/某站连接挂死，本轮也只是"少测几站"，不会像 12-04 那样整段点播凭空消失。
+- 已有的兜底：`cmd deviceidle whitelist +com.termux / +com.termux.api`、`am set-standby-bucket com.termux.api active`、MIUI 省电「无限制」。

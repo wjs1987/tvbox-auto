@@ -790,7 +790,6 @@
       "isActive": true,
       "timeout": 15,
       "categories": [
-        "国产区",
         "网红主播",
         "国产传媒",
         "探花系列",
@@ -1575,21 +1574,21 @@
       "timeout": 15
     },
     {
+      "key": "p_src212",
+      "name": "全盘 综合",
+      "type": 3,
+      "api": "csp_SoAiQuanPanGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "timeout": 15
+    },
+    {
       "key": "p_src150",
       "name": "独播 秒播",
       "type": 3,
       "api": "csp_WexAiDuBoKuGuard",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 0,
-      "timeout": 15
-    },
-    {
-      "key": "p_src212",
-      "name": "全盘 综合",
-      "type": 3,
-      "api": "csp_SoAiQuanPanGuard",
-      "searchable": 1,
       "changeable": 0,
       "timeout": 15
     },
@@ -1788,16 +1787,12 @@
       "timeout": 15
     },
     {
-      "key": "src183",
-      "name": "宝宝 儿歌",
+      "key": "src180",
+      "name": "‍小马 听书",
       "type": 3,
-      "api": "csp_ChildrenAiBaoBaoGuard",
+      "api": "csp_BookHeMaGuard",
       "searchable": 1,
       "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 2
-      },
       "timeout": 15
     },
     {
@@ -1814,15 +1809,6 @@
       "name": "推送",
       "type": 3,
       "api": "csp_PushGuard",
-      "searchable": 1,
-      "changeable": 0,
-      "timeout": 15
-    },
-    {
-      "key": "src180",
-      "name": "‍小马 听书",
-      "type": 3,
-      "api": "csp_BookHeMaGuard",
       "searchable": 1,
       "changeable": 0,
       "timeout": 15
@@ -2132,40 +2118,6 @@
       "timeout": 15
     },
     {
-      "key": "src564",
-      "name": "U酷资源",
-      "type": 0,
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/at/xmlsea",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 15,
-      "hide": 1,
-      "categories": [
-        "综艺",
-        "动漫",
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "国产剧",
-        "港澳剧",
-        "日剧",
-        "欧美剧",
-        "动漫电影",
-        "台湾剧",
-        "韩剧",
-        "泰剧",
-        "记录片",
-        "伦理片",
-        "短剧",
-        "奇幻片",
-        "犯罪片"
-      ]
-    },
-    {
       "key": "s49f59375",
       "name": "hongniuzy",
       "type": 0,
@@ -2216,17 +2168,6 @@
         "擦边短剧",
         "AI漫剧"
       ],
-      "hide": 1
-    },
-    {
-      "key": "src526",
-      "name": "大众资源",
-      "type": 0,
-      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/at/xml/",
-      "playUrl": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 15,
       "hide": 1
     },
     {
@@ -2290,6 +2231,17 @@
       ]
     },
     {
+      "key": "src526",
+      "name": "大众资源",
+      "type": 0,
+      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/at/xml/",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15,
+      "hide": 1
+    },
+    {
       "key": "src511",
       "name": "成人01",
       "type": 0,
@@ -2306,6 +2258,40 @@
       },
       "timeout": 15,
       "hide": 1
+    },
+    {
+      "key": "src564",
+      "name": "U酷资源",
+      "type": 0,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/at/xmlsea",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15,
+      "hide": 1,
+      "categories": [
+        "综艺",
+        "动漫",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "港澳剧",
+        "日剧",
+        "欧美剧",
+        "动漫电影",
+        "台湾剧",
+        "韩剧",
+        "泰剧",
+        "记录片",
+        "伦理片",
+        "短剧",
+        "奇幻片",
+        "犯罪片"
+      ]
     },
     {
       "key": "site_1787075954622",
@@ -2372,10 +2358,14 @@
       "hide": 1
     },
     {
-      "key": "src580",
-      "name": "天涯资源",
+      "key": "src228",
+      "name": "影视 天涯",
       "type": 1,
-      "api": "https://tyyszy.com/api.php/provide/vod/?ac=list",
+      "api": "http://tyyszy.com/api.php/provide/vod",
+      "style": {
+        "type": "rect",
+        "ratio": 1.33
+      },
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,

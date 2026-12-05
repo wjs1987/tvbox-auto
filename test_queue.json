@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T14:21:54+08:00",
- "active_total": 49,
+ "updated": "2026-12-05T14:29:46+08:00",
+ "active_total": 50,
  "new_total": 20,
  "items": [
   {
@@ -274,10 +274,10 @@
    "key": "src523"
   },
   {
-   "name": "[203ms|荐片] 🦚360┃采集",
+   "name": "[449ms|123] 360资源",
    "api": "https://360zy.com/api.php/provide/vod/",
    "kind": "active",
-   "key": "src490"
+   "key": "src491"
   },
   {
    "name": "360资源站采集接口",
@@ -416,6 +416,12 @@
    "api": "http://by.bfzyapi.com/api.php/provide/vod/at/xml",
    "kind": "new",
    "key": "src561"
+  },
+  {
+   "name": "[211ms|5] 茅台影视",
+   "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/json",
+   "kind": "new",
+   "key": "src559"
   }
  ]
 }

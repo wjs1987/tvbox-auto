@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:00:17+08:00",
+ "updated": "2026-12-05T14:05:59+08:00",
  "groups": [
   {
    "kept": "360资源",
@@ -35,6 +35,13 @@
    "members": [
     "魔都资源",
     "魔都 动漫"
+   ]
+  },
+  {
+   "kept": "subozy",
+   "members": [
+    "subozy",
+    "速播 资源"
    ]
   }
  ],
@@ -80,6 +87,13 @@
    "kept": "魔都资源",
    "speed": 501.5,
    "kept_speed": 505.1
+  },
+  {
+   "name": "速播 资源",
+   "api": "https://subocj.com/api.php/provide/vod/at/xml/",
+   "kept": "subozy",
+   "speed": 0.0,
+   "kept_speed": 0.0
   }
  ]
 }

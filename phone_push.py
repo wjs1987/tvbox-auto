@@ -157,15 +157,23 @@ rank = {"time": time.strftime("%Y-%m-%d %H:%M:%S"), "unit": "KB/s",
         "rank": [e for e in entries.values() if e.get("speed")]}
 print("[排名] 合计 %d 个源" % len(rank["rank"]), flush=True)
 
-# ---------- 5. 三组排序：快源置顶 / 未测原位 / 慢源沉底 ----------
-speed_api, speed_name = {}, {}
-for e in rank["rank"]:
-    if e.get("api"):
-        speed_api.setdefault(norm(e["api"]), e["speed"])
-    if e.get("name"):
-        speed_name.setdefault(nname(e["name"]), e["speed"])
+# ---------- 5. 排序：速度前8 → 网盘/4K → 未测原位 → 其余快源 → 慢源 ----------
+# 客户端搜索是 20 线程 × 30 秒总超时，一次最多跑完前 ~40 个站，超出直接丢弃。
+# 网盘/4K 类无测速记录，原本沉在末尾永远搜不到，故固定插到前 8 名之后。
+PAN_HINT = re.compile(r"(4K|4k|网盘|云盘|磁力|秒播|综合|盘迷|原盘|全盘|玩偶|木偶|花卷|观影)")
 
-old_idx = {id(s): i for i, s in enumerate(latest["sites"])}
+
+def is_pan(s):
+    api = str(s.get("api") or "")
+    if not api.startswith("csp_"):
+        return False
+    if api == "csp_UuSs":          # 已知缺类，必抛 ClassNotFound，不占搜索位
+        return False
+    return bool(PAN_HINT.search(s.get("name") or ""))
+
+
+top8_api = {k for _, k in sorted(
+    ((v, k) for k, v in speed_api.items() if v is not None), reverse=True)[:8]}
 
 
 def home_rank(s):
@@ -176,11 +184,15 @@ def home_rank(s):
             if n and (n in nm or nm in n):
                 sp = v
                 break
-    if sp is None:
-        return (1, old_idx[id(s)], 0)
-    if sp >= 10:
+    if sp is not None and norm(s.get("api")) in top8_api:
         return (0, -sp, 0)
-    return (2, sp, old_idx[id(s)])
+    if is_pan(s):
+        return (1, -(sp or 0), old_idx[id(s)])
+    if sp is None:
+        return (2, old_idx[id(s)], 0)
+    if sp >= 10:
+        return (3, -sp, 0)
+    return (4, sp, old_idx[id(s)])
 
 
 latest["sites"].sort(key=home_rank)

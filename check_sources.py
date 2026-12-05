@@ -1146,6 +1146,25 @@ def auto_mode(args):
                 if r.get("name"):
                     by_name.setdefault(_norm_name(r["name"]), r.get("speed"))
             old_idx = {id(s): i for i, s in enumerate(latest.get("sites", []))}
+
+            # —— 网盘/4K 类必须紧跟在"速度前 8"之后 ——
+            # 原因：FongMi 客户端搜索是 20 线程 × 30 秒总超时，一次最多跑完前 ~40 个站，
+            # 超出部分直接丢弃（连 tab 都不出现）。网盘/4K 类无测速记录，原本排在末尾
+            # 永远搜不到，故固定插到前 8 名之后，保证第一轮就执行。
+            _PAN_HINT = re.compile(r"(4K|4k|网盘|云盘|磁力|秒播|综合|盘迷|原盘|全盘|玩偶|木偶|花卷|观影)")
+
+            def _is_pan(s):
+                api = str(s.get("api") or "")
+                if not api.startswith("csp_"):
+                    return False
+                if api == "csp_UuSs":       # 已知缺类，必抛 ClassNotFound，不占搜索位
+                    return False
+                return bool(_PAN_HINT.search(s.get("name") or ""))
+
+            _top8_api = {k for _, k in sorted(
+                ((v, k) for k, v in by_api.items() if v is not None),
+                reverse=True)[:8]}
+
             def _home_rank(s):
                 sp = by_api.get(_norm_api(s.get("api")))
                 if sp is None:
@@ -1155,11 +1174,15 @@ def auto_mode(args):
                     for n, v in by_name.items():
                         if n and (n in nm or nm in n):
                             sp = v; break
+                if sp is not None and _norm_api(s.get("api")) in _top8_api:
+                    return (0, -sp, 0)                       # 速度前 8：置顶
+                if _is_pan(s):
+                    return (1, -(sp or 0), old_idx.get(id(s), 0))   # 网盘/4K：紧随其后
                 if sp is None:
-                    return (1, old_idx.get(id(s), 0), 0)     # 未测：保持原位
+                    return (2, old_idx.get(id(s), 0), 0)     # 未测：保持原位
                 if sp >= 10:
-                    return (0, -sp, 0)                       # 快源：置顶
-                return (2, sp, old_idx.get(id(s), 0))        # 慢源：沉底
+                    return (3, -sp, 0)                       # 其余快源
+                return (4, sp, old_idx.get(id(s), 0))        # 慢源：沉底
             latest["sites"].sort(key=_home_rank)
             print(f"[家宽排名] 已套用 {len(by_api)} 个源的真实播放速度排序")
     except Exception as e:

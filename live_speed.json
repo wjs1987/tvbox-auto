@@ -1,2721 +1,3126 @@
 {
-  "updated": "2026-12-05T21:57:56+08:00",
-  "groups": [
-    "央视频道",
-    "卫视频道"
+ "updated": "2026-12-05T22:19:54+08:00",
+ "groups": [
+  "央视频道",
+  "卫视频道"
+ ],
+ "channels": {
+  "CCTV-1 综合": [
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv1hd.m3u8",
+    "kb": 617.6,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 345.8,
+    "st": 0,
+    "mn": 617.6
+   },
+   {
+    "url": "http:\/\/198.204.228.26\/live\/cctv1hd.m3u8",
+    "kb": 554,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 268.6,
+    "st": 0,
+    "mn": 554
+   },
+   {
+    "url": "http:\/\/173.208.212.130:8181\/720p\/cctv1.m3u8",
+    "kb": 500,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 268.6,
+    "st": 0,
+    "mn": 500
+   },
+   {
+    "url": "http:\/\/204.12.221.218:8181\/3m1080p\/cctv1.m3u8",
+    "kb": 337.6,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 305.6,
+    "st": 0,
+    "mn": 337.6
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqbv\/cctv1hd.m3u8?auth=test20251009",
+    "kb": 80.8,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 80.8
+   }
   ],
-  "channels": {
-    "安徽卫视": [
-      {
-        "url": "http://107.150.60.122/live/ahwshd.m3u8",
-        "kb": 609.4,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 428.5,
-        "st": 0.0,
-        "mn": 609.4
-      },
-      {
-        "url": "http://204.12.221.218:8181/3m1080p/ahws.m3u8",
-        "kb": 495.4,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 495.4
-      },
-      {
-        "url": "http://173.208.212.130:8181/720p/ahws.m3u8",
-        "kb": 444.7,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 444.7
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd",
-        "kb": 419.7,
-        "ok": true,
-        "note": "stall0.33(码率428KB/s)",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 427.8,
-        "st": 0.33,
-        "mn": 419.7
-      },
-      {
-        "url": "http://198.204.228.26/live/ahwshd.m3u8",
-        "kb": 411.5,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 411.5
-      }
-    ],
-    "北京卫视": [
-      {
-        "url": "http://107.150.60.122/live/bjwshd.m3u8",
-        "kb": 668.6,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 413.6,
-        "st": 0.0,
-        "mn": 668.6
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd",
-        "kb": 493.3,
-        "ok": true,
-        "note": "stall1.00(码率426KB/s)",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 425.6,
-        "st": 1.0,
-        "mn": 493.3
-      },
-      {
-        "url": "http://173.208.212.130:8181/720p/bjws.m3u8",
-        "kb": 400.1,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 400.1
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009",
-        "kb": 114.9,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 94.2,
-        "st": 0.0,
-        "mn": 114.9
-      },
-      {
-        "url": "http://101.35.240.114:88/live.php?id=北京卫视",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "兵器科技": [
-      {
-        "url": "http://207.56.13.146:81/cdnlive/gfjs.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/SocketTimeoutException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "重庆卫视": [
-      {
-        "url": "http://iptv.huuc.edu.cn/hls/cqhd.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/SocketTimeoutException",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "电视指南": [
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dszn",
-        "kb": 240.7,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 240.7
-      }
-    ],
-    "东方卫视": [
-      {
-        "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
-        "kb": 10735.4,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 535.9,
-        "st": 0.0,
-        "mn": 10735.4
-      },
-      {
-        "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
-        "kb": 7073.2,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 491.1,
-        "st": 0.0,
-        "mn": 7073.2
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd",
-        "kb": 527.0,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 432.0,
-        "st": 0.0,
-        "mn": 527.0
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub",
-        "kb": 204.2,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 204.2
-      },
-      {
-        "url": "http://58.248.112.205:8006/GD_CUCC/G_DONGFANG-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHfFI8ayEeoekFD8P08%2F7EXF4NHMHVaPey3ntJx7niV8g&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "东南卫视": [
-      {
-        "url": "http://107.150.60.122/live/dnwshd.m3u8",
-        "kb": 589.8,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 382.5,
-        "st": 0.0,
-        "mn": 589.8
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub",
-        "kb": 502.9,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 401.3,
-        "st": 0.0,
-        "mn": 502.9
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd",
-        "kb": 481.2,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 378.1,
-        "st": 0.0,
-        "mn": 481.2
-      },
-      {
-        "url": "http://jxcbn.ws-cdn.gitv.tv/hls/DONGNHD/index.m3u8?gMac=unknown&livodToken=5fc20660dbcb940d20412d743ece597d91c8b06af193d6a9b81ad2781b1b8a54_1720509176_604800&fromCDN=ws",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://58.248.112.205:8006/GD_CUCC/G_DONGNAN-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHQ3sVbVN1ZTQKUpnK8xcf7yRQN%2BYLDq5f9pmexwERDLi&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "风云音乐": [
-      {
-        "url": "https://hls-gateway.vpstv.net/streams/708858.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "甘肃卫视": [
-      {
-        "url": "http://jxcbn.ws-cdn.gitv.tv/hls/GSWS/index.m3u8?gMac=unknown&livodToken=171a8342304b3c81ad3c96545782987d838c6b9fb512cc6905270159a52113c2_1720508692_604800&fromCDN=ws",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "高尔夫网球": [
-      {
-        "url": "https://hls-gateway.vpstv.net/streams/708857.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://104.152.209.49:8181/720p/gefwq.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://207.56.13.146:81/cdnlive/gefwq.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/SocketTimeoutException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "广东卫视": [
-      {
-        "url": "https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4",
-        "kb": 9224.2,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 9224.2
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub",
-        "kb": 632.5,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 417.9,
-        "st": 0.0,
-        "mn": 632.5
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd",
-        "kb": 302.7,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 302.7
-      },
-      {
-        "url": "http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://58.248.112.205:8006/GD_CUCC/G_GUANGDONG-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHfgbSbSCTYnboG1IAsnN%2B8QE6B7fY0qM5PCisIiFJCnl&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "广西卫视": [
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub",
-        "kb": 535.7,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 419.9,
-        "st": 0.0,
-        "mn": 535.7
-      },
-      {
-        "url": "http://198.204.228.26/live/gxwshd.m3u8",
-        "kb": 513.8,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 419.3,
-        "st": 0.0,
-        "mn": 513.8
-      },
-      {
-        "url": "http://58.248.112.205:8006/GD_CUCC/G_GUANGXI-HQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHUIecLjXoLUiOhb4XqRrxOuRQN%2BYLDq5f9pmexwERDLi&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "贵州卫视": [
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/gzwshd.m3u8?auth=testpub",
-        "kb": 481.9,
-        "ok": true,
-        "note": "stall0.50(码率375KB/s)",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 375.1,
-        "st": 0.5,
-        "mn": 481.9
-      }
-    ],
-    "河北卫视": [
-      {
-        "url": "https://event.pull.hebtv.com/live/live101.m3u8",
-        "kb": 9349.1,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 907.4,
-        "st": 0.0,
-        "mn": 9349.1
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub",
-        "kb": 422.8,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 422.8
-      },
-      {
-        "url": "http://204.12.221.218:8181/3m1080p/hews.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/ConnectException",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://jxcbn.ws-cdn.gitv.tv/hls/HAIBHD/index.m3u8?gMac=unknown&livodToken=e80bcd155eabf8e0dbe4c1fa52d05d048c86c1398334b5085f6c985eb88548ca_1720508762_604800&fromCDN=ws",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://58.248.112.205:8006/GD_CUCC/G_HEBEI-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHQcq7ejyAAXuDG88sZCpS0RSM%2B19aM2hw2IMIRHBBV72&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "河南卫视": [
-      {
-        "url": "http://107.150.60.122/live/hawshd.m3u8",
-        "kb": 554.0,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 441.6,
-        "st": 0.0,
-        "mn": 554.0
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub",
-        "kb": 494.9,
-        "ok": true,
-        "note": "stall1.00(码率440KB/s)",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 440.2,
-        "st": 1.0,
-        "mn": 494.9
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd",
-        "kb": 487.6,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 441.6,
-        "st": 0.0,
-        "mn": 487.6
-      },
-      {
-        "url": "http://173.208.212.130:8181/720p/haws.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/ConnectException",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://jxcbn.ws-cdn.gitv.tv/hls/HENHD/index.m3u8?gMac=unknown&livodToken=c7713f989c35d7b798afec34071e72743fa784617458f4679369d1842cd422ac_1720508889_604800&fromCDN=ws",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "湖北卫视": [
-      {
-        "url": "http://120.76.248.139/live/bfgd/4200000102.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "fail/SocketTimeoutException",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "湖南卫视": [
-      {
-        "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8",
-        "kb": 1462.7,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 304.6,
-        "st": 0.0,
-        "mn": 1462.7
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd",
-        "kb": 753.0,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 445.6,
-        "st": 0.0,
-        "mn": 753.0
-      },
-      {
-        "url": "http://107.150.60.122/live/hnwshd.m3u8",
-        "kb": 540.6,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 452.9,
-        "st": 0.0,
-        "mn": 540.6
-      },
-      {
-        "url": "http://74.91.26.218:82/live/hnwshd.m3u8",
-        "kb": 91.8,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 91.8
-      },
-      {
-        "url": "http://jxcbn.ws-cdn.gitv.tv/hls/HUNANHD/index.m3u8?gMac=unknown&livodToken=d70b57aaeb691e28be8f737e9f9efa413979b27dfc97da8bc6b321c828e47010_1720508965_604800&fromCDN=ws",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "吉林卫视": [
-      {
-        "url": "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "kb": 3089.5,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 1592.6,
-        "st": 0.0,
-        "mn": 3089.5
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub",
-        "kb": 481.9,
-        "ok": true,
-        "note": "stall1.00(码率404KB/s)",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 404.4,
-        "st": 1.0,
-        "mn": 481.9
-      },
-      {
-        "url": "http://107.150.60.122/live/jlwshd.m3u8",
-        "kb": 393.4,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 442.8,
-        "st": 0.0,
-        "mn": 393.4
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd",
-        "kb": 55.0,
-        "ok": true,
-        "note": "stall0.50(码率76KB/s)",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 76.3,
-        "st": 0.5,
-        "mn": 55.0
-      },
-      {
-        "url": "https://zby.130519.xyz/PLTV/11/224/3221226149/index.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/SSLHandshakeException",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "江苏卫视": [
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009",
-        "kb": 629.8,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 437.4,
-        "st": 0.0,
-        "mn": 629.8
-      },
-      {
-        "url": "http://173.208.212.130:8181/720p/jsws.m3u8",
-        "kb": 515.7,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 437.4,
-        "st": 0.0,
-        "mn": 515.7
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd",
-        "kb": 505.4,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 423.9,
-        "st": 0.0,
-        "mn": 505.4
-      },
-      {
-        "url": "http://107.150.60.122/live/jswshd.m3u8",
-        "kb": 97.1,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 97.1
-      },
-      {
-        "url": "http://58.248.112.205:8006/GD_CUCC/G_JIANGSU-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHe%2BuH8HDFS0PtokY11nWnf4MgMwyeTsEM4M617I3YR8P&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "江西卫视": [
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub",
-        "kb": 650.3,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 416.3,
-        "st": 0.0,
-        "mn": 650.3
-      },
-      {
-        "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "kb": 647.6,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 391.9,
-        "st": 0.0,
-        "mn": 647.6
-      },
-      {
-        "url": "http://107.150.60.122/live/jxwshd.m3u8",
-        "kb": 563.0,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 416.3,
-        "st": 0.0,
-        "mn": 563.0
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd",
-        "kb": 441.8,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 441.8
-      },
-      {
-        "url": "https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-        "kb": 30.1,
-        "ok": true,
-        "note": "low",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 30.1
-      }
-    ],
-    "辽宁卫视": [
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/lnwshd.m3u8?auth=testpub",
-        "kb": 713.2,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 450.8,
-        "st": 0.0,
-        "mn": 713.2
-      },
-      {
-        "url": "http://198.204.228.26/live/lnwshd.m3u8",
-        "kb": 628.5,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 450.8,
-        "st": 0.0,
-        "mn": 628.5
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd",
-        "kb": 596.5,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 450.8,
-        "st": 0.0,
-        "mn": 596.5
-      },
-      {
-        "url": "http://204.12.221.218:8181/3m1080p/lnws.m3u8",
-        "kb": 595.8,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 405.6,
-        "st": 0.0,
-        "mn": 595.8
-      },
-      {
-        "url": "http://107.150.60.122/live/lnwshd.m3u8",
-        "kb": 438.1,
-        "ok": true,
-        "note": "stall1.00(码率379KB/s)",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 378.8,
-        "st": 1.0,
-        "mn": 438.1
-      }
-    ],
-    "旅游卫视": [
-      {
-        "url": "http://112.123.243.37:50085/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "kb": 1688.1,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 341.9,
-        "st": 0.0,
-        "mn": 1688.1
-      }
-    ],
-    "内蒙古卫视": [
-      {
-        "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
-        "kb": 3419.9,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 568.5,
-        "st": 0.0,
-        "mn": 3419.9
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws",
-        "kb": 500.3,
-        "ok": true,
-        "note": "stall1.00(码率425KB/s)",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 424.7,
-        "st": 1.0,
-        "mn": 500.3
-      },
-      {
-        "url": "http://107.150.60.122/live/nmgws.m3u8",
-        "kb": 142.8,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 142.8
-      },
-      {
-        "url": "https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-        "kb": 30.2,
-        "ok": true,
-        "note": "low",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 30.2
-      },
-      {
-        "url": "http://jxcbn.ws-cdn.gitv.tv/hls/NMGWS/index.m3u8?gMac=unknown&livodToken=a09588cc53538af6402a57be79ed9490f6cdcdaef12f38888e5a3365a7a4d7c1_1720508643_604800&fromCDN=ws",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "女性时尚": [
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxss",
-        "kb": 558.0,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 437.8,
-        "st": 0.0,
-        "mn": 558.0
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub",
-        "kb": 301.0,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 301.0
-      },
-      {
-        "url": "http://207.56.13.146:81/cdnlive/nxss.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/SocketTimeoutException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "青海卫视": [
-      {
-        "url": "https://zby.130519.xyz/PLTV/11/224/3221226105/index.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/SSLHandshakeException",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "山东卫视": [
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd",
-        "kb": 612.1,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 447.1,
-        "st": 0.0,
-        "mn": 612.1
-      },
-      {
-        "url": "http://198.204.228.26/live/sdwshd.m3u8",
-        "kb": 440.8,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 440.8
-      },
-      {
-        "url": "http://107.150.60.122/live/sdwshd.m3u8",
-        "kb": 427.5,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 427.5
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub",
-        "kb": 363.3,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 363.3
-      },
-      {
-        "url": "http://101.35.240.114:88/live.php?id=山东卫视",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "山西卫视": [
-      {
-        "url": "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8",
-        "kb": 4636.6,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 1253.7,
-        "st": 0.0,
-        "mn": 4636.6
-      },
-      {
-        "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
-        "kb": 1810.9,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 121.3,
-        "st": 0.0,
-        "mn": 1810.9
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd",
-        "kb": 813.1,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 412.0,
-        "st": 0.0,
-        "mn": 813.1
-      },
-      {
-        "url": "http://204.12.221.218:8181/3m1080p/sxws.m3u8",
-        "kb": 408.9,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 414.8,
-        "st": 0.0,
-        "mn": 408.9
-      },
-      {
-        "url": "http://107.150.60.122/live/sxwshd.m3u8",
-        "kb": 208.0,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 61.5,
-        "st": 0.0,
-        "mn": 208.0
-      }
-    ],
-    "陕西卫视": [
-      {
-        "url": "http://101.35.240.114:88/live.php?id=陕西卫视",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "深圳卫视": [
-      {
-        "url": "http://107.150.60.122/live/szwshd.m3u8",
-        "kb": 591.6,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 443.2,
-        "st": 0.0,
-        "mn": 591.6
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub",
-        "kb": 560.5,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 448.0,
-        "st": 0.0,
-        "mn": 560.5
-      },
-      {
-        "url": "http://58.248.112.205:8006/GD_CUCC/G_SHENZHEN-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHdBPUZJQRNJB5bOiIhhUc3d4NHMHVaPey3ntJx7niV8g&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://z.b.bkpcp.top/m.php?id=szws",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/SocketException",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://jxcbn.ws-cdn.gitv.tv/hls/SHENZHD/index.m3u8?gMac=unknown&livodToken=6b52c18155b74d913b2a3060db6d74f2a29dd8a824d70f648a9882dca63fd962_1720509238_604800&fromCDN=ws",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "世界地理": [
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sjdl",
-        "kb": 252.2,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 252.2
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub",
-        "kb": 173.0,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 173.0
-      }
-    ],
-    "四川卫视": [
-      {
-        "url": "http://107.150.60.122/live/scwshd.m3u8",
-        "kb": 342.5,
-        "ok": true,
-        "note": "stall1.00(码率452KB/s)",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 452.3,
-        "st": 1.0,
-        "mn": 342.5
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd",
-        "kb": 339.0,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 339.0
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub",
-        "kb": 296.6,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 296.6
-      },
-      {
-        "url": "http://jxcbn.ws-cdn.gitv.tv/hls/SICHD/index.m3u8?gMac=unknown&livodToken=539d7323a2cbb4240388051e285321f2684e79db2a7c484168b386d99dc393b3_1720509350_604800&fromCDN=ws",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://58.248.112.205:8006/GD_CUCC/G_SICHUAN-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHShysHnFVsdNiy%2FnVMuA%2F2ui53pLIt5xLZYRaSNohMBM&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "天津卫视": [
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd",
-        "kb": 494.1,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 442.0,
-        "st": 0.0,
-        "mn": 494.1
-      },
-      {
-        "url": "http://107.150.60.122/live/tjwshd.m3u8",
-        "kb": 352.9,
-        "ok": true,
-        "note": "stall1.00(码率408KB/s)",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 408.0,
-        "st": 1.0,
-        "mn": 352.9
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub",
-        "kb": 246.4,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 246.4
-      },
-      {
-        "url": "http://[2409:8087:1a01:df::4030]:80/TVOD/88888888/224/3221225972/main.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/ConnectException",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "https://zby.130519.xyz/PLTV/11/224/3221225742/index.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/SSLHandshakeException",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "文化精品": [
-      {
-        "url": "https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-        "kb": 30.1,
-        "ok": true,
-        "note": "low",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 30.1
-      },
-      {
-        "url": "https://hls-gateway.vpstv.net/streams/708832.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "西藏卫视": [
-      {
-        "url": "http://101.35.240.114:88/live.php?id=西藏卫视",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://120.76.248.139/live/bfgd/4200000121.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "fail/SocketTimeoutException",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "新疆卫视": [
-      {
-        "url": "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd",
-        "kb": 1744.7,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 172.2,
-        "st": 0.0,
-        "mn": 1744.7
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws",
-        "kb": 503.0,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 422.4,
-        "st": 0.0,
-        "mn": 503.0
-      },
-      {
-        "url": "http://198.204.228.26/live/xjws.m3u8",
-        "kb": 206.5,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 60.7,
-        "st": 0.0,
-        "mn": 206.5
-      },
-      {
-        "url": "http://goo.bkpcp.top/mg/xjws",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/SocketTimeoutException",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226546/1.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/ConnectException",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "央视台球": [
-      {
-        "url": "https://hls-gateway.vpstv.net/streams/708855.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "浙江卫视": [
-      {
-        "url": "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8",
-        "kb": 10494.4,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 222.4,
-        "st": 0.0,
-        "mn": 10494.4
-      },
-      {
-        "url": "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
-        "kb": 9992.2,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 222.4,
-        "st": 0.0,
-        "mn": 9992.2
-      },
-      {
-        "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
-        "kb": 9473.3,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 222.4,
-        "st": 0.0,
-        "mn": 9473.3
-      },
-      {
-        "url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
-        "kb": 8862.1,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 79.4,
-        "st": 0.0,
-        "mn": 8862.1
-      },
-      {
-        "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?",
-        "kb": 8729.1,
-        "ok": true,
-        "note": "",
-        "g": "卫视频道",
-        "t": "2026-12-05",
-        "br": 222.4,
-        "st": 0.0,
-        "mn": 8729.1
-      }
-    ],
-    "支持作者": [
-      {
-        "url": "https://vd2.bdstatic.com/mda-sctj0f6r4u1bpebc/1080p/cae_h264/1774706523506678171/mda-sctj0f6r4u1bpebc.mp4",
-        "kb": 732.3,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 732.3
-      }
-    ],
-    "CCTV-1 综合": [
-      {
-        "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
-        "kb": 617.6,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 345.8,
-        "st": 0.0,
-        "mn": 617.6
-      },
-      {
-        "url": "http://198.204.228.26/live/cctv1hd.m3u8",
-        "kb": 554.0,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 268.6,
-        "st": 0.0,
-        "mn": 554.0
-      },
-      {
-        "url": "http://173.208.212.130:8181/720p/cctv1.m3u8",
-        "kb": 500.0,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 268.6,
-        "st": 0.0,
-        "mn": 500.0
-      },
-      {
-        "url": "http://204.12.221.218:8181/3m1080p/cctv1.m3u8",
-        "kb": 337.6,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 305.6,
-        "st": 0.0,
-        "mn": 337.6
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009",
-        "kb": 80.8,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 80.8
-      }
-    ],
-    "CCTV-10 科教": [
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009",
-        "kb": 629.0,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 162.4,
-        "st": 0.0,
-        "mn": 629.0
-      },
-      {
-        "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
-        "kb": 455.3,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 162.4,
-        "st": 0.0,
-        "mn": 455.3
-      },
-      {
-        "url": "http://204.12.221.218:8181/3m1080p/cctv10.m3u8",
-        "kb": 380.9,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 380.9
-      },
-      {
-        "url": "http://bztv.tvbus.cc:8081/cdnlive/cctv10.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/ConnectException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://69.30.245.50/live/cctv10.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/ConnectException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV-11 戏曲": [
-      {
-        "url": "http://204.12.221.218:8181/3m1080p/cctv11.m3u8",
-        "kb": 354.5,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 354.5
-      },
-      {
-        "url": "http://198.204.228.26/live/cctv11hd.m3u8",
-        "kb": 339.8,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 339.8
-      },
-      {
-        "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
-        "kb": 332.1,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 176.4,
-        "st": 0.0,
-        "mn": 332.1
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub",
-        "kb": 259.4,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 259.4
-      },
-      {
-        "url": "http://58.248.112.205:8006/GD_CUCC/G_CCTV-11-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHQtjk7PDi4fkN2nvO2gK27uVHtMQrYKMhXfF9Bgs%2FQgY&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV-12 社会与法": [
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub",
-        "kb": 544.7,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 339.7,
-        "st": 0.0,
-        "mn": 544.7
-      },
-      {
-        "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
-        "kb": 217.6,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 48.2,
-        "st": 0.0,
-        "mn": 217.6
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009",
-        "kb": 169.3,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 68.7,
-        "st": 0.0,
-        "mn": 169.3
-      },
-      {
-        "url": "http://204.12.221.218:8181/3m1080p/cctv12.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/ConnectException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://58.248.112.205:8006/GD_CUCC/G_CCTV-12-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHRtFGgShYCQQqFHAFhzmleqVHtMQrYKMhXfF9Bgs%2FQgY&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV-13 新闻": [
-      {
-        "url": "http://120.76.248.139/live/bfgd/4200000067.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "fail/SocketTimeoutException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV-14 少儿": [
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd",
-        "kb": 616.7,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 427.9,
-        "st": 0.0,
-        "mn": 616.7
-      },
-      {
-        "url": "http://198.204.228.26/live/cctv14hd.m3u8",
-        "kb": 542.8,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 160.3,
-        "st": 0.0,
-        "mn": 542.8
-      },
-      {
-        "url": "http://204.12.221.218:8181/3m1080p/cctv14.m3u8",
-        "kb": 526.3,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 150.8,
-        "st": 0.0,
-        "mn": 526.3
-      },
-      {
-        "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
-        "kb": 467.9,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 427.7,
-        "st": 0.0,
-        "mn": 467.9
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009",
-        "kb": 309.9,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 60.3,
-        "st": 0.0,
-        "mn": 309.9
-      }
-    ],
-    "CCTV-15 音乐": [
-      {
-        "url": "http://198.204.228.26/live/cctv15hd.m3u8",
-        "kb": 754.4,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 213.8,
-        "st": 0.0,
-        "mn": 754.4
-      },
-      {
-        "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
-        "kb": 540.3,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 454.3,
-        "st": 0.0,
-        "mn": 540.3
-      },
-      {
-        "url": "http://204.12.221.218:8181/3m1080p/cctv15.m3u8",
-        "kb": 475.4,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 275.1,
-        "st": 0.0,
-        "mn": 475.4
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd",
-        "kb": 413.3,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 413.3
-      },
-      {
-        "url": "https://smart.pendy.dpdns.org/Smart.php?id=cctv15",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/UnknownHostException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV-16 奥林匹克": [
-      {
-        "url": "http://58.248.112.205:8006/GD_CUCC/G_CCTV-16-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHVSIaGkZ%2BPhCYgvTlbbof9eVHtMQrYKMhXfF9Bgs%2FQgY&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV-17 农业农村": [
-      {
-        "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
-        "kb": 610.1,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 429.7,
-        "st": 0.0,
-        "mn": 610.1
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009",
-        "kb": 562.4,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 283.1,
-        "st": 0.0,
-        "mn": 562.4
-      },
-      {
-        "url": "http://173.208.212.130:8181/720p/cctv17.m3u8",
-        "kb": 307.2,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 307.2
-      },
-      {
-        "url": "https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-        "kb": 30.1,
-        "ok": true,
-        "note": "low",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 30.1
-      },
-      {
-        "url": "https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-        "kb": 30.1,
-        "ok": true,
-        "note": "low",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 30.1
-      }
-    ],
-    "CCTV-2 财经": [
-      {
-        "url": "http://173.208.212.130:8181/720p/cctv2.m3u8",
-        "kb": 591.0,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 103.9,
-        "st": 0.0,
-        "mn": 591.0
-      },
-      {
-        "url": "http://198.204.228.26/live/cctv2hd.m3u8",
-        "kb": 508.3,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 103.9,
-        "st": 0.0,
-        "mn": 508.3
-      },
-      {
-        "url": "http://204.12.221.218:8181/3m1080p/cctv2.m3u8",
-        "kb": 482.3,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 103.9,
-        "st": 0.0,
-        "mn": 482.3
-      },
-      {
-        "url": "http://liveop.cctv.cn/hls/CCTV28bee868714f04ea2af79947bb9b46fc3H/playlist.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/SocketTimeoutException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://bztv.tvbus.cc:8081/cdnlive/cctv2.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/ConnectException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV-3 综艺": [
-      {
-        "url": "http://107.150.60.122/live/cctv3hd.m3u8",
-        "kb": 627.1,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 409.2,
-        "st": 0.0,
-        "mn": 627.1
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd",
-        "kb": 537.0,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 430.1,
-        "st": 0.0,
-        "mn": 537.0
-      },
-      {
-        "url": "http://173.208.212.130:8181/720p/cctv3.m3u8",
-        "kb": 467.5,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 467.5
-      },
-      {
-        "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
-        "kb": 150.2,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 84.7,
-        "st": 0.0,
-        "mn": 150.2
-      },
-      {
-        "url": "http://jxcbn.ws-cdn.gitv.tv/hls/CCTV3_HD/index.m3u8?gMac=unknown&livodToken=5c5d27dfa6b308e64237c7af856d43276f42c5fa0da49c14c8f267c3f853f277_1720507841_604800&fromCDN=ws",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV-4 中文国际": [
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub",
-        "kb": 355.8,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 355.8
-      },
-      {
-        "url": "http://74.91.26.218:82/live/cctv4hd.m3u8",
-        "kb": 73.3,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 73.3
-      },
-      {
-        "url": "http://173.208.212.130:8181/1080p/cctv4.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "fail/segCode404",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://jxcbn.ws-cdn.gitv.tv/hls/CCTV4HD/index.m3u8?gMac=unknown&livodToken=a2076a91d4ab3e3a8d96df561854b17563ddc027aec6e893eac3be4e11830fb7_1720507863_604800&fromCDN=ws",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://58.248.112.205:8006/GD_CUCC/G_CCTV-4-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHe5MfrWrjPe5q06p5LAS8TUtN86kueV3HZoMvTL28BOV&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV-5 体育": [
-      {
-        "url": "http://107.150.60.122/live/cctv5hd.m3u8",
-        "kb": 710.9,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 249.5,
-        "st": 0.0,
-        "mn": 710.9
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub",
-        "kb": 246.5,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 246.5
-      },
-      {
-        "url": "https://migu.188766.xyz/?migutoken=3803480da7c3ee6e07115f4bb5827c0d&id=CCTV5&type=yy",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/UnknownHostException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://jxcbn.ws-cdn.gitv.tv/hls/CCTV5_HD/index.m3u8?gMac=unknown&livodToken=0a8daf617d4530fe59311611a96dcccfd6a7c054c880e8d1cef242c8da5f0a32_1720507885_604800&fromCDN=ws",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://iptv.huuc.edu.cn/hls/cctv5hd.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/SocketTimeoutException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV-5+ 体育": [
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009",
-        "kb": 755.8,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 383.4,
-        "st": 0.0,
-        "mn": 755.8
-      },
-      {
-        "url": "https://www.freetv.top/migu/641886773.m3u8?migutoken=03a1b82e35e58cd89a95034ecb29e77e50493397000ec2b1e4d1ce59af01e6420d6dbc068c8230ec03be3a35a20eed8714e0959e3570a08713a7a2e8d86085eabf8f1aa85744c80c38343988b2",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode512",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://58.248.112.205:8006/GD_CUCC/G_CCTV-5PLUS-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHYdR%2FXUke9cnQAha7YFSVSdY6KJ0YlTSaKwh%2FkUorJB0&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221225603/index.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/ConnectException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/SocketTimeoutException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV-6 电影": [
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd",
-        "kb": 704.0,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 569.4,
-        "st": 0.0,
-        "mn": 704.0
-      },
-      {
-        "url": "http://198.204.228.26/live/cctv6hd.m3u8",
-        "kb": 305.9,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 174.2,
-        "st": 0.0,
-        "mn": 305.9
-      },
-      {
-        "url": "http://74.91.26.218:82/live/cctv6hd.m3u8",
-        "kb": 70.9,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 70.9
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv6hd.m3u8?auth=test20251009",
-        "kb": 59.5,
-        "ok": true,
-        "note": "low",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 59.5
-      },
-      {
-        "url": "http://198.204.240.250:82/live/cctv6.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/ConnectException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV-7 国防军事": [
-      {
-        "url": "http://58.248.112.205:8006/GD_CUCC/G_CCTV-7-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHWhwnULjlEBfSKy1l8wbijAtN86kueV3HZoMvTL28BOV&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV-8 电视剧": [
-      {
-        "url": "http://207.56.13.146:81/cdnlive/cctv8.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/SocketTimeoutException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV-9 纪录": [
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd",
-        "kb": 519.2,
-        "ok": true,
-        "note": "stall0.33(码率444KB/s)",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 443.9,
-        "st": 0.33,
-        "mn": 519.2
-      },
-      {
-        "url": "http://192.151.150.154/live/cctv9hd.m3u8",
-        "kb": 420.6,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 174.8,
-        "st": 0.0,
-        "mn": 420.6
-      },
-      {
-        "url": "http://198.204.228.26/live/cctv9hd.m3u8",
-        "kb": 319.9,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 319.9
-      },
-      {
-        "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
-        "kb": 310.6,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 215.1,
-        "st": 0.0,
-        "mn": 310.6
-      },
-      {
-        "url": "http://58.248.112.205:8006/GD_CUCC/G_CCTV-9-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHXltvbyel90%2BujQX9sEOc7AtN86kueV3HZoMvTL28BOV&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV12": [
-      {
-        "url": "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "kb": 340.2,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 340.2
-      }
-    ],
-    "CCTV13": [
-      {
-        "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
-        "kb": 8692.4,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 261.1,
-        "st": 0.0,
-        "mn": 8692.4
-      },
-      {
-        "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
-        "kb": 642.8,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 389.3,
-        "st": 0.0,
-        "mn": 642.8
-      },
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd",
-        "kb": 638.8,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 388.6,
-        "st": 0.0,
-        "mn": 638.8
-      },
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009",
-        "kb": 373.0,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 47.4,
-        "st": 0.0,
-        "mn": 373.0
-      },
-      {
-        "url": "http://jxcbn.ws-cdn.gitv.tv/hls/CCTV13HD/index.m3u8?gMac=unknown&livodToken=f4be577234c226bfecf00f96b626bcca106a9d4eaeeaae331b860678bd3f60e7_1720508191_604800&fromCDN=ws",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV15": [
-      {
-        "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009",
-        "kb": 539.5,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 213.8,
-        "st": 0.0,
-        "mn": 539.5
-      },
-      {
-        "url": "https://www.freetv.top/migu/673168223.m3u8?migutoken=4e8d5766579c6bef231494cabd07e5b49d965804790214280c9791e4c331fd90311cb62ea43d3a1899229bfa57be4afe5a567b32a6b78153fc9a9801e28a39435e078b48c211e71d6083519be4",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode512",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV17": [
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd",
-        "kb": 575.6,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 429.7,
-        "st": 0.0,
-        "mn": 575.6
-      },
-      {
-        "url": "http://58.248.112.205:8006/GD_CUCC/G_CCTV-17-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHflsNSUvoRXJq9Dxabd45ukMgMwyeTsEM4M617I3YR8P&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV3": [
-      {
-        "url": "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "kb": 1801.1,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 1013.2,
-        "st": 0.0,
-        "mn": 1801.1
-      }
-    ],
-    "CCTV5+": [
-      {
-        "url": "https://smart.pendy.dpdns.org/Smart.php?id=cctv5plus",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/UnknownHostException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://101.35.240.114:88/live.php?id=CCTV5p",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://[2409:8087:1a0a:df::404b]/ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221225603/index.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/ConnectException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV8": [
-      {
-        "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k",
-        "kb": 668.3,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 521.4,
-        "st": 0.0,
-        "mn": 668.3
-      },
-      {
-        "url": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "kb": 300.4,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 300.4
-      },
-      {
-        "url": "http://101.35.240.114:88/live.php?id=CCTV8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://jxcbn.ws-cdn.gitv.tv/hls/CCTV8_HD/index.m3u8?gMac=unknown&livodToken=a262d6f91c91f1b3b9970ca0005377026a37645dbb4150a3131badc4e3a5ad2f_1720508010_604800&fromCDN=ws",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode403",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://bztv.tvbus.cc:8081/cdnlive/cctv8.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/ConnectException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CCTV风云音乐": [
-      {
-        "url": "http://173.208.212.130:8181/720p/fyyy.m3u8",
-        "kb": 25.0,
-        "ok": true,
-        "note": "slow",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 25.0
-      }
-    ],
-    "CCTV女性时尚": [
-      {
-        "url": "http://173.208.212.130:8181/720p/nxss.m3u8",
-        "kb": 75.5,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 75.5
-      }
-    ],
-    "CCTV世界地理": [
-      {
-        "url": "http://173.208.212.130:8181/720p/sjdl.m3u8",
-        "kb": 124.0,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 124.0
-      }
-    ],
-    "CCTV卫生健康": [
-      {
-        "url": "http://173.208.212.130:8181/720p/wsjk.m3u8",
-        "kb": 219.2,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 219.2
-      }
-    ],
-    "CCTV央视台球": [
-      {
-        "url": "http://173.208.212.130:8181/720p/ystq.m3u8",
-        "kb": 280.2,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 280.2
-      }
-    ],
-    "CCTV央视文化精品": [
-      {
-        "url": "http://173.208.212.130:8181/720p/ysjp.m3u8",
-        "kb": 399.4,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 408.3,
-        "st": 0.0,
-        "mn": 399.4
-      }
-    ],
-    "CETV-1": [
-      {
-        "url": "http://120.76.248.139/live/bfgd/4200000135.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "fail/SocketTimeoutException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "https://zby.130519.xyz/PLTV/11/224/3221225775/index.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/SSLHandshakeException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CETV-3": [
-      {
-        "url": "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226577/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EhE2Z89HKgsQOlN9opVn1iw%7E_eNUbgU9sJGUcVVduOMKhafLvQUgE_zlz_7pvDimJNN03yUnk4zBVk1bynPPL3hZ%2CEND",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/ConnectException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      },
-      {
-        "url": "http://ott.mobaibox.com/PLTV/3/224/3221227018/index.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/SocketTimeoutException",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CGTN阿语": [
-      {
-        "url": "https://0472.org/hls/cgtna.m3u8",
-        "kb": 8616.8,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 504.5,
-        "st": 0.0,
-        "mn": 8616.8
-      }
-    ],
-    "CGTN法语": [
-      {
-        "url": "https://0472.org/hls/cgtnf.m3u8",
-        "kb": 0.0,
-        "ok": false,
-        "note": "noseg/segCode404",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 0.0,
-        "st": 0.0,
-        "mn": 0.0
-      }
-    ],
-    "CGTN西语": [
-      {
-        "url": "https://0472.org/hls/cgtnx.m3u8",
-        "kb": 5560.0,
-        "ok": true,
-        "note": "",
-        "g": "央视频道",
-        "t": "2026-12-05",
-        "br": 513.5,
-        "st": 0.0,
-        "mn": 5560.0
-      }
-    ]
-  },
-  "source": "magicproject, single connection, tail 3 segments"
+  "CCTV-2 财经": [
+   {
+    "url": "http:\/\/173.208.212.130:8181\/720p\/cctv2.m3u8",
+    "kb": 591,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 103.9,
+    "st": 0,
+    "mn": 591
+   },
+   {
+    "url": "http:\/\/198.204.228.26\/live\/cctv2hd.m3u8",
+    "kb": 508.3,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 103.9,
+    "st": 0,
+    "mn": 508.3
+   },
+   {
+    "url": "http:\/\/204.12.221.218:8181\/3m1080p\/cctv2.m3u8",
+    "kb": 482.3,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 103.9,
+    "st": 0,
+    "mn": 482.3
+   }
+  ],
+  "CCTV-3 综艺": [
+   {
+    "url": "http:\/\/107.150.60.122\/live\/cctv3hd.m3u8",
+    "kb": 627.1,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 409.2,
+    "st": 0,
+    "mn": 627.1
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=cctv3hd",
+    "kb": 537,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 430.1,
+    "st": 0,
+    "mn": 537
+   },
+   {
+    "url": "http:\/\/173.208.212.130:8181\/720p\/cctv3.m3u8",
+    "kb": 467.5,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 467.5
+   },
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv3hd.m3u8",
+    "kb": 150.2,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 84.7,
+    "st": 0,
+    "mn": 150.2
+   }
+  ],
+  "CCTV-4 中文国际": [
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/cctv4k.m3u8?auth=testpub",
+    "kb": 355.8,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 355.8
+   },
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv4hd.m3u8",
+    "kb": 73.3,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 73.3
+   }
+  ],
+  "CCTV-5 体育": [
+   {
+    "url": "http:\/\/107.150.60.122\/live\/cctv5hd.m3u8",
+    "kb": 710.9,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 249.5,
+    "st": 0,
+    "mn": 710.9
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/cctv5p.m3u8?auth=testpub",
+    "kb": 246.5,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 246.5
+   }
+  ],
+  "CCTV-5+ 体育": [
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqbv\/cctv5p.m3u8?auth=test20251009",
+    "kb": 755.8,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 383.4,
+    "st": 0,
+    "mn": 755.8
+   }
+  ],
+  "CCTV-6 电影": [
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=cctv6hd",
+    "kb": 704,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 569.4,
+    "st": 0,
+    "mn": 704
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqbv\/cctv6hd.m3u8?auth=test20251009",
+    "kb": 445.5,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 88.9,
+    "st": 0,
+    "mn": 445.5
+   },
+   {
+    "url": "http:\/\/198.204.228.26\/live\/cctv6hd.m3u8",
+    "kb": 305.9,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 174.2,
+    "st": 0,
+    "mn": 305.9
+   },
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv6hd.m3u8",
+    "kb": 70.9,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 70.9
+   }
+  ],
+  "CCTV-7 国防军事": [
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=cctv7hd",
+    "kb": 723.6,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 413.6,
+    "st": 0,
+    "mn": 723.6
+   },
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv7hd.m3u8",
+    "kb": 120.5,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 30,
+    "st": 0,
+    "mn": 120.5
+   },
+   {
+    "url": "http:\/\/101.35.240.114:88\/live.php?id=CCTV7",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode404",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   },
+   {
+    "url": "http:\/\/69.30.245.50\/live\/cctv7.m3u8",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/ConnectException",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "CCTV-8 电视剧": [
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv8hd.m3u8",
+    "kb": 61.1,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 61.1
+   },
+   {
+    "url": "http:\/\/101.35.240.114:88\/live.php?id=CCTV8",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode404",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   },
+   {
+    "url": "http:\/\/69.30.245.50\/live\/cctv8.m3u8",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/ConnectException",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   },
+   {
+    "url": "http:\/\/bztv.tvbus.cc:8081\/cdnlive\/cctv8.m3u8",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/ConnectException",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "CCTV-9 纪录": [
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=cctv9hd",
+    "kb": 643.7,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 398.2,
+    "st": 0,
+    "mn": 643.7
+   },
+   {
+    "url": "http:\/\/192.151.150.154\/live\/cctv9hd.m3u8",
+    "kb": 420.6,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 174.8,
+    "st": 0,
+    "mn": 420.6
+   },
+   {
+    "url": "http:\/\/198.204.228.26\/live\/cctv9hd.m3u8",
+    "kb": 319.9,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 319.9
+   },
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv9hd.m3u8",
+    "kb": 310.6,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 215.1,
+    "st": 0,
+    "mn": 310.6
+   }
+  ],
+  "CCTV-10 科教": [
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqbv\/cctv10hd.m3u8?auth=test20251009",
+    "kb": 629,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 162.4,
+    "st": 0,
+    "mn": 629
+   },
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv10hd.m3u8",
+    "kb": 455.3,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 162.4,
+    "st": 0,
+    "mn": 455.3
+   },
+   {
+    "url": "http:\/\/204.12.221.218:8181\/3m1080p\/cctv10.m3u8",
+    "kb": 380.9,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 380.9
+   }
+  ],
+  "CCTV-11 戏曲": [
+   {
+    "url": "http:\/\/204.12.221.218:8181\/3m1080p\/cctv11.m3u8",
+    "kb": 354.5,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 354.5
+   },
+   {
+    "url": "http:\/\/198.204.228.26\/live\/cctv11hd.m3u8",
+    "kb": 339.8,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 339.8
+   },
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv11hd.m3u8",
+    "kb": 332.1,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 176.4,
+    "st": 0,
+    "mn": 332.1
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/cctv11hd.m3u8?auth=testpub",
+    "kb": 259.4,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 259.4
+   }
+  ],
+  "CCTV-12 社会与法": [
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/cctv12hd.m3u8?auth=testpub",
+    "kb": 544.7,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 339.7,
+    "st": 0,
+    "mn": 544.7
+   },
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv12hd.m3u8",
+    "kb": 217.6,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 48.2,
+    "st": 0,
+    "mn": 217.6
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqbv\/cctv12hd.m3u8?auth=test20251009",
+    "kb": 169.3,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 68.7,
+    "st": 0,
+    "mn": 169.3
+   }
+  ],
+  "CCTV-13 新闻": [
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv13hd.m3u8",
+    "kb": 642.8,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 389.3,
+    "st": 0,
+    "mn": 642.8
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqbv\/cctv13hd.m3u8?auth=test20251009",
+    "kb": 373,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 47.4,
+    "st": 0,
+    "mn": 373
+   },
+   {
+    "url": "http:\/\/bztv.tvbus.cc:8081\/cdnlive\/cctv13.m3u8",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/ConnectException",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   },
+   {
+    "url": "http:\/\/101.35.240.114:88\/live.php?id=CCTV13",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode404",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "CCTV-14 少儿": [
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=cctv14hd",
+    "kb": 616.7,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 427.9,
+    "st": 0,
+    "mn": 616.7
+   },
+   {
+    "url": "http:\/\/198.204.228.26\/live\/cctv14hd.m3u8",
+    "kb": 542.8,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 160.3,
+    "st": 0,
+    "mn": 542.8
+   },
+   {
+    "url": "http:\/\/204.12.221.218:8181\/3m1080p\/cctv14.m3u8",
+    "kb": 526.3,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 150.8,
+    "st": 0,
+    "mn": 526.3
+   },
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv14hd.m3u8",
+    "kb": 467.9,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 427.7,
+    "st": 0,
+    "mn": 467.9
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqbv\/cctv14hd.m3u8?auth=test20251009",
+    "kb": 309.9,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 60.3,
+    "st": 0,
+    "mn": 309.9
+   }
+  ],
+  "CCTV-15 音乐": [
+   {
+    "url": "http:\/\/198.204.228.26\/live\/cctv15hd.m3u8",
+    "kb": 754.4,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 213.8,
+    "st": 0,
+    "mn": 754.4
+   },
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv15hd.m3u8",
+    "kb": 540.3,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 454.3,
+    "st": 0,
+    "mn": 540.3
+   },
+   {
+    "url": "http:\/\/204.12.221.218:8181\/3m1080p\/cctv15.m3u8",
+    "kb": 475.4,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 275.1,
+    "st": 0,
+    "mn": 475.4
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=cctv15hd",
+    "kb": 413.3,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 413.3
+   }
+  ],
+  "CCTV-16 奥林匹克": [
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqbv\/cctv16hd.m3u8?auth=test20251009",
+    "kb": 671.5,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 276.2,
+    "st": 0,
+    "mn": 671.5
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/cctv16hd.m3u8?auth=testpub",
+    "kb": 298.4,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 416.7,
+    "st": 0,
+    "mn": 298.4
+   },
+   {
+    "url": "http:\/\/207.56.13.146:81\/cdnlive\/cctv16.m3u8",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/SocketTimeoutException",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   },
+   {
+    "url": "http:\/\/101.35.240.114:88\/live.php?id=CCTV16",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode404",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "CCTV-17 农业农村": [
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv17hd.m3u8",
+    "kb": 610.1,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 429.7,
+    "st": 0,
+    "mn": 610.1
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqbv\/cctv17hd.m3u8?auth=test20251009",
+    "kb": 562.4,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 283.1,
+    "st": 0,
+    "mn": 562.4
+   },
+   {
+    "url": "http:\/\/173.208.212.130:8181\/720p\/cctv17.m3u8",
+    "kb": 307.2,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 307.2
+   },
+   {
+    "url": "https:\/\/live.264788.xyz\/channel\/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "kb": 30.1,
+    "ok": true,
+    "note": "low",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 30.1
+   },
+   {
+    "url": "https:\/\/live.264788.xyz\/channel\/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "kb": 30,
+    "ok": true,
+    "note": "low",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 30
+   }
+  ],
+  "CCTV风云音乐": [
+   {
+    "url": "http:\/\/173.208.212.130:8181\/720p\/fyyy.m3u8",
+    "kb": 629.6,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 422,
+    "st": 0,
+    "mn": 629.6
+   }
+  ],
+  "CCTV女性时尚": [
+   {
+    "url": "http:\/\/173.208.212.130:8181\/720p\/nxss.m3u8",
+    "kb": 75.5,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 75.5
+   }
+  ],
+  "CCTV世界地理": [
+   {
+    "url": "http:\/\/173.208.212.130:8181\/720p\/sjdl.m3u8",
+    "kb": 124,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 124
+   }
+  ],
+  "CCTV卫生健康": [
+   {
+    "url": "http:\/\/173.208.212.130:8181\/720p\/wsjk.m3u8",
+    "kb": 219.2,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 219.2
+   }
+  ],
+  "CCTV央视文化精品": [
+   {
+    "url": "http:\/\/173.208.212.130:8181\/720p\/ysjp.m3u8",
+    "kb": 399.4,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 408.3,
+    "st": 0,
+    "mn": 399.4
+   }
+  ],
+  "CCTV央视台球": [
+   {
+    "url": "http:\/\/173.208.212.130:8181\/720p\/ystq.m3u8",
+    "kb": 280.2,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 280.2
+   }
+  ],
+  "CETV-1": [
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=cetv1hd",
+    "kb": 591.1,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 514.2,
+    "st": 0,
+    "mn": 591.1
+   },
+   {
+    "url": "http:\/\/198.204.228.26\/live\/cetv1hd.m3u8",
+    "kb": 509,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 514.2,
+    "st": 0,
+    "mn": 509
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/cetv1hd.m3u8?auth=testpub",
+    "kb": 254.9,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 42.9,
+    "st": 0,
+    "mn": 254.9
+   }
+  ],
+  "CETV-3": [
+   {
+    "url": "http:\/\/107.150.60.122\/live\/cetv3.m3u8",
+    "kb": 827.4,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 260,
+    "st": 0,
+    "mn": 827.4
+   },
+   {
+    "url": "http:\/\/198.204.228.26\/live\/cetv3.m3u8",
+    "kb": 615.6,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 260,
+    "st": 0,
+    "mn": 615.6
+   },
+   {
+    "url": "http:\/\/rrs01.hw.gmcc.net:8088\/PLTV\/81\/224\/3221226722\/1.m3u8",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/SocketTimeoutException",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "文化精品": [
+   {
+    "url": "http:\/\/107.150.60.122\/live\/ysjp.m3u8",
+    "kb": 638.6,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 428.7,
+    "st": 0,
+    "mn": 638.6
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/ysjp.m3u8?auth=testpub",
+    "kb": 577.9,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 428.7,
+    "st": 0,
+    "mn": 577.9
+   },
+   {
+    "url": "https:\/\/live.264788.xyz\/channel\/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "kb": 30,
+    "ok": true,
+    "note": "low",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 30
+   }
+  ],
+  "央视台球": [
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=ystq",
+    "kb": 619.9,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 425.6,
+    "st": 0,
+    "mn": 619.9
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/ystq.m3u8?auth=testpub",
+    "kb": 402.3,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 425.6,
+    "st": 0,
+    "mn": 402.3
+   },
+   {
+    "url": "http:\/\/107.150.60.122\/live\/ystq.m3u8",
+    "kb": 310.2,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 433.3,
+    "st": 0,
+    "mn": 310.2
+   },
+   {
+    "url": "http:\/\/207.56.13.146:81\/cdnlive\/ystq.m3u8",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/SocketTimeoutException",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "风云音乐": [
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/fyyy.m3u8?auth=testpub",
+    "kb": 600.6,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 454.3,
+    "st": 0,
+    "mn": 600.6
+   },
+   {
+    "url": "https:\/\/live.264788.xyz\/channel\/fengyunyinyue?streamid=1b41fb9153cba3ee19bd5d1b323da27e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "kb": 30,
+    "ok": true,
+    "note": "low",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 30
+   },
+   {
+    "url": "https:\/\/live.264788.xyz\/channel\/fengyunyinyue?streamid=be37d16b874e7ba11dd383d7ecd75752&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "kb": 29.7,
+    "ok": true,
+    "note": "slow",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 29.7
+   },
+   {
+    "url": "http:\/\/iptv.666230.xyz\/iptv\/jsyd.php\/G_FENGYUNYY-CQ",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/UnknownHostException",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "女性时尚": [
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=nxss",
+    "kb": 558,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 437.8,
+    "st": 0,
+    "mn": 558
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/nxss.m3u8?auth=testpub",
+    "kb": 301,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 301
+   }
+  ],
+  "高尔夫网球": [
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/gefwq.m3u8?auth=testpub",
+    "kb": 638.9,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 377.3,
+    "st": 0,
+    "mn": 638.9
+   }
+  ],
+  "电视指南": [
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=dszn",
+    "kb": 240.7,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 240.7
+   }
+  ],
+  "世界地理": [
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=sjdl",
+    "kb": 252.2,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 252.2
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/sjdl.m3u8?auth=testpub",
+    "kb": 173,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 173
+   }
+  ],
+  "兵器科技": [
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=gfjs",
+    "kb": 521.3,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 410.5,
+    "st": 0,
+    "mn": 521.3
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/gfjs.m3u8?auth=testpub",
+    "kb": 104.1,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 445.5,
+    "st": 0,
+    "mn": 104.1
+   },
+   {
+    "url": "https:\/\/live.264788.xyz\/channel\/bingqikeji?streamid=6fc55a0966bdad1e1cdf39a4d37dd776&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "kb": 30,
+    "ok": true,
+    "note": "low",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 30
+   },
+   {
+    "url": "https:\/\/live.264788.xyz\/channel\/bingqikeji?streamid=530cb4e58bbc48b7fc26f5e0a2e47966&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "kb": 30,
+    "ok": true,
+    "note": "low",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 30
+   }
+  ],
+  "CCTV文化精品": [
+   {
+    "url": "https:\/\/live.264788.xyz\/channel\/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "kb": 30,
+    "ok": true,
+    "note": "low",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 30
+   }
+  ],
+  "支持作者": [
+   {
+    "url": "https:\/\/vd2.bdstatic.com\/mda-sctj0f6r4u1bpebc\/1080p\/cae_h264\/1774706523506678171\/mda-sctj0f6r4u1bpebc.mp4",
+    "kb": 732.3,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 732.3
+   }
+  ],
+  "CCTV13": [
+   {
+    "url": "http:\/\/ali-m-l.cztv.com\/channels\/lantian\/channel21\/1080p.m3u8",
+    "kb": 8692.4,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 261.1,
+    "st": 0,
+    "mn": 8692.4
+   },
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv13hd.m3u8",
+    "kb": 642.8,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 389.3,
+    "st": 0,
+    "mn": 642.8
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=cctv13hd",
+    "kb": 638.8,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 388.6,
+    "st": 0,
+    "mn": 638.8
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqbv\/cctv13hd.m3u8?auth=test20251009",
+    "kb": 373,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 47.4,
+    "st": 0,
+    "mn": 373
+   }
+  ],
+  "CCTV17": [
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv17hd.m3u8",
+    "kb": 610.1,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 429.7,
+    "st": 0,
+    "mn": 610.1
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=cctv17hd",
+    "kb": 575.6,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 429.7,
+    "st": 0,
+    "mn": 575.6
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqbv\/cctv17hd.m3u8?auth=test20251009",
+    "kb": 562.4,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 283.1,
+    "st": 0,
+    "mn": 562.4
+   },
+   {
+    "url": "https:\/\/live.264788.xyz\/channel\/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "kb": 30,
+    "ok": true,
+    "note": "low",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 30
+   }
+  ],
+  "CGTN法语": [
+   {
+    "url": "http:\/\/espanol-liveali.cgtn.com\/hls\/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8",
+    "kb": 8956.4,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 507.8,
+    "st": 0,
+    "mn": 8956.4
+   }
+  ],
+  "CGTN西语": [
+   {
+    "url": "https:\/\/0472.org\/hls\/cgtnx.m3u8",
+    "kb": 5560,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 513.5,
+    "st": 0,
+    "mn": 5560
+   }
+  ],
+  "CGTN阿语": [
+   {
+    "url": "https:\/\/0472.org\/hls\/cgtna.m3u8",
+    "kb": 8616.8,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 504.5,
+    "st": 0,
+    "mn": 8616.8
+   }
+  ],
+  "CCTV8": [
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=cctv8k",
+    "kb": 668.3,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 521.4,
+    "st": 0,
+    "mn": 668.3
+   },
+   {
+    "url": "http:\/\/124.165.251.82:85\/tsfile\/live\/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 300.4,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 300.4
+   }
+  ],
+  "CCTV12": [
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/cctv12hd.m3u8?auth=testpub",
+    "kb": 544.7,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 339.7,
+    "st": 0,
+    "mn": 544.7
+   },
+   {
+    "url": "http:\/\/124.165.251.82:85\/tsfile\/live\/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 340.2,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 340.2
+   },
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv12hd.m3u8",
+    "kb": 217.6,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 48.2,
+    "st": 0,
+    "mn": 217.6
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqbv\/cctv12hd.m3u8?auth=test20251009",
+    "kb": 169.3,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 68.7,
+    "st": 0,
+    "mn": 169.3
+   },
+   {
+    "url": "http:\/\/58.248.112.205:8006\/GD_CUCC\/G_CCTV-12-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHRtFGgShYCQQqFHAFhzmleqVHtMQrYKMhXfF9Bgs%2FQgY&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode404",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "CCTV3": [
+   {
+    "url": "http:\/\/222.169.85.8:9901\/tsfile\/live\/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 1801.1,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 1013.2,
+    "st": 0,
+    "mn": 1801.1
+   },
+   {
+    "url": "http:\/\/107.150.60.122\/live\/cctv3hd.m3u8",
+    "kb": 627.1,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 409.2,
+    "st": 0,
+    "mn": 627.1
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=cctv3hd",
+    "kb": 537,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 430.1,
+    "st": 0,
+    "mn": 537
+   },
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/cctv3hd.m3u8",
+    "kb": 150.2,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 84.7,
+    "st": 0,
+    "mn": 150.2
+   },
+   {
+    "url": "http:\/\/jxcbn.ws-cdn.gitv.tv\/hls\/CCTV3_HD\/index.m3u8?gMac=unknown&livodToken=5c5d27dfa6b308e64237c7af856d43276f42c5fa0da49c14c8f267c3f853f277_1720507841_604800&fromCDN=ws",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode403",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "CCTV5+": [
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqbv\/cctv5p.m3u8?auth=test20251009",
+    "kb": 755.8,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 383.4,
+    "st": 0,
+    "mn": 755.8
+   },
+   {
+    "url": "http:\/\/223.78.65.165:9901\/tsfile\/live\/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/SocketTimeoutException",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "CCTV15": [
+   {
+    "url": "http:\/\/198.204.228.26\/live\/cctv15hd.m3u8",
+    "kb": 754.4,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 213.8,
+    "st": 0,
+    "mn": 754.4
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqbv\/cctv15hd.m3u8?auth=test20251009",
+    "kb": 539.5,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 213.8,
+    "st": 0,
+    "mn": 539.5
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=cctv15hd",
+    "kb": 413.3,
+    "ok": true,
+    "note": "",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 413.3
+   },
+   {
+    "url": "https:\/\/smart.pendy.dpdns.org\/Smart.php?id=cctv15",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/UnknownHostException",
+    "g": "央视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "安徽卫视": [
+   {
+    "url": "http:\/\/107.150.60.122\/live\/ahwshd.m3u8",
+    "kb": 609.4,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 428.5,
+    "st": 0,
+    "mn": 609.4
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=ahwshd",
+    "kb": 571,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 445.1,
+    "st": 0,
+    "mn": 571
+   },
+   {
+    "url": "http:\/\/204.12.221.218:8181\/3m1080p\/ahws.m3u8",
+    "kb": 495.4,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 495.4
+   },
+   {
+    "url": "http:\/\/173.208.212.130:8181\/720p\/ahws.m3u8",
+    "kb": 444.7,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 444.7
+   },
+   {
+    "url": "http:\/\/198.204.228.26\/live\/ahwshd.m3u8",
+    "kb": 411.5,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 411.5
+   }
+  ],
+  "北京卫视": [
+   {
+    "url": "http:\/\/107.150.60.122\/live\/bjwshd.m3u8",
+    "kb": 668.6,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 413.6,
+    "st": 0,
+    "mn": 668.6
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=bjwshd",
+    "kb": 465.5,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 384.6,
+    "st": 0,
+    "mn": 465.5
+   },
+   {
+    "url": "http:\/\/173.208.212.130:8181\/720p\/bjws.m3u8",
+    "kb": 400.1,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 400.1
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqbv\/bjwshd.m3u8?auth=test20251009",
+    "kb": 114.9,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 94.2,
+    "st": 0,
+    "mn": 114.9
+   }
+  ],
+  "重庆卫视": [
+   {
+    "url": "http:\/\/107.150.60.122\/live\/cqwshd.m3u8",
+    "kb": 614.2,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 444.7,
+    "st": 0,
+    "mn": 614.2
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=cqwshd",
+    "kb": 213.9,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 213.9
+   },
+   {
+    "url": "https:\/\/zby.130519.xyz\/PLTV\/11\/224\/3221226171\/index.m3u8",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/SSLHandshakeException",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   },
+   {
+    "url": "http:\/\/[2409:8087:8:21::18]:6610\/otttv.bj.chinamobile.com\/PLTV\/88888888\/224\/3221226963\/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EjTXsJprEx2nE38tdvu5lhA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/ConnectException",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "东方卫视": [
+   {
+    "url": "http:\/\/bp-resource-dfl.bestv.cn\/148\/3\/video.m3u8",
+    "kb": 10735.4,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 535.9,
+    "st": 0,
+    "mn": 10735.4
+   },
+   {
+    "url": "http:\/\/bp-resource-dfl.bestv.cn\/155\/3\/video.m3u8",
+    "kb": 7073.2,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 491.1,
+    "st": 0,
+    "mn": 7073.2
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=dfwshd",
+    "kb": 527,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 432,
+    "st": 0,
+    "mn": 527
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/dfwshd.m3u8?auth=testpub",
+    "kb": 204.2,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 204.2
+   }
+  ],
+  "东南卫视": [
+   {
+    "url": "http:\/\/107.150.60.122\/live\/dnwshd.m3u8",
+    "kb": 589.8,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 382.5,
+    "st": 0,
+    "mn": 589.8
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/dnwshd.m3u8?auth=testpub",
+    "kb": 502.9,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 401.3,
+    "st": 0,
+    "mn": 502.9
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=dnwshd",
+    "kb": 481.2,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 378.1,
+    "st": 0,
+    "mn": 481.2
+   }
+  ],
+  "广东卫视": [
+   {
+    "url": "https:\/\/txmov2.a.kwimgs.com\/upic\/2023\/01\/26\/09\/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4",
+    "kb": 9224.2,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 9224.2
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/gdwshd.m3u8?auth=testpub",
+    "kb": 632.5,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 417.9,
+    "st": 0,
+    "mn": 632.5
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=gdwshd",
+    "kb": 302.7,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 302.7
+   }
+  ],
+  "河北卫视": [
+   {
+    "url": "https:\/\/event.pull.hebtv.com\/live\/live101.m3u8",
+    "kb": 9349.1,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 907.4,
+    "st": 0,
+    "mn": 9349.1
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/hewshd.m3u8?auth=testpub",
+    "kb": 422.8,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 422.8
+   }
+  ],
+  "河南卫视": [
+   {
+    "url": "http:\/\/107.150.60.122\/live\/hawshd.m3u8",
+    "kb": 554,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 441.6,
+    "st": 0,
+    "mn": 554
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=hawshd",
+    "kb": 487.6,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 441.6,
+    "st": 0,
+    "mn": 487.6
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/hawshd.m3u8?auth=testpub",
+    "kb": 446.2,
+    "ok": true,
+    "note": "stall1.00(码率446KB\/s)",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 446.1,
+    "st": 1,
+    "mn": 446.2
+   }
+  ],
+  "湖北卫视": [
+   {
+    "url": "http:\/\/107.150.60.122\/live\/hbwshd.m3u8",
+    "kb": 662.2,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 433.1,
+    "st": 0,
+    "mn": 662.2
+   },
+   {
+    "url": "http:\/\/iptv.huuc.edu.cn\/hls\/hbhd.m3u8",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/SocketTimeoutException",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   },
+   {
+    "url": "http:\/\/101.35.240.114:88\/live.php?id=湖北卫视",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode404",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   },
+   {
+    "url": "https:\/\/zby.130519.xyz\/PLTV\/11\/224\/3221225729\/index.m3u8",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/SSLHandshakeException",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "湖南卫视": [
+   {
+    "url": "https:\/\/txmov2.a.kwimgs.com\/bs3\/video-hls\/5199687338554291078_hlsb.m3u8",
+    "kb": 1462.7,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 304.6,
+    "st": 0,
+    "mn": 1462.7
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=hnwshd",
+    "kb": 753,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 445.6,
+    "st": 0,
+    "mn": 753
+   },
+   {
+    "url": "http:\/\/107.150.60.122\/live\/hnwshd.m3u8",
+    "kb": 540.6,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 452.9,
+    "st": 0,
+    "mn": 540.6
+   },
+   {
+    "url": "http:\/\/74.91.26.218:82\/live\/hnwshd.m3u8",
+    "kb": 91.8,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 91.8
+   }
+  ],
+  "江苏卫视": [
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqbv\/jswshd.m3u8?auth=test20251009",
+    "kb": 629.8,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 437.4,
+    "st": 0,
+    "mn": 629.8
+   },
+   {
+    "url": "http:\/\/173.208.212.130:8181\/720p\/jsws.m3u8",
+    "kb": 515.7,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 437.4,
+    "st": 0,
+    "mn": 515.7
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=jswshd",
+    "kb": 505.4,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 423.9,
+    "st": 0,
+    "mn": 505.4
+   },
+   {
+    "url": "http:\/\/107.150.60.122\/live\/jswshd.m3u8",
+    "kb": 97.1,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 97.1
+   }
+  ],
+  "辽宁卫视": [
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/lnwshd.m3u8?auth=testpub",
+    "kb": 713.2,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 450.8,
+    "st": 0,
+    "mn": 713.2
+   },
+   {
+    "url": "http:\/\/198.204.228.26\/live\/lnwshd.m3u8",
+    "kb": 628.5,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 450.8,
+    "st": 0,
+    "mn": 628.5
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=lnwshd",
+    "kb": 596.5,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 450.8,
+    "st": 0,
+    "mn": 596.5
+   },
+   {
+    "url": "http:\/\/204.12.221.218:8181\/3m1080p\/lnws.m3u8",
+    "kb": 595.8,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 405.6,
+    "st": 0,
+    "mn": 595.8
+   },
+   {
+    "url": "http:\/\/107.150.60.122\/live\/lnwshd.m3u8",
+    "kb": 466.8,
+    "ok": true,
+    "note": "stall1.00(码率425KB\/s)",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 424.8,
+    "st": 1,
+    "mn": 466.8
+   }
+  ],
+  "山东卫视": [
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=sdwshd",
+    "kb": 612.1,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 447.1,
+    "st": 0,
+    "mn": 612.1
+   },
+   {
+    "url": "http:\/\/198.204.228.26\/live\/sdwshd.m3u8",
+    "kb": 440.8,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 440.8
+   },
+   {
+    "url": "http:\/\/107.150.60.122\/live\/sdwshd.m3u8",
+    "kb": 427.5,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 427.5
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/sdwshd.m3u8?auth=testpub",
+    "kb": 363.3,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 363.3
+   }
+  ],
+  "深圳卫视": [
+   {
+    "url": "http:\/\/107.150.60.122\/live\/szwshd.m3u8",
+    "kb": 591.6,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 443.2,
+    "st": 0,
+    "mn": 591.6
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/szwshd.m3u8?auth=testpub",
+    "kb": 560.5,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 448,
+    "st": 0,
+    "mn": 560.5
+   }
+  ],
+  "天津卫视": [
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=tjwshd",
+    "kb": 494.1,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 442,
+    "st": 0,
+    "mn": 494.1
+   },
+   {
+    "url": "http:\/\/107.150.60.122\/live\/tjwshd.m3u8",
+    "kb": 481.4,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 414.6,
+    "st": 0,
+    "mn": 481.4
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/tjwshd.m3u8?auth=testpub",
+    "kb": 246.4,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 246.4
+   }
+  ],
+  "浙江卫视": [
+   {
+    "url": "http:\/\/ali-m-l.cztv.com:80\/channels\/lantian\/channel001\/1080p.m3u8",
+    "kb": 10494.4,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 222.4,
+    "st": 0,
+    "mn": 10494.4
+   },
+   {
+    "url": "http:\/\/ali-m-l.cztv.com\/channels\/lantian\/channel001\/1080p.m3u8",
+    "kb": 9992.2,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 222.4,
+    "st": 0,
+    "mn": 9992.2
+   },
+   {
+    "url": "https:\/\/ali-m-l.cztv.com\/channels\/lantian\/channel001\/1080p.m3u8",
+    "kb": 9473.3,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 222.4,
+    "st": 0,
+    "mn": 9473.3
+   },
+   {
+    "url": "http:\/\/ali-m-l.cztv.com\/channels\/lantian\/channel01\/1080p.m3u8",
+    "kb": 8862.1,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 79.4,
+    "st": 0,
+    "mn": 8862.1
+   },
+   {
+    "url": "https:\/\/ali-m-l.cztv.com\/channels\/lantian\/channel001\/1080p.m3u8?",
+    "kb": 8729.1,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 222.4,
+    "st": 0,
+    "mn": 8729.1
+   }
+  ],
+  "旅游卫视": [
+   {
+    "url": "http:\/\/112.123.243.37:50085\/tsfile\/live\/0138_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "kb": 1688.1,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 341.9,
+    "st": 0,
+    "mn": 1688.1
+   }
+  ],
+  "陕西卫视": [
+   {
+    "url": "http:\/\/192.151.150.154\/live\/snwshd.m3u8",
+    "kb": 605.1,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 427.4,
+    "st": 0,
+    "mn": 605.1
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=snwshd",
+    "kb": 586.6,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 438.9,
+    "st": 0,
+    "mn": 586.6
+   },
+   {
+    "url": "https:\/\/live.264788.xyz\/channel\/shaanxiweishi?streamid=9dc887dba8ecb4e4143baf4f2373800c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "kb": 29.4,
+    "ok": true,
+    "note": "slow",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 29.4
+   },
+   {
+    "url": "http:\/\/jxcbn.ws-cdn.gitv.tv\/hls\/SXTV\/index.m3u8?gMac=unknown&livodToken=c553bb820ba0fceee866c695e3e7ca27fc9cd874769c2d9c16cadad386c4a71e_1720508744_604800&fromCDN=ws",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode403",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "内蒙古卫视": [
+   {
+    "url": "http:\/\/play1-qk.nmtv.cn\/live\/1769652018126032.m3u8",
+    "kb": 3419.9,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 568.5,
+    "st": 0,
+    "mn": 3419.9
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=nmgws",
+    "kb": 789.7,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 400.9,
+    "st": 0,
+    "mn": 789.7
+   },
+   {
+    "url": "http:\/\/107.150.60.122\/live\/nmgws.m3u8",
+    "kb": 142.8,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 142.8
+   },
+   {
+    "url": "https:\/\/live.264788.xyz\/channel\/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "kb": 29.4,
+    "ok": true,
+    "note": "slow",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 29.4
+   }
+  ],
+  "江西卫视": [
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/jxwshd.m3u8?auth=testpub",
+    "kb": 650.3,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 416.3,
+    "st": 0,
+    "mn": 650.3
+   },
+   {
+    "url": "http:\/\/112.27.5.218:9901\/tsfile\/live\/faacts\/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 647.6,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 391.9,
+    "st": 0,
+    "mn": 647.6
+   },
+   {
+    "url": "http:\/\/107.150.60.122\/live\/jxwshd.m3u8",
+    "kb": 563,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 416.3,
+    "st": 0,
+    "mn": 563
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=jxwshd",
+    "kb": 441.8,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 441.8
+   },
+   {
+    "url": "https:\/\/live.264788.xyz\/channel\/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "kb": 30,
+    "ok": true,
+    "note": "low",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 30
+   }
+  ],
+  "西藏卫视": [
+   {
+    "url": "http:\/\/112.27.5.218:9901\/tsfile\/live\/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 1063,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 616.9,
+    "st": 0,
+    "mn": 1063
+   },
+   {
+    "url": "http:\/\/107.150.60.122\/live\/xzws.m3u8",
+    "kb": 568.2,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 360.9,
+    "st": 0,
+    "mn": 568.2
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=xzws",
+    "kb": 567.8,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 376.9,
+    "st": 0,
+    "mn": 567.8
+   }
+  ],
+  "新疆卫视": [
+   {
+    "url": "http:\/\/218.84.12.186:8001\/hls\/main\/playlist.m3u8?zxinjd;http:\/\/218.84.12.186:8001\/hls\/main\/playlist.m3u8zxinjd",
+    "kb": 1744.7,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 172.2,
+    "st": 0,
+    "mn": 1744.7
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=xjws",
+    "kb": 503,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 422.4,
+    "st": 0,
+    "mn": 503
+   },
+   {
+    "url": "http:\/\/198.204.228.26\/live\/xjws.m3u8",
+    "kb": 206.5,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 60.7,
+    "st": 0,
+    "mn": 206.5
+   }
+  ],
+  "青海卫视": [
+   {
+    "url": "https:\/\/hls-qhmh.lanzhousobey.cn\/qhmh\/mhds.m3u8",
+    "kb": 2715.3,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 27.3,
+    "st": 0,
+    "mn": 2715.3
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=qhws",
+    "kb": 482.9,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 397.4,
+    "st": 0,
+    "mn": 482.9
+   },
+   {
+    "url": "http:\/\/jxcbn.ws-cdn.gitv.tv\/hls\/QHWS\/index.m3u8?gMac=unknown&livodToken=495e44fa15aa6f066ed03ad059c8141856fd0591fd05036b71f202d50d2ee91f_1720508709_604800&fromCDN=ws",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode403",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   },
+   {
+    "url": "http:\/\/120.76.248.139\/live\/bfgd\/4200000111.m3u8",
+    "kb": 0,
+    "ok": false,
+    "note": "fail\/SocketTimeoutException",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "吉林卫视": [
+   {
+    "url": "http:\/\/221.7.175.154:8445\/tsfile\/live\/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 3089.5,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 1592.6,
+    "st": 0,
+    "mn": 3089.5
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=jlwshd",
+    "kb": 625.7,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 376.3,
+    "st": 0,
+    "mn": 625.7
+   },
+   {
+    "url": "http:\/\/107.150.60.122\/live\/jlwshd.m3u8",
+    "kb": 393.4,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 442.8,
+    "st": 0,
+    "mn": 393.4
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/jlwshd.m3u8?auth=testpub",
+    "kb": 389.9,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 379.9,
+    "st": 0,
+    "mn": 389.9
+   }
+  ],
+  "四川卫视": [
+   {
+    "url": "http:\/\/107.150.60.122\/live\/scwshd.m3u8",
+    "kb": 712.7,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 426.9,
+    "st": 0,
+    "mn": 712.7
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=scwshd",
+    "kb": 339,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 339
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/scwshd.m3u8?auth=testpub",
+    "kb": 296.6,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 296.6
+   }
+  ],
+  "山西卫视": [
+   {
+    "url": "http:\/\/119.39.9.8:9901\/tsfile\/live\/0118_1.m3u8",
+    "kb": 4636.6,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 1253.7,
+    "st": 0,
+    "mn": 4636.6
+   },
+   {
+    "url": "http:\/\/m3u8.channel.wsrtv.com.cn\/cms\/videos\/nmip-media\/channellive\/channel7\/playlist.m3u8",
+    "kb": 1810.9,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 121.3,
+    "st": 0,
+    "mn": 1810.9
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=sxwshd",
+    "kb": 813.1,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 412,
+    "st": 0,
+    "mn": 813.1
+   },
+   {
+    "url": "http:\/\/204.12.221.218:8181\/3m1080p\/sxws.m3u8",
+    "kb": 408.9,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 414.8,
+    "st": 0,
+    "mn": 408.9
+   },
+   {
+    "url": "http:\/\/107.150.60.122\/live\/sxwshd.m3u8",
+    "kb": 208,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 61.5,
+    "st": 0,
+    "mn": 208
+   }
+  ],
+  "广西卫视": [
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=gxwshd",
+    "kb": 676.2,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 405.3,
+    "st": 0,
+    "mn": 676.2
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/gxwshd.m3u8?auth=testpub",
+    "kb": 535.7,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 419.9,
+    "st": 0,
+    "mn": 535.7
+   },
+   {
+    "url": "http:\/\/107.150.60.122\/live\/gxwshd.m3u8",
+    "kb": 533.2,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 406,
+    "st": 0,
+    "mn": 533.2
+   },
+   {
+    "url": "http:\/\/198.204.228.26\/live\/gxwshd.m3u8",
+    "kb": 513.8,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 419.3,
+    "st": 0,
+    "mn": 513.8
+   }
+  ],
+  "甘肃卫视": [
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=gswshd",
+    "kb": 673.5,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 436.3,
+    "st": 0,
+    "mn": 673.5
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/gswshd.m3u8?auth=testpub",
+    "kb": 536.2,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 436.8,
+    "st": 0,
+    "mn": 536.2
+   },
+   {
+    "url": "http:\/\/[2409:8087:8:21::18]:6610\/otttv.bj.chinamobile.com\/PLTV\/88888888\/224\/3221227020\/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Err-CLugPnTcUinEM8JeySg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/ConnectException",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   },
+   {
+    "url": "http:\/\/58.248.112.205:8006\/GD_CUCC\/G_GANSU-HQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHQqvE61CmV4kFMWXpFeskG1SM%2B19aM2hw2IMIRHBBV72&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode404",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "贵州卫视": [
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/gzwshd.m3u8?auth=testpub",
+    "kb": 670.8,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 362.2,
+    "st": 0,
+    "mn": 670.8
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=gzwshd",
+    "kb": 656.1,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 430.3,
+    "st": 0,
+    "mn": 656.1
+   },
+   {
+    "url": "http:\/\/204.12.221.218:8181\/3m1080p\/gzws.m3u8",
+    "kb": 595.7,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 435.5,
+    "st": 0,
+    "mn": 595.7
+   },
+   {
+    "url": "http:\/\/107.150.60.122\/live\/gzwshd.m3u8",
+    "kb": 489.5,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 327.4,
+    "st": 0,
+    "mn": 489.5
+   },
+   {
+    "url": "http:\/\/101.35.240.114:88\/live.php?id=贵州卫视",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode404",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "黑龙江卫视": [
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=hljwshd",
+    "kb": 819.4,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 426.2,
+    "st": 0,
+    "mn": 819.4
+   },
+   {
+    "url": "https:\/\/idclive.hljtv.com:4430\/live\/hljws_own.m3u8",
+    "kb": 265,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 265
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/hljwshd.m3u8?auth=testpub",
+    "kb": 244.7,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 49.7,
+    "st": 0,
+    "mn": 244.7
+   },
+   {
+    "url": "http:\/\/58.248.112.205:8006\/GD_CUCC\/G_HEILONGJIANG-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHYGO4sBlEXR27vS0rpENy%2BBCfQjfKrVAhZ7nyqv5N0cI&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode404",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   },
+   {
+    "url": "http:\/\/198.204.228.26\/live\/hljwshd.m3u8",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/ConnectException",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "海南卫视": [
+   {
+    "url": "http:\/\/[2409:8087:8:21::18]:6610\/otttv.bj.chinamobile.com\/PLTV\/88888888\/224\/3221227029\/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EEuBMjt2kLMD8fAO7QYER7Q%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/ConnectException",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   },
+   {
+    "url": "http:\/\/jxcbn.ws-cdn.gitv.tv\/hls\/HAINHD\/index.m3u8?gMac=unknown&livodToken=337c9e24645beaea9e1dc2761e5d0e44cdce5dc90c3fedafcce5f9bde7faac9a_1720509432_604800&fromCDN=ws",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode403",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   },
+   {
+    "url": "http:\/\/58.248.112.205:8006\/GD_CUCC\/G_HAINAN-HQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHTh7JGAu1YMGJ6XT%2FnqLPsRZEJK%2BpW4Fs700noHhVlGc&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode404",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   },
+   {
+    "url": "https:\/\/zby.130519.xyz\/PLTV\/11\/224\/3221226154\/index.m3u8",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/SSLHandshakeException",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   },
+   {
+    "url": "http:\/\/120.76.248.139\/live\/bfgd\/4200000473.m3u8",
+    "kb": 0,
+    "ok": false,
+    "note": "fail\/SocketTimeoutException",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "宁夏卫视": [
+   {
+    "url": "http:\/\/198.204.228.26\/live\/nxws.m3u8",
+    "kb": 533.4,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 379.5,
+    "st": 0,
+    "mn": 533.4
+   },
+   {
+    "url": "http:\/\/107.150.60.122\/live\/nxws.m3u8",
+    "kb": 485.9,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 441.4,
+    "st": 0,
+    "mn": 485.9
+   },
+   {
+    "url": "https:\/\/live.264788.xyz\/channel\/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "kb": 30,
+    "ok": true,
+    "note": "low",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 30
+   },
+   {
+    "url": "https:\/\/live.264788.xyz\/channel\/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "kb": 30,
+    "ok": true,
+    "note": "low",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 30
+   },
+   {
+    "url": "https:\/\/live.264788.xyz\/channel\/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "kb": 29.5,
+    "ok": true,
+    "note": "slow",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 29.5
+   }
+  ],
+  "三沙卫视": [
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=ssws",
+    "kb": 634,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 515.8,
+    "st": 0,
+    "mn": 634
+   },
+   {
+    "url": "http:\/\/198.204.228.26\/live\/ssws.m3u8",
+    "kb": 525.9,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 523.3,
+    "st": 0,
+    "mn": 525.9
+   },
+   {
+    "url": "http:\/\/107.150.60.122\/live\/ssws.m3u8",
+    "kb": 403.5,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 403.5
+   },
+   {
+    "url": "http:\/\/38.75.136.137:98\/gslb\/dsdqpub\/ssws.m3u8?auth=testpub",
+    "kb": 366.5,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 366.5
+   },
+   {
+    "url": "http:\/\/58.248.112.205:8006\/GD_CUCC\/G_SANSHA-HQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHVaHhm7EfB24tSDTA%2B4ZUJz1BWtWU81eWqPvN0PhI2pD&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode404",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "云南卫视": [
+   {
+    "url": "http:\/\/107.150.60.122\/live\/ynwshd.m3u8",
+    "kb": 645.3,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 447.7,
+    "st": 0,
+    "mn": 645.3
+   },
+   {
+    "url": "http:\/\/63.141.230.178:82\/gslb\/zbdq5.m3u8?id=ynwshd",
+    "kb": 595.9,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 377.9,
+    "st": 0,
+    "mn": 595.9
+   },
+   {
+    "url": "http:\/\/192.151.150.154\/live\/ynwshd.m3u8",
+    "kb": 556.1,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 396.4,
+    "st": 0,
+    "mn": 556.1
+   },
+   {
+    "url": "https:\/\/zby.130519.xyz\/PLTV\/11\/224\/3221226109\/index.m3u8",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/SSLHandshakeException",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   },
+   {
+    "url": "http:\/\/58.248.112.205:8006\/GD_CUCC\/G_YUNNAN-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHcpOXbCYIiVElKHA3dFAzTD1BWtWU81eWqPvN0PhI2pD&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode404",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "人间卫视": [
+   {
+    "url": "https:\/\/5ddce30eb4b55.streamlock.net\/bltvhd\/bltv1\/chunklist_w511254805.m3u8",
+    "kb": 38,
+    "ok": true,
+    "note": "low",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 38
+   },
+   {
+    "url": "http:\/\/61.216.67.119:1935\/bltvhd\/bltv1\/chunklist_w1266569526.m3u",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode404",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "南方卫视": [
+   {
+    "url": "http:\/\/120.198.95.220:9901\/tsfile\/live\/1012_1.m3u8?key=txiptv&playlive=1&down=1",
+    "kb": 67.6,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 67.6
+   }
+  ],
+  "东方卫视4K": [
+   {
+    "url": "https:\/\/bp-resource-dfl.bestv.cn\/148\/3\/video.m3u8",
+    "kb": 5798.3,
+    "ok": true,
+    "note": "",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 478.6,
+    "st": 0,
+    "mn": 5798.3
+   },
+   {
+    "url": "http:\/\/101.35.240.114:88\/live.php?id=东方卫视4K",
+    "kb": 0,
+    "ok": false,
+    "note": "noseg\/segCode404",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ],
+  "农林卫视": [
+   {
+    "url": "http:\/\/120.76.248.139\/live\/bfgd\/4200000122.m3u8",
+    "kb": 0,
+    "ok": false,
+    "note": "fail\/SocketTimeoutException",
+    "g": "卫视频道",
+    "t": "2026-12-05",
+    "br": 0,
+    "st": 0,
+    "mn": 0
+   }
+  ]
+ },
+ "source": "magicproject, single connection, tail 3 segments"
 }

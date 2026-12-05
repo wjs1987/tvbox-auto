@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T15:00:13+08:00",
- "active_total": 51,
+ "updated": "2026-12-05T15:06:33+08:00",
+ "active_total": 49,
  "new_total": 20,
  "items": [
   {
@@ -238,12 +238,6 @@
    "key": "src573"
   },
   {
-   "name": "[211ms|5] 非凡影视",
-   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
-   "kind": "active",
-   "key": "src508"
-  },
-  {
    "name": "影视 非凡[直连]",
    "api": "http://ffzy.tv/api.php/provide/vod/",
    "kind": "active",
@@ -316,10 +310,22 @@
    "key": "src28"
   },
   {
+   "name": "[211ms|5] 非凡影视",
+   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
+   "kind": "new",
+   "key": "src508"
+  },
+  {
    "name": "[136ms|apple] 🔞大地av",
    "api": "https://dadiapi.com/apple_m3u8.php",
    "kind": "new",
    "key": "src515"
+  },
+  {
+   "name": "爱奇艺资源",
+   "api": "https://iqiyizyapi.com/api.php/provide/vod/",
+   "kind": "new",
+   "key": "src305"
   },
   {
    "name": "爱奇艺资源",
@@ -416,18 +422,6 @@
    "api": "http://by.bfzyapi.com/api.php/provide/vod/at/xml",
    "kind": "new",
    "key": "src561"
-  },
-  {
-   "name": "[211ms|5] 茅台影视",
-   "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/json",
-   "kind": "new",
-   "key": "src559"
-  },
-  {
-   "name": "[1188ms|xn--6orr3pi6g9uu] 麒麟┃影音",
-   "api": "https://www.qlys.cc/api.php/provide/vod/",
-   "kind": "new",
-   "key": "src599"
   }
  ]
 }

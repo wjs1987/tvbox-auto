@@ -1184,6 +1184,21 @@ def auto_mode(args):
                     return (3, -sp, 0)                       # 其余快源
                 return (4, sp, old_idx.get(id(s), 0))        # 慢源：沉底
             latest["sites"].sort(key=_home_rank)
+
+            # —— 网盘/4K 站换 p_ 前缀新 key ——
+            # FongMi 的 AppDatabase site 表按 key 记录 searchable，Site.sync() 用
+            # setSearchable(Math.max(1, item.getSearchable()))；本地若为 2（曾关闭搜索）
+            # 会把配置里的 1 覆盖成 2，该站永久不进搜索。换新 key 后本地无记录，
+            # 配置的 searchable=1 才生效。
+            _rk = 0
+            for _s in latest["sites"]:
+                if _is_pan(_s) and _s.get("searchable") == 1:
+                    _k = _s.get("key") or ""
+                    if _k and not _k.startswith("p_"):
+                        _s["key"] = "p_" + _k
+                        _rk += 1
+            if _rk:
+                print(f"[网盘换 key] {_rk} 个站点改用 p_ 前缀")
             print(f"[家宽排名] 已套用 {len(by_api)} 个源的真实播放速度排序")
     except Exception as e:
         print(f"[家宽排名] 套用失败（沿用默认排序）: {e}")

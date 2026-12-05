@@ -197,6 +197,20 @@ def home_rank(s):
 
 latest["sites"].sort(key=home_rank)
 
+# —— 网盘/4K 站换 p_ 前缀新 key ——
+# FongMi 的 AppDatabase site 表按 key 记 searchable，Site.sync() 用
+# setSearchable(Math.max(1, item.getSearchable()))；本地若为 2（曾关搜索）会把
+# 配置的 1 覆盖成 2，该站永久不进搜索。换新 key 后本地无记录，配置才生效。
+_rk = 0
+for _s in latest["sites"]:
+    if is_pan(_s) and _s.get("searchable") == 1:
+        _k = _s.get("key") or ""
+        if _k and not _k.startswith("p_"):
+            _s["key"] = "p_" + _k
+            _rk += 1
+if _rk:
+    print("[网盘换 key] %d 个站点改用 p_ 前缀" % _rk, flush=True)
+
 top = sorted(rank["rank"], key=lambda x: -x["speed"])[:6]
 print("[TOP6] " + ", ".join("%s %.0f" % (e["name"], e["speed"]) for e in top), flush=True)
 print("[前8] " + " / ".join(s.get("name", "") for s in latest["sites"][:8]), flush=True)

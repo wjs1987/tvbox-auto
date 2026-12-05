@@ -1,11 +1,40 @@
 {
- "updated": "2026-12-05T15:40:45+08:00",
+ "updated": "2026-12-05T22:38:05+08:00",
  "groups": [
   {
-   "kept": "非凡资源2",
+   "kept": "爱奇艺资源站采集接口",
    "members": [
-    "非凡资源2",
-    "非凡资源"
+    "爱奇艺资源站采集接口",
+    "爱奇艺资源"
+   ]
+  },
+  {
+   "kept": "360资源",
+   "members": [
+    "360资源",
+    "360 采集"
+   ]
+  },
+  {
+   "kept": "非凡影视",
+   "members": [
+    "非凡影视",
+    "非凡资源",
+    "影视 非凡[直连]"
+   ]
+  },
+  {
+   "kept": "奥斯卡 采集",
+   "members": [
+    "奥斯卡 采集",
+    "奥斯卡资源API采集接口大全"
+   ]
+  },
+  {
+   "kept": "鸡坤 采集",
+   "members": [
+    "鸡坤 采集",
+    "爱坤联盟资源网采集接口"
    ]
   },
   {
@@ -14,15 +43,80 @@
     "155资源站采集接口",
     "155资源"
    ]
+  },
+  {
+   "kept": "天涯影视资源网采集接口",
+   "members": [
+    "天涯影视资源网采集接口",
+    "天涯资源",
+    "天涯API"
+   ]
+  },
+  {
+   "kept": "魔都资源",
+   "members": [
+    "魔都资源",
+    "魔都动漫资源采集网采集接口",
+    "魔都 动漫"
+   ]
+  },
+  {
+   "kept": "9号资源",
+   "members": [
+    "9号资源",
+    "番号资源(卡切)"
+   ]
+  },
+  {
+   "kept": "黄色仓库资源采集网采集接口",
+   "members": [
+    "黄色仓库资源采集网采集接口",
+    "黄色仓库"
+   ]
   }
  ],
  "hidden": [
   {
+   "name": "爱奇艺资源",
+   "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "爱奇艺资源站采集接口",
+   "speed": 1104.4,
+   "kept_speed": 2280.2
+  },
+  {
+   "name": "360 采集",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "kept": "360资源",
+   "speed": 252.5,
+   "kept_speed": 621.6
+  },
+  {
    "name": "非凡资源",
    "api": "http://api.ffzyapi.com/api.php/provide/vod/?ac=list",
-   "kept": "非凡资源2",
+   "kept": "非凡影视",
    "speed": 430.8,
    "kept_speed": 584.1
+  },
+  {
+   "name": "影视 非凡[直连]",
+   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "kept": "非凡影视",
+   "speed": 394.2,
+   "kept_speed": 584.1
+  },
+  {
+   "name": "奥斯卡资源API采集接口大全",
+   "api": "https://aosikazy.com/api.php/provide/vod/at/xml/",
+   "kept": "奥斯卡 采集",
+   "speed": 287.2,
+   "kept_speed": 351.2
+  },
+  {
+   "name": "爱坤联盟资源网采集接口",
+   "api": "https://www.jkunzyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "鸡坤 采集",
+   "speed": 247.8,
+   "kept_speed": 296
   },
   {
    "name": "155资源",
@@ -30,6 +124,48 @@
    "kept": "155资源站采集接口",
    "speed": 258.2,
    "kept_speed": 277.4
+  },
+  {
+   "name": "天涯资源",
+   "api": "https://tyyszy.com/api.php/provide/vod/?ac=list",
+   "kept": "天涯影视资源网采集接口",
+   "speed": 270,
+   "kept_speed": 271.5
+  },
+  {
+   "name": "天涯API",
+   "api": "https://tyyszyapi.com/api.php/provide/vod",
+   "kept": "天涯影视资源网采集接口",
+   "speed": 133.8,
+   "kept_speed": 271.5
+  },
+  {
+   "name": "魔都动漫资源采集网采集接口",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "魔都资源",
+   "speed": 179.8,
+   "kept_speed": 181.4
+  },
+  {
+   "name": "魔都 动漫",
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
+   "kept": "魔都资源",
+   "speed": 174.4,
+   "kept_speed": 181.4
+  },
+  {
+   "name": "番号资源(卡切)",
+   "api": "http://fhapi9.com/api.php/provide/vod/at/json",
+   "kept": "9号资源",
+   "speed": 0.0,
+   "kept_speed": 122.9
+  },
+  {
+   "name": "黄色仓库",
+   "api": "https://hsckzy.vip/api.php/provide/vod/",
+   "kept": "黄色仓库资源采集网采集接口",
+   "speed": 0.0,
+   "kept_speed": 17.9
   }
  ]
 }

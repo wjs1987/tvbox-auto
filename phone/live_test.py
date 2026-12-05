@@ -3,8 +3,16 @@
 """
 手机端直播线路实测（默认只测 央视频道 / 卫视频道；--full 测全部频道组，每周跑一次）。
 
-流程：拉线上 live.txt -> 拆频道线路 -> 8 并发逐条测（读 m3u8 首段，range 0-512KB 测速）
-      -> 写 live_speed.json（频道下每条线路的实测速度/失败原因）-> 推送 GitHub。
+流程：拉线上 live.txt -> 拆频道线路 -> 并发逐条测 -> 写 live_speed.json -> 推送 GitHub。
+
+口径（2026-12-05 修订）：不再只看"首段前 512KB"，改为**按片内码率判定**——
+从播放列表尾部取 LIVE_SEGS 片连续下载（直播列表很短，尾片就是当前正在播的片），
+每片用 #EXTINF 时长算出该流真实码率（bitrate = 分片字节 / 时长），
+再看实测吞吐能不能以 1.3 倍余量喂饱它：喂不饱即记一次 stall。
+  kb  = 实测最低吞吐（排序用，等于“最差那一秒能跑多快”）
+  br  = 流码率（KB/s，播放器实际需要的速度）
+  st  = stall 占比（0~1，>0.2 视为“看着会卡”）
+这样才和"点进去冲一下、后面掉速"对得上：单看首段永远显示很快。
 
 GitHub 端 apply_live_speed.py 会用这份结果给 live.txt 排序、剔除死线。
 纯标准库 + 系统 curl，Termux 免 pip。
@@ -38,9 +46,10 @@ DAILY_GROUPS = ("央视频道", "卫视频道")
 SKIP_GROUPS = ("更新时间",)
 TARGET_GROUPS = DAILY_GROUPS
 WORKERS = 8
-SEG_CAP = "0-524287"          # 512KB 足够判断线路是否可用且能算出速度
+LIVE_SEGS = 3                 # 连续测几片（直播列表短，取尾部=当前正在播的片）
 PL_TIMEOUT = 10               # 拉 m3u8 列表
-SEG_TIMEOUT = 15              # 拉首段
+SEG_TIME = 8                  # 单片最长下载秒数
+MIN_MARGIN = 1.3              # 吞吐至少要是码率的 1.3 倍，否则播放器会缓冲
 MAX_LINES = 4
 
 DRY = "--dry-run" in sys.argv
@@ -130,12 +139,12 @@ def curl_text(url, timeout):
 
 
 def curl_speed(url, timeout):
-    """返回 (http_code, 传输速率KB/s, 下载字节数)。速率按"去掉首字节等待"的传输段计算，
-    否则小分片会被 DNS/握手延迟拖成假低速。"""
+    """返回 (http_code, 传输速率KB/s, 下载字节数, 总耗时)。
+    速率按"去掉首字节等待"的传输段计算，否则短分片会被 DNS/握手延迟拖成假低速。"""
     try:
         p = subprocess.run(["curl", "-s", "-L", "-o", os.devnull, "-A", UA,
                             "--max-time", str(timeout), "--connect-timeout", "5",
-                            "-r", SEG_CAP,
+                            "-r", "0-",
                             "-w", "%{http_code} %{size_download} %{time_starttransfer} %{time_total}",
                             url], capture_output=True, timeout=timeout + 8)
         out = p.stdout.decode().strip().split()
@@ -143,45 +152,92 @@ def curl_speed(url, timeout):
             code, size, tfirst, total = out[0], int(float(out[1] or 0)), float(out[2] or 0), float(out[3] or 0)
             span = total - tfirst
             kbps = round(size / span / 1024.0, 1) if span > 0.05 else 0.0
-            return code, kbps, size
-        return "000", 0.0, 0
+            return code, kbps, size, total
+        return "000", 0.0, 0, 0.0
     except Exception:
-        return "000", 0.0, 0
+        return "000", 0.0, 0, 0.0
 
 
-def first_segment(url):
-    """从 m3u8 里取第一段（基于重定向后的地址拼相对路径）；若还是 m3u8 再下一层。"""
+def parse_segs(url):
+    """返回 [(片时长秒, 绝对分片地址)]；变体列表自动挑码率最高那条再下钻。"""
     txt, eff = curl_fetch(url, PL_TIMEOUT)
-    if not txt:
-        return ""
-    lines = [l.strip() for l in txt.splitlines() if l.strip() and not l.strip().startswith("#")]
-    if not lines:
-        return ""
-    seg = urllib.parse.urljoin(eff, lines[0])
-    if seg.lower().split("?")[0].endswith(".m3u8"):
-        txt2, eff2 = curl_fetch(seg, PL_TIMEOUT)
-        lines2 = [l.strip() for l in txt2.splitlines() if l.strip() and not l.strip().startswith("#")]
-        if lines2:
-            seg = urllib.parse.urljoin(eff2, lines2[0])
-    return seg
+    for _ in range(3):
+        if not txt:
+            return []
+        if "EXT-X-STREAM-INF" in txt:
+            lines = txt.splitlines()
+            best = None
+            for i, l in enumerate(lines):
+                if l.startswith("#EXT-X-STREAM-INF") and i + 1 < len(lines):
+                    m = re.search(r"BANDWIDTH=(\d+)", l)
+                    bw = int(m.group(1)) if m else 0
+                    if best is None or bw > best[0]:
+                        best = (bw, lines[i + 1].strip())
+            if not best:
+                return []
+            txt, eff = curl_fetch(urllib.parse.urljoin(eff, best[1]), PL_TIMEOUT)
+            continue
+        out, dur = [], 0.0
+        for l in txt.splitlines():
+            s = l.strip()
+            if not s:
+                continue
+            if s.startswith("#EXTINF:"):
+                try:
+                    dur = float(s.split(":", 1)[1].split(",")[0])
+                except Exception:
+                    dur = 0.0
+            elif not s.startswith("#"):
+                if dur > 0:
+                    out.append((dur, urllib.parse.urljoin(eff, s)))
+                dur = 0.0
+        return out
+    return []
 
 
 def test_one(url):
     url = url.strip()
     if not re.match(r"(?i)^https?://", url):
         return {"url": url, "kb": 0.0, "ok": False, "note": "badurl"}
-    seg = first_segment(url) if ".m3u8" in url.lower() else url
-    if not seg:
-        # 列表拉不到时，直接对原地址降级测一次（有些源把 m3u8 参数写在别处）
-        seg = url
-    code, kbps, size = curl_speed(seg, SEG_TIMEOUT)
-    if str(code).startswith("2") and size >= 16384:
-        return {"url": url, "kb": kbps, "ok": True,
-                "note": "" if kbps >= 30 else "slow"}
-    if str(code).startswith("2") and size > 0:
-        return {"url": url, "kb": kbps, "ok": True, "note": "small"}
-    return {"url": url, "kb": 0.0, "ok": False,
-            "note": "http" + str(code) if str(code) != "000" else "fail"}
+
+    if ".m3u8" in url.lower():
+        segs = parse_segs(url)
+        pick = segs[-LIVE_SEGS:] if segs else [(0.0, url)]   # 列表解析失败 -> 降级测原地址
+    else:
+        pick = [(0.0, url)]
+
+    vals, brs, stalls, last_size = [], [], [], 0
+    for dur, seg in pick:
+        code, kbps, size, total = curl_speed(seg, SEG_TIME)
+        if not str(code).startswith("2") or size < 8192:
+            continue
+        vals.append(kbps)
+        last_size = size
+        # 只有在限时内**完整下完**该片时才用它算码率（否则是网络慢导致的截断，不能当码率）
+        if dur > 0 and total < SEG_TIME - 0.3:
+            br = size / dur / 1024.0
+            if br > 10:
+                brs.append(br)
+                stalls.append(1 if kbps < br * MIN_MARGIN else 0)
+
+    if not vals:
+        return {"url": url, "kb": 0.0, "ok": False, "note": "fail"}
+
+    kb = min(vals)                                     # 最差一片 = 卡顿时刻的真实速度
+    br = round(sorted(brs)[len(brs) // 2], 1) if brs else 0.0
+    st = round(sum(stalls) / len(stalls), 2) if stalls else 0.0
+    ok = True
+    note = ""
+    if st > 0.0:
+        note = "stall%.2f" % st
+    if st > 0.2:
+        note = "stall%.2f(码率%.0fKB/s)" % (st, br)
+    elif kb < 30:
+        note = "slow"
+    elif kb < 60:
+        note = "low"
+    return {"url": url, "kb": kb, "ok": ok, "note": note,
+            "br": br, "st": st, "mn": round(min(vals), 1)}
 
 
 def main():
@@ -235,9 +291,9 @@ def main():
             if done % 20 == 0 or done == len(flat):
                 print("  %d/%d" % (done, len(flat)))
 
-    # 8 并发会互相挤占带宽/触发对端限速，低速项再串行复测一次，避免排序被并发噪声带偏
+    # 并发的带宽挤占会压低读数：低速项 / 有 stall 的项串行复测一次，避免排序被并发噪声带偏
     slow_idx = [i for i, (g, n, r) in enumerate(results)
-                if r["ok"] and r["kb"] < 40]
+                if r["ok"] and (r["kb"] < 60 or r.get("st", 0) > 0)]
     if slow_idx:
         print("[直播] 低速项串行复测 %d 条" % len(slow_idx))
         for k, i in enumerate(slow_idx):
@@ -261,7 +317,9 @@ def main():
         rs.sort(key=lambda x: (not x["ok"], -x["kb"]))
         ok_lines += sum(1 for x in rs if x["ok"])
         data["channels"][n] = [{"url": x["url"], "kb": x["kb"], "ok": x["ok"],
-                               "note": x["note"], "g": g, "t": today}
+                               "note": x["note"], "g": g, "t": today,
+                               "br": x.get("br", 0.0), "st": x.get("st", 0.0),
+                               "mn": x.get("mn", 0.0)}
                                for x in rs[:MAX_LINES + 2]]
 
     # 非本次测试组的老数据沿用（最长 10 天），避免每周只测一次后排序隔天就失效
@@ -287,7 +345,15 @@ def main():
     for (g, n), rs in sorted(by_ch.items(), key=lambda kv: (kv[0][0], kv[0][1])):
         txt.append("[%s] %s  可用 %d/%d" % (g, n, sum(1 for x in rs if x["ok"]), len(rs)))
         for x in rs:
-            txt.append("    %s  %s" % ("OK %7.1f KB/s" % x["kb"] if x["ok"] else "FAIL %-6s" % x["note"], x["url"][:110]))
+            if x["ok"]:
+                tag = "OK %7.1f KB/s" % x["kb"]
+                if x.get("br"):
+                    tag += " 码率%6.1f 余量%.2f" % (x["br"], x["kb"] / x["br"] if x["br"] else 0)
+                if x.get("st"):
+                    tag += " STALL %.2f" % x["st"]
+            else:
+                tag = "FAIL %-6s" % x["note"]
+            txt.append("    %s  %s" % (tag, x["url"][:110]))
     open("live_speed.txt", "w", encoding="utf-8").write("\n".join(txt) + "\n")
 
     body = json.dumps(data, ensure_ascii=False, indent=1)

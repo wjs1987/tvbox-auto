@@ -2,10 +2,17 @@
 # 家宽每日实测（名单全部来自 GitHub，手机不保存任何站点名单）
 # 流程: 拉 GitHub 当天 test_queue.json -> 测点播 -> 拉 live.txt -> 测央视/卫视线路 -> 回传结果
 # cron 下 HOME 可能不是 Termux 家目录，token（~/.gh_token）就会找不到：显式固定
+#
+# 2026-12-05 修订：三个阶段逐一判退出码，失败就留 STAGE_FAIL 标记。
+# 之前是"顺跑不判返回码"，点播阶段超时崩掉也照样往下跑直播，结果只是"点播凭空消失、
+# 日志里看不出异常"。现在谁失败、rc 多少、耗时多久，一行一行都在日志和标记文件里。
 export HOME=/data/data/com.termux/files/home
 cd $HOME
 termux-wake-lock 2>/dev/null
 LOG=auto_speed.log
+STAMP="$HOME/.speed_ok"          # 当天跑完的戳记（job_guard.sh 靠它判断"今天不用再跑"）
+FAILF="$HOME/.speed_fail"        # 有阶段失败时写这里，方便下次排查
+STATUS="$HOME/speed_stage.txt"   # 每个阶段一行：名称/rc/耗时
 
 # 从 /data/local/tmp 同步最新脚本（电脑 adb push 即可更新）
 cp -f /data/local/tmp/speed_par.sh $HOME/speed_par.sh 2>/dev/null
@@ -13,20 +20,59 @@ cp -f /data/local/tmp/phone_vod.py $HOME/phone_vod.py 2>/dev/null
 cp -f /data/local/tmp/live_test.py $HOME/live_test.py 2>/dev/null
 cp -f /data/local/tmp/site_probe.py $HOME/site_probe.py 2>/dev/null
 
-echo "===== $(date '+%Y-%m-%d %H:%M:%S') 首页形态体检（每个站点 api?ac=list） =====" >> $LOG
-python $HOME/site_probe.py >> $LOG 2>&1
+FAILED=""
+LAST_RC=0
+: > "$STATUS"
 
-echo "===== $(date '+%Y-%m-%d %H:%M:%S') 开始点播实测（名单来自 GitHub） =====" >> $LOG
-python $HOME/phone_vod.py >> $LOG 2>&1
+# stage <显示名> <命令...>：跑一个阶段，记 rc 与耗时；结果留在 LAST_RC
+stage() {
+  local nm="$1"; shift
+  echo "===== $(date '+%Y-%m-%d %H:%M:%S') $nm =====" >> $LOG
+  local t0=$(date +%s)
+  "$@" >> $LOG 2>&1
+  local rc=$?
+  local dt=$(( $(date +%s) - t0 ))
+  LAST_RC=$rc
+  echo "$(date '+%F %T') $nm rc=$rc ${dt}s" >> "$STATUS"
+  echo "[阶段] $nm rc=$rc 用时${dt}s" >> $LOG
+  if [ $rc -ne 0 ]; then
+    FAILED="$FAILED ${nm}(rc=$rc)"
+    echo "STAGE_FAIL $nm rc=$rc ${dt}s" >> $LOG
+  fi
+  return 0
+}
+
+stage "首页形态体检" python $HOME/site_probe.py; PROBE_RC=$LAST_RC
+stage "点播稳态测速" python $HOME/phone_vod.py; VOD_RC=$LAST_RC
 
 # 直播：平时只测央视/卫视，周日全量测所有频道组（地方/港澳台/轮播等）
 LIVE_ARG=""
 [ "$(date +%u)" = "7" ] && LIVE_ARG="--full"
 [ "$FULL_LIVE" = "1" ] && LIVE_ARG="--full"
-echo "===== $(date '+%Y-%m-%d %H:%M:%S') 直播线路实测（${LIVE_ARG:-央视频道/卫视频道}） =====" >> $LOG
-python $HOME/live_test.py $LIVE_ARG >> $LOG 2>&1
+if [ -n "$LIVE_ARG" ]; then
+  stage "直播线路实测(全量)" python $HOME/live_test.py --full
+else
+  stage "直播线路实测(央视/卫视)" python $HOME/live_test.py
+fi
 
 echo "===== $(date '+%Y-%m-%d %H:%M:%S') 全部完成 =====" >> $LOG
-tail -60 $LOG > $HOME/speed_last.txt
+
+# 戳记：体检 + 点播这两段成功就给当天打戳（它们是"当天有没有数据"的判据）；
+# 直播失败不阻止打戳，但会留在 .speed_fail 里，第二天日志仍能看到。
+if [ "$PROBE_RC" = "0" ] && [ "$VOD_RC" = "0" ]; then
+  date +%F > "$STAMP"
+  echo "[阶段] 体检+点播成功 → 写入 .speed_ok=$(cat "$STAMP")" >> $LOG
+else
+  echo "[阶段] 体检或点播失败，不写 .speed_ok（窗口内下一次自检会重跑）" >> $LOG
+fi
+if [ -n "$FAILED" ]; then
+  echo "$(date '+%F %T') fails:$FAILED" > "$FAILF"
+  echo "[阶段] 失败项:$FAILED" >> $LOG
+else
+  rm -f "$FAILF"
+fi
+
+tail -80 $LOG > $HOME/speed_last.txt
 cp -f $LOG /sdcard/Download/auto_speed.log 2>/dev/null
+cp -f "$STATUS" /sdcard/Download/speed_stage.txt 2>/dev/null
 termux-wake-unlock 2>/dev/null

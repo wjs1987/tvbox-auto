@@ -2,7 +2,10 @@
 # -*- coding: utf-8 -*-
 """按家宽实测结果定可见范围：测过且通、够快才放行；快的排前面（全部规则化，无手写黑名单）。
 
-口径（2026-12-03 修订，数据来自手机实测 home_speed_rank.json / home_results.json）：
+口径（2026-12-05 修订，数据来自手机实测 home_speed_rank.json / home_results.json）：
+0. speed 字段已改为**稳态速度**（末 3 片均值，非首 1MB 突发值），另带 min（最慢分片）
+   与 drop（掉速比）。稳态 >= SPEED_MIN 且最慢分片 >= MIN_SEG 才可见——只看平均值
+   会漏掉"冲一下后就掉到几 KB/s"的站，那种站排前面点开必卡。
 1. 匹配以「接口归一后的地址」为准：忽略大小写、协议、query(?ac=list)、尾斜杠、/from/<段>、/at/<格式>；
    同一接口不同格式写法视为同一站；key/名称兜底必须同域名，杜绝 key 重名串台。
 2. 实测通过且速度 >= SPEED_MIN  → 可见，按速度从快到慢排；
@@ -26,7 +29,8 @@ def _today():
     return datetime.now(CST).date()
 from pathlib import Path
 
-SPEED_MIN = 200.0         # KB/s；低于这个值实测基本是“点开转圈”（2026-12-03 由 80 上调）
+SPEED_MIN = 200.0         # KB/s；稳态下限（2026-12-03 由 80 上调，12-05 改为稳态口径）
+MIN_SEG = 100.0           # KB/s；最慢分片下限。低于这个值说明"冲一下后会掉到卡顿"
 NEW_SITE_GRACE_DAYS = 1   # 全新源宽限天数（当天还没轮到测，先放行一天）
 KEEP_OK_DAYS = 3          # 历史通过记录有效期（天），超过未复测即隐藏
 STALL_DAYS = 2            # 手机回传超过这么多天没更新 -> 切兜底名单（头部锁手机前 N 名）
@@ -112,6 +116,8 @@ def load_results(path):
                 "ok": bool(r.get("ok")),
                 "speed": float(r.get("speed") or 0),
                 "note": r.get("note") or "",
+                "min": float(r.get("min") or 0),
+                "drop": float(r.get("drop") or 1.0),
             }
     return out
 
@@ -139,6 +145,14 @@ def main():
     if not rank and not results:
         print("[速度] 没有实测数据，跳过（不改可见性）")
         return 0
+    # 手机端超时抢救的部分结果（partial=true）：名单没测全，不能据此判"未测到=隐藏"，
+    # 否则一次超时会把大批站误藏。这种日子保持昨天的可见性不动。
+    try:
+        if json.loads(rank_path.read_text(encoding="utf-8")).get("partial"):
+            print("[速度] 手机这次是超时部分回传（partial），名单不完整 → 本次不做可见性判定")
+            return 0
+    except Exception:
+        pass
 
     # 同域名同类接口的速度集合：只有一个取值时才允许当作“同站”兜底，避免多个不同站点互相套用
     fam_speed = {}
@@ -298,6 +312,17 @@ def main():
                 continue
         if d is not None and fresh:
             sp = d["speed"] if d["speed"] > 0 else rank.get(c, 0.0)
+            mn = d.get("min") or 0.0
+            # 稳态达标但最慢分片掉到 MIN_SEG 以下 → 判"会卡"，不放行（可恢复）
+            if d["ok"] and sp >= SPEED_MIN and mn and mn < MIN_SEG:
+                why = "掉速(稳态%.0f 最慢%.0fKB/s)" % (sp, mn)
+                if s.get("hide") != 1:
+                    hidden_new.append("%s %s" % (name, why))
+                s["hide"] = 1
+                mine.add(c)
+                reason[c] = why
+                held.append((3, i, s))
+                continue
             if d["ok"] and sp >= SPEED_MIN:
                 fast.append((0, -sp, i, s))
                 okhist[c] = {"speed": sp, "date": today}

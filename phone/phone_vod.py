@@ -5,7 +5,16 @@
 流程：拉 test_queue.json（GitHub 每天生成的"在册站点 + 新源"清单）
       -> 写成 queue.txt -> 调 speed_par.sh 并行测速
       -> 回传 home_speed_rank.json（给构建排序用）+ home_results.json（给名单状态流转用）
+
+2026-12-05 修订：
+1. 超时上限 1800 → 3600 秒，且 TimeoutExpired 不再直接抛崩：超时后照样把
+   **已测完的部分**解析出来并推送（以前是抛异常 → 整段点播结果凭空消失，
+   home_speed_rank.json 不更新、不报错，表现为"今天没有点播数据"）。
+2. 结果优先从 speed_par.sh 的分片增量文件（$HOME/speed_parts/chunk_*.out）读取，
+   这样即使外层超时杀掉进程，已完成的分片结果也不丢。
+3. 携带稳态口径的三个新字段：speed=稳态、min=最慢分片、drop=掉速比。
 """
+import glob
 import json, os, subprocess, sys, time, base64, ssl, urllib.request, urllib.error
 
 def _load_token():
@@ -22,6 +31,9 @@ REPO = "WJS1987/tvbox-auto"
 BRANCH = "main"
 GH = "https://api.github.com"
 HOME = "/data/data/com.termux/files/home"
+
+VOD_TIMEOUT = 3600      # 单轮点播最长等待（秒）；务必 > speed_par.sh 自己的 50 分钟等待上限
+VOD_WORKERS = "3"       # 稳态测量必须低并发：8 路同拉会互相抢带宽，测出来全都偏慢
 
 CTX = ssl.create_default_context()
 OPENER = urllib.request.build_opener(
@@ -75,6 +87,50 @@ def push_file(path, content, msg, retries=3):
             raise
 
 
+def collect_lines(tmpd, rpath):
+    """优先读 speed_par.sh 的分片增量结果（每片测完即落盘），兜底读汇总文件。"""
+    lines = []
+    for fn in sorted(glob.glob(os.path.join(tmpd, "chunk_*.out"))):
+        try:
+            lines += open(fn, encoding="utf-8", errors="ignore").read().splitlines()
+        except Exception:
+            pass
+    if not lines and os.path.exists(rpath):
+        lines = open(rpath, encoding="utf-8", errors="ignore").read().splitlines()
+    return lines
+
+
+def parse_results(lines):
+    """NAME|STEADY|IDS|MIN|DROP  或  NAME|FAIL|reason"""
+    results = {}
+    for line in lines:
+        parts = line.rstrip("\n").split("|")
+        if len(parts) < 2 or not parts[0].startswith("s"):
+            continue
+        name, val = parts[0], parts[1]
+        if val == "FAIL":
+            results[name] = {"ok": False, "speed": 0.0,
+                             "note": parts[2] if len(parts) > 2 else "fail"}
+            continue
+        try:
+            speed = float(val)
+        except ValueError:
+            results[name] = {"ok": False, "speed": 0.0, "note": "parse"}
+            continue
+        ids = parts[2].strip().strip(",") if len(parts) > 2 else ""
+        try:
+            mn = float(parts[3]) if len(parts) > 3 and parts[3] else 0.0
+        except ValueError:
+            mn = 0.0
+        try:
+            dr = float(parts[4]) if len(parts) > 4 and parts[4] else 1.0
+        except ValueError:
+            dr = 1.0
+        results[name] = {"ok": True, "speed": speed, "note": "",
+                         "ids": ids, "min": mn, "drop": dr}
+    return results
+
+
 def main():
     limit = 0
     if "--limit" in sys.argv:
@@ -89,7 +145,7 @@ def main():
         items = items[:limit]
     if not items:
         print("[点播] test_queue.json 为空，跳过")
-        return
+        return 0
 
     print("[点播] 今日名单 %d 条（在册 %d + 新源 %d）" % (
         len(items), queue.get("active_total", 0), queue.get("new_total", 0)))
@@ -105,32 +161,32 @@ def main():
             f.write("%s|%s\n" % (tag, it.get("api") or ""))
 
     rpath = os.path.join(HOME, "queue_result.txt")
-    env = dict(os.environ, SPEED_TMPD=os.path.join(HOME, "speed_parts"))
-    t0 = time.time()
-    p = subprocess.run(["sh", os.path.join(HOME, "speed_par.sh"), qpath, rpath, "8"],
-                       env=env, capture_output=True, timeout=1800)
-    out = (p.stdout or b"").decode("utf-8", "ignore")
-    print(out[-1500:])
-    if p.returncode != 0:
-        print("[点播] speed_par.sh 退出码 %s" % p.returncode)
+    tmpd = os.path.join(HOME, "speed_parts")
+    # 上一轮的汇总文件必须删掉：否则本轮超时被杀时会把旧结果当成新结果推上去
+    try:
+        os.remove(rpath)
+    except OSError:
+        pass
 
-    results = {}
-    if os.path.exists(rpath):
-        for line in open(rpath, encoding="utf-8", errors="ignore"):
-            parts = line.rstrip("\n").split("|")
-            if len(parts) < 2:
-                continue
-            name, val = parts[0], parts[1]
-            if val == "FAIL":
-                results[name] = {"ok": False, "speed": 0.0,
-                                 "note": parts[2] if len(parts) > 2 else "fail"}
-            else:
-                # 第 3 段是首页 20 个 vod_id（内容指纹），用于构建侧识别同一库的多个入口
-                ids = parts[2].strip().strip(",") if len(parts) > 2 else ""
-                try:
-                    results[name] = {"ok": True, "speed": float(val), "note": "", "ids": ids}
-                except ValueError:
-                    results[name] = {"ok": False, "speed": 0.0, "note": "parse"}
+    env = dict(os.environ, SPEED_TMPD=tmpd)
+    t0 = time.time()
+    timed_out = False
+    try:
+        p = subprocess.run(["sh", os.path.join(HOME, "speed_par.sh"),
+                            qpath, rpath, VOD_WORKERS],
+                           env=env, capture_output=True, timeout=VOD_TIMEOUT)
+        out = (p.stdout or b"").decode("utf-8", "ignore")
+        print(out[-1500:])
+        if p.returncode != 0:
+            print("[点播] speed_par.sh 退出码 %s" % p.returncode)
+    except subprocess.TimeoutExpired as e:
+        # 关键兜底：超时不再让整轮结果消失，改为"解析已经测完的部分照常推送"
+        timed_out = True
+        out = (e.stdout or b"").decode("utf-8", "ignore") if e.stdout else ""
+        print(out[-1500:])
+        print("[点播] 超过 %d 秒仍未测完，转用已落盘的分片结果（部分回传）" % VOD_TIMEOUT)
+
+    results = parse_results(collect_lines(tmpd, rpath))
 
     rank, res = [], []
     for tag, it in indexed:
@@ -138,27 +194,48 @@ def main():
         r = results.get(tag) or {"ok": False, "speed": 0.0, "note": "not-tested"}
         res.append({"name": name, "api": api, "ok": r["ok"],
                     "speed": r["speed"], "note": r["note"],
-                    "ids": r.get("ids") or ""})
+                    "ids": r.get("ids") or "", "min": r.get("min") or 0.0,
+                    "drop": r.get("drop") if r.get("drop") is not None else 1.0})
         if r["ok"]:
             rank.append({"name": name, "api": api,
-                         "key": it.get("key") or "", "speed": r["speed"]})
+                         "key": it.get("key") or "", "speed": r["speed"],
+                         "min": r.get("min") or 0.0,
+                         "drop": r.get("drop") if r.get("drop") is not None else 1.0})
 
-    rank.sort(key=lambda x: -x["speed"])
+    # 排序口径：稳态速度（speed 已是稳态值），同速时最慢分片更高的排前面
+    rank.sort(key=lambda x: (-x["speed"], -x.get("min", 0)))
     now = time.strftime("%Y-%m-%dT%H:%M:%S+08:00")
-    rank_txt = json.dumps({"updated": now, "rank": rank}, ensure_ascii=False, indent=1)
-    res_txt = json.dumps({"updated": now, "results": res}, ensure_ascii=False, indent=1)
+    rank_txt = json.dumps({"updated": now, "rank": rank,
+                           "partial": timed_out}, ensure_ascii=False, indent=1)
+    res_txt = json.dumps({"updated": now, "results": res,
+                          "partial": timed_out}, ensure_ascii=False, indent=1)
     open(os.path.join(HOME, "home_speed_rank.json"), "w", encoding="utf-8").write(rank_txt)
     open(os.path.join(HOME, "home_results.json"), "w", encoding="utf-8").write(res_txt)
 
     ok = sum(1 for r in res if r["ok"])
-    print("[点播] 完成：可用 %d / %d，耗时 %.0f 秒" % (ok, len(res), time.time() - t0))
+    print("[点播] 完成：可用 %d / %d，耗时 %.0f 秒%s" % (
+        ok, len(res), time.time() - t0,
+        "（超时部分回传：已测 %d 条）" % len(results) if timed_out else ""))
+    # 掉速诊断：drop < 0.7 的站单独列出来，方便肉眼复核"冲一下后掉速"
+    drops = [r for r in res if r["ok"] and r.get("drop") and r["drop"] < 0.7]
+    if drops:
+        print("[点播] 掉速明显（后半段<70%%前半段）%d 个：%s" % (
+            len(drops), "、".join("%s(%.2f)" % (x["name"], x["drop"]) for x in drops[:10])))
+    slow = [r for r in res if r["ok"] and r.get("min") and r["min"] < 100]
+    if slow:
+        print("[点播] 最慢分片<100KB/s（易卡顿）%d 个：%s" % (
+            len(slow), "、".join("%s(%.0fKB/s)" % (x["name"], x["min"]) for x in slow[:10])))
+
     if dry:
         print("[点播] dry-run，不推送")
-        return
-    push_file("home_speed_rank.json", rank_txt, "home speed %s" % time.strftime("%Y-%m-%d"))
-    push_file("home_results.json", res_txt, "home results %s" % time.strftime("%Y-%m-%d"))
+        return 0
+    push_file("home_speed_rank.json", rank_txt, "home speed %s%s" % (
+        time.strftime("%Y-%m-%d"), " (partial)" if timed_out else ""))
+    push_file("home_results.json", res_txt, "home results %s%s" % (
+        time.strftime("%Y-%m-%d"), " (partial)" if timed_out else ""))
     print("[点播] 已推送 home_speed_rank.json / home_results.json")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

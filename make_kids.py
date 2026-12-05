@@ -19,6 +19,12 @@
   dead（结构不符/已下架）与 unknown（无法判定，如内置爬虫、type3 缺站点定义）→ 不进儿童版；
   suspect（网络抖动/机房被限）仍按分类判断，避免误杀好站；分类抓不到 → 也不进儿童版。
   也就是“无法证明安全的一律不给孩子看”，不再靠站名黑名单逐个补。
+网盘放行（2026-12-05 用户口径：儿童版把网盘全放开）：
+  网盘/DIY 类（csp_* 的网盘搜索、我的网盘、WebDav、Alist、Vod DIY）没有站点分类，
+  按上面的规则会被“分类未知/闸门 unknown”整站剔除。这几类按白名单**整站放行**，
+  不参与成人分类判定（它没有分类可判）。注意代价：网盘搜索站本身就是全网搜索入口，
+  儿童版的内容过滤对它们不生效，这是家长主动选择放开的结果。
+  配置中心（csp_PanConfigGuard）不放：那是设置面板，不是内容源。
 用法: python make_kids.py latest.json kids.json [categories.json] [site_gate.json]
 """
 import json
@@ -45,6 +51,21 @@ ADULT_CAT_WORDS = [
 # 抓不到分类时，只按这些"一听就是成人站"的名字兜底
 ADULT_NAME_WORDS = ["番号", "黑料", "大奶", "杏吧", "黄色仓库", "黄仓", "约炮",
                     "成人", "情色", "三级", "探花", "里番", "无码", "hsck", "hsc"]
+
+# 网盘 / DIY 类站点：无分类可判，按用户口径整站放行进儿童版（B 档全放开）
+PAN_ALLOW = {
+    "csp_UuSs",                # 优汐（网盘搜索）
+    "csp_PanSearch",           # 云盘搜索（外挂 jar）
+    "csp_SoAiQuanPanGuard",    # 全盘 综合
+    "csp_SoAiPanSooGuard",     # 九七 综合
+    "csp_AiPan1MeGuard",       # 盘迷 4K
+    "csp_AiNewZhiNan4KGuard",  # 原盘 4K
+    "csp_FakeAi115ShareGuard", # 115 分享
+    "csp_MyPanGuard",          # 我的 网盘
+    "csp_WebDAVGuard",         # WebDav DIY
+    "csp_AListGuard",          # Alist DIY
+    "csp_DiyVodGuard",         # Vod DIY
+}
 
 
 def is_adult_cat(c: str) -> bool:
@@ -91,12 +112,17 @@ def main() -> int:
     kept, dropped, trimmed = [], [], []
     for s in latest.get("sites") or []:
         api = s.get("api") or ""
+        # 主版已隐藏的站，儿童版一律不进（同源同步这条不受网盘放行影响）
+        if s.get("hide"):
+            dropped.append((s.get("name"), "主版已隐藏(hide=1)"))
+            continue
+        # 网盘 / DIY 类：无分类可判，白名单整站放行（先于闸门判定，否则会被 unknown 挡掉）
+        if api in PAN_ALLOW:
+            kept.append(s)
+            continue
         g = (gatemap.get(api) or {}).get("verdict") or "unknown"
         if g in ("dead", "unknown"):
             dropped.append((s.get("name"), f"闸门:{g} {(gatemap.get(api) or {}).get('reason','')}"))
-            continue
-        if s.get("hide"):
-            dropped.append((s.get("name"), "主版已隐藏(hide=1)"))
             continue
         info = catmap.get(api) or {}
         # 判定成人比例用接口全量分类；输出一律用主版已标准化的 categories

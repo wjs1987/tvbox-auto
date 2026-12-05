@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-05T01:35:09+08:00",
+ "updated": "2026-12-05T02:16:54+08:00",
  "groups": [
-  {
-   "kept": "360 采集",
-   "members": [
-    "360 采集",
-    "360资源"
-   ]
-  },
-  {
-   "kept": "红牛资源",
-   "members": [
-    "红牛资源",
-    "索尼资源"
-   ]
-  },
   {
    "kept": "鸡坤 采集",
    "members": [
@@ -23,111 +9,25 @@
    ]
   },
   {
-   "kept": "魔都 动漫",
+   "kept": "iqiyizy",
    "members": [
-    "魔都 动漫",
-    "魔都资源"
-   ]
-  },
-  {
-   "kept": "天涯资源",
-   "members": [
-    "天涯资源",
-    "影视 天涯",
-    "天涯API"
-   ]
-  },
-  {
-   "kept": "影视 非凡[直连]",
-   "members": [
-    "影视 非凡[直连]",
-    "非凡影视"
-   ]
-  },
-  {
-   "kept": "暴风资源2",
-   "members": [
-    "暴风资源2",
-    "暴风影视"
-   ]
-  },
-  {
-   "kept": "U酷资源",
-   "members": [
-    "U酷资源",
-    "樱花资源",
-    "U酷影视"
+    "iqiyizy",
+    "爱奇艺资源站采集接口"
    ]
   }
  ],
  "hidden": [
   {
-   "name": "360资源",
-   "api": "https://360zy.com/api.php/provide/vod/?ac=list",
-   "kept": "360 采集",
-   "speed": 0.1,
-   "kept_speed": 4037.1
-  },
-  {
-   "name": "索尼资源",
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list",
-   "kept": "红牛资源",
-   "speed": 24.0,
-   "kept_speed": 623.1
-  },
-  {
    "name": "爱坤联盟资源网采集接口",
    "api": "https://www.jkunzyapi.com/api.php/provide/vod/at/xml/",
    "kept": "鸡坤 采集",
    "speed": 0.0,
-   "kept_speed": 485.2
+   "kept_speed": 529.3
   },
   {
-   "name": "魔都资源",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-   "kept": "魔都 动漫",
-   "speed": 0.5,
-   "kept_speed": 280.4
-  },
-  {
-   "name": "影视 天涯",
-   "api": "http://tyyszy.com/api.php/provide/vod",
-   "kept": "天涯资源",
-   "speed": 115.0,
-   "kept_speed": 116.8
-  },
-  {
-   "name": "天涯API",
-   "api": "https://tyyszyapi.com/api.php/provide/vod",
-   "kept": "天涯资源",
-   "speed": 113.4,
-   "kept_speed": 116.8
-  },
-  {
-   "name": "非凡影视",
-   "api": "http://ffzy5.tv/api.php/provide/vod/?ac=list",
-   "kept": "影视 非凡[直连]",
-   "speed": 0.5,
-   "kept_speed": 1.7
-  },
-  {
-   "name": "暴风影视",
-   "api": "http://by.bfzyapi.com/api.php/provide/vod/at/xml",
-   "kept": "暴风资源2",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "樱花资源",
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
-   "kept": "U酷资源",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "U酷影视",
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
-   "kept": "U酷资源",
+   "name": "爱奇艺资源站采集接口",
+   "api": "https://www.iqiyizyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "iqiyizy",
    "speed": 0.0,
    "kept_speed": 0.0
   }

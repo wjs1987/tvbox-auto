@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T02:23:58+08:00",
- "active_total": 49,
+ "updated": "2026-12-05T02:27:31+08:00",
+ "active_total": 48,
  "new_total": 20,
  "items": [
   {
@@ -226,22 +226,16 @@
    "key": "src575"
   },
   {
-   "name": "[298ms|5] 非凡影视",
-   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
-   "kind": "active",
-   "key": "src561"
-  },
-  {
    "name": "影视 | 非凡[直连]",
    "api": "http://ffzy.tv/api.php/provide/vod/",
    "kind": "active",
    "key": "src229"
   },
   {
-   "name": "[506ms|123] 非凡影视",
+   "name": "[318ms|我的] 非凡资源2",
    "api": "https://ffzy5.tv/api.php/provide/vod/",
    "kind": "active",
-   "key": "src583"
+   "key": "src570"
   },
   {
    "name": "🕹️淘片┃采集",
@@ -274,10 +268,10 @@
    "key": "src519"
   },
   {
-   "name": "[506ms|123] 360资源",
+   "name": "[106ms|荐片] 🦚360┃采集",
    "api": "https://360zy.com/api.php/provide/vod/",
    "kind": "active",
-   "key": "src490"
+   "key": "src491"
   },
   {
    "name": "360资源站采集接口",
@@ -302,6 +296,12 @@
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "kind": "new",
    "key": "src28"
+  },
+  {
+   "name": "[298ms|5] 非凡影视",
+   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
+   "kind": "new",
+   "key": "src561"
   },
   {
    "name": "[79ms|apple] 🔞大地av",
@@ -410,12 +410,6 @@
    "api": "http://bf.xoxowin86cisyap.com/api.php/provide/vod",
    "kind": "new",
    "key": "src567"
-  },
-  {
-   "name": "[298ms|5] 暴风影视",
-   "api": "http://by.bfzyapi.com/api.php/provide/vod/at/xml",
-   "kind": "new",
-   "key": "src562"
   }
  ]
 }

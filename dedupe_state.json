@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-05T14:30:18+08:00",
+ "updated": "2026-12-05T15:00:46+08:00",
  "groups": [
   {
-   "kept": "红牛资源",
+   "kept": "360资源",
    "members": [
-    "红牛资源",
-    "索尼资源"
+    "360资源",
+    "360 采集"
    ]
   },
   {
-   "kept": "非凡资源",
+   "kept": "索尼资源",
    "members": [
-    "非凡资源",
+    "索尼资源",
+    "红牛资源"
+   ]
+  },
+  {
+   "kept": "非凡资源2",
+   "members": [
     "非凡资源2",
+    "非凡资源",
     "影视 非凡[直连]"
+   ]
+  },
+  {
+   "kept": "天涯资源",
+   "members": [
+    "天涯资源",
+    "天涯API"
    ]
   },
   {
@@ -22,50 +36,50 @@
     "魔都资源",
     "魔都 动漫"
    ]
-  },
-  {
-   "kept": "360zy",
-   "members": [
-    "360zy",
-    "360 采集"
-   ]
   }
  ],
  "hidden": [
   {
-   "name": "索尼资源",
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list",
-   "kept": "红牛资源",
-   "speed": 987.0,
-   "kept_speed": 1215.1
+   "name": "360 采集",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "kept": "360资源",
+   "speed": 252.5,
+   "kept_speed": 621.6
   },
   {
-   "name": "非凡资源2",
-   "api": "http://ffzy5.tv/api.php/provide/vod",
-   "kept": "非凡资源",
-   "speed": 888.6,
-   "kept_speed": 1074.4
+   "name": "红牛资源",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
+   "kept": "索尼资源",
+   "speed": 218.5,
+   "kept_speed": 259.4
+  },
+  {
+   "name": "非凡资源",
+   "api": "http://api.ffzyapi.com/api.php/provide/vod/?ac=list",
+   "kept": "非凡资源2",
+   "speed": 430.8,
+   "kept_speed": 584.1
   },
   {
    "name": "影视 非凡[直连]",
    "api": "http://ffzy.tv/api.php/provide/vod/",
-   "kept": "非凡资源",
-   "speed": 860.4,
-   "kept_speed": 1074.4
+   "kept": "非凡资源2",
+   "speed": 394.2,
+   "kept_speed": 584.1
+  },
+  {
+   "name": "天涯API",
+   "api": "https://tyyszyapi.com/api.php/provide/vod",
+   "kept": "天涯资源",
+   "speed": 133.8,
+   "kept_speed": 354.2
   },
   {
    "name": "魔都 动漫",
    "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
    "kept": "魔都资源",
-   "speed": 501.5,
-   "kept_speed": 505.1
-  },
-  {
-   "name": "360 采集",
-   "api": "https://360zy.com/api.php/seaxml/vod/at/xml/",
-   "kept": "360zy",
-   "speed": 0.0,
-   "kept_speed": 0.0
+   "speed": 174.4,
+   "kept_speed": 181.4
   }
  ]
 }

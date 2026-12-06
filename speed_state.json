@@ -2,7 +2,6 @@
  "updated": "2026-12-05T22:58:15+08:00",
  "hidden": [
   "360zy.com/api.php/provide/vod/from/360zy/at/xml",
-  "360zy.com/api.php/seaxml/vod",
   "360zyzz.com/api.php/provide/vod/at/xml",
   "aosikazy.com/api.php/provide/vod/at/xml",
   "api.apibdzy.com/api.php/provide/vod/at/xml",
@@ -33,7 +32,8 @@
  ],
  "seen": {
   "cdn.dzzyapi.com/api.php/provide/vod/at/xml": "2026-12-03",
-  "subocj.com/api.php/provide/vod/at/xml": "2026-12-06"
+  "subocj.com/api.php/provide/vod/at/xml": "2026-12-06",
+  "360zy.com/api.php/provide/vod/at/xml": "2026-12-06"
  },
  "ok": {
   "360zyzz.com/api.php/provide/vod": {
@@ -216,10 +216,6 @@
    "speed": 2280.2,
    "date": "2026-12-05"
   },
-  "360zy.com/api.php/seaxml/vod": {
-   "speed": 252.5,
-   "date": "2026-12-05"
-  },
   "hsckzy.vip/api.php/provide/vod": {
    "speed": 184.1,
    "date": "2026-12-05"
@@ -230,6 +226,10 @@
   },
   "iqiyizyapi.com/api.php/provide/vod/at/xml": {
    "speed": 1104.4,
+   "date": "2026-12-05"
+  },
+  "api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml": {
+   "speed": 276.5,
    "date": "2026-12-05"
   }
  },
@@ -249,7 +249,6 @@
   "ffzy.tv/api.php/provide/vod": "掉速(稳态394 最慢84KB/s)",
   "aosikazy.com/api.php/provide/vod/at/xml": "掉速(稳态287 最慢52KB/s)",
   "tyyszyapi.com/api.php/provide/vod/at/xml": "掉速(稳态272 最慢44KB/s)",
-  "360zy.com/api.php/seaxml/vod": "掉速(稳态252 最慢7KB/s)",
   "www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8": "掉速(稳态218 最慢92KB/s)",
   "360zyzz.com/api.php/provide/vod/at/xml": "播放失败(noseg)",
   "api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml": "播放失败(noplay)",

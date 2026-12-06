@@ -32,6 +32,8 @@ from pathlib import Path
 SPEED_MIN = 200.0         # KB/s；稳态下限（2026-12-03 由 80 上调，12-05 改为稳态口径）
 DROP_WEAK = 0.7            # 掉速比下限：后段/前段 < 0.7 = 越播越慢，同档内降一级
 MIN_SEG = 100.0           # KB/s；最慢分片下限。低于这个值说明"冲一下后会掉到卡顿"
+MIN_BR = 100.0             # KB/s；估算码率下限（约 0.8 Mbps）。低于它的源"很顺但很糊"，
+                           # 不能排第一（余量高只说明跑得动，不说明画质能看）。码率 = min / mgn 反推。
 MIN_MARGIN = 1.3           # 码率余量下限：实测速率/片源码率 < 1.3 视为"余量不足"，同档内降一级。
                            # < 1.0 表示下载比播放还慢，必然卡 → 直接隐藏（可恢复）。
                            # 直播侧早就有这个判据（kb/br），点播侧 2026-12-06 补上。
@@ -320,6 +322,12 @@ def main():
             continue
 
         d = results.get(c)
+        if d is None:
+            # 配置里的 api 会被 fix_xml 改写成 /at/xml/，而实测记录还是原始写法，
+            # 只做一级匹配会让这些站永远对不上实测（玉兔 api 就是这种，长期匹配不到→走兜底）。
+            c2 = strip_at(c)
+            if c2 != c:
+                d = results.get(c2)
         # 1) 今天实测过
         if d is not None and not fresh:
             # 数据过期：通过的记成历史（带原始日期），失败的不新判，交给历史/宽限逻辑
@@ -349,12 +357,19 @@ def main():
                 held.append((3, i, s))
                 continue
             if d["ok"] and sp >= SPEED_MIN:
-                # 排序口径（2026-12-06 定稿）：min（最差分片速率）降序；
-                # 掉速比 <0.7 或 余量 <1.3 同档内降一级；speed 只做同档并列时的次序。
+                # 排序口径（2026-12-06 修订二）：主键 = mgn（码率余量，最差那一片的"能播时长/下载耗时"）。
+                # 理由：min 是绝对速度，不知道站源码率，4K 源 200KB/s 必卡、720p 源 200KB/s 就够；
+                # 余量是同尺度的"喂不喂得饱"，跨站可比。min 降为次键（余量相同看绝对速度）。
+                # 无 mgn 的老数据（v3.9.5 之前）排在有 mgn 的之后，等跑一轮自然补齐。
                 _mn = float(mn or sp)
                 _dr = float(d.get("drop") or 1.0)
-                _weak = 1 if (_dr < DROP_WEAK or (0 < mg < MIN_MARGIN)) else 0
-                fast.append((0, _weak, -_mn, -sp, i, s))
+                _br = (_mn / mg) if mg > 0 else 0.0        # 估算码率（KB/s）
+                _lowbr = _br > 0 and _br < MIN_BR
+                _weak = 1 if (_dr < DROP_WEAK or (0 < mg < MIN_MARGIN) or _lowbr) else 0
+                if mg > 0:
+                    fast.append((0, _weak, 0, -mg, -_mn, -sp, i, s))
+                else:
+                    fast.append((0, _weak, 1, 0.0, -_mn, -sp, i, s))
                 okhist[c] = {"speed": sp, "min": float(mn or sp), "drop": _dr, "mgn": mg, "date": today}
                 if s.get("hide") == 1 and c in mine and c not in probed_dead:
                     s.pop("hide", None)
@@ -384,7 +399,7 @@ def main():
         if d is None and fsp is not None:
             if fsp >= SPEED_MIN:
                 _fm = float(fam_min.get(fam) or fsp)
-                fast.append((0, 0, -_fm, -float(fsp), i, s))
+                fast.append((0, 0, 1, 0.0, -_fm, -float(fsp), i, s))
                 okhist[c] = {"speed": float(fsp), "min": _fm, "drop": 1.0, "date": today}
                 if s.get("hide") == 1 and c in mine and c not in probed_dead:
                     s.pop("hide", None)
@@ -409,8 +424,12 @@ def main():
             _hm = float(h.get("min") or 0) or _h
             _hd = float(h.get("drop") or 1.0)
             _hg = float(h.get("mgn") or 0)
-            _weak = 1 if (_hd < DROP_WEAK or (0 < _hg < MIN_MARGIN)) else 0
-            fast.append((0, _weak, -_hm, -_h, i, s))
+            _hbr = (_hm / _hg) if _hg > 0 else 0.0
+            _weak = 1 if (_hd < DROP_WEAK or (0 < _hg < MIN_MARGIN) or (0 < _hbr < MIN_BR)) else 0
+            if _hg > 0:
+                fast.append((0, _weak, 0, -_hg, -_hm, -_h, i, s))
+            else:
+                fast.append((0, _weak, 1, 0.0, -_hm, -_h, i, s))
             expired.append((name, h.get("date")))
             continue
 
@@ -431,8 +450,9 @@ def main():
         reason[c] = "未测到"
         held.append((3, i, s))
 
-    fast.sort(key=lambda x: (x[0], x[1], x[2], x[3], x[4]))
-    cfg["sites"] = [x[5] for x in fast] + [x[2] for x in grace] + [x[2] for x in feature] + [x[2] for x in held]
+
+    fast.sort(key=lambda x: (x[0], x[1], x[2], x[3], x[4], x[5], x[6]))
+    cfg["sites"] = [x[7] for x in fast] + [x[2] for x in grace] + [x[2] for x in feature] + [x[2] for x in held]
 
     alive = {canon(s.get("api")) for s in cfg["sites"] if str(s.get("api") or "").lower().startswith("http")}
     state["hidden"] = sorted(mine & alive)
@@ -444,10 +464,10 @@ def main():
     cfg_path.write_text(json.dumps(cfg, ensure_ascii=False, indent=2), encoding="utf-8")
 
     vis = [s for s in cfg["sites"] if s.get("hide") != 1]
-    measured = len([x for x in fast if x[0] == 0])
-    hist = len([x for x in fast if x[0] == 1])
-    print("[速度] 下限 %.0fKB/s | 今日实测放行 %d | 有效期内放行 %d | 新源宽限 %d | 功能源 %d | 今日隐藏 %d | 可见 %d"
-          % (SPEED_MIN, measured, hist, len(grace), len(feature), len(hidden_new), len(vis)))
+    has_m = len([x for x in fast if x[2] == 0])
+    no_m = len([x for x in fast if x[2] == 1])
+    print("[速度] 下限 %.0fKB/s | 通过 %d（有余量数据 %d / 无 %d）| 新源宽限 %d | 功能源 %d | 今日隐藏 %d | 可见 %d"
+          % (SPEED_MIN, len(fast), has_m, no_m, len(grace), len(feature), len(hidden_new), len(vis)))
     for n in hidden_new:
         print("  [隐藏]", n)
     for n in recovered:

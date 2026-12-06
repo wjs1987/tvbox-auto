@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T04:35:05+08:00",
+ "updated": "2026-12-06T04:48:12+08:00",
  "groups": [
   {
-   "kept": "非凡资源2",
+   "kept": "非凡影视",
    "members": [
-    "非凡资源2",
+    "非凡影视",
     "非凡资源",
-    "非凡影视"
+    "影视 非凡[直连]"
    ]
   },
   {
@@ -31,13 +31,6 @@
    ]
   },
   {
-   "kept": "360资源",
-   "members": [
-    "360资源",
-    "360 采集"
-   ]
-  },
-  {
    "kept": "魔都资源",
    "members": [
     "魔都资源",
@@ -58,15 +51,15 @@
   {
    "name": "非凡资源",
    "api": "http://api.ffzyapi.com/api.php/provide/vod/?ac=list",
-   "kept": "非凡资源2",
+   "kept": "非凡影视",
    "speed": 430.8,
    "kept_speed": 584.1
   },
   {
-   "name": "非凡影视",
-   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
-   "kept": "非凡资源2",
-   "speed": 276.5,
+   "name": "影视 非凡[直连]",
+   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "kept": "非凡影视",
+   "speed": 394.2,
    "kept_speed": 584.1
   },
   {
@@ -89,13 +82,6 @@
    "kept": "155资源站采集接口",
    "speed": 258.2,
    "kept_speed": 277.4
-  },
-  {
-   "name": "360 采集",
-   "api": "https://360zy.com/api.php/seaxml/vod/",
-   "kept": "360资源",
-   "speed": 252.5,
-   "kept_speed": 621.6
   },
   {
    "name": "魔都动漫资源采集网采集接口",

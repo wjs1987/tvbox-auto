@@ -9,7 +9,7 @@
 
 没有 live_speed.json 时直接跳过，不影响正常构建。
 """
-import json, sys
+import json, sys, time
 from pathlib import Path
 
 LIVE = Path(sys.argv[1] if len(sys.argv) > 1 else "live.txt")
@@ -39,6 +39,7 @@ def main():
     tested_ch = 0
     removed = 0
     kept_ok = 0
+    hidden = []   # (组, 频道, 原因, 地址)
 
     for ln in lines:
         s = ln.rstrip("\r")
@@ -63,22 +64,31 @@ def main():
             continue
         recs = {r["url"]: r for r in chrec}
 
-        ok = [u for u in members if recs.get(u, {}).get("ok")]
+        # 活性分层：rec=整段录像/回看（ENDLIST/超长窗口），dead=拉不到，live=真直播。
+        # 录像线即使测速很快也不算可用 —— 它就是"视频回放冒充直播"，能快进正是不直播的证据。
+        rec = [u for u in members if recs.get(u, {}).get("liv") == "rec"]
+        ok = [u for u in members
+              if recs.get(u, {}).get("ok") and recs[u].get("liv", "live") != "rec"]
         unknown = [u for u in members if u not in recs]
         fail = [u for u in members if u in recs and not recs[u].get("ok")]
 
-        def _rank(u):
-            kb = float(recs[u].get("kb") or 0)
-            br = float(recs[u].get("br") or 0)
-            weak = 1 if (br > 0 and kb < br * MIN_MARGIN) else 0
-            return (weak, -kb)
-        ok.sort(key=_rank)
+        ok.sort(key=lambda u: -float(recs[u].get("kb") or 0))
+        # 排序口径：真直播且够快 → 未测的新备线 → （无通线时才用到）其余原有线+录像。
+        # 录像/回看永远垫底、不占"默认播放"的第一条：它就是"能快进的整段视频冒充直播"，
+        # 排第一时用户点进去必然是几小时前的老节目。但也不删，避免整台消失。
+        dead = [u for u in fail if recs[u].get("liv", "dead") != "rec"]
         if ok or unknown:
-            new_members = (ok + unknown)[:MAX_LINES]
-            dropped = len(fail)
+            new_members = (ok + unknown + rec)[:MAX_LINES]
         else:
-            new_members = members[:MAX_LINES]
-            dropped = 0
+            new_members = (dead + rec)[:MAX_LINES] if (dead or rec) else members[:MAX_LINES]
+        dropped = max(0, len(members) - len(new_members))
+
+        for u in rec:
+            if u not in new_members:
+                hidden.append((group, name, "rec%ds" % int(recs[u].get("dr") or 0), u))
+        for u in fail:
+            if u not in new_members:
+                hidden.append((group, name, recs[u].get("liv", "dead"), u))
 
         removed += dropped
         kept_ok += len(ok[:MAX_LINES])
@@ -86,9 +96,22 @@ def main():
         out.append(name + "," + "#".join(new_members))
 
     LIVE.write_text("\n".join(out) + "\n", encoding="utf-8")
+
+    # 隐藏清单落盘：只从 live.txt 移出、不删除，随时可以手工粘回对应频道行
+    hp = LIVE.with_name("live_hidden.txt")
+    hlines = ["# 直播隐藏线路（可恢复）：从 live.txt 移出的线路，按频道记录",
+              "# 恢复：把地址粘回 live.txt 里同名频道那一行的 # 分隔列表中即可",
+              "# 生成 %s" % time.strftime("%Y-%m-%d %H:%M:%S")]
+    for g, n, why, u in hidden:
+        hlines.append("[%s] %s  %s  %s" % (g, n, why, u))
+    hp.write_text("\n".join(hlines) + "\n", encoding="utf-8")
+
     data["channels"] = chans
-    print("[直播排序] 频道 %d 个参与排序，剔除实测失败线路 %d 条，保留可用线路 %d 条"
-          % (tested_ch, removed, kept_ok))
+    print("[直播排序] 频道 %d 个参与排序，隐藏线路 %d 条（录像 %d / 不可用 %d），保留可用线路 %d 条"
+          % (tested_ch, len(hidden),
+             sum(1 for x in hidden if x[2].startswith("rec")),
+             sum(1 for x in hidden if not x[2].startswith("rec")),
+             kept_ok))
     return 0
 
 

@@ -52,6 +52,14 @@ SEG_TIME = 8                  # 单片最长下载秒数
 MIN_MARGIN = 1.3              # 吞吐至少要是码率的 1.3 倍，否则播放器会缓冲
 MAX_LINES = 4
 
+# ---- 活性判据（L 层）：只看播放列表元数据，不额外请求、不下载分片 ----
+# 目的：把"录像/回看冒充直播"和"死链/跳转盘"从直播线路里挑出来，排序时压到最后并隐藏。
+# 依据：真直播的 HLS 是滑动窗口（一般 3~10 片、窗口 ≤ 90 秒，永远没有 ENDLIST）；
+#      整段点播文件必然是 ENDLIST 或 PLAYLIST-TYPE:VOD，且能看到几十分钟的总时长。
+#      签名跳转盘（每次 302 回自己、换新 token）会撞到重定向上限，正常播放器拿不到稳定列表。
+VOD_DUR_LIMIT = 600           # 播放列表可见总时长超过这个秒数 -> 按整段录像处理
+REDIR_LIMIT = 5               # 重定向次数达这个数 -> 按跳转盘/死链处理
+
 DRY = "--dry-run" in sys.argv
 FULL = "--full" in sys.argv
 LIMIT = 0
@@ -138,6 +146,67 @@ def curl_text(url, timeout):
     return curl_fetch(url, timeout)[0]
 
 
+def curl_pl(url, timeout):
+    """拉播放列表，额外带回 http_code 与重定向次数（活性判定要用）。
+    返回 (正文, 最终地址, http_code, 重定向次数)。"""
+    try:
+        p = subprocess.run(["curl", "-s", "-L", "-A", UA,
+                            "--max-time", str(timeout),
+                            "--connect-timeout", "5",
+                            "--max-redirs", str(REDIR_LIMIT),
+                            "-w", "\n__C__%{http_code}__R__%{num_redirects}__E__%{url_effective}", url],
+                           capture_output=True, timeout=timeout + 5)
+        raw = p.stdout.decode("utf-8", "ignore")
+        body, code, redir, eff = raw, "000", 0, url
+        if "\n__C__" in raw:
+            body, tail = raw.rsplit("\n__C__", 1)
+            tail = tail.strip()
+            code = tail[:3] if len(tail) >= 3 else "000"
+            m = re.search(r"__R__(\d+)", tail)
+            redir = int(m.group(1)) if m else 0
+            m2 = re.search(r"__E__(.*)$", tail, re.S)
+            eff = (m2.group(1).strip() if m2 else url) or url
+        return body, eff, code, redir
+    except Exception:
+        return "", url, "000", 0
+
+
+def pl_meta(txt, code="000", redir=0):
+    """播放列表元数据：ns=片段数，dr=可见总时长(秒)，el=有 ENDLIST，vd=声明为点播。"""
+    t = txt or ""
+    durs = []
+    for m in re.findall(r"#EXTINF:\s*([\d.]+)", t):
+        try:
+            durs.append(float(m))
+        except Exception:
+            pass
+    return {"code": code, "redir": redir, "ns": len(durs),
+            "dr": round(sum(durs), 1),
+            "el": "EXT-X-ENDLIST" in t,
+            "vd": "PLAYLIST-TYPE:VOD" in t}
+
+
+def liv_of(meta):
+    """给一条线路打活性标签：
+      live = 真直播（滑动窗口、无 ENDLIST）
+      rec  = 整段录像/回看（ENDLIST、或声明 VOD、或可见时长 > VOD_DUR_LIMIT）
+      dead = 拉不到列表（非 2xx / 连不上 / 撞重定向上限 / 解析不出片段）
+    """
+    if not meta:
+        return "live"
+    if not str(meta.get("code", "000")).startswith("2"):
+        return "dead"
+    if meta.get("redir", 0) >= REDIR_LIMIT:
+        return "dead"
+    if meta.get("el") or meta.get("vd"):
+        return "rec"
+    if meta.get("dr", 0) > VOD_DUR_LIMIT:
+        return "rec"
+    if meta.get("ns", 0) == 0:
+        return "dead"
+    return "live"
+
+
 def curl_speed(url, timeout):
     """返回 (http_code, 传输速率KB/s, 下载字节数, 总耗时)。
     速率按"去掉首字节等待"的传输段计算，否则短分片会被 DNS/握手延迟拖成假低速。"""
@@ -159,11 +228,13 @@ def curl_speed(url, timeout):
 
 
 def parse_segs(url):
-    """返回 [(片时长秒, 绝对分片地址)]；变体列表自动挑码率最高那条再下钻。"""
-    txt, eff = curl_fetch(url, PL_TIMEOUT)
+    """返回 ([(片时长秒, 绝对分片地址)], meta)。
+    变体列表自动挑码率最高那条再下钻；meta 供活性判定（不额外发请求）。"""
+    txt, eff, code, redir = curl_pl(url, PL_TIMEOUT)
+    meta = pl_meta(txt, code, redir)
     for _ in range(3):
         if not txt:
-            return []
+            return [], meta
         if "EXT-X-STREAM-INF" in txt:
             lines = txt.splitlines()
             best = None
@@ -174,8 +245,9 @@ def parse_segs(url):
                     if best is None or bw > best[0]:
                         best = (bw, lines[i + 1].strip())
             if not best:
-                return []
-            txt, eff = curl_fetch(urllib.parse.urljoin(eff, best[1]), PL_TIMEOUT)
+                return [], meta
+            txt, eff, code, redir = curl_pl(urllib.parse.urljoin(eff, best[1]), PL_TIMEOUT)
+            meta = pl_meta(txt, code, redir)
             continue
         out, dur = [], 0.0
         for l in txt.splitlines():
@@ -191,8 +263,8 @@ def parse_segs(url):
                 if dur > 0:
                     out.append((dur, urllib.parse.urljoin(eff, s)))
                 dur = 0.0
-        return out
-    return []
+        return out, meta
+    return [], meta
 
 
 def test_one(url):
@@ -200,10 +272,17 @@ def test_one(url):
     if not re.match(r"(?i)^https?://", url):
         return {"url": url, "kb": 0.0, "ok": False, "note": "badurl"}
 
+    meta = {}
     if ".m3u8" in url.lower():
-        segs = parse_segs(url)
+        segs, meta = parse_segs(url)
+        liv = liv_of(meta)
+        # 整段录像/回看：不测速（省流量），直接标记返回；排序时会被压到最后并隐藏
+        if liv == "rec":
+            return {"url": url, "kb": 0.0, "ok": False, "note": "rec(%ds)" % meta.get("dr", 0),
+                    "liv": "rec", "dr": meta.get("dr", 0), "ns": meta.get("ns", 0)}
         pick = segs[-LIVE_SEGS:] if segs else [(0.0, url)]   # 列表解析失败 -> 降级测原地址
     else:
+        liv = "live"
         pick = [(0.0, url)]
 
     vals, brs, stalls, last_size = [], [], [], 0
@@ -221,7 +300,9 @@ def test_one(url):
                 stalls.append(1 if kbps < br * MIN_MARGIN else 0)
 
     if not vals:
-        return {"url": url, "kb": 0.0, "ok": False, "note": "fail"}
+        return {"url": url, "kb": 0.0, "ok": False,
+                "note": "fail" if liv == "live" else liv,
+                "liv": liv, "dr": meta.get("dr", 0), "ns": meta.get("ns", 0)}
 
     kb = min(vals)                                     # 最差一片 = 卡顿时刻的真实速度
     br = round(sorted(brs)[len(brs) // 2], 1) if brs else 0.0
@@ -237,7 +318,8 @@ def test_one(url):
     elif kb < 60:
         note = "low"
     return {"url": url, "kb": kb, "ok": ok, "note": note,
-            "br": br, "st": st, "mn": round(min(vals), 1)}
+            "br": br, "st": st, "mn": round(min(vals), 1),
+            "liv": liv, "dr": meta.get("dr", 0), "ns": meta.get("ns", 0)}
 
 
 def main():
@@ -319,7 +401,8 @@ def main():
         data["channels"][n] = [{"url": x["url"], "kb": x["kb"], "ok": x["ok"],
                                "note": x["note"], "g": g, "t": today,
                                "br": x.get("br", 0.0), "st": x.get("st", 0.0),
-                               "mn": x.get("mn", 0.0)}
+                               "mn": x.get("mn", 0.0), "liv": x.get("liv", "live"),
+                               "dr": x.get("dr", 0), "ns": x.get("ns", 0)}
                                for x in rs[:MAX_LINES + 2]]
 
     # 非本次测试组的老数据沿用（最长 10 天），避免每周只测一次后排序隔天就失效
@@ -353,6 +436,9 @@ def main():
                     tag += " STALL %.2f" % x["st"]
             else:
                 tag = "FAIL %-6s" % x["note"]
+            lv = x.get("liv")
+            if lv and lv != "live":
+                tag = "%s[%s]" % (tag, "录像%ds" % x.get("dr", 0) if lv == "rec" else lv)
             txt.append("    %s  %s" % (tag, x["url"][:110]))
     open("live_speed.txt", "w", encoding="utf-8").write("\n".join(txt) + "\n")
 

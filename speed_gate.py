@@ -223,8 +223,15 @@ def main():
         except Exception:
             raw = [{"api": a, "speed": sp} for a, sp in rank.items()]
         raw = [x for x in raw if (x.get("speed") or 0) > 0]
-        raw.sort(key=lambda x: -(x.get("speed") or 0))
-        lock_set, used = set(), set()
+        # 锁定名额与排序一律"最慢片优先"，与正常/历史档口径一致：
+        # 以前这里按 speed 均值排，停摆两天后 360资源ZZ 这类"均值虚高、最慢片很慢"的会回升（2026-12-06 统一）。
+        def _mk(x):
+            h = float(x.get("speed") or 0)
+            m = float(x.get("min") or 0) or h
+            d = float(x.get("drop") or 1.0)
+            return (0 if d >= DROP_WEAK else 1, -m, -h)
+        raw.sort(key=_mk)
+        lock_set, lock_min, used = set(), {}, set()
         for x in raw:
             if len(lock_set) >= LOCK_TOP_N:
                 break
@@ -247,6 +254,7 @@ def main():
                             break
             if hit:
                 lock_set.add(hit)
+                lock_min[hit] = (float(x.get("min") or 0) or float(x.get("speed") or 0))
                 used.add(hit)
         for i, s in enumerate(cfg.get("sites") or []):
             api = str(s.get("api") or "").strip()
@@ -260,7 +268,7 @@ def main():
                 continue
             s.pop("hide", None)
             if c in lock_set:
-                locked.append((-float(rank.get(c) or 0), i, s))
+                locked.append((-lock_min.get(c, float(rank.get(c) or 0)), i, s))
             else:
                 tail.append((0 if cdn(c) >= 0 else 1, -cdn(c), i, s))
         locked.sort(key=lambda x: (x[0], x[1]))
@@ -273,7 +281,7 @@ def main():
         state_path.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
         cfg_path.write_text(json.dumps(cfg, ensure_ascii=False, indent=2), encoding="utf-8")
         vis = [x for x in cfg["sites"] if x.get("hide") != 1]
-        print("[速度] 手机已 %d 天未回传（最后 %s）→ 兜底名单：锁手机前 %d 名（实际 %d）+ 构建机排序 %d + 功能源 %d，判死 %d，可见 %d"
+        print("[速度] 设备已 %d 天未回传（最后 %s）→ 兜底名单：锁上次实测前 %d 名（实际 %d，按最慢片）+ 构建机排序 %d + 功能源 %d，判死 %d，可见 %d"
               % (days_since(mdate), mdate, LOCK_TOP_N, len(locked), len(tail), len(feat), len(dead), len(vis)))
         for n in dead[:8]:
             print("  [兜底判死]", n)

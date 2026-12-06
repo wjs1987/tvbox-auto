@@ -38,9 +38,13 @@ LATEST = Path("latest.json")
 EXCLUDED_CAP = 1000
 
 # 每天给手机的名额：在册站点（当前配置里）全测 + 新源若干
-ACTIVE_PER_DAY = 20   # 只测"头部 20"（按上次家宽速度从快到慢）。原先 90=全量，魔屏一次要跑 11 分钟。
-NEW_PER_DAY = 15      # 新搜出来的源
-ROT_PER_DAY = 5       # 轮换复测：从第 21 名往后按天轮着选 5 个。
+ACTIVE_PER_DAY = 20   # 只测"头部 20"（按上次家宽实测从快到慢）。其余名额给新源/轮换。
+NEW_PER_DAY = 3       # 新搜出来的源（每天消化 3 个积压；清空后名额自动让给轮换）
+ROT_PER_DAY = 2       # 轮换复测：从第 21 名往后按天轮着选。
+# 每天总量 = 25 条：20 头部 + 3 新源 + 2 轮换（新源不足时名额自动让给轮换）。
+# 在册可测 49 + 新源待测 ~60 = 109 个源，≈20 天跑完一遍（用户要求"半个月到一个月"即可）。
+# 有效期 KEEP_OK_DAYS 放到 25 天，覆盖轮转周期，避免还没轮到就被判过期隐藏。
+# 时间代价：25 条 ≈ 3.5~4 分钟（原 40 条 ≈ 6~7 分钟）。
                       # 必不可少的补丁：只测头部会让被 hide 的慢站永远没有新数据、永远无法恢复。
 MAX_FAILS = 2          # 家宽连续失败几次判死（进排除名单）
 
@@ -261,6 +265,14 @@ def build_queue(d: dict, active_n: int, new_n: int, rot_n: int = 0) -> None:
         items.append({"name": e.get("name") or e.get("api"), "api": e.get("api"),
                       "kind": "active", "key": e.get("key") or ""})
         seen.add(k)
+
+    # 先算新源积压量：新源不够 5 个时，空出来的名额自动转给轮换（总条数恒定，不浪费）。
+    _pre_news = [k for k, e in d["sites"].items()
+                 if e.get("status") == "new"
+                 and (e.get("gh") or {}).get("alive") is True
+                 and int((e.get("home") or {}).get("fails") or 0) < MAX_FAILS
+                 and norm_api(e.get("api", "")) not in seen]
+    rot_n = rot_n + max(0, new_n - len(_pre_news))
 
     # 2) 轮换复测：第 21 名往后的站按天轮着取 rot_n 个。没有这一档，被 hide 的慢站
     #    永远排不进队列、永远拿不到新数据，"hide 可恢复"就成了空话。

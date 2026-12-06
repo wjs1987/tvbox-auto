@@ -51,9 +51,11 @@ def main():
     upd = str(probe.get("updated") or "")
     if upd:
         try:
-            from datetime import datetime, timedelta
+            from datetime import datetime, timedelta, timezone
             d = datetime.strptime(upd[:19], "%Y-%m-%dT%H:%M:%S")
-            age = ((datetime.utcnow() + timedelta(hours=8)) - d).total_seconds() / 86400.0
+            # updated 是 +08:00 的本地时间，按北京时间比
+            now_local = datetime.now(timezone.utc).replace(tzinfo=None) + timedelta(hours=8)
+            age = (now_local - d).total_seconds() / 86400.0
             if age > PROBE_MAX_DAYS:
                 print("[体检] home_probe.json 已 %.1f 天未更新（上限 %d 天），跳过，不重复应用旧结论"
                       % (age, PROBE_MAX_DAYS))

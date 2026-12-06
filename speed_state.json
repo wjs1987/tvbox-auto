@@ -4,13 +4,15 @@
   "155api.com/api.php/provide/vod",
   "155api.com/api.php/provide/vod/at/xml",
   "360zy.com/api.php/provide/vod",
+  "360zy.com/api.php/provide/vod/at/json",
   "360zy.com/api.php/provide/vod/from/360zy/at/xml",
-  "360zy.com/api.php/seaxml/vod/at/xml",
   "360zyzz.com/api.php/provide/vod",
   "aosikazy.com/api.php/provide/vod",
   "aosikazy.com/api.php/provide/vod/at/xml",
   "api.apibdzy.com/api.php/provide/vod/at/xml",
   "api.ffzyapi.com/api.php/provide/vod",
+  "api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml",
+  "api.juliang.live/api/provide/vod",
   "api.juliang.live/api/provide/vod/at/xml",
   "api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/at/json",
   "api.ukuapi88.com/api.php/provide/vod",
@@ -19,8 +21,8 @@
   "caiji.moduapi.cc/api.php/provide/vod",
   "ckzy.me/api.php/provide/vod/at/xml",
   "dadiapi.com/api.php",
+  "dadiapi.com/apple_m3u8.php",
   "ffzy.tv/api.php/provide/vod",
-  "ffzy5.tv/api.php/provide/vod",
   "fhapi9.com/api.php/provide/vod/at/json",
   "fhapi9.com/api.php/provide/vod/at/xml",
   "hhzyapi.com/api.php/provide/vod",
@@ -33,14 +35,13 @@
   "subocj.com/api.php/provide/vod/from/subm3u8/at/xml",
   "taopianapi.com/cjapi/mc/vod/json.html",
   "tyyszy.com/api.php/provide/vod",
-  "tyyszyapi.com/api.php/provide/vod/at",
   "tyyszyapi.com/api.php/provide/vod/at/xml",
   "www.hongniuzy2.com/api.php/provide/vod",
   "www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
   "www.jkunzyapi.com/api.php/provide/vod/at/xml",
   "www.mdzyapi.com/api.php/provide/vod",
   "www.mdzyapi.com/api.php/provide/vod/at/xml",
-  "www.qlys.cc/api.php/provide/vod/at/xml",
+  "www.qlys.cc/api.php/provide/vod",
   "xingba222.com/api.php/provide/vod/at/xml"
  ],
  "seen": {
@@ -252,13 +253,6 @@
    "mgn": 0.0,
    "date": "2026-12-05"
   },
-  "ffzy5.tv/api.php/provide/vod": {
-   "speed": 584.1,
-   "min": 309.7,
-   "drop": 1.59,
-   "mgn": 0.0,
-   "date": "2026-12-06"
-  },
   "api.ffzyapi.com/api.php/provide/vod": {
    "speed": 430.8,
    "min": 288.4,
@@ -305,13 +299,6 @@
    "mgn": 16.43,
    "date": "2026-12-06"
   },
-  "apiyutu.com/api.php/provide/vod/at/xml": {
-   "speed": 217.9,
-   "min": 184.0,
-   "drop": 0.61,
-   "mgn": 1.09,
-   "date": "2026-12-06"
-  },
   "ffzy.tv/api.php/provide/vod": {
    "speed": 394.2,
    "min": 83.9,
@@ -326,17 +313,18 @@
    "mgn": 0.0,
    "date": "2026-12-05"
   },
-  "www.qlys.cc/api.php/provide/vod/at/xml": {
-   "speed": 207.0,
-   "min": 207.0,
-   "drop": 1.0,
+  "iqiyizyapi.com/api.php/provide/vod": {
+   "speed": 1127.4,
+   "min": 237.4,
+   "drop": 0.4,
+   "mgn": 1.09,
    "date": "2026-12-06"
   },
-  "iqiyizyapi.com/api.php/provide/vod/at/xml": {
-   "speed": 4482.4,
-   "min": 3950.8,
-   "drop": 0.91,
-   "mgn": 16.96,
+  "apiyutu.com/api.php/provide/vod": {
+   "speed": 217.9,
+   "min": 184.0,
+   "drop": 0.61,
+   "mgn": 1.09,
    "date": "2026-12-06"
   }
  },
@@ -365,10 +353,8 @@
   "ckzy.me/api.php/provide/vod/at/xml": "余量不足(0.82×)",
   "api.ffzyapi.com/api.php/provide/vod": "播放失败(noseg)",
   "www.hongniuzy2.com/api.php/provide/vod": "余量不足(0.99×)",
-  "ffzy5.tv/api.php/provide/vod": "播放失败(noseg)",
   "aosikazy.com/api.php/provide/vod": "余量不足(0.74×)",
   "caiji.diyizy.net/api.php/provide/vod": "余量不足(0.61×)",
-  "www.qlys.cc/api.php/provide/vod/at/xml": "余量不足(0.79×)",
   "155api.com/api.php/provide/vod": "余量不足(0.60×)",
   "tyyszy.com/api.php/provide/vod": "余量不足(0.58×)",
   "lzizy1.com/api.php/provide/vod": "余量不足(0.33×)",
@@ -380,7 +366,10 @@
   "slapibf.com/api.php/provide/vod/at/json": "余量不足(0.58×)",
   "api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/at/json": "余量不足(0.29×)",
   "subocj.com/api.php/provide/vod": "速度198KB/s",
-  "tyyszyapi.com/api.php/provide/vod/at": "余量不足(0.63×)",
-  "360zy.com/api.php/seaxml/vod/at/xml": "余量不足(0.57×)"
+  "api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml": "余量不足(0.73×)",
+  "api.juliang.live/api/provide/vod": "余量不足(0.66×)",
+  "www.qlys.cc/api.php/provide/vod": "余量不足(0.79×)",
+  "360zy.com/api.php/provide/vod/at/json": "余量不足(0.41×)",
+  "dadiapi.com/apple_m3u8.php": "速度104KB/s"
  }
 }

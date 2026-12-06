@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-06T07:25:41+08:00",
+ "updated": "2026-12-06T08:08:35+08:00",
  "active_total": 20,
  "new_total": 3,
  "rot_total": 2,
+ "revive_total": 1,
  "items": [
   {
    "name": "360资源站采集接口",
@@ -17,22 +18,10 @@
    "key": "src357"
   },
   {
-   "name": "爱奇艺资源",
-   "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
-   "kind": "active",
-   "key": "src305"
-  },
-  {
    "name": "[300ms|我的] 非凡资源",
    "api": "http://api.ffzyapi.com/api.php/provide/vod/?ac=list",
    "kind": "active",
    "key": "src563"
-  },
-  {
-   "name": "[300ms|我的] 非凡资源2",
-   "api": "https://ffzy5.tv/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src564"
   },
   {
    "name": "影视 | 非凡[直连]",
@@ -45,6 +34,12 @@
    "api": "https://hsckzy.vip/api.php/provide/vod/",
    "kind": "active",
    "key": "src346"
+  },
+  {
+   "name": "[441ms|5] 非凡影视",
+   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
+   "kind": "active",
+   "key": "src591"
   },
   {
    "name": "奥斯卡资源API采集接口大全",
@@ -107,10 +102,10 @@
    "key": "src569"
   },
   {
-   "name": "[152ms|apple] 天涯资源",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "name": "爱奇艺资源",
+   "api": "https://iqiyizyapi.com/api.php/provide/vod/",
    "kind": "active",
-   "key": "src540"
+   "key": "src305"
   },
   {
    "name": "百度",
@@ -125,16 +120,22 @@
    "key": "src360"
   },
   {
-   "name": "[208ms|荐片] 🦚360┃采集",
-   "api": "https://360zy.com/api.php/provide/vod/",
-   "kind": "rot",
-   "key": "src491"
+   "name": "🤣魔都┃动漫",
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
+   "kind": "active",
+   "key": "魔都资源"
   },
   {
-   "name": "[1094ms|xn--6orr3pi6g9uu] 速播┃资源",
-   "api": "https://subocj.com/api.php/provide/vod/",
+   "name": "🚀深林",
+   "api": "https://slapibf.com/api.php/provide/vod/at/json",
    "kind": "rot",
-   "key": "src499"
+   "key": "src398"
+  },
+  {
+   "name": "[409ms|123] 360资源",
+   "api": "https://360zy.com/api.php/provide/vod/",
+   "kind": "rot",
+   "key": "src490"
   },
   {
    "name": "🎥┃红牛┃资源",
@@ -143,16 +144,22 @@
    "key": "src28"
   },
   {
-   "name": "[441ms|5] 非凡影视",
-   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
-   "kind": "new",
-   "key": "src591"
-  },
-  {
    "name": "[152ms|apple] 🔞大地av",
    "api": "https://dadiapi.com/apple_m3u8.php",
    "kind": "new",
    "key": "src516"
+  },
+  {
+   "name": "[152ms|apple] 天涯资源",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "kind": "new",
+   "key": "src540"
+  },
+  {
+   "name": "[152ms|apple] 🎀光速┃采集",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+   "kind": "revive",
+   "key": "src494"
   }
  ]
 }

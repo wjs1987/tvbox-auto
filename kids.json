@@ -278,16 +278,13 @@
       ]
     },
     {
-      "id": "9",
-      "key": "src269",
+      "key": "src490",
       "name": "360资源",
-      "api": "https://360zy.com/api.php/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
       "type": 1,
-      "ext": "",
-      "isActive": true,
+      "api": "https://360zy.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15,
       "categories": [
         "动作片",
@@ -388,19 +385,13 @@
       ]
     },
     {
-      "key": "src228",
-      "name": "影视 天涯",
+      "key": "src576",
+      "name": "天涯资源",
       "type": 1,
-      "api": "http://tyyszy.com/api.php/provide/vod",
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
+      "api": "https://tyyszy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "changeable": 1,
-      "playerType": 2,
       "timeout": 15,
       "categories": [
         "动作片",
@@ -438,16 +429,13 @@
       ]
     },
     {
-      "id": "8",
-      "key": "src268",
-      "name": "U酷资源",
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
+      "key": "src581",
+      "name": "樱花资源",
       "type": 1,
-      "ext": "",
-      "isActive": true,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15,
       "categories": [
         "综艺",

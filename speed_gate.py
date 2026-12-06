@@ -367,8 +367,13 @@ def main():
                 _br = (_mn / mg) if mg > 0 else 0.0        # 估算码率（KB/s）
                 _lowbr = _br > 0 and _br < MIN_BR
                 _weak = 1 if (_dr < DROP_WEAK or (0 < mg < MIN_MARGIN) or _lowbr) else 0
+                # 排序口径（2026-12-06 修订三·及格制）：mgn 只当门槛。
+                # 及格组（余量够、画质够、没掉速）内部按 min（最慢分片绝对速度）降序 →
+                # "第一"是"既放得动、又绝对快"，而不是"码率最虚高的源"。
+                # 不及格组仍按 mgn 排，保证"能播"优先于"快但糊"。
+                _pk = -_mn if _weak == 0 else -mg
                 if mg > 0:
-                    fast.append((0, _weak, 0, -mg, -_mn, -sp, i, s))
+                    fast.append((0, _weak, 0, _pk, -_mn, -sp, i, s))
                 else:
                     fast.append((0, _weak, 1, 0.0, -_mn, -sp, i, s))
                 okhist[c] = {"speed": sp, "min": float(mn or sp), "drop": _dr, "mgn": mg, "date": today}
@@ -427,8 +432,9 @@ def main():
             _hg = float(h.get("mgn") or 0)
             _hbr = (_hm / _hg) if _hg > 0 else 0.0
             _weak = 1 if (_hd < DROP_WEAK or (0 < _hg < MIN_MARGIN) or (0 < _hbr < MIN_BR)) else 0
+            _pk = -_hm if _weak == 0 else -_hg
             if _hg > 0:
-                fast.append((0, _weak, 0, -_hg, -_hm, -_h, i, s))
+                fast.append((0, _weak, 0, _pk, -_hm, -_h, i, s))
             else:
                 fast.append((0, _weak, 1, 0.0, -_hm, -_h, i, s))
             expired.append((name, h.get("date")))

@@ -719,6 +719,25 @@ def _home_hold() -> set:
     return _HOME_HOLD
 
 
+_HOME_OK = None
+
+
+def _home_ok() -> set:
+    """家宽实测已通过的源（registry home.ok=True）。这些站优先入选配置：
+    家宽能播比"GitHub 侧能连通"可信得多，不该被片单量少挤到 50 名之外。"""
+    global _HOME_OK
+    if _HOME_OK is None:
+        _HOME_OK = set()
+        try:
+            d = json.loads(Path("registry.json").read_text(encoding="utf-8"))
+            for k, e in (d.get("sites") or {}).items():
+                if (e.get("home") or {}).get("ok") is True:
+                    _HOME_OK.add(_norm_api_key(k))
+        except Exception:
+            pass
+    return _HOME_OK
+
+
 def is_home_dead(site: dict) -> bool:
     """站点是否该排除：结构判死（闸门）、家宽连续失败（排除名单）、失败待复测（观察区）。"""
     api = _norm_api_key(site.get("api") or "")
@@ -935,7 +954,10 @@ def auto_mode(args):
     # ===== 点播源分拣：可播性优先 → 片单量 → 速度，只留前 top 个 =====
     good = [r for r in alive_sites if r["play"] is not False
             and not is_home_dead(r["site"])]  # play False 失效；家庭实测不可用的源（含 type 3）一律不进候选
-    good.sort(key=lambda r: (r["play"] is not True, -min(r["count"], 50), -(r.get("cdn_speed") or 0), r["ms"] or 99999))
+    _ok_api = _home_ok()
+    good.sort(key=lambda r: (r["play"] is not True,
+                             0 if _norm_api_key(r["site"].get("api")) in _ok_api else 1,
+                             -min(r["count"], 50), -(r.get("cdn_speed") or 0), r["ms"] or 99999))
     selected_sites = []
     seen_cn = set()
     # 有 jar 候选时给 type 3 高级源预留 3 个名额，避免普通源占满后高级源无位可进
@@ -953,6 +975,34 @@ def auto_mode(args):
         selected_sites.append(r["site"])
         if len(selected_sites) >= cap:
             break
+
+    # ===== 补源：家宽实测通过、但本次爬取没抓到的站 =====
+    # 配置源（GitHub）把某个源删了/临时挂了，不代表它不能用。只要 registry 里还留有
+    # "家宽实测通过"的记录，就不该让它在配置里凭空消失——否则用户会觉得"站少了"。
+    _have = {_norm_api_key(s.get("api")) for s in selected_sites}
+    _reg = {}
+    try:
+        _reg = json.loads(Path("registry.json").read_text(encoding="utf-8")).get("sites") or {}
+    except Exception:
+        _reg = {}
+    _added = 0
+    for _k, _e in _reg.items():
+        if (_e.get("home") or {}).get("ok") is not True:
+            continue
+        if _e.get("status") not in ("ok", "new"):
+            continue
+        _a = str(_e.get("api") or "")
+        if not _a.startswith("http"):
+            continue
+        _ak = _norm_api_key(_a)
+        if _ak in _have or is_home_dead({"api": _a}):
+            continue
+        selected_sites.append({"name": _e.get("name") or _a, "api": _a,
+                               "type": _e.get("type") if _e.get("type") is not None else 0})
+        _have.add(_ak)
+        _added += 1
+    if _added:
+        print(f"[补源] 家宽实测通过、本次爬取没抓到 {_added} 个，已补进候选")
 
     # ===== spider jar 测试：让 type 3 高质量源复活 =====
     spider_url = ""

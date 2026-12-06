@@ -2,7 +2,7 @@
 
 > 这个文件是**入口**：后续任何升级/改动，先看这里，不要从头翻对话。
 > 每次推送成功、装机、或口径变更后刷新本文；历史叙事在 `HANDOFF.md`（追加式），口径细节在 `PROJECT_CONTEXT.md`。
-> 最后更新：2026-12-06 14:05（及格制 + 选片轮换；App v3.9.7 待装）（队列已上线，Actions 289 产出 41 条：active 20 / new 16 / rot 5）
+> 最后更新：2026-12-06 16:10（加死站复活 + 实测通过优先入选/补源；App v3.9.7 待装）（及格制 + 选片轮换；App v3.9.7 待装）（队列已上线，Actions 289 产出 41 条：active 20 / new 16 / rot 5）
 
 ## 一、一句话现状
 
@@ -13,7 +13,7 @@
 
 | 环节 | 谁在做 | 产物 |
 |---|---|---|
-| 点播测速 | 魔屏 App（读 `test_queue.json`，**25 条**：头部 20 + 新源 3 + 轮换 2，3 并发，约 3.5~4 分钟） | `home_speed_rank.json`、`home_results.json`（`speed/min/drop`） |
+| 点播测速 | 魔屏 App（读 `test_queue.json`，**26 条**：头部 20 + 新源 3 + 轮换 2 + 复活 1，3 并发，约 3.5~4 分钟） | `home_speed_rank.json`、`home_results.json`（`speed/min/drop`） |
 | 直播测速 | 魔屏 App（读 `live.txt`，央视+卫视，约 13 分钟） | `live_speed.json`（`kb/br/st/mn/liv/dr/ns`） |
 | 排序应用 | GitHub Actions：`speed_gate.py`（点播）、`apply_live_speed.py`（直播） | `latest.json`、`live.txt`、`live_hidden.txt` |
 | 客户端 | 魔屏 OK影视（FongMi 5.9.1，配置地址手填） | — |

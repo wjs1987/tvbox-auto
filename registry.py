@@ -41,6 +41,7 @@ EXCLUDED_CAP = 1000
 ACTIVE_PER_DAY = 20   # 只测"头部 20"（按上次家宽实测从快到慢）。其余名额给新源/轮换。
 NEW_PER_DAY = 3       # 新搜出来的源（每天消化 3 个积压；清空后名额自动让给轮换）
 ROT_PER_DAY = 2       # 轮换复测：从第 21 名往后按天轮着选。
+REVIVE_PER_DAY = 1    # 死站复活：每天从排除池捞 1 个"最久没验证"的复测，活了自动复活。
 # 每天总量 = 25 条：20 头部 + 3 新源 + 2 轮换（新源不足时名额自动让给轮换）。
 # 在册可测 49 + 新源待测 ~60 = 109 个源，≈20 天跑完一遍（用户要求"半个月到一个月"即可）。
 # 有效期 KEEP_OK_DAYS 放到 25 天，覆盖轮转周期，避免还没轮到就被判过期隐藏。
@@ -225,7 +226,7 @@ def sync(d: dict, path: Path) -> None:
           % (updated, added, len(d["sites"]), len(d["excluded"])))
 
 
-def build_queue(d: dict, active_n: int, new_n: int, rot_n: int = 0) -> None:
+def build_queue(d: dict, active_n: int, new_n: int, rot_n: int = 0, revive_n: int = 0) -> None:
     in_cfg = []
     if LATEST.exists():
         try:
@@ -302,14 +303,28 @@ def build_queue(d: dict, active_n: int, new_n: int, rot_n: int = 0) -> None:
                       "kind": "new", "key": e.get("key") or ""})
         seen.add(k)
 
+    # 5) 死站复活：每天捞 revive_n 个"最久没验证（excluded_at 最早）"的排除站复测一次。
+    #    排除只是"当前观测"，不是永久判决：apply_results() 里实测 ok 会把它移出 excluded、status 回 ok。
+    #    只挑 GitHub 侧仍存活的（gh.alive=True），彻底死掉的没必要占名额。
+    if revive_n > 0:
+        _rv = [(e.get("excluded_at") or "", k, e) for k, e in d["sites"].items()
+               if e.get("status") == "excluded" and k not in seen
+               and (e.get("gh") or {}).get("alive") is True]
+        _rv.sort(key=lambda x: (x[0], x[1]))
+        for _, k, e in _rv[:revive_n]:
+            items.append({"name": e.get("name") or e.get("api"), "api": e.get("api"),
+                          "kind": "revive", "key": e.get("key") or ""})
+            seen.add(k)
+
     out = {"updated": time.strftime("%Y-%m-%dT%H:%M:%S+08:00"),
            "active_total": sum(1 for i in items if i["kind"] == "active"),
            "new_total": sum(1 for i in items if i["kind"] == "new"),
            "rot_total": sum(1 for i in items if i["kind"] == "rot"),
+           "revive_total": sum(1 for i in items if i["kind"] == "revive"),
            "items": items}
     QUEUE.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
-    print("[registry] 生成 test_queue.json：头部 %d + 新源 %d + 轮换 %d = %d 条"
-          % (out["active_total"], out["new_total"], out["rot_total"], len(items)))
+    print("[registry] 生成 test_queue.json：头部 %d + 新源 %d + 轮换 %d + 复活 %d = %d 条"
+          % (out["active_total"], out["new_total"], out["rot_total"], out["revive_total"], len(items)))
 
 
 def stats(d: dict) -> None:
@@ -329,6 +344,7 @@ def main() -> int:
     ap.add_argument("--active", type=int, default=ACTIVE_PER_DAY)
     ap.add_argument("--new", type=int, default=NEW_PER_DAY)
     ap.add_argument("--rot", type=int, default=ROT_PER_DAY)
+    ap.add_argument("--revive", type=int, default=REVIVE_PER_DAY)
     ap.add_argument("--stats", action="store_true")
     args = ap.parse_args()
 
@@ -338,7 +354,7 @@ def main() -> int:
     if args.sync:
         sync(d, CAND)
     if args.queue:
-        build_queue(d, args.active, args.new, args.rot)
+        build_queue(d, args.active, args.new, args.rot, args.revive)
         save(d)
     if args.stats or not any([args.apply, args.sync, args.queue]):
         stats(d)

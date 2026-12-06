@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:16:25+08:00",
+ "updated": "2026-12-06T04:30:10+08:00",
  "groups": [
   {
    "kept": "非凡资源2",
@@ -32,6 +32,13 @@
    ]
   },
   {
+   "kept": "360资源",
+   "members": [
+    "360资源",
+    "360 采集"
+   ]
+  },
+  {
    "kept": "天涯资源",
    "members": [
     "天涯资源",
@@ -46,20 +53,6 @@
     "魔都资源",
     "魔都动漫资源采集网采集接口",
     "魔都 动漫"
-   ]
-  },
-  {
-   "kept": "爱奇艺资源站采集接口",
-   "members": [
-    "爱奇艺资源站采集接口",
-    "爱奇艺资源"
-   ]
-  },
-  {
-   "kept": "9号资源",
-   "members": [
-    "9号资源",
-    "番号资源(卡切)"
    ]
   }
  ],
@@ -107,6 +100,13 @@
    "kept_speed": 277.4
   },
   {
+   "name": "360 采集",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "kept": "360资源",
+   "speed": 252.5,
+   "kept_speed": 621.6
+  },
+  {
    "name": "天涯影视资源网采集接口",
    "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
    "kept": "天涯资源",
@@ -140,20 +140,6 @@
    "kept": "魔都资源",
    "speed": 174.4,
    "kept_speed": 181.4
-  },
-  {
-   "name": "爱奇艺资源",
-   "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "爱奇艺资源站采集接口",
-   "speed": 1104.4,
-   "kept_speed": 2280.2
-  },
-  {
-   "name": "番号资源(卡切)",
-   "api": "http://fhapi9.com/api.php/provide/vod/at/json",
-   "kept": "9号资源",
-   "speed": 0.0,
-   "kept_speed": 122.9
   }
  ]
 }

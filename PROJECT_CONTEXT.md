@@ -144,3 +144,19 @@ https://gh-proxy.com/https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/l
 - 修复：① `job_guard.sh` 重登记改捕获 rc 并写日志（成功 `ok`／失败 `FAIL rc= out=`），只有成功才更新时间戳；② `auto_speed.sh`、`run_daily.sh`、`.bashrc` 全部显式 `export PATH=$PREFIX/bin:/system/bin`（缺这行 `termux-wake-lock` 同样会静默失败）；③ `.bashrc` 每次开壳补登记一次 job（幂等，同 id 覆盖）；④ `run_daily.sh`、`bashrc` 纳入仓库（此前只在手机上，换机即丢）。
 - 现场验证（2026-12-05 10:55）：重新注册后 `cmd jobscheduler run -f` 返回 `Running job [FORCED]`，`job_guard.log` 出现 `run_test 钩子命中`；`dumpsys power` 拿到 `PARTIAL_WAKE_LOCK 'termux:service-wakelock' ACQ (uid=10287 pkg=com.termux)`。
 - 结论（息屏）：**持锁后熄屏不影响**。`termux-wake-lock` rc=0 且系统侧确认锁存在，进程不会被冻结；不持锁时实测 10~15 分钟就被整组冻结（见上一节）。
+
+## 测速链路分工与唯一事实源（2026-12-06 定稿）
+
+测速口径横跨「仓库排序脚本」和「魔屏 App」两端，过去因为两边各改各的，出过一次覆盖事故
+（`apply_live_speed.py` 的余量降档被另一处的提交盖掉）。现在按**职责**切，不按文件搬。
+
+| 谁 | 负责 | 不碰 |
+|---|---|---|
+| 本对话（源侧） | 测什么、怎么判、怎么排：`speed_gate.py`、`apply_live_speed.py`；App 里 `LiveTest` 的抓取/判速/活性判据/输出字段；APK 编译；结果验证与分析 | 不碰设备 |
+| 魔屏对话（设备侧） | 装 APK、触发一次测速、看界面状态（红条/进度/是否中断）、补省电白名单；**只回传现象** | 不改代码、不改口径、不做判断 |
+
+- 交接格式：源侧给「装 vX.Y + 动作」→ 设备侧回「版本号 + 界面最后一行 + 有无红条 + 跑到第几条」。
+- 验证闭环在源侧：装完直接拉 GitHub 上的 `live_speed.json` 看 `liv` 字段、看目标频道的线路位置，不需要设备。
+- 同一文件只在一处改：`LiveTest.java` 的「怎么测/怎么判」归源侧，「界面/开机/白名单」归设备侧；`apply_*.py`、`speed_gate.py` 只归源侧。
+
+**入口文档**：日常先看 `STATE.md`（现状快照，滚动刷新）；历史决策看本文件；改动流水看 `HANDOFF.md`（追加式）。

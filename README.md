@@ -3,6 +3,8 @@
 一个人的自建源：GitHub Actions 每天爬 GitHub 上的公开配置清单，测活、测速，产出 `latest.json`
 给天猫魔屏里的 OK影视（`com.fongmi.android.tv`）使用。**纯云端，不需要家里的电脑开机参与。**
 
+> **先看 `STATE.md`**：现状快照（链路、口径、待办）。历史决策在 `PROJECT_CONTEXT.md`，改动流水在 `HANDOFF.md`。
+
 ## 只做一件事：采集站
 
 本仓库只维护“采集站（CMS）”这一条线，也就是别人已经搭好的影视接口。

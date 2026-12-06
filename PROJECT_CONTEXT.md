@@ -160,3 +160,24 @@ https://gh-proxy.com/https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/l
 - 同一文件只在一处改：`LiveTest.java` 的「怎么测/怎么判」归源侧，「界面/开机/白名单」归设备侧；`apply_*.py`、`speed_gate.py` 只归源侧。
 
 **入口文档**：日常先看 `STATE.md`（现状快照，滚动刷新）；历史决策看本文件；改动流水看 `HANDOFF.md`（追加式）。
+
+## 手机端测速整体退役（2026-12-06 定稿）
+
+**决定**：只保留魔屏 App 一个测速点。理由不是"手机没用"，而是**两个测速点会给出两套数据**，
+同一站点在两端的排名不一致，反而制造争议；单点数据只有一个真相。
+
+**删掉的东西**（`git` 历史可恢复）：`phone/` 整目录（`phone_vod.py`、`live_test.py`、`speed_par.sh`、
+`auto_speed.sh`、`job_guard.sh`、`site_probe.py`、`run_daily.sh`、`bashrc`），
+根目录 `auto_speed.sh`、`phone_push.py`、`phone_speedtest.py`、`fetch_sites.py`。
+流水线不依赖这些脚本（`update.yml` 只调 `registry.py` / `apply_probe.py` / `speed_gate.py`），删除不影响构建。
+
+**配套改动（缺一条就会退化）**：
+1. **魔屏 App「跨天必跑」**（v3.9.2）：开机判定从 `ranRecently(6h)` 改成 `ranToday()`。
+   语义变成"今天没测过就跑"，等于"多久测一次 = 多久开一次机"，不再依赖 00:30 定时。
+2. **点播历史档也按最差分片排**（`speed_gate.py`）：数据判"过期"时走历史档，这里原来按平均速度排，
+   隔天构建会让 360资源ZZ 这种"均值虚高、最慢片很慢"的站窜到第 2；已改成同样按 `min` 排，实测回落。
+3. **体检闸门**（`apply_probe.py`）：`home_probe.json` 不再更新，加「`updated` 超过 2 天就跳过」。
+   不加的话旧结论每天重复应用，站点早恢复了也会被永久 hide。
+
+**已知代价**：域名污染体检（解析到 1.1.1.1/0.0.0.0 判 `dns`）不再产出。
+点播测速本身仍会判出连不上/失败，"播不了"的站照样会被 hide，只是少了"为什么播不了"的诊断。

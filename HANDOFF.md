@@ -151,3 +151,12 @@
 "可用率从 85% 掉到 70.4%"只是分母变大，不代表播放变差 —— 结论：不必为新线单独做取舍，机制已经自动处理。
 
 **仍需注意**：`74.91.26.218`（湖南卫视线路2，广告盘）结构合法、实测 572 KB/s，判 `live` 排第 3 —— 元数据判据的边界，符合事先说明。
+
+## 2026-12-06 手机端退役（单测速点）
+
+- 删除 `phone/` 全目录 + 根目录 `auto_speed.sh` / `phone_push.py` / `phone_speedtest.py` / `fetch_sites.py`。
+  流水线不引用这些文件，`update.yml` 只调 `registry.py` / `apply_probe.py` / `speed_gate.py`，构建不受影响。
+- 配套：App v3.9.2 把开机判定改成 `ranToday()`（跨天必跑）；`speed_gate.py` 历史档改按 `min` 排；
+  `apply_probe.py` 加 2 天新鲜度闸门（`home_probe.json` 停更后会永久冻结 hide 状态）。
+- 验证：用线上真实数据跑 `speed_gate.py`，360资源ZZ 从第 2 掉出前八，前八回到
+  玉兔 → 量子 → 非凡资源2 → 百花 → 非凡资源 → 奥斯卡 → 鸡坤 → CK资源采集接口。

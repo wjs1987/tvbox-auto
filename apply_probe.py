@@ -13,6 +13,7 @@
 import json, sys
 from pathlib import Path
 
+PROBE_MAX_DAYS = 2   # 体检数据最多用几天；超期直接跳过（手机端已退役，不再产出）
 THRESHOLD = 2
 GOOD = {"xml", "json"}
 # 确定性坏（每次必坏，一次就隐藏）：返回了错的格式、空白、域名解析失败、TLS 握手被重置
@@ -43,6 +44,23 @@ def main():
         print("[体检] 没有 home_probe.json，跳过")
         return 0
     probe = json.loads(probe_path.read_text(encoding="utf-8"))
+
+    # 新鲜度闸门（2026-12-06）：手机端已退役，home_probe.json 不再更新。
+    # 旧结论每天重复应用会把站点永久冻结在 hide 状态（站早恢复了也放不出来），
+    # 所以超过 PROBE_MAX_DAYS 天就跳过：这道闸门宁可停用，也不复用旧结论。
+    upd = str(probe.get("updated") or "")
+    if upd:
+        try:
+            from datetime import datetime, timedelta
+            d = datetime.strptime(upd[:19], "%Y-%m-%dT%H:%M:%S")
+            age = ((datetime.utcnow() + timedelta(hours=8)) - d).total_seconds() / 86400.0
+            if age > PROBE_MAX_DAYS:
+                print("[体检] home_probe.json 已 %.1f 天未更新（上限 %d 天），跳过，不重复应用旧结论"
+                      % (age, PROBE_MAX_DAYS))
+                return 0
+            print("[体检] 体检数据 %.1f 天前，仍在有效期内" % age)
+        except Exception as e:
+            print("[体检] 日期解析失败（%s），按正常流程继续" % e)
 
     verdict = {key(r.get("api")): r.get("verdict") for r in probe.get("results") or []}
     hidden_now, recovered = [], []

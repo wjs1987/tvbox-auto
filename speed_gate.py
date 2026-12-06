@@ -304,7 +304,8 @@ def main():
         if d is not None and not fresh:
             # 数据过期：通过的记成历史（带原始日期），失败的不新判，交给历史/宽限逻辑
             if d["ok"]:
-                okhist[c] = {"speed": d["speed"] if d["speed"] > 0 else rank.get(c, 0.0), "date": mdate}
+                okhist[c] = {"speed": d["speed"] if d["speed"] > 0 else rank.get(c, 0.0),
+                             "min": d.get("min") or 0.0, "drop": d.get("drop") or 1.0, "date": mdate}
             elif s.get("hide") == 1:
                 held.append((3, i, s))
                 continue
@@ -377,8 +378,12 @@ def main():
         # 3) 今天没测到，但有历史通过记录且在有效期内
         h = okhist.get(c)
         if h and days_since(h.get("date")) <= KEEP_OK_DAYS:
+            # 历史档也用"最差片优先"排，否则隔天构建会整体退回按平均速度排，
+            # 360资源ZZ 这类"均值虚高、最慢片很慢"的站会重新窜到前列（2026-12-06 实测）。
             _h = float(h.get("speed") or 0)
-            fast.append((1, 0, -_h, -_h, i, s))
+            _hm = float(h.get("min") or 0) or _h
+            _hd = float(h.get("drop") or 1.0)
+            fast.append((1, 0 if _hd >= DROP_WEAK else 1, -_hm, -_h, i, s))
             expired.append((name, h.get("date")))
             continue
 

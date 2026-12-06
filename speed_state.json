@@ -11,7 +11,6 @@
   "bf.xoxowin86cisyap.com/api.php/provide/vod/at/xml",
   "caiji.moduapi.cc/api.php/provide/vod",
   "dadiapi.com/api.php",
-  "ffzy.tv/api.php/provide/vod",
   "fhapi9.com/api.php/provide/vod/at/json",
   "fhapi9.com/api.php/provide/vod/at/xml",
   "hhzyapi.com/api.php/provide/vod/at/xml",
@@ -234,12 +233,6 @@
    "drop": 1.59,
    "date": "2026-12-05"
   },
-  "ffzy.tv/api.php/provide/vod": {
-   "speed": 394.2,
-   "min": 83.9,
-   "drop": 2.19,
-   "date": "2026-12-05"
-  },
   "api.ffzyapi.com/api.php/provide/vod": {
    "speed": 430.8,
    "min": 288.4,
@@ -296,6 +289,8 @@
   },
   "apiyutu.com/api.php/provide/vod/at/xml": {
    "speed": 335.0,
+   "min": 162.7,
+   "drop": 1.0,
    "date": "2026-12-06"
   },
   "iqiyizyapi.com/api.php/provide/vod/at/xml": {
@@ -310,17 +305,17 @@
    "drop": 0.97,
    "date": "2026-12-05"
   },
-  "tyyszyapi.com/api.php/provide/vod/at": {
-   "speed": 354.2,
-   "min": 178.6,
-   "drop": 1.31,
-   "date": "2026-12-05"
-  },
   "360zy.com/api.php/seaxml/vod": {
    "speed": 252.5,
    "min": 6.6,
    "drop": 8.1,
    "date": "2026-12-05"
+  },
+  "ffzy.tv/api.php/provide/vod/at/xml": {
+   "speed": 394.0,
+   "min": 83.9,
+   "drop": 1.0,
+   "date": "2026-12-06"
   }
  },
  "reason": {
@@ -336,7 +331,6 @@
   "api.apibdzy.com/api.php/provide/vod/at/xml": "播放失败(noplay)",
   "api.juliang.live/api/provide/vod/at/xml": "播放失败(download)",
   "bf.xoxowin86cisyap.com/api.php/provide/vod/at/xml": "播放失败(noseg)",
-  "ffzy.tv/api.php/provide/vod": "掉速(稳态394 最慢84KB/s)",
   "aosikazy.com/api.php/provide/vod/at/xml": "掉速(稳态287 最慢52KB/s)",
   "tyyszyapi.com/api.php/provide/vod/at/xml": "掉速(稳态272 最慢44KB/s)",
   "www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8": "掉速(稳态218 最慢92KB/s)",

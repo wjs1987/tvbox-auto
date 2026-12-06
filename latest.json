@@ -2,16 +2,6 @@
   "spider": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg",
   "sites": [
     {
-      "key": "src323",
-      "name": "玉兔资源",
-      "type": 0,
-      "api": "https://apiyutu.com/api.php/provide/vod/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15
-    },
-    {
       "key": "src109",
       "name": "量子 资源",
       "type": 1,
@@ -62,13 +52,12 @@
       "timeout": 15
     },
     {
-      "key": "src486",
+      "key": "src500",
       "name": "非凡资源2",
       "type": 1,
-      "api": "https://ffzy5.tv/api.php/provide/vod/",
+      "api": "http://ffzy5.tv/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "timeout": 15,
       "categories": [
         "动作片",
@@ -260,14 +249,14 @@
       "timeout": 15
     },
     {
-      "key": "src115",
-      "name": "火狐采集",
+      "key": "src27",
+      "name": "豪华 资源",
       "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
+      "quickSearch": 1,
       "categories": [
+        "电影",
         "欧美剧",
         "香港剧",
         "韩剧",
@@ -553,51 +542,6 @@
       ]
     },
     {
-      "key": "src531",
-      "name": "天涯资源",
-      "type": 1,
-      "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-      "playUrl": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 15,
-      "categories": [
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "国产剧",
-        "欧美剧",
-        "韩国剧",
-        "日本剧",
-        "港台剧",
-        "台湾剧",
-        "泰国剧",
-        "纪录片",
-        "海外剧",
-        "大陆综艺",
-        "日韩综艺",
-        "港台综艺",
-        "欧美综艺",
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "动画片",
-        "港台动漫",
-        "伦理",
-        "女频恋爱",
-        "反转爽剧",
-        "古装仙侠",
-        "年代穿越",
-        "脑洞悬疑",
-        "现代都市",
-        "ai短剧"
-      ]
-    },
-    {
       "key": "src523",
       "name": "360资源ZZ",
       "type": 1,
@@ -653,6 +597,16 @@
       ]
     },
     {
+      "key": "src323",
+      "name": "玉兔资源",
+      "type": 0,
+      "api": "https://apiyutu.com/api.php/provide/vod/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
       "id": "132",
       "key": "src383",
       "name": "魔都动漫资源采集网采集接口",
@@ -673,6 +627,7 @@
         "动漫电影",
         "里番动漫",
         "电影",
+        "综艺",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -745,19 +700,13 @@
       ]
     },
     {
-      "key": "src228",
-      "name": "影视 天涯",
+      "key": "src580",
+      "name": "天涯资源",
       "type": 1,
-      "api": "http://tyyszy.com/api.php/provide/vod",
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
+      "api": "https://tyyszy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "changeable": 1,
-      "playerType": 2,
       "timeout": 15,
       "hide": 1,
       "categories": [
@@ -946,6 +895,7 @@
         "动漫电影",
         "里番动漫",
         "电影",
+        "综艺",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -1052,6 +1002,7 @@
         "动漫电影",
         "里番动漫",
         "电影",
+        "综艺",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -1090,41 +1041,11 @@
       "key": "src229",
       "name": "影视 非凡[直连]",
       "type": 0,
-      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "api": "http://ffzy.tv/api.php/provide/vod/at/xml/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 15,
-      "hide": 1,
-      "categories": [
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "国产剧",
-        "香港剧",
-        "韩国剧",
-        "欧美剧",
-        "记录片",
-        "台湾剧",
-        "日本剧",
-        "海外剧",
-        "泰国剧",
-        "大陆综艺",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺",
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "港台动漫",
-        "海外动漫",
-        "伦理片",
-        "短剧"
-      ]
+      "timeout": 15
     },
     {
       "key": "srcX7",
@@ -1136,6 +1057,7 @@
       "filterable": 1,
       "timeout": 15,
       "categories": [
+        "电影",
         "纪录片",
         "动作片",
         "爱情片",
@@ -1229,7 +1151,6 @@
       "ext": "",
       "isActive": true,
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "动作片",
         "喜剧片",
@@ -1666,6 +1587,7 @@
       "isActive": true,
       "timeout": 15,
       "categories": [
+        "电影",
         "欧美剧",
         "香港剧",
         "韩剧",
@@ -1710,19 +1632,6 @@
         "擦边短剧",
         "AI漫剧"
       ]
-    },
-    {
-      "id": "109",
-      "key": "src360",
-      "name": "杏吧资源站采集接口",
-      "api": "https://xingba222.com/api.php/provide/vod/at/xml/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
-      "type": 0,
-      "ext": "",
-      "isActive": true,
-      "timeout": 15
     },
     {
       "key": "src525",
@@ -1779,6 +1688,19 @@
         "AI动漫",
         "记录片"
       ]
+    },
+    {
+      "id": "109",
+      "key": "src360",
+      "name": "杏吧资源站采集接口",
+      "api": "https://xingba222.com/api.php/provide/vod/at/xml/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
+      "type": 0,
+      "ext": "",
+      "isActive": true,
+      "timeout": 15
     },
     {
       "key": "src511",
@@ -1899,6 +1821,7 @@
       "filterable": 1,
       "timeout": 15,
       "categories": [
+        "电影",
         "纪录片",
         "动作片",
         "爱情片",
@@ -1975,6 +1898,19 @@
       ]
     },
     {
+      "key": "src130",
+      "name": "我的 网盘",
+      "type": 3,
+      "api": "csp_MyPanGuard",
+      "searchable": 0,
+      "changeable": 0,
+      "indexs": 0,
+      "style": {
+        "type": "list"
+      },
+      "timeout": 15
+    },
+    {
       "key": "p_src148",
       "name": "瓜子 秒播",
       "type": 3,
@@ -2030,19 +1966,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "timeout": 15
-    },
-    {
-      "key": "src130",
-      "name": "我的 网盘",
-      "type": 3,
-      "api": "csp_MyPanGuard",
-      "searchable": 0,
-      "changeable": 0,
-      "indexs": 0,
-      "style": {
-        "type": "list"
-      },
       "timeout": 15
     },
     {
@@ -2217,28 +2140,6 @@
       "timeout": 15
     },
     {
-      "key": "src180",
-      "name": "‍小马 听书",
-      "type": 3,
-      "api": "csp_BookHeMaGuard",
-      "searchable": 1,
-      "changeable": 0,
-      "timeout": 15
-    },
-    {
-      "key": "src183",
-      "name": "宝宝 儿歌",
-      "type": 3,
-      "api": "csp_ChildrenAiBaoBaoGuard",
-      "searchable": 1,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 2
-      },
-      "timeout": 15
-    },
-    {
       "key": "src128",
       "name": "【免费分享】",
       "type": 3,
@@ -2259,6 +2160,28 @@
       "indexs": 0,
       "style": {
         "type": "list"
+      },
+      "timeout": 15
+    },
+    {
+      "key": "src180",
+      "name": "‍小马 听书",
+      "type": 3,
+      "api": "csp_BookHeMaGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "timeout": 15
+    },
+    {
+      "key": "src183",
+      "name": "宝宝 儿歌",
+      "type": 3,
+      "api": "csp_ChildrenAiBaoBaoGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 2
       },
       "timeout": 15
     },
@@ -2735,6 +2658,7 @@
       "timeout": 15,
       "hide": 1,
       "categories": [
+        "电影",
         "纪录片",
         "动作片",
         "爱情片",

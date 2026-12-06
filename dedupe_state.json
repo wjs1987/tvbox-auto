@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-06T04:30:10+08:00",
+ "updated": "2026-12-06T04:35:05+08:00",
  "groups": [
   {
    "kept": "非凡资源2",
    "members": [
     "非凡资源2",
     "非凡资源",
-    "影视 非凡[直连]",
     "非凡影视"
    ]
   },
@@ -39,20 +38,19 @@
    ]
   },
   {
-   "kept": "天涯资源",
-   "members": [
-    "天涯资源",
-    "天涯影视资源网采集接口",
-    "影视 天涯",
-    "天涯API"
-   ]
-  },
-  {
    "kept": "魔都资源",
    "members": [
     "魔都资源",
     "魔都动漫资源采集网采集接口",
     "魔都 动漫"
+   ]
+  },
+  {
+   "kept": "天涯影视资源网采集接口",
+   "members": [
+    "天涯影视资源网采集接口",
+    "天涯资源",
+    "天涯API"
    ]
   }
  ],
@@ -62,13 +60,6 @@
    "api": "http://api.ffzyapi.com/api.php/provide/vod/?ac=list",
    "kept": "非凡资源2",
    "speed": 430.8,
-   "kept_speed": 584.1
-  },
-  {
-   "name": "影视 非凡[直连]",
-   "api": "http://ffzy.tv/api.php/provide/vod/",
-   "kept": "非凡资源2",
-   "speed": 394.2,
    "kept_speed": 584.1
   },
   {
@@ -107,27 +98,6 @@
    "kept_speed": 621.6
   },
   {
-   "name": "天涯影视资源网采集接口",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "天涯资源",
-   "speed": 271.5,
-   "kept_speed": 354.2
-  },
-  {
-   "name": "影视 天涯",
-   "api": "http://tyyszy.com/api.php/provide/vod",
-   "kept": "天涯资源",
-   "speed": 270,
-   "kept_speed": 354.2
-  },
-  {
-   "name": "天涯API",
-   "api": "https://tyyszyapi.com/api.php/provide/vod",
-   "kept": "天涯资源",
-   "speed": 133.8,
-   "kept_speed": 354.2
-  },
-  {
    "name": "魔都动漫资源采集网采集接口",
    "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
    "kept": "魔都资源",
@@ -140,6 +110,20 @@
    "kept": "魔都资源",
    "speed": 174.4,
    "kept_speed": 181.4
+  },
+  {
+   "name": "天涯资源",
+   "api": "https://tyyszy.com/api.php/provide/vod/?ac=list",
+   "kept": "天涯影视资源网采集接口",
+   "speed": 270,
+   "kept_speed": 271.5
+  },
+  {
+   "name": "天涯API",
+   "api": "https://tyyszyapi.com/api.php/provide/vod",
+   "kept": "天涯影视资源网采集接口",
+   "speed": 133.8,
+   "kept_speed": 271.5
   }
  ]
 }

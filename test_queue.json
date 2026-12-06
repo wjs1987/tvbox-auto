@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-06T04:30:05+08:00",
- "active_total": 52,
+ "updated": "2026-12-06T04:35:01+08:00",
+ "active_total": 51,
  "new_total": 20,
  "items": [
-  {
-   "name": "巨量 • 影视",
-   "api": "https://api.juliang.live/api/provide/vod",
-   "kind": "active",
-   "key": "巨量"
-  },
   {
    "name": "[1188ms|xn--6orr3pi6g9uu] 麒麟┃影音",
    "api": "https://www.qlys.cc/api.php/provide/vod/",
    "kind": "active",
    "key": "src599"
+  },
+  {
+   "name": "巨量 • 影视",
+   "api": "https://api.juliang.live/api/provide/vod",
+   "kind": "active",
+   "key": "巨量"
   },
   {
    "name": "黄色仓库",
@@ -154,10 +154,10 @@
    "key": "魔都资源"
   },
   {
-   "name": "🐝魔都资源",
+   "name": "[214ms|我的] 魔都资源",
    "api": "https://www.mdzyapi.com/api.php/provide/vod/",
    "kind": "active",
-   "key": "src484"
+   "key": "src502"
   },
   {
    "name": "[449ms|123] 樱花资源",
@@ -226,12 +226,6 @@
    "key": "src511"
   },
   {
-   "name": "[136ms|apple] 天涯资源",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-   "kind": "active",
-   "key": "src531"
-  },
-  {
    "name": "杏吧资源站采集接口",
    "api": "https://xingba222.com/api.php/provide/vod/at/xml/",
    "kind": "active",
@@ -250,7 +244,7 @@
    "key": "src508"
   },
   {
-   "name": "影视 | 非凡[直连]",
+   "name": "影视 非凡[直连]",
    "api": "http://ffzy.tv/api.php/provide/vod/",
    "kind": "active",
    "key": "src229"
@@ -292,10 +286,10 @@
    "key": "src523"
   },
   {
-   "name": "[203ms|荐片] 🦚360┃采集",
+   "name": "[449ms|123] 360资源",
    "api": "https://360zy.com/api.php/provide/vod/",
    "kind": "active",
-   "key": "src490"
+   "key": "src491"
   },
   {
    "name": "360资源站采集接口",
@@ -332,6 +326,12 @@
    "api": "https://dadiapi.com/apple_m3u8.php",
    "kind": "new",
    "key": "src515"
+  },
+  {
+   "name": "[136ms|apple] 天涯资源",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "kind": "new",
+   "key": "src531"
   },
   {
    "name": "爱奇艺资源",
@@ -428,12 +428,6 @@
    "api": "http://by.bfzyapi.com/api.php/provide/vod/at/xml",
    "kind": "new",
    "key": "src561"
-  },
-  {
-   "name": "[211ms|5] 茅台影视",
-   "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/json",
-   "kind": "new",
-   "key": "src559"
   }
  ]
 }

@@ -25,6 +25,21 @@ cp -f /data/local/tmp/phone_vod.py $HOME/phone_vod.py 2>/dev/null
 cp -f /data/local/tmp/live_test.py $HOME/live_test.py 2>/dev/null
 cp -f /data/local/tmp/site_probe.py $HOME/site_probe.py 2>/dev/null
 
+# 脚本自更新：再从 GitHub 拉一次仓库里的最新版覆盖（成功且语法通过才替换）。
+# 这样改 GitHub 上的 phone/*.py|sh 就能直接生效，不必每次拿 adb push；
+# 拉取失败或语法不过就保留上面 /data/local/tmp 的副本，绝不让坏脚本进流程。
+RAW=https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/phone
+upd() {
+  local f="$1" tmp="$HOME/.upd.$$.$1"
+  curl -fsSL --max-time 20 "$RAW/$f" -o "$tmp" 2>/dev/null || { rm -f "$tmp"; echo "[自更新] $f 拉取失败，沿用本地版本"; return 1; }
+  case "$f" in
+    *.py) python -m py_compile "$tmp" 2>/dev/null || { rm -f "$tmp"; echo "[自更新] $f 语法不过，丢弃"; return 1; } ;;
+    *.sh) bash -n "$tmp" 2>/dev/null || { rm -f "$tmp"; echo "[自更新] $f 语法不过，丢弃"; return 1; } ;;
+  esac
+  mv -f "$tmp" "$HOME/$f" && echo "[自更新] $f 已更新 $(wc -c < "$HOME/$f") 字节"
+}
+upd live_test.py; upd phone_vod.py; upd site_probe.py; upd speed_par.sh
+
 FAILED=""
 LAST_RC=0
 : > "$STATUS"

@@ -5,7 +5,7 @@
 文件：registry.json
   {
     "updated": "...",
-    "excluded_cap": 1000,
+    "excluded_cap": 2000,
     "sites": { "<规范化api>": {...} },
     "excluded": ["<规范化api>", ...]      # 先进先出，超上限淘汰最早录入的
   }
@@ -35,7 +35,7 @@ REG = Path("registry.json")
 CAND = Path("candidates.json")
 QUEUE = Path("test_queue.json")
 LATEST = Path("latest.json")
-EXCLUDED_CAP = 1000
+EXCLUDED_CAP = 2000
 
 # 每天给手机的名额：在册站点（当前配置里）全测 + 新源若干
 ACTIVE_PER_DAY = 20   # 只测"头部 20"（按上次家宽实测从快到慢）。其余名额给新源/轮换。
@@ -157,10 +157,9 @@ def apply_results(d: dict, path: Path) -> None:
     # 排除名单 FIFO：超过上限先淘汰最早录入的
     d["excluded"] = [k for k in d["excluded"] if k in d["sites"]]
     while len(d["excluded"]) > EXCLUDED_CAP:
+        # 只从"排除队列"里退场，站点记录保留：删记录等于永久遗忘，和"不要黑名单"相冲突。
         k = d["excluded"].pop(0)
-        if k in d["sites"]:
-            d["sites"].pop(k, None)
-            print("[registry] 排除名单满 %d，淘汰最早: %s" % (EXCLUDED_CAP, k))
+        print("[registry] 排除队列满 %d，最早一条退队（站点记录保留）: %s" % (EXCLUDED_CAP, k))
     save(d)
     print("[registry] 应用手机结果 %d 条：可用 %d / 失败 %d / 新排除 %d / 复活 %d；排除名单 %d 条"
           % (len(items), ok_n, bad_n, new_ex, revived, len(d["excluded"])))

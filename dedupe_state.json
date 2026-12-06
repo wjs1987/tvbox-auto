@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-06T02:45:12+08:00",
+ "updated": "2026-12-06T03:05:01+08:00",
  "groups": [
-  {
-   "kept": "爱奇艺资源站采集接口",
-   "members": [
-    "爱奇艺资源站采集接口",
-    "爱奇艺资源"
-   ]
-  },
   {
    "kept": "非凡资源2",
    "members": [
@@ -39,10 +32,18 @@
    ]
   },
   {
-   "kept": "天涯影视资源网采集接口",
+   "kept": "360资源",
    "members": [
-    "天涯影视资源网采集接口",
+    "360资源",
+    "360 采集"
+   ]
+  },
+  {
+   "kept": "天涯资源",
+   "members": [
     "天涯资源",
+    "天涯影视资源网采集接口",
+    "影视 天涯",
     "天涯API"
    ]
   },
@@ -55,10 +56,10 @@
    ]
   },
   {
-   "kept": "9号资源",
+   "kept": "爱奇艺资源站采集接口",
    "members": [
-    "9号资源",
-    "番号资源(卡切)"
+    "爱奇艺资源站采集接口",
+    "爱奇艺资源"
    ]
   },
   {
@@ -67,16 +68,16 @@
     "黄色仓库资源采集网采集接口",
     "黄色仓库"
    ]
+  },
+  {
+   "kept": "9号资源",
+   "members": [
+    "9号资源",
+    "番号资源(卡切)"
+   ]
   }
  ],
  "hidden": [
-  {
-   "name": "爱奇艺资源",
-   "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "爱奇艺资源站采集接口",
-   "speed": 1104.4,
-   "kept_speed": 2280.2
-  },
   {
    "name": "非凡资源",
    "api": "http://api.ffzyapi.com/api.php/provide/vod/?ac=list",
@@ -120,18 +121,32 @@
    "kept_speed": 277.4
   },
   {
-   "name": "天涯资源",
-   "api": "https://tyyszy.com/api.php/provide/vod/?ac=list",
-   "kept": "天涯影视资源网采集接口",
+   "name": "360 采集",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "kept": "360资源",
+   "speed": 252.5,
+   "kept_speed": 621.6
+  },
+  {
+   "name": "天涯影视资源网采集接口",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "天涯资源",
+   "speed": 271.5,
+   "kept_speed": 354.2
+  },
+  {
+   "name": "影视 天涯",
+   "api": "http://tyyszy.com/api.php/provide/vod",
+   "kept": "天涯资源",
    "speed": 270,
-   "kept_speed": 271.5
+   "kept_speed": 354.2
   },
   {
    "name": "天涯API",
    "api": "https://tyyszyapi.com/api.php/provide/vod",
-   "kept": "天涯影视资源网采集接口",
+   "kept": "天涯资源",
    "speed": 133.8,
-   "kept_speed": 271.5
+   "kept_speed": 354.2
   },
   {
    "name": "魔都动漫资源采集网采集接口",
@@ -148,11 +163,11 @@
    "kept_speed": 181.4
   },
   {
-   "name": "番号资源(卡切)",
-   "api": "http://fhapi9.com/api.php/provide/vod/at/json",
-   "kept": "9号资源",
-   "speed": 0.0,
-   "kept_speed": 122.9
+   "name": "爱奇艺资源",
+   "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "爱奇艺资源站采集接口",
+   "speed": 1104.4,
+   "kept_speed": 2280.2
   },
   {
    "name": "黄色仓库",
@@ -160,6 +175,13 @@
    "kept": "黄色仓库资源采集网采集接口",
    "speed": 0.0,
    "kept_speed": 17.9
+  },
+  {
+   "name": "番号资源(卡切)",
+   "api": "http://fhapi9.com/api.php/provide/vod/at/json",
+   "kept": "9号资源",
+   "speed": 0.0,
+   "kept_speed": 122.9
   }
  ]
 }

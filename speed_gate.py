@@ -32,6 +32,9 @@ from pathlib import Path
 SPEED_MIN = 200.0         # KB/s；稳态下限（2026-12-03 由 80 上调，12-05 改为稳态口径）
 DROP_WEAK = 0.7            # 掉速比下限：后段/前段 < 0.7 = 越播越慢，同档内降一级
 MIN_SEG = 100.0           # KB/s；最慢分片下限。低于这个值说明"冲一下后会掉到卡顿"
+MIN_MARGIN = 1.3           # 码率余量下限：实测速率/片源码率 < 1.3 视为"余量不足"，同档内降一级。
+                           # < 1.0 表示下载比播放还慢，必然卡 → 直接隐藏（可恢复）。
+                           # 直播侧早就有这个判据（kb/br），点播侧 2026-12-06 补上。
 NEW_SITE_GRACE_DAYS = 1   # 全新源宽限天数（当天还没轮到测，先放行一天）
 KEEP_OK_DAYS = 3          # 历史通过记录有效期（天），超过未复测即隐藏
 STALL_DAYS = 2            # 手机回传超过这么多天没更新 -> 切兜底名单（头部锁手机前 N 名）
@@ -119,6 +122,7 @@ def load_results(path):
                 "note": r.get("note") or "",
                 "min": float(r.get("min") or 0),
                 "drop": float(r.get("drop") or 1.0),
+                "mgn": float(r.get("mgn") or 0),
             }
     return out
 
@@ -321,7 +325,8 @@ def main():
             # 数据过期：通过的记成历史（带原始日期），失败的不新判，交给历史/宽限逻辑
             if d["ok"]:
                 okhist[c] = {"speed": d["speed"] if d["speed"] > 0 else rank.get(c, 0.0),
-                             "min": d.get("min") or 0.0, "drop": d.get("drop") or 1.0, "date": mdate}
+                             "min": d.get("min") or 0.0, "drop": d.get("drop") or 1.0,
+                             "mgn": d.get("mgn") or 0.0, "date": mdate}
             elif s.get("hide") == 1:
                 held.append((3, i, s))
                 continue
@@ -331,9 +336,11 @@ def main():
         if d is not None and fresh:
             sp = d["speed"] if d["speed"] > 0 else rank.get(c, 0.0)
             mn = d.get("min") or 0.0
-            # 稳态达标但最慢分片掉到 MIN_SEG 以下 → 判"会卡"，不放行（可恢复）
-            if d["ok"] and sp >= SPEED_MIN and mn and mn < MIN_SEG:
-                why = "掉速(稳态%.0f 最慢%.0fKB/s)" % (sp, mn)
+            mg = float(d.get("mgn") or 0)     # 码率余量（分片时长/下载耗时），0 表示老数据没有
+            # 会卡的三类判定（都可恢复，不删除）：
+            # ① 最慢分片跌破 MIN_SEG；② 下载比播放还慢（余量 <1）；③ 稳态本身不达标（下面 held）
+            if d["ok"] and sp >= SPEED_MIN and ((mn and mn < MIN_SEG) or (0 < mg < 1.0)):
+                why = ("余量不足(%.2f×)" % mg) if (0 < mg < 1.0) else ("掉速(稳态%.0f 最慢%.0fKB/s)" % (sp, mn))
                 if s.get("hide") != 1:
                     hidden_new.append("%s %s" % (name, why))
                 s["hide"] = 1
@@ -342,12 +349,13 @@ def main():
                 held.append((3, i, s))
                 continue
             if d["ok"] and sp >= SPEED_MIN:
-                # 排序口径（2026-12-05 修订）：最慢分片优先，稳态只做同档次键。
-                # speed 与 min 相关系数仅 0.14，按稳态排等于随机排稳定度。
+                # 排序口径（2026-12-06 定稿）：min（最差分片速率）降序；
+                # 掉速比 <0.7 或 余量 <1.3 同档内降一级；speed 只做同档并列时的次序。
                 _mn = float(mn or sp)
                 _dr = float(d.get("drop") or 1.0)
-                fast.append((0, 0 if _dr >= DROP_WEAK else 1, -_mn, -sp, i, s))
-                okhist[c] = {"speed": sp, "min": float(mn or sp), "drop": _dr, "date": today}
+                _weak = 1 if (_dr < DROP_WEAK or (0 < mg < MIN_MARGIN)) else 0
+                fast.append((0, _weak, -_mn, -sp, i, s))
+                okhist[c] = {"speed": sp, "min": float(mn or sp), "drop": _dr, "mgn": mg, "date": today}
                 if s.get("hide") == 1 and c in mine and c not in probed_dead:
                     s.pop("hide", None)
                     recovered.append("%s(%.0fKB/s)" % (name, sp))
@@ -400,7 +408,9 @@ def main():
             _h = float(h.get("speed") or 0)
             _hm = float(h.get("min") or 0) or _h
             _hd = float(h.get("drop") or 1.0)
-            fast.append((0, 0 if _hd >= DROP_WEAK else 1, -_hm, -_h, i, s))
+            _hg = float(h.get("mgn") or 0)
+            _weak = 1 if (_hd < DROP_WEAK or (0 < _hg < MIN_MARGIN)) else 0
+            fast.append((0, _weak, -_hm, -_h, i, s))
             expired.append((name, h.get("date")))
             continue
 

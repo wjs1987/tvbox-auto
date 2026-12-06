@@ -38,8 +38,10 @@ LATEST = Path("latest.json")
 EXCLUDED_CAP = 1000
 
 # 每天给手机的名额：在册站点（当前配置里）全测 + 新源若干
-ACTIVE_PER_DAY = 90   # 覆盖配置里全部站点：速度排序要求每个站每天都有当天数据，否则会拿旧速度排
-NEW_PER_DAY = 20
+ACTIVE_PER_DAY = 20   # 只测"头部 20"（按上次家宽速度从快到慢）。原先 90=全量，魔屏一次要跑 11 分钟。
+NEW_PER_DAY = 15      # 新搜出来的源
+ROT_PER_DAY = 5       # 轮换复测：从第 21 名往后按天轮着选 5 个。
+                      # 必不可少的补丁：只测头部会让被 hide 的慢站永远没有新数据、永远无法恢复。
 MAX_FAILS = 2          # 家宽连续失败几次判死（进排除名单）
 
 
@@ -219,7 +221,7 @@ def sync(d: dict, path: Path) -> None:
           % (updated, added, len(d["sites"]), len(d["excluded"])))
 
 
-def build_queue(d: dict, active_n: int, new_n: int) -> None:
+def build_queue(d: dict, active_n: int, new_n: int, rot_n: int = 0) -> None:
     in_cfg = []
     if LATEST.exists():
         try:
@@ -232,18 +234,46 @@ def build_queue(d: dict, active_n: int, new_n: int) -> None:
     items = []
     seen = set()
 
-    # 1) 当前配置内的站点：全部复测（按上次家宽速度从慢到快优先，尽量把可疑的先测）
+    # 头部 20 必须按"和配置同样的口径"选，否则选出来的不是用户看到的前 20。
+    # registry 的 home 只有 speed/ok，没有 min，所以优先读 home_speed_rank.json 的 min。
+    rank_v = {}
+    RANK = Path("home_speed_rank.json")
+    if RANK.exists():
+        try:
+            for r in (json.loads(RANK.read_text(encoding="utf-8")).get("rank") or []):
+                a = norm_api(r.get("api", ""))
+                m = float(r.get("min") or 0) or float(r.get("speed") or 0)
+                if a and m > 0:
+                    rank_v[a] = m
+        except Exception as e:
+            print("[registry] 读 home_speed_rank 失败: %s" % e)
+
+    # 1) 头部：按上次实测的最差分片速度从快到慢取前 active_n（2026-12-06 改：原先按"慢的先测"取 50+，
+    #    但那等于每天把魔屏耗在长尾上；头部才决定用户点进去看的第一名。）
     cfg_sites = []
     for k in set(in_cfg):
         e = d["sites"].get(k)
         if not e or e.get("status") == "excluded":
             continue
-        cfg_sites.append((float((e.get("home") or {}).get("speed") or 0), k, e))
-    cfg_sites.sort(key=lambda x: x[0])       # 慢的先测，快源留到后面
+        cfg_sites.append((float(rank_v.get(k) or (e.get("home") or {}).get("speed") or 0), k, e))
+    cfg_sites.sort(key=lambda x: -x[0])      # 快的在前
     for _, k, e in cfg_sites[:active_n]:
         items.append({"name": e.get("name") or e.get("api"), "api": e.get("api"),
                       "kind": "active", "key": e.get("key") or ""})
         seen.add(k)
+
+    # 2) 轮换复测：第 21 名往后的站按天轮着取 rot_n 个。没有这一档，被 hide 的慢站
+    #    永远排不进队列、永远拿不到新数据，"hide 可恢复"就成了空话。
+    rest = [(float(rank_v.get(k) or (e.get("home") or {}).get("speed") or 0), k, e) for _, k, e in cfg_sites[active_n:]]
+    rest.sort(key=lambda x: (0 if not ((x[2].get("home") or {}).get("ok")) else 1, x[0], x[1]))
+    if rest and rot_n > 0:
+        day = int(time.strftime("%j"))          # 一年中的第几天，用来做轮换偏移
+        off = (day * rot_n) % len(rest)
+        for i in range(min(rot_n, len(rest))):
+            _, k, e = rest[(off + i) % len(rest)]
+            items.append({"name": e.get("name") or e.get("api"), "api": e.get("api"),
+                          "kind": "rot", "key": e.get("key") or ""})
+            seen.add(k)
 
     # 2) 新源/待复测源：GitHub 侧存活的，先测“失败过一次、还没成功过”的（观察区复测），
     #    再测从没测过的。否则进过观察区的源永远排不上队，等于变相永久黑名单。
@@ -263,10 +293,11 @@ def build_queue(d: dict, active_n: int, new_n: int) -> None:
     out = {"updated": time.strftime("%Y-%m-%dT%H:%M:%S+08:00"),
            "active_total": sum(1 for i in items if i["kind"] == "active"),
            "new_total": sum(1 for i in items if i["kind"] == "new"),
+           "rot_total": sum(1 for i in items if i["kind"] == "rot"),
            "items": items}
     QUEUE.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
-    print("[registry] 生成 test_queue.json：在册 %d + 新源 %d = %d 条"
-          % (out["active_total"], out["new_total"], len(items)))
+    print("[registry] 生成 test_queue.json：头部 %d + 新源 %d + 轮换 %d = %d 条"
+          % (out["active_total"], out["new_total"], out["rot_total"], len(items)))
 
 
 def stats(d: dict) -> None:
@@ -285,6 +316,7 @@ def main() -> int:
     ap.add_argument("--queue", action="store_true", help="生成 test_queue.json")
     ap.add_argument("--active", type=int, default=ACTIVE_PER_DAY)
     ap.add_argument("--new", type=int, default=NEW_PER_DAY)
+    ap.add_argument("--rot", type=int, default=ROT_PER_DAY)
     ap.add_argument("--stats", action="store_true")
     args = ap.parse_args()
 
@@ -294,7 +326,7 @@ def main() -> int:
     if args.sync:
         sync(d, CAND)
     if args.queue:
-        build_queue(d, args.active, args.new)
+        build_queue(d, args.active, args.new, args.rot)
         save(d)
     if args.stats or not any([args.apply, args.sync, args.queue]):
         stats(d)

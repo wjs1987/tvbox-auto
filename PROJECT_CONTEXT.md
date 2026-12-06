@@ -146,6 +146,20 @@ https://gh-proxy.com/https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/l
 - 现场验证（2026-12-05 10:55）：重新注册后 `cmd jobscheduler run -f` 返回 `Running job [FORCED]`，`job_guard.log` 出现 `run_test 钩子命中`；`dumpsys power` 拿到 `PARTIAL_WAKE_LOCK 'termux:service-wakelock' ACQ (uid=10287 pkg=com.termux)`。
 - 结论（息屏）：**持锁后熄屏不影响**。`termux-wake-lock` rc=0 且系统侧确认锁存在，进程不会被冻结；不持锁时实测 10~15 分钟就被整组冻结（见上一节）。
 
+## 测速队列怎么分配（2026-12-06 定稿）
+
+`registry.py --queue` 每次生成 **40 条**，三段：
+
+| 段 | 条数 | 选法 | 为什么要有 |
+|---|---|---|---|
+| 头部 `active` | 20 | 按 `min`（缺则 `speed`）从快到慢 | 用户点开第一眼看到的前 20，必须每天新鲜 |
+| 新源 `new` | 15 | GitHub 侧存活、还没测过的 | 不进新源，新站永远发现不了 |
+| 轮换 `rot` | 5 | 第 21 名往后、优先"上次失败/慢"的，按天轮换 | **没有这段，被 hide 的慢站永远排不进队列、永远无法恢复** |
+
+配套：`KEEP_OK_DAYS` = 7 天（原 3 天）。只测头部后复测周期变长，3 天会让大批站还没轮到就过期隐藏。
+
+代价：长尾不再每天刷新，可见站会比"全量测"时少一些；换来的是魔屏每次只跑 6~7 分钟而不是 11 分钟。
+
 ## 备录：技术方案由 AI 主动提出（2026-12-06 定稿）
 
 用户非技术专业背景（自述"很多情况我是想不到的"）。约定：

@@ -2,7 +2,7 @@
 
 > 这个文件是**入口**：后续任何升级/改动，先看这里，不要从头翻对话。
 > 每次推送成功、装机、或口径变更后刷新本文；历史叙事在 `HANDOFF.md`（追加式），口径细节在 `PROJECT_CONTEXT.md`。
-> 最后更新：2026-12-06 13:25
+> 最后更新：2026-12-06 13:50
 
 ## 一、一句话现状
 
@@ -13,7 +13,7 @@
 
 | 环节 | 谁在做 | 产物 |
 |---|---|---|
-| 点播测速 | 魔屏 App（读 `test_queue.json`，70 条，3 并发，约 11 分钟） | `home_speed_rank.json`、`home_results.json`（`speed/min/drop`） |
+| 点播测速 | 魔屏 App（读 `test_queue.json`，**40 条**：头部 20 + 新源 15 + 轮换 5，3 并发，约 6~7 分钟） | `home_speed_rank.json`、`home_results.json`（`speed/min/drop`） |
 | 直播测速 | 魔屏 App（读 `live.txt`，央视+卫视，约 13 分钟） | `live_speed.json`（`kb/br/st/mn/liv/dr/ns`） |
 | 排序应用 | GitHub Actions：`speed_gate.py`（点播）、`apply_live_speed.py`（直播） | `latest.json`、`live.txt`、`live_hidden.txt` |
 | 客户端 | 魔屏 OK影视（FongMi 5.9.1，配置地址手填） | — |
@@ -76,7 +76,12 @@
      ③`.mp4` 直链直接判 `rec`（广东卫视第一条挂的是 2023 春晚 mp4，曾以 8714 KB/s 排第 1）。
 2. 湖南卫视公网无稳定源（芒果 token 403、gitv 403、aptv 404），现状是"能播但不推荐"。
 3. 点播 `fresh` 是否放宽到 2 天，待用户拍板。
-4. ~~手机端脚本~~ **已删（2026-12-06）**：`phone/` 整目录 + 根目录 `auto_speed.sh`、`phone_push.py`、`phone_speedtest.py`、`fetch_sites.py`。恢复用 `git checkout <commit> -- phone/`。
+4. **测速队列改"头部 + 轮换"（2026-12-06）**：原先是"最慢的 50 全测"（每天 70 条、11 分钟）。
+   现在只测头部 20（按 `min` 从快到慢选，与配置同口径）+ 新源 15 + 轮换 5 = **40 条**。
+   - 轮换 5 条是必须的补丁：只测头部的话，被 hide 的慢站永远排不进队列、永远拿不到新数据，"hide 可恢复"就是空话。
+   - `KEEP_OK_DAYS` 3 → **7 天**：复测周期变长，3 天会让大批站还没轮到就过期隐藏。
+   - 代价：长尾不再每天刷新，可见站会比现在少一些（但都是有数据的）。
+5. ~~手机端脚本~~ **已删（2026-12-06）**：`phone/` 整目录 + 根目录 `auto_speed.sh`、`phone_push.py`、`phone_speedtest.py`、`fetch_sites.py`。恢复用 `git checkout <commit> -- phone/`。
    - 新增线路质量（2026-12-06 10:43 那轮）：新增 101 条里仅 17 条可用，83 条被自动剔除、17 条进 `live.txt`（6 条排第 1）。
      失败线本来就不写入配置，所以"可用率 70.4%"是测速分母变大，不等于播放变差。
 5. ~~`lives` 是否恢复轮播~~ **已定（2026-12-04，2026-12-06 补记）**：只留 `自建直播` 1 条，虎牙/斗鱼/YY 三个轮播**不要**。README 有、本文件漏记，导致核查时误当成缺失。

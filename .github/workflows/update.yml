@@ -2,10 +2,9 @@ name: Auto Update TV Config
 
 on:
   schedule:
-    # UTC 22:00 = 北京时间 06:30。这一轮只是"兜底"，放在手机 00:30 回传之后：
-    # 当天已经有成功的构建就由 precheck 直接跳过（几秒钟，不产出第二份提交）；
-    # 只有手机没回传、或回传了但 push 没触发成功时，这一轮才真正干活。
-    # 不再放在凌晨 3:00 —— 那时手机结果还没到，跑一轮必然是旧数据，纯属浪费。
+    # UTC 22:00 = 北京时间 06:30。唯一测速点是魔屏 App，它没有固定时刻（开机 3 分钟后才跑），
+    # 所以这一轮只做"兜底"：当天已有成功构建就由 precheck 直接跳过（几秒，不产出第二份提交）；
+    # 只有魔屏当天没开机、或回传了但 push 没触发成功时，这一轮才真正干活。
     - cron: '0 22 * * *'
   workflow_dispatch: {}   # 允许手动触发
   push:
@@ -81,9 +80,9 @@ jobs:
         with:
           python-version: '3.13'
 
-      - name: Apply phone home results
-        # 手机 00:30 回传的 home_results.json：更新每个站点的家宽实测状态，
-        # 连续失败的进排除名单（FIFO 上限 1000），list 数据只在仓库里维护，手机不存
+      - name: Apply device home results
+        # 魔屏 App 回传的 home_results.json（任意时间，开机后跑完即推）：更新每个站点的家宽实测状态，
+        # 连续失败的进排除名单（FIFO 上限 1000），list 数据只在仓库里维护，设备不存
         run: python registry.py --apply home_results.json || echo "无回传结果，跳过"
 
       - name: Discover GitHub sources
@@ -102,7 +101,7 @@ jobs:
 
       - name: Sync registry + build test queue
         # 用今天的爬取快照 candidates.json 更新名单（新/已测/已排除三态），
-        # 再生成手机当天要测的 test_queue.json：在册站点复测 + 新源补测
+        # 再生成 App 当天要测的 test_queue.json：在册站点复测 + 新源补测
         run: python registry.py --sync --queue
 
       - name: Repair api format (XML for type 0)
@@ -114,19 +113,20 @@ jobs:
         # type3 且没有 ext 的站（只有引擎、点开必失败）打 hide，界面不露出
         run: python normalize_config.py latest.json
 
-      - name: Apply phone probe results
-        # 手机端对每个站点抓 api?ac=list，判断首页能否出内容：
-        # 形态不符/HTML/空白一次即隐藏，连接失败连续两次隐藏；恢复后自动取消隐藏
+      - name: Apply home probe results
+        # 【已停用 2026-12-06】原由手机端对每个站点抓 api?ac=list，判断首页能否出内容：
+        # 形态不符/HTML/空白一次即隐藏，连接失败连续两次隐藏；恢复后自动取消隐藏。
+        # 手机端退役后 home_probe.json 无人产出，脚本内 2 天闸门会自动跳过这一步。
         run: python apply_probe.py latest.json home_probe.json probe_state.json || true
 
       - name: Speed gate (fast first)
-        # 口径：测过且通、>=80KB/s 才可见并按速度排序；播放失败/太慢 hide（可恢复）；
-        # 新源给 1 天宽限；历史数据 3 天有效期；csp 功能源不参与测速
+        # 口径：测过且通、>=200KB/s（稳态）才可见并按最慢分片 min 排序；播放失败/太慢 hide（可恢复）；
+        # 新源给 1 天宽限；历史通过记录 3 天有效期；数据超 2 天未更新走"停摆兜底"；csp 功能源不参与测速
         run: python speed_gate.py latest.json home_speed_rank.json speed_state.json home_results.json probe_state.json candidates.json || true
 
       - name: Dedupe same-library entries
         # 同一个资源库挂多个接口/域名时（360资源ZZ 与 360资源站采集接口、天涯/魔都/暴风/大众/爱蛋 等），
-        # 只让最快的那条留在榜上，其余 hide 可恢复。判据是手机回传的首页 vod_id 内容指纹，
+        # 只让最快的那条留在榜上，其余 hide 可恢复。判据是 App 回传的首页 vod_id 内容指纹，
         # 不按站名/域名——api.ukuapi88.com 上就同时挂着 U酷、樱花几个不同库。
         run: python dedupe_library.py latest.json home_results.json home_speed_rank.json dedupe_state.json
 
@@ -164,7 +164,7 @@ jobs:
         run: python live_backup.py live.txt
 
       - name: Apply live speed results
-        # 手机 00:30 家宽实测的央视/卫视线路结果（live_speed.json）：
+        # 魔屏 App 家宽实测的央视/卫视线路结果（live_speed.json）：
         # 按实测速度排序、剔除实测失败的备线，保证"切线路"切到的都是通的
         run: python apply_live_speed.py live.txt live_speed.json
 

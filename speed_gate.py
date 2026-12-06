@@ -166,6 +166,14 @@ def main():
     # 同域名同类接口：整组全部达标 → 视为同站可用，取组内最低速度（保守）；整组全不达标 → 同站不合格
     fam_ok = {f: min(v) for f, v in fam_speed.items() if f and v and min(v) >= SPEED_MIN}
     fam_bad = {f: max(v) for f, v in fam_speed.items() if f and v and max(v) < SPEED_MIN}
+    # 同族的 min（缺 min 回落 speed）：同站兜底时排序也用 min，口径与实测一致
+    _fam_minv = {}
+    for c, d in results.items():
+        if d["ok"]:
+            mv = float(d.get("min") or 0) or float(d["speed"] or 0)
+            if mv > 0:
+                _fam_minv.setdefault(family(c), set()).add(round(mv, 1))
+    fam_min = {f: min(v) for f, v in _fam_minv.items() if f and v}
 
     state = {}
     if state_path.exists():
@@ -223,8 +231,8 @@ def main():
         except Exception:
             raw = [{"api": a, "speed": sp} for a, sp in rank.items()]
         raw = [x for x in raw if (x.get("speed") or 0) > 0]
-        # 锁定名额与排序一律按 min（单站最差分片的实测速率）降序，与正常/历史档口径一致：
-        # 以前这里按 speed 均值排，停摆两天后 360资源ZZ 这类"均值虚高、个别分片很慢"的会回升（2026-12-06 统一）。
+        # 锁定名额与排序一律"最慢片优先"，与正常/历史档口径一致：
+        # 以前这里按 speed 均值排，停摆两天后 360资源ZZ 这类"均值虚高、最慢片很慢"的会回升（2026-12-06 统一）。
         def _mk(x):
             h = float(x.get("speed") or 0)
             m = float(x.get("min") or 0) or h
@@ -281,7 +289,7 @@ def main():
         state_path.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
         cfg_path.write_text(json.dumps(cfg, ensure_ascii=False, indent=2), encoding="utf-8")
         vis = [x for x in cfg["sites"] if x.get("hide") != 1]
-        print("[速度] 设备已 %d 天未回传（最后 %s）→ 兜底名单：锁上次实测前 %d 名（实际 %d，按 min）+ 构建机排序 %d + 功能源 %d，判死 %d，可见 %d"
+        print("[速度] 设备已 %d 天未回传（最后 %s）→ 兜底名单：锁上次实测前 %d 名（实际 %d，按最慢片）+ 构建机排序 %d + 功能源 %d，判死 %d，可见 %d"
               % (days_since(mdate), mdate, LOCK_TOP_N, len(locked), len(tail), len(feat), len(dead), len(vis)))
         for n in dead[:8]:
             print("  [兜底判死]", n)
@@ -339,7 +347,7 @@ def main():
                 _mn = float(mn or sp)
                 _dr = float(d.get("drop") or 1.0)
                 fast.append((0, 0 if _dr >= DROP_WEAK else 1, -_mn, -sp, i, s))
-                okhist[c] = {"speed": sp, "date": today}
+                okhist[c] = {"speed": sp, "min": float(mn or sp), "drop": _dr, "date": today}
                 if s.get("hide") == 1 and c in mine and c not in probed_dead:
                     s.pop("hide", None)
                     recovered.append("%s(%.0fKB/s)" % (name, sp))
@@ -367,8 +375,9 @@ def main():
             fsp = fam_bad[fam]
         if d is None and fsp is not None:
             if fsp >= SPEED_MIN:
-                fast.append((0, 0, -float(fsp), -float(fsp), i, s))
-                okhist[c] = {"speed": float(fsp), "date": today}
+                _fm = float(fam_min.get(fam) or fsp)
+                fast.append((0, 0, -_fm, -float(fsp), i, s))
+                okhist[c] = {"speed": float(fsp), "min": _fm, "drop": 1.0, "date": today}
                 if s.get("hide") == 1 and c in mine and c not in probed_dead:
                     s.pop("hide", None)
                     recovered.append("%s(%dKB/s 同站)" % (name, fsp))
@@ -391,7 +400,7 @@ def main():
             _h = float(h.get("speed") or 0)
             _hm = float(h.get("min") or 0) or _h
             _hd = float(h.get("drop") or 1.0)
-            fast.append((1, 0 if _hd >= DROP_WEAK else 1, -_hm, -_h, i, s))
+            fast.append((0, 0 if _hd >= DROP_WEAK else 1, -_hm, -_h, i, s))
             expired.append((name, h.get("date")))
             continue
 

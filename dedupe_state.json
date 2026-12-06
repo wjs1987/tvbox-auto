@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-06T09:44:33+08:00",
+ "updated": "2026-12-06T10:55:10+08:00",
  "groups": [
-  {
-   "kept": "155资源",
-   "members": [
-    "155资源",
-    "155资源站采集接口"
-   ]
-  },
   {
    "kept": "360资源",
    "members": [
@@ -16,11 +9,18 @@
    ]
   },
   {
-   "kept": "魔都动漫资源采集网采集接口",
+   "kept": "魔都 动漫",
    "members": [
-    "魔都动漫资源采集网采集接口",
+    "魔都 动漫",
     "魔都资源",
-    "魔都 动漫"
+    "魔都动漫资源采集网采集接口"
+   ]
+  },
+  {
+   "kept": "155资源",
+   "members": [
+    "155资源",
+    "155资源站采集接口"
    ]
   },
   {
@@ -33,13 +33,6 @@
  ],
  "hidden": [
   {
-   "name": "155资源站采集接口",
-   "api": "https://155api.com/api.php/provide/vod/at/xml/",
-   "kept": "155资源",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
    "name": "360 采集",
    "api": "https://360zy.com/api.php/seaxml/vod/",
    "kept": "360资源",
@@ -48,15 +41,22 @@
   },
   {
    "name": "魔都资源",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
-   "kept": "魔都动漫资源采集网采集接口",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "kept": "魔都 动漫",
    "speed": 0.0,
    "kept_speed": 0.0
   },
   {
-   "name": "魔都 动漫",
-   "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
-   "kept": "魔都动漫资源采集网采集接口",
+   "name": "魔都动漫资源采集网采集接口",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "魔都 动漫",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "155资源站采集接口",
+   "api": "https://155api.com/api.php/provide/vod/at/xml/",
+   "kept": "155资源",
    "speed": 0.0,
    "kept_speed": 0.0
   },

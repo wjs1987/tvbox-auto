@@ -14,7 +14,6 @@
   "fhapi9.com/api.php/provide/vod/at/json",
   "fhapi9.com/api.php/provide/vod/at/xml",
   "hhzyapi.com/api.php/provide/vod/at/xml",
-  "hsckzy.vip/api.php/provide/vod/at/xml",
   "hsckzy888.com/api.php/provide/vod/at/xml",
   "iqiyizyapi.com/api.php/provide/vod/at/xml",
   "subocj.com/api.php/provide/vod/from/subm3u8/at/xml",
@@ -33,7 +32,8 @@
   "cdn.dzzyapi.com/api.php/provide/vod/at/xml": "2026-12-03",
   "subocj.com/api.php/provide/vod/at/xml": "2026-12-06",
   "www.qlys.cc/api.php/provide/vod": "2026-12-06",
-  "api.juliang.live/api/provide/vod": "2026-12-06"
+  "api.juliang.live/api/provide/vod": "2026-12-06",
+  "caiji.maotaizy.cc/api.php/provide/vod/at/josn": "2026-12-06"
  },
  "ok": {
   "360zyzz.com/api.php/provide/vod": {
@@ -320,10 +320,11 @@
    "date": "2026-12-05"
   },
   "apiyutu.com/api.php/provide/vod/at/xml": {
-   "speed": 335.0,
+   "speed": 334.8,
    "min": 162.7,
-   "drop": 1.0,
-   "date": "2026-12-06"
+   "drop": 0.96,
+   "mgn": 0.0,
+   "date": "2026-12-05"
   },
   "iqiyizyapi.com/api.php/provide/vod/at/xml": {
    "speed": 1104.4,
@@ -332,17 +333,38 @@
    "mgn": 0.0,
    "date": "2026-12-05"
   },
-  "360zy.com/api.php/seaxml/vod": {
-   "speed": 252.5,
-   "min": 6.6,
-   "drop": 8.1,
-   "mgn": 0.0,
-   "date": "2026-12-05"
-  },
   "ffzy.tv/api.php/provide/vod": {
    "speed": 394.2,
    "min": 83.9,
    "drop": 2.19,
+   "mgn": 0.0,
+   "date": "2026-12-05"
+  },
+  "360zy.com/api.php/provide/vod/at/xml": {
+   "speed": 621.6,
+   "min": 184.2,
+   "drop": 1.12,
+   "mgn": 0.0,
+   "date": "2026-12-05"
+  },
+  "tyyszyapi.com/api.php/provide/vod/at": {
+   "speed": 354.2,
+   "min": 178.6,
+   "drop": 1.31,
+   "mgn": 0.0,
+   "date": "2026-12-05"
+  },
+  "subocj.com/api.php/provide/vod/at/xml": {
+   "speed": 209.6,
+   "min": 136.9,
+   "drop": 1.39,
+   "mgn": 0.0,
+   "date": "2026-12-05"
+  },
+  "hsckzy.vip/api.php/provide/vod": {
+   "speed": 184.1,
+   "min": 92.4,
+   "drop": 0.83,
    "mgn": 0.0,
    "date": "2026-12-05"
   }
@@ -373,7 +395,6 @@
   "api.ukuapi88.com/api.php/provide/vod": "速度168KB/s",
   "tyyszyapi.com/api.php/provide/vod": "速度134KB/s",
   "360zy.com/api.php/provide/vod/from/360zy/at/xml": "速度101KB/s",
-  "taopianapi.com/cjapi/mc/vod/json.html": "速度38KB/s",
-  "hsckzy.vip/api.php/provide/vod/at/xml": "同站速度184KB/s"
+  "taopianapi.com/cjapi/mc/vod/json.html": "速度38KB/s"
  }
 }

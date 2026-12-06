@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:48:12+08:00",
+ "updated": "2026-12-06T04:54:47+08:00",
  "groups": [
   {
    "kept": "非凡影视",
@@ -31,6 +31,15 @@
    ]
   },
   {
+   "kept": "天涯资源",
+   "members": [
+    "天涯资源",
+    "天涯影视资源网采集接口",
+    "影视 天涯",
+    "天涯API"
+   ]
+  },
+  {
    "kept": "魔都资源",
    "members": [
     "魔都资源",
@@ -39,11 +48,10 @@
    ]
   },
   {
-   "kept": "天涯影视资源网采集接口",
+   "kept": "黄色仓库资源采集网采集接口",
    "members": [
-    "天涯影视资源网采集接口",
-    "天涯资源",
-    "天涯API"
+    "黄色仓库资源采集网采集接口",
+    "黄色仓库"
    ]
   }
  ],
@@ -84,6 +92,27 @@
    "kept_speed": 277.4
   },
   {
+   "name": "天涯影视资源网采集接口",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "天涯资源",
+   "speed": 271.5,
+   "kept_speed": 354.2
+  },
+  {
+   "name": "影视 天涯",
+   "api": "http://tyyszy.com/api.php/provide/vod",
+   "kept": "天涯资源",
+   "speed": 270,
+   "kept_speed": 354.2
+  },
+  {
+   "name": "天涯API",
+   "api": "https://tyyszyapi.com/api.php/provide/vod",
+   "kept": "天涯资源",
+   "speed": 133.8,
+   "kept_speed": 354.2
+  },
+  {
    "name": "魔都动漫资源采集网采集接口",
    "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
    "kept": "魔都资源",
@@ -98,18 +127,11 @@
    "kept_speed": 181.4
   },
   {
-   "name": "天涯资源",
-   "api": "https://tyyszy.com/api.php/provide/vod/?ac=list",
-   "kept": "天涯影视资源网采集接口",
-   "speed": 270,
-   "kept_speed": 271.5
-  },
-  {
-   "name": "天涯API",
-   "api": "https://tyyszyapi.com/api.php/provide/vod",
-   "kept": "天涯影视资源网采集接口",
-   "speed": 133.8,
-   "kept_speed": 271.5
+   "name": "黄色仓库",
+   "api": "https://hsckzy.vip/api.php/provide/vod/",
+   "kept": "黄色仓库资源采集网采集接口",
+   "speed": 0.0,
+   "kept_speed": 17.9
   }
  ]
 }

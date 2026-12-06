@@ -1,11 +1,49 @@
 {
- "updated": "2026-12-06T11:18:52+08:00",
+ "updated": "2026-12-06T22:38:32+08:00",
  "groups": [
   {
-   "kept": "360资源站采集接口",
+   "kept": "360 采集",
    "members": [
-    "360资源站采集接口",
-    "360资源ZZ"
+    "360 采集",
+    "360zy",
+    "360资源"
+   ]
+  },
+  {
+   "kept": "大地av",
+   "members": [
+    "大地av",
+    "成人01"
+   ]
+  },
+  {
+   "kept": "影视 天涯",
+   "members": [
+    "影视 天涯",
+    "天涯影视资源网采集接口",
+    "天涯资源"
+   ]
+  },
+  {
+   "kept": "魔都资源",
+   "members": [
+    "魔都资源",
+    "魔都 动漫",
+    "魔都动漫资源采集网采集接口"
+   ]
+  },
+  {
+   "kept": "爱坤联盟资源网采集接口",
+   "members": [
+    "爱坤联盟资源网采集接口",
+    "鸡坤 采集"
+   ]
+  },
+  {
+   "kept": "奥斯卡 采集",
+   "members": [
+    "奥斯卡 采集",
+    "奥斯卡资源API采集接口大全"
    ]
   },
   {
@@ -25,11 +63,67 @@
  ],
  "hidden": [
   {
-   "name": "360资源ZZ",
-   "api": "https://360zyzz.com/api.php/provide/vod",
-   "kept": "360资源站采集接口",
+   "name": "360zy",
+   "api": "https://360zy.com/api.php/provide/vod/from/360zy/at/xml/",
+   "kept": "360 采集",
+   "speed": 3160.4,
+   "kept_speed": 9132.8
+  },
+  {
+   "name": "360资源",
+   "api": "https://360zy.com/api.php/provide/vod/?ac=list",
+   "kept": "360 采集",
+   "speed": 2935.3,
+   "kept_speed": 9132.8
+  },
+  {
+   "name": "成人01",
+   "api": "http://dadiapi.com/api.php",
+   "kept": "大地av",
+   "speed": 198.3,
+   "kept_speed": 230.5
+  },
+  {
+   "name": "天涯影视资源网采集接口",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "影视 天涯",
+   "speed": 234.8,
+   "kept_speed": 341
+  },
+  {
+   "name": "天涯资源",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "kept": "影视 天涯",
+   "speed": 229.7,
+   "kept_speed": 341
+  },
+  {
+   "name": "魔都 动漫",
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
+   "kept": "魔都资源",
+   "speed": 362.2,
+   "kept_speed": 547.7
+  },
+  {
+   "name": "魔都动漫资源采集网采集接口",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "魔都资源",
+   "speed": 328.5,
+   "kept_speed": 547.7
+  },
+  {
+   "name": "鸡坤 采集",
+   "api": "https://jkunzyapi.com/api.php/provide/vod/",
+   "kept": "爱坤联盟资源网采集接口",
    "speed": 0.0,
-   "kept_speed": 9655.3
+   "kept_speed": 558
+  },
+  {
+   "name": "奥斯卡资源API采集接口大全",
+   "api": "https://aosikazy.com/api.php/provide/vod/at/xml/",
+   "kept": "奥斯卡 采集",
+   "speed": 0.0,
+   "kept_speed": 315.4
   },
   {
    "name": "爱奇艺资源",

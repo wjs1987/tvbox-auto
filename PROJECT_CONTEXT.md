@@ -146,6 +146,24 @@ https://gh-proxy.com/https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/l
 - 现场验证（2026-12-05 10:55）：重新注册后 `cmd jobscheduler run -f` 返回 `Running job [FORCED]`，`job_guard.log` 出现 `run_test 钩子命中`；`dumpsys power` 拿到 `PARTIAL_WAKE_LOCK 'termux:service-wakelock' ACQ (uid=10287 pkg=com.termux)`。
 - 结论（息屏）：**持锁后熄屏不影响**。`termux-wake-lock` rc=0 且系统侧确认锁存在，进程不会被冻结；不持锁时实测 10~15 分钟就被整组冻结（见上一节）。
 
+## 排序口径标准化：一律 min（2026-12-06 定稿）
+
+**唯一排序键是 `min`** —— 单站在实测分片里最慢那一片的速率（KB/s）。不用 `speed`（整段均值）。
+`min` 更接近"点开会不会卡"的真实体感；均值会被开头几秒的快冲虚高。
+
+落地位置（改排序时必须全部一致，漏一处就会出现"同一份数据两套名次"）：
+
+| 位置 | 用 `min` 的地方 |
+|---|---|
+| `speed_gate.py` | 主路径 `fast` 键 `(weak, -min, -speed)`；历史档同键；停摆兜底 `lock_min` |
+| `check_sources.py` | `by_api/by_key/by_name` 取值、`_top8_api` 置顶、补源 `cand.sort` |
+| `apply_live_speed.py` | 直播用 `kb`（尾部 3 片里最慢那片，语义等同 `min`），键 `(weak, -kb)` |
+| 魔屏 App `Vod.write` | `okList.sort`：`drop<0.7` 降档 → `min` → `speed` |
+| 魔屏 App `Tester.ranked` / `State.ranked` | 界面与本地排名的次序 |
+| 魔屏 App `Github.pushRank` | 推 `home_speed_rank.json` 时必须带 `min/drop`（缺了构建侧就只能回落 `speed`） |
+
+**兼容规则**：记录里没有 `min` 时才回落 `speed`；`min=0` 视同没有。新跑一轮即补齐。
+
 ## 测速链路分工与唯一事实源（2026-12-06 定稿）
 
 测速口径横跨「仓库排序脚本」和「魔屏 App」两端，过去因为两边各改各的，出过一次覆盖事故

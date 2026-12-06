@@ -1020,7 +1020,13 @@ def auto_mode(args):
             cand = [r for r in hr.get("rank", [])
                     if api_valid(r.get("api")) and (r.get("speed") or 0) >= 10
                     and not _is_blocked(r["api"]) and not is_home_dead({"api": r["api"]})]
-            cand.sort(key=lambda r: -(r.get("speed") or 0))
+            def _rv2(r):
+                try:
+                    m = float(r.get("min"))
+                except (TypeError, ValueError):
+                    m = 0.0
+                return m if m > 0 else (r.get("speed") or 0)
+            cand.sort(key=lambda r: -_rv2(r))
             n_add = 0
             for r in cand:
                 if len(selected_sites) >= args.top + 10:
@@ -1137,14 +1143,22 @@ def auto_mode(args):
             def _norm_name(n):
                 return re.sub(r"\s+", "", n or "")
 
+            # 排序口径（2026-12-06 统一）：一律用 min（单站最差分片速率），缺 min 才回落 speed。
+            def _rv(r):
+                try:
+                    m = float(r.get("min"))
+                except (TypeError, ValueError):
+                    m = 0.0
+                return m if m > 0 else (r.get("speed") or 0)
+
             by_api, by_key, by_name = {}, {}, {}
             for r in hr.get("rank", []):
                 if r.get("api"):
-                    by_api.setdefault(_norm_api(r["api"]), r.get("speed"))
+                    by_api.setdefault(_norm_api(r["api"]), _rv(r))
                 if r.get("key"):
-                    by_key.setdefault(r["key"], r.get("speed"))
+                    by_key.setdefault(r["key"], _rv(r))
                 if r.get("name"):
-                    by_name.setdefault(_norm_name(r["name"]), r.get("speed"))
+                    by_name.setdefault(_norm_name(r["name"]), _rv(r))
             old_idx = {id(s): i for i, s in enumerate(latest.get("sites", []))}
 
             # —— 网盘/4K 类必须紧跟在"速度前 8"之后 ——

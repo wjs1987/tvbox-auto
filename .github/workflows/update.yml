@@ -120,7 +120,7 @@ jobs:
         run: python apply_probe.py latest.json home_probe.json probe_state.json || true
 
       - name: Speed gate (fast first)
-        # 口径：测过且通、>=200KB/s（稳态）才可见并按最慢分片 min 排序；播放失败/太慢 hide（可恢复）；
+        # 口径：测过且通、>=200KB/s（稳态）才可见并按 min（单站最差分片速率）排序；播放失败/太慢 hide（可恢复）；
         # 新源给 1 天宽限；历史通过记录 3 天有效期；数据超 2 天未更新走"停摆兜底"；csp 功能源不参与测速
         run: python speed_gate.py latest.json home_speed_rank.json speed_state.json home_results.json probe_state.json candidates.json || true
 

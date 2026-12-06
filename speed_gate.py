@@ -223,8 +223,8 @@ def main():
         except Exception:
             raw = [{"api": a, "speed": sp} for a, sp in rank.items()]
         raw = [x for x in raw if (x.get("speed") or 0) > 0]
-        # 锁定名额与排序一律"最慢片优先"，与正常/历史档口径一致：
-        # 以前这里按 speed 均值排，停摆两天后 360资源ZZ 这类"均值虚高、最慢片很慢"的会回升（2026-12-06 统一）。
+        # 锁定名额与排序一律按 min（单站最差分片的实测速率）降序，与正常/历史档口径一致：
+        # 以前这里按 speed 均值排，停摆两天后 360资源ZZ 这类"均值虚高、个别分片很慢"的会回升（2026-12-06 统一）。
         def _mk(x):
             h = float(x.get("speed") or 0)
             m = float(x.get("min") or 0) or h
@@ -281,7 +281,7 @@ def main():
         state_path.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
         cfg_path.write_text(json.dumps(cfg, ensure_ascii=False, indent=2), encoding="utf-8")
         vis = [x for x in cfg["sites"] if x.get("hide") != 1]
-        print("[速度] 设备已 %d 天未回传（最后 %s）→ 兜底名单：锁上次实测前 %d 名（实际 %d，按最慢片）+ 构建机排序 %d + 功能源 %d，判死 %d，可见 %d"
+        print("[速度] 设备已 %d 天未回传（最后 %s）→ 兜底名单：锁上次实测前 %d 名（实际 %d，按 min）+ 构建机排序 %d + 功能源 %d，判死 %d，可见 %d"
               % (days_since(mdate), mdate, LOCK_TOP_N, len(locked), len(tail), len(feat), len(dead), len(vis)))
         for n in dead[:8]:
             print("  [兜底判死]", n)

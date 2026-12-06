@@ -109,3 +109,29 @@
 - 湖南卫视公网源现状（2026-12-06 实测）：芒果 TV `hlsal-ldvt.qing.mgtv.com` token 403、
   `jxcbn.ws-cdn.gitv.tv` 403（token 2024-07 就过期）、aptv 的 `101.35.240.114:88/live.php` 404，
   备线池补不出真直播。卫视频道正版直播受版权限制，公网稳定源基本没有。
+
+## 2026-12-06 与魔屏测速 App 对接（判据落到 App 侧）
+
+**背景**：测速主战场已从手机 Termux 切到魔屏自研 App（`lt.tvcast.speedtest`，工程在
+`/home/user/Doubao/chats/38457770648124418/speedtest/`）。手机端 `live_test.py` 产出的
+`liv` 字段 App 不会产出，导致 `apply_live_speed.py` 的 rec 分层永远不触发 —— 判据等于没上线。
+
+**实测证据（线上 `live_speed.json`，2026-12-05T22:19 那轮，84 频道）**：
+`湖南卫视` 的春晚线 `txmov2.a.kwimgs.com/...5199687338554291078_hlsb.m3u8`
+被 App 判为 `ok=True / kb=1462.7 / br=304.6`，排在频道第 1 位 —— 正是"录像冒充直播排第一"。
+
+**App 侧改动（v3.9 / versionCode 30，`LiveTest.java`）**：
+- `parseSegs(url, Meta)` 在媒体列表上填 `el`（EXT-X-ENDLIST）、`vd`（PLAYLIST-TYPE:VOD）、
+  `dr`（EXTINF 累加总时长）、`ns`（分片数）；变体列表下钻后以子列表为准。
+- `fetchPl()` 自带 302 跟随并记录 `code`/`hop`，跳数达 `REDIR_LIMIT=5` 直接判死（签名跳转盘）。
+- `livOf()` 与手机端 `liv_of` 同义：非 2xx / 撞跳转上限 / `ns==0` → `dead`；
+  `el || vd || dr > VOD_DUR_LIMIT(600)` → `rec`；其余 `live`。
+- `testOne()`：`rec` 直接不测速（`note=rec<时长>`，`ok=false`），`dead` 也不降级盲测。
+- `live_speed.json` / `live_partial.json` 每条新增 `liv/dr/ns`；
+  写盘时**录像线优先占用名额**（否则按 ok 优先截断会把 rec 挤出前几条，仓库侧看不到就当成"未测新线"排中间）。
+
+**仓库侧修复**：`apply_live_speed.py` 恢复 `3c98fe5` 的「余量 < 1.3 降档」（之前被 rec 那次改动覆盖），
+现在排序键是 `(weak, -kb)`，与 rec 分层并存。
+
+**已验证**：用线上真实 `live_speed.json`（84 频道、无 liv 字段）回归，跑完与线上 `live.txt` **零差异**（向后兼容）；
+注入湖南卫视 `liv=rec/dr=10479` 后，该线被压到频道第 5 位、未删除，其余 4 条顺序不变。

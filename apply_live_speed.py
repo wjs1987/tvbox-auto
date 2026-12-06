@@ -72,7 +72,13 @@ def main():
         unknown = [u for u in members if u not in recs]
         fail = [u for u in members if u in recs and not recs[u].get("ok")]
 
-        ok.sort(key=lambda u: -float(recs[u].get("kb") or 0))
+        def _rank(u):
+            kb = float(recs[u].get("kb") or 0)
+            br = float(recs[u].get("br") or 0)
+            # 余量不足 = 隐性卡顿（实测吞吐还不到播放码率的 1.3 倍），同档内降到后面
+            weak = 1 if (br > 0 and kb < br * MIN_MARGIN) else 0
+            return (weak, -kb)
+        ok.sort(key=_rank)
         # 排序口径：真直播且够快 → 未测的新备线 → （无通线时才用到）其余原有线+录像。
         # 录像/回看永远垫底、不占"默认播放"的第一条：它就是"能快进的整段视频冒充直播"，
         # 排第一时用户点进去必然是几小时前的老节目。但也不删，避免整台消失。

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:04:57+08:00",
+ "updated": "2026-12-06T04:16:21+08:00",
  "active_total": 51,
  "new_total": 20,
  "items": [
@@ -244,7 +244,7 @@
    "key": "src508"
   },
   {
-   "name": "影视 | 非凡[直连]",
+   "name": "影视 非凡[直连]",
    "api": "http://ffzy.tv/api.php/provide/vod/",
    "kind": "active",
    "key": "src229"
@@ -274,12 +274,6 @@
    "key": "红牛资源"
   },
   {
-   "name": "🍀｜360｜采集",
-   "api": "https://360zy.com/api.php/seaxml/vod/",
-   "kind": "active",
-   "key": "360资源"
-  },
-  {
    "name": "[214ms|我的] 360资源ZZ",
    "api": "https://360zyzz.com/api.php/provide/vod",
    "kind": "active",
@@ -296,6 +290,12 @@
    "api": "https://360zyzz.com/api.php/provide/vod/at/xml/",
    "kind": "active",
    "key": "src389"
+  },
+  {
+   "name": "360资源",
+   "api": "https://360zy.com/api.php/provide/vod/at/json",
+   "kind": "active",
+   "key": "360资源"
   },
   {
    "name": "🥑┃量子┃资源",
@@ -334,16 +334,16 @@
    "key": "src574"
   },
   {
+   "name": "🍀｜360｜采集",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "kind": "new",
+   "key": "360资源"
+  },
+  {
    "name": "U酷影视",
    "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/json",
    "kind": "new",
    "key": "U酷影视"
-  },
-  {
-   "name": "360资源",
-   "api": "https://360zy.com/api.php/provide/vod/at/json",
-   "kind": "new",
-   "key": "360资源"
   },
   {
    "name": "非凡资源网采集接口",

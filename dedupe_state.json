@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:18:41+08:00",
+ "updated": "2026-12-06T09:36:12+08:00",
  "groups": [
   {
    "kept": "155资源",
@@ -24,9 +24,9 @@
    ]
   },
   {
-   "kept": "樱花资源",
+   "kept": "U酷资源",
    "members": [
-    "樱花资源",
+    "U酷资源",
     "U酷影视"
    ]
   }
@@ -48,7 +48,7 @@
   },
   {
    "name": "魔都资源",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
    "kept": "魔都动漫资源采集网采集接口",
    "speed": 0.0,
    "kept_speed": 0.0
@@ -63,7 +63,7 @@
   {
    "name": "U酷影视",
    "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
-   "kept": "樱花资源",
+   "kept": "U酷资源",
    "speed": 0.0,
    "kept_speed": 0.0
   }

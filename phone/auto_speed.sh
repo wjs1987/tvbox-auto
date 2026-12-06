@@ -29,9 +29,13 @@ cp -f /data/local/tmp/site_probe.py $HOME/site_probe.py 2>/dev/null
 # 这样改 GitHub 上的 phone/*.py|sh 就能直接生效，不必每次拿 adb push；
 # 拉取失败或语法不过就保留上面 /data/local/tmp 的副本，绝不让坏脚本进流程。
 RAW=https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/phone
+RAW2=https://gh-proxy.com/https://raw.githubusercontent.com/WJS1987/tvbox-auto/main/phone
 upd() {
   local f="$1" tmp="$HOME/.upd.$$.$1"
-  curl -fsSL --max-time 20 "$RAW/$f" -o "$tmp" 2>/dev/null || { rm -f "$tmp"; echo "[自更新] $f 拉取失败，沿用本地版本"; return 1; }
+  # raw 直连常被污染，失败就退回 gh-proxy 中转（和配置拉取用的是同一个中转）
+  curl -fsSL --max-time 20 "$RAW/$f" -o "$tmp" 2>/dev/null \
+    || curl -fsSL --max-time 25 "$RAW2/$f" -o "$tmp" 2>/dev/null \
+    || { rm -f "$tmp"; echo "[自更新] $f 拉取失败，沿用本地版本"; return 1; }
   case "$f" in
     *.py) python -m py_compile "$tmp" 2>/dev/null || { rm -f "$tmp"; echo "[自更新] $f 语法不过，丢弃"; return 1; } ;;
     *.sh) bash -n "$tmp" 2>/dev/null || { rm -f "$tmp"; echo "[自更新] $f 语法不过，丢弃"; return 1; } ;;

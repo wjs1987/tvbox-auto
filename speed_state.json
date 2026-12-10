@@ -3,6 +3,7 @@
  "hidden": [
   "360zy.com/api.php/provide/vod",
   "360zy.com/api.php/provide/vod/from/360zy/at/xml",
+  "360zy.com/api.php/seaxml/vod",
   "360zyzz.com/api.php/provide/vod/at/xml",
   "aosikazy.com/api.php/provide/vod",
   "aosikazy.com/api.php/provide/vod/at/xml",
@@ -397,7 +398,8 @@
   "tyyszyapi.com/api.php/provide/vod": "余量不足(0.43×)",
   "hhzyapi.com/api.php/provide/vod": "余量不足(0.24×)",
   "iqiyizyapi.com/api.php/provide/vod": "余量不足(0.88×)",
-  "iqiyizyapi.com/api.php/provide/vod/at/xml": "余量不足(0.88×)"
+  "iqiyizyapi.com/api.php/provide/vod/at/xml": "余量不足(0.88×)",
+  "360zy.com/api.php/seaxml/vod": "未测到"
  },
  "note": "2026-12-10 清洗：删除 min>speed 的脏历史档（同族兜底混值导致榜首错误）"
 }

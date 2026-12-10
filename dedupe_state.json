@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-10T12:39:56+08:00",
+ "updated": "2026-12-10T12:55:35+08:00",
  "groups": [
   {
-   "kept": "爱奇艺资源站采集接口",
+   "kept": "360資源資源",
    "members": [
-    "爱奇艺资源站采集接口",
-    "爱奇艺资源",
-    "爱奇艺"
+    "360資源資源",
+    "360 采集"
    ]
   },
   {
@@ -15,27 +14,34 @@
     "155资源",
     "155资源站采集接口"
    ]
+  },
+  {
+   "kept": "U酷影视",
+   "members": [
+    "U酷影视",
+    "樱花资源"
+   ]
   }
  ],
  "hidden": [
   {
-   "name": "爱奇艺资源",
-   "api": "https://iqiyizyapi.com/api.php/provide/vod/",
-   "kept": "爱奇艺资源站采集接口",
+   "name": "360 采集",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "kept": "360資源資源",
    "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "爱奇艺",
-   "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "爱奇艺资源站采集接口",
-   "speed": 0.0,
-   "kept_speed": 0.0
+   "kept_speed": 7190.5
   },
   {
    "name": "155资源站采集接口",
    "api": "https://155api.com/api.php/provide/vod/at/xml/",
    "kept": "155资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "樱花资源",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
+   "kept": "U酷影视",
    "speed": 0.0,
    "kept_speed": 0.0
   }

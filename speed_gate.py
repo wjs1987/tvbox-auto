@@ -95,6 +95,25 @@ def dsize(path, field="updated"):
         return ""
 
 
+def expand_keys(d):
+    """把同一接口的书写差异互为别名（2026-12-10 新增）。
+
+    背景：配置里的 api 会被 fix_xml 改写成 /at/xml/，设备回传的是改动前的写法；
+    过去只在"配置 → 实测"方向做了一次 strip_at 兜底，反方向（实测是 /at/xml、配置是 base）
+    仍然匹配不上。360资源站采集接口 12-10 就是这样没对上当天实测，走了同族兜底，
+    拿 12-06 的旧 min(7291.9) 排到了第一，实际只有 171KB/s。
+    现在两个方向都登记，同一条接口无论怎么写都能命中同一次实测。
+    """
+    out = dict(d)
+    for k, v in d.items():
+        b = strip_at(k)
+        if not b:
+            continue
+        for var in (b, b + "/at/xml", b + "/at/json"):
+            out.setdefault(var, v)
+    return out
+
+
 def load_rank(path):
     """rank 里只有通过的项：canon(api) -> speed"""
     out = {}
@@ -107,7 +126,7 @@ def load_rank(path):
     for r in data.get("rank") or []:
         if r.get("api"):
             out.setdefault(canon(r["api"]), float(r.get("speed") or 0))
-    return out
+    return expand_keys(out)
 
 
 def load_results(path):
@@ -121,15 +140,21 @@ def load_results(path):
         return out
     for r in data.get("results") or []:
         if r.get("api"):
+            _sp = float(r.get("speed") or 0)
+            _mn = float(r.get("min") or 0)
+            # 防守：min 是最慢分片、speed 是均值，min 不可能大于 speed。
+            # 出现反例只可能是历史档/同族兜底把两个来源混在一起（2026-12-10 榜首就是这种脏值）。
+            if _sp > 0 and _mn > _sp:
+                _mn = _sp
             out[canon(r["api"])] = {
                 "ok": bool(r.get("ok")),
-                "speed": float(r.get("speed") or 0),
+                "speed": _sp,
                 "note": r.get("note") or "",
-                "min": float(r.get("min") or 0),
+                "min": _mn,
                 "drop": float(r.get("drop") or 1.0),
                 "mgn": float(r.get("mgn") or 0),
             }
-    return out
+    return expand_keys(out)
 
 
 def days_since(d):
@@ -374,10 +399,17 @@ def main():
                 # "第一"是"既放得动、又绝对快"，而不是"码率最虚高的源"。
                 # 不及格组仍按 mgn 排，保证"能播"优先于"快但糊"。
                 _pk = -_mn if _weak == 0 else -mg
+                # 二次确认（2026-12-10 新增）：首次达标的站只进"观察组"，排在"已验证"之后。
+                # 理由：单日单样本对"第一名"太脆——选片轮换会换到不同线路，同一站 12-06 测出 7.2MB/s、
+                # 12-10 换片后只有 171KB/s。观察组依然可见（不隐藏、不删除），只是不占第一，明天仍达标就升上去。
+                _prev = okhist.get(c)
+                _verified = 0
+                if not _prev or str(_prev.get("date"))[:10] == today or float(_prev.get("mgn") or 0) < MIN_MARGIN:
+                    _verified = 1
                 if mg > 0:
-                    fast.append((0, _weak, 0, _pk, -_mn, -sp, i, s))
+                    fast.append((0, _weak, _verified, _pk, -_mn, -sp, i, s))
                 else:
-                    fast.append((0, _weak, 1, 0.0, -_mn, -sp, i, s))
+                    fast.append((0, _weak, 2, 0.0, -_mn, -sp, i, s))
                 okhist[c] = {"speed": sp, "min": float(mn or sp), "drop": _dr, "mgn": mg, "date": today}
                 if s.get("hide") == 1 and c in mine and c not in probed_dead:
                     s.pop("hide", None)
@@ -406,8 +438,13 @@ def main():
             fsp = fam_bad[fam]
         if d is None and fsp is not None:
             if fsp >= SPEED_MIN:
-                _fm = float(fam_min.get(fam) or fsp)
-                fast.append((0, 0, 1, 0.0, -_fm, -float(fsp), i, s))
+                # 同族兜底的 min 只能来自"今天"的同族实测，且不得超过本族实测速度；
+                # 拿不到就退回 fsp 本身，绝不允许回落到历史档的 min。
+                # （2026-12-10 榜首脏值：speed=529 配 min=7291.9，就是这个位置漏了约束）
+                _fm = float(fam_min.get(fam) or 0)
+                if _fm <= 0 or _fm > float(fsp):
+                    _fm = float(fsp)
+                fast.append((0, 0, 2, 0.0, -_fm, -float(fsp), i, s))
                 okhist[c] = {"speed": float(fsp), "min": _fm, "drop": 1.0, "date": today}
                 if s.get("hide") == 1 and c in mine and c not in probed_dead:
                     s.pop("hide", None)
@@ -430,6 +467,8 @@ def main():
             # 360资源ZZ 这类"均值虚高、最慢片很慢"的站会重新窜到前列（2026-12-06 实测）。
             _h = float(h.get("speed") or 0)
             _hm = float(h.get("min") or 0) or _h
+            if _h > 0 and _hm > _h:
+                _hm = _h          # 防守：历史档也不允许 min 大于均值
             _hd = float(h.get("drop") or 1.0)
             _hg = float(h.get("mgn") or 0)
             _hbr = (_hm / _hg) if _hg > 0 else 0.0

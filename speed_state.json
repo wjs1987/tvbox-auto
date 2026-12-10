@@ -39,12 +39,6 @@
   "api.juliang.live/api/provide/vod": "2026-12-10"
  },
  "ok": {
-  "360zyzz.com/api.php/provide/vod": {
-   "speed": 529.0,
-   "min": 7291.9,
-   "drop": 1.0,
-   "date": "2026-12-10"
-  },
   "360zy.com/api.php/provide/vod": {
    "speed": 2935.3,
    "min": 277.4,
@@ -384,5 +378,6 @@
   "aosikazy.com/api.php/provide/vod": "余量不足(0.58×)",
   "api.juliang.live/api/provide/vod/at/xml": "速度76KB/s",
   "360zy.com/api.php/provide/vod/at/json": "余量不足(0.94×)"
- }
+ },
+ "note": "2026-12-10 清洗：删除 min>speed 的脏历史档（同族兜底混值导致榜首错误）"
 }

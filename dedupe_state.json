@@ -1,33 +1,145 @@
 {
- "updated": "2026-12-11T12:15:28+08:00",
+ "updated": "2026-12-11T22:57:26+08:00",
  "groups": [
   {
-   "kept": "魔都资源",
+   "kept": "天涯资源",
    "members": [
-    "魔都资源",
-    "魔都动漫资源采集网采集接口"
+    "天涯资源",
+    "天涯影视资源网采集接口"
+   ]
+  },
+  {
+   "kept": "爱坤联盟资源网采集接口",
+   "members": [
+    "爱坤联盟资源网采集接口",
+    "jkun(直连)"
+   ]
+  },
+  {
+   "kept": "奥斯卡 采集",
+   "members": [
+    "奥斯卡 采集",
+    "奥斯卡资源API采集接口大全"
+   ]
+  },
+  {
+   "kept": "U酷影视",
+   "members": [
+    "U酷影视",
+    "樱花资源"
+   ]
+  },
+  {
+   "kept": "155资源",
+   "members": [
+    "155资源",
+    "155资源站采集接口"
+   ]
+  },
+  {
+   "kept": "360资源",
+   "members": [
+    "360资源",
+    "360 采集"
+   ]
+  },
+  {
+   "kept": "索尼资源",
+   "members": [
+    "索尼资源",
+    "红牛 资源"
    ]
   },
   {
    "kept": "成人01",
    "members": [
     "成人01",
-    "大地 采集"
+    "大地av"
+   ]
+  },
+  {
+   "kept": "爱奇艺资源站采集接口",
+   "members": [
+    "爱奇艺资源站采集接口",
+    "爱奇艺资源"
+   ]
+  },
+  {
+   "kept": "魔都资源",
+   "members": [
+    "魔都资源",
+    "魔都动漫资源采集网采集接口"
    ]
   }
  ],
  "hidden": [
   {
-   "name": "魔都动漫资源采集网采集接口",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "魔都资源",
+   "name": "天涯影视资源网采集接口",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "天涯资源",
+   "speed": 194.9,
+   "kept_speed": 206.6
+  },
+  {
+   "name": "jkun(直连)",
+   "api": "https://jkunzyapi.com/api.php/provide/vod/?ac=list",
+   "kept": "爱坤联盟资源网采集接口",
+   "speed": 0.0,
+   "kept_speed": 467.3
+  },
+  {
+   "name": "奥斯卡资源API采集接口大全",
+   "api": "https://aosikazy.com/api.php/provide/vod/at/xml/",
+   "kept": "奥斯卡 采集",
+   "speed": 0.0,
+   "kept_speed": 284.9
+  },
+  {
+   "name": "樱花资源",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
+   "kept": "U酷影视",
+   "speed": 204.1,
+   "kept_speed": 288
+  },
+  {
+   "name": "155资源站采集接口",
+   "api": "https://155api.com/api.php/provide/vod/at/xml/",
+   "kept": "155资源",
+   "speed": 125.7,
+   "kept_speed": 175.4
+  },
+  {
+   "name": "360 采集",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "kept": "360资源",
+   "speed": 386.7,
+   "kept_speed": 466.5
+  },
+  {
+   "name": "红牛 资源",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "kept": "索尼资源",
+   "speed": 132.8,
+   "kept_speed": 132.8
+  },
+  {
+   "name": "大地av",
+   "api": "https://dadiapi.com/apple_m3u8.php",
+   "kept": "成人01",
    "speed": 0.0,
    "kept_speed": 0.0
   },
   {
-   "name": "大地 采集",
-   "api": "https://dadiapi.com/apple_m3u8.php",
-   "kept": "成人01",
+   "name": "爱奇艺资源",
+   "api": "https://iqiyizyapi.com/api.php/provide/vod/",
+   "kept": "爱奇艺资源站采集接口",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "魔都动漫资源采集网采集接口",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "魔都资源",
    "speed": 0.0,
    "kept_speed": 0.0
   }

@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-11T12:12:01+08:00",
+ "updated": "2026-12-11T12:15:28+08:00",
  "groups": [
   {
-   "kept": "U酷影视",
+   "kept": "魔都资源",
    "members": [
-    "U酷影视",
-    "樱花资源"
+    "魔都资源",
+    "魔都动漫资源采集网采集接口"
+   ]
+  },
+  {
+   "kept": "成人01",
+   "members": [
+    "成人01",
+    "大地 采集"
    ]
   }
  ],
  "hidden": [
   {
-   "name": "樱花资源",
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
-   "kept": "U酷影视",
+   "name": "魔都动漫资源采集网采集接口",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "魔都资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "大地 采集",
+   "api": "https://dadiapi.com/apple_m3u8.php",
+   "kept": "成人01",
    "speed": 0.0,
    "kept_speed": 0.0
   }

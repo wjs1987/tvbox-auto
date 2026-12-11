@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-10T20:37:44+08:00",
+ "updated": "2026-12-11T20:09:49+08:00",
  "hidden": [
+  "155api.com/api.php/provide/vod",
+  "155api.com/api.php/provide/vod/at/xml",
   "360zy.com/api.php/provide/vod",
-  "360zy.com/api.php/seaxml/vod",
   "360zyzz.com/api.php/provide/vod/at/xml",
   "aosikazy.com/api.php/provide/vod",
   "aosikazy.com/api.php/provide/vod/at/xml",
@@ -11,11 +12,6 @@
   "api.guangsuapi.com/api.php/provide/vod",
   "api.juliang.live/api/provide/vod",
   "api.juliang.live/api/provide/vod/at/xml",
-  "api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/at/json",
-  "api.ukuapi88.com/api.php/provide/vod",
-  "api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
-  "apidanaizi.com/api.php/provide/vod",
-  "caiji.moduapi.cc/api.php/provide/vod",
   "ckzy.me/api.php/provide/vod/at/xml",
   "dadiapi.com/api.php",
   "dadiapi.com/apple_m3u8.php",
@@ -29,12 +25,10 @@
   "subocj.com/api.php/provide/vod",
   "subocj.com/api.php/provide/vod/from/subm3u8/at/xml",
   "taopianapi.com/cjapi/mc/vod/json.html",
-  "tyyszy.com/api.php/provide/vod",
   "tyyszyapi.com/api.php/provide/vod",
   "tyyszyapi.com/api.php/provide/vod/at/xml",
   "www.hongniuzy2.com/api.php/provide/vod",
   "www.iqiyizyapi.com/api.php/provide/vod/at/xml",
-  "www.jkunzyapi.com/api.php/provide/vod/at/xml",
   "www.mdzyapi.com/api.php/provide/vod",
   "www.mdzyapi.com/api.php/provide/vod/at/xml",
   "www.qlys.cc/api.php/provide/vod",
@@ -42,12 +36,12 @@
  ],
  "seen": {
   "cdn.dzzyapi.com/api.php/provide/vod/at/xml": "2026-12-03",
-  "360zy.com/api.php/seaxml/vod": "2026-12-06",
   "api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/at/json": "2026-12-06",
   "www.qlys.cc/api.php/provide/vod": "2026-12-06",
   "api.guangsuapi.com/api.php/provide/vod": "2026-12-06",
   "ffzy.tv/api.php/provide/vod/at/xml": "2026-12-10",
-  "api.juliang.live/api/provide/vod": "2026-12-10"
+  "api.juliang.live/api/provide/vod": "2026-12-10",
+  "www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/at/xml": "2026-12-11"
  },
  "ok": {
   "360zy.com/api.php/provide/vod": {
@@ -58,7 +52,7 @@
    "date": "2026-12-10"
   },
   "360zy.com/api.php/provide/vod/from/360zy/at/xml": {
-   "speed": 7190.0,
+   "speed": 378.0,
    "min": 297.7,
    "drop": 1.0,
    "date": "2026-12-11"
@@ -92,11 +86,10 @@
    "date": "2026-12-10"
   },
   "api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml": {
-   "speed": 162.9,
-   "min": 105.4,
-   "drop": 0.92,
-   "mgn": 0.58,
-   "date": "2026-12-06"
+   "speed": 204.0,
+   "min": 204.0,
+   "drop": 1.0,
+   "date": "2026-12-11"
   },
   "www.mdzyapi.com/api.php/provide/vod": {
    "speed": 494.4,
@@ -127,11 +120,10 @@
    "date": "2026-12-06"
   },
   "apidanaizi.com/api.php/provide/vod": {
-   "speed": 243.5,
-   "min": 155.9,
-   "drop": 1.23,
-   "mgn": 0.61,
-   "date": "2026-12-06"
+   "speed": 264.0,
+   "min": 264.0,
+   "drop": 1.0,
+   "date": "2026-12-11"
   },
   "fhapi9.com/api.php/provide/vod/at/json": {
    "speed": 168.4,
@@ -162,11 +154,10 @@
    "date": "2026-12-06"
   },
   "www.jkunzyapi.com/api.php/provide/vod/at/xml": {
-   "speed": 558.0,
-   "min": 176.1,
-   "drop": 1.91,
-   "mgn": 0.59,
-   "date": "2026-12-06"
+   "speed": 467.0,
+   "min": 467.0,
+   "drop": 1.0,
+   "date": "2026-12-11"
   },
   "jkunzyapi.com/api.php/provide/vod": {
    "speed": 631.8,
@@ -187,11 +178,10 @@
    "date": "2026-12-06"
   },
   "caiji.moduapi.cc/api.php/provide/vod": {
-   "speed": 362.2,
-   "min": 151.8,
-   "drop": 1.45,
-   "mgn": 0.56,
-   "date": "2026-12-06"
+   "speed": 303.0,
+   "min": 303.0,
+   "drop": 1.0,
+   "date": "2026-12-11"
   },
   "api.juliang.live/api/provide/vod/at/xml": {
    "speed": 381.3,
@@ -205,7 +195,7 @@
    "min": 271.2,
    "drop": 0.99,
    "mgn": 2.54,
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "aosikazy.com/api.php/provide/vod": {
    "speed": 332.0,
@@ -222,11 +212,10 @@
    "date": "2026-12-10"
   },
   "tyyszy.com/api.php/provide/vod": {
-   "speed": 341.0,
-   "min": 167.6,
-   "drop": 0.91,
-   "mgn": 0.71,
-   "date": "2026-12-06"
+   "speed": 207.0,
+   "min": 207.0,
+   "drop": 1.0,
+   "date": "2026-12-11"
   },
   "ckzy.me/api.php/provide/vod/at/xml": {
    "speed": 45.3,
@@ -243,11 +232,10 @@
    "date": "2026-12-06"
   },
   "api.ukuapi88.com/api.php/provide/vod": {
-   "speed": 217.4,
-   "min": 66.1,
-   "drop": 1.82,
-   "mgn": 0.18,
-   "date": "2026-12-06"
+   "speed": 204.0,
+   "min": 204.0,
+   "drop": 1.0,
+   "date": "2026-12-11"
   },
   "hhzyapi.com/api.php/provide/vod": {
    "speed": 334.3,
@@ -305,11 +293,10 @@
    "date": "2026-12-06"
   },
   "api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/at/json": {
-   "speed": 266.1,
-   "min": 164.5,
-   "drop": 0.66,
-   "mgn": 0.39,
-   "date": "2026-12-06"
+   "speed": 274.0,
+   "min": 274.0,
+   "drop": 1.0,
+   "date": "2026-12-11"
   },
   "api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml": {
    "speed": 223.0,
@@ -344,14 +331,14 @@
    "min": 676.9,
    "drop": 0.72,
    "mgn": 2.45,
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "360zy.com/api.php/provide/vod/at/json": {
    "speed": 7190.5,
    "min": 532.7,
    "drop": 19.75,
    "mgn": 2.04,
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "360zyzz.com/api.php/provide/vod/at/xml": {
    "speed": 528.9,
@@ -377,37 +364,30 @@
  },
  "reason": {
   "fhapi9.com/api.php/provide/vod/at/xml": "播放失败(noplay)",
-  "www.jkunzyapi.com/api.php/provide/vod/at/xml": "余量不足(0.59×)",
   "dadiapi.com/api.php": "速度198KB/s",
   "xingba222.com/api.php/provide/vod/at/xml": "速度165KB/s",
   "aosikazy.com/api.php/provide/vod/at/xml": "余量不足(0.83×)",
   "tyyszyapi.com/api.php/provide/vod/at/xml": "余量不足(0.43×)",
   "subocj.com/api.php/provide/vod/from/subm3u8/at/xml": "速度140KB/s",
   "fhapi9.com/api.php/provide/vod/at/json": "速度51KB/s",
-  "api.ukuapi88.com/api.php/provide/vod": "余量不足(0.18×)",
   "taopianapi.com/cjapi/mc/vod/json.html": "余量不足(0.99×)",
   "hsckzy.vip/api.php/provide/vod": "余量不足(0.81×)",
   "ckzy.me/api.php/provide/vod/at/xml": "速度45KB/s",
   "www.hongniuzy2.com/api.php/provide/vod": "余量不足(0.46×)",
   "caiji.diyizy.net/api.php/provide/vod": "余量不足(0.61×)",
-  "155api.com/api.php/provide/vod": "余量不足(0.60×)",
-  "155api.com/api.php/provide/vod/at/xml": "余量不足(0.58×)",
-  "slapibf.com/api.php/provide/vod/at/json": "速度185KB/s",
+  "155api.com/api.php/provide/vod": "同站速度175KB/s",
+  "155api.com/api.php/provide/vod/at/xml": "同站速度175KB/s",
+  "slapibf.com/api.php/provide/vod/at/json": "同站速度85KB/s",
   "subocj.com/api.php/provide/vod": "余量不足(0.99×)",
   "api.juliang.live/api/provide/vod": "余量不足(0.66×)",
-  "www.qlys.cc/api.php/provide/vod": "未测到",
+  "www.qlys.cc/api.php/provide/vod": "同站速度161KB/s",
   "dadiapi.com/apple_m3u8.php": "速度131KB/s",
   "api.guangsuapi.com/api.php/provide/vod": "速度90KB/s",
   "ffzy.tv/api.php/provide/vod/at/xml": "未测到",
   "360zy.com/api.php/provide/vod": "余量不足(0.95×)",
   "www.mdzyapi.com/api.php/provide/vod": "余量不足(0.48×)",
   "lzizy1.com/api.php/provide/vod": "余量不足(0.63×)",
-  "tyyszy.com/api.php/provide/vod": "余量不足(0.71×)",
-  "api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/at/json": "余量不足(0.39×)",
-  "apidanaizi.com/api.php/provide/vod": "余量不足(0.61×)",
-  "caiji.moduapi.cc/api.php/provide/vod": "余量不足(0.56×)",
   "www.mdzyapi.com/api.php/provide/vod/at/xml": "余量不足(0.38×)",
-  "api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml": "速度163KB/s",
   "aosikazy.com/api.php/provide/vod": "余量不足(0.83×)",
   "api.juliang.live/api/provide/vod/at/xml": "余量不足(0.66×)",
   "jkunzyapi.com/api.php/provide/vod": "余量不足(0.91×)",
@@ -418,8 +398,7 @@
   "tyyszyapi.com/api.php/provide/vod": "余量不足(0.43×)",
   "hhzyapi.com/api.php/provide/vod": "余量不足(0.24×)",
   "iqiyizyapi.com/api.php/provide/vod": "余量不足(0.88×)",
-  "iqiyizyapi.com/api.php/provide/vod/at/xml": "余量不足(0.88×)",
-  "360zy.com/api.php/seaxml/vod": "未测到"
+  "iqiyizyapi.com/api.php/provide/vod/at/xml": "余量不足(0.88×)"
  },
  "note": "2026-12-10 清洗：删除 min>speed 的脏历史档（同族兜底混值导致榜首错误）"
 }

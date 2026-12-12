@@ -249,6 +249,7 @@ def main():
     if not fresh:
         print("[速度] 实测数据不是今天的（%s），按历史口径处理，不做新判定" % mdate)
 
+
     # ---------- 手机长期停摆：头部锁手机前 N 名，长尾按构建机实测填充 ----------
     # 触发条件：手机回传数据超过 STALL_DAYS 天没更新（坏了/换机/忘了测）。
     # 逻辑：家宽实测是最可靠的头部证据，短期内采集站不会集体失效，所以锁定不退；
@@ -279,6 +280,8 @@ def main():
             return float(v) if isinstance(v, (int, float)) else -1.0
 
         feat, locked, tail, dead = [], [], [], []
+        # 兜底口径没有新数据，沿用上一轮实测的隐藏结论（避免把已判不合格的站又放出来）
+        _prev_hide = {strip_at(canon(a0)) for a0 in (state.get("hidden") or [])}
         # 手机回传的 api 写法与配置里可能不同（修复步骤会把 type0 改写成 /at/xml/，
         # 手机测的还是改动前的写法），锁定名额按三级匹配：canon 全等 → 去 at 尾部全等 → 站名包含
         cfg_by_canon = {canon(s0.get("api")): s0 for s0 in (cfg.get("sites") or [])}
@@ -318,6 +321,8 @@ def main():
                             hit = c2
                             break
             if hit:
+                if strip_at(canon(cfg_by_canon[hit].get("api"))) in _prev_hide:
+                    continue                      # 上一轮判定该隐藏的站，不占锁定名额
                 lock_set.add(hit)
                 lock_min[hit] = (float(x.get("min") or 0) or float(x.get("speed") or 0))
                 used.add(hit)
@@ -331,7 +336,10 @@ def main():
                 s["hide"] = 1
                 dead.append(s.get("name"))
                 continue
-            s.pop("hide", None)
+            if strip_at(c) in _prev_hide:
+                s["hide"] = 1
+            else:
+                s.pop("hide", None)
             if c in lock_set:
                 locked.append((-lock_min.get(c, float(rank.get(c) or 0)), i, s))
             else:
@@ -502,6 +510,13 @@ def main():
                 fast.append((0, _weak, 0, _pk, -_hm, -_h, i, s))
             else:
                 fast.append((1, 0, 2, 0.0, -_hm, -_h, i, s))
+            # 历史档也要判定可见性：数据没变，结论就不该变（2026-12-12 百花资源 70KB/s 霸榜修复）
+            if _h >= SPEED_MIN and ((_hm and _hm < MIN_SEG) or (0 < _hg < 1.0)):
+                if s.get("hide") != 1:
+                    hidden_new.append("%s 历史档最慢片%.0fKB/s" % (name, _hm) if _hm else "%s 历史档余量%.2f×" % (name, _hg))
+                s["hide"] = 1
+            elif s.get("hide") == 1 and k not in probed_dead:
+                s.pop("hide", None)
             expired.append((name, h.get("date")))
             continue
 

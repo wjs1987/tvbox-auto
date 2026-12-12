@@ -216,10 +216,33 @@ def main():
         except Exception:
             pass
     # 旧状态里的 hidden 是“未加协议的接口串”，统一走 canon 迁移到新口径
-    mine = {canon(x) for x in (state.get("hidden") or [])}   # 本闸门自己隐藏的，允许自己恢复
-    seen = dict(state.get("seen") or {})    # canon -> 首次见到日期
-    okhist = dict(state.get("ok") or {})    # canon -> {"speed":x,"date":"YYYY-MM-DD"}
-    reason = dict(state.get("reason") or {})
+    mine = {strip_at(canon(x)) for x in (state.get("hidden") or [])}   # 本闸门自己隐藏的，允许自己恢复
+
+    def _norm_state(d):
+        """状态键统一成 strip_at 口径（2026-12-12）。
+
+        同一个接口在配置里可能写成 /provide/vod，在实测/历史里是 /provide/vod/at/xml，
+        两种写法会让"历史档找不到"——360资源ZZ 12-10 之后就是因为历史挂在 /at/xml 键上、
+        配置是 base 键，读不到自己的成绩，被打进宽限组，一路沉到第 31 位。
+        这里把 ok / seen / reason 的键全部归一，重复的保留信息更全的那条。
+        """
+        out = {}
+        for k, v in (d or {}).items():
+            kk = strip_at(str(k))
+            if kk not in out:
+                out[kk] = v
+                continue
+            old = out[kk]
+            if isinstance(v, dict) and isinstance(old, dict):
+                if str(v.get("date") or "") > str(old.get("date") or ""):
+                    out[kk] = v
+                elif float(v.get("min") or 0) > float(old.get("min") or 0):
+                    out[kk] = v
+        return out
+
+    seen = _norm_state(state.get("seen"))    # canon -> 首次见到日期
+    okhist = _norm_state(state.get("ok"))    # canon -> {"speed":x,"date":"YYYY-MM-DD"}
+    reason = _norm_state(state.get("reason"))
     today = _today().isoformat()
     mdate = (dsize(rank_path) or dsize(res_path) or today)[:10]
     fresh = days_since(mdate) == 0
@@ -334,7 +357,7 @@ def main():
     if probe_path.exists():
         try:
             ps = json.loads(probe_path.read_text(encoding="utf-8")).get("sites") or {}
-            probed_dead = {canon(k) for k, v in ps.items() if v.get("hidden")}
+            probed_dead = {strip_at(canon(kk)) for kk, v in ps.items() if v.get("hidden")}
         except Exception:
             probed_dead = set()
 
@@ -345,6 +368,7 @@ def main():
         api = str(s.get("api") or "").strip()
         name = s.get("name")
         c = canon(api)
+        k = strip_at(c)          # 状态键统一口径：同一接口的 base / at-xml 两种写法只占一个键
         if api.lower().startswith("csp_") or not api.lower().startswith("http") or int(s.get("type") or 0) == 3:
             feature.append((1, i, s))
             continue
@@ -360,7 +384,7 @@ def main():
         if d is not None and not fresh:
             # 数据过期：通过的记成历史（带原始日期），失败的不新判，交给历史/宽限逻辑
             if d["ok"]:
-                okhist[c] = {"speed": d["speed"] if d["speed"] > 0 else rank.get(c, 0.0),
+                okhist[k] = {"speed": d["speed"] if d["speed"] > 0 else rank.get(c, 0.0),
                              "min": d.get("min") or 0.0, "drop": d.get("drop") or 1.0,
                              "mgn": d.get("mgn") or 0.0, "date": mdate}
             elif s.get("hide") == 1:
@@ -380,8 +404,8 @@ def main():
                 if s.get("hide") != 1:
                     hidden_new.append("%s %s" % (name, why))
                 s["hide"] = 1
-                mine.add(c)
-                reason[c] = why
+                mine.add(k)
+                reason[k] = why
                 held.append((3, i, s))
                 continue
             if d["ok"] and sp >= SPEED_MIN:
@@ -402,32 +426,32 @@ def main():
                 # 二次确认（2026-12-10 新增）：首次达标的站只进"观察组"，排在"已验证"之后。
                 # 理由：单日单样本对"第一名"太脆——选片轮换会换到不同线路，同一站 12-06 测出 7.2MB/s、
                 # 12-10 换片后只有 171KB/s。观察组依然可见（不隐藏、不删除），只是不占第一，明天仍达标就升上去。
-                _prev = okhist.get(c)
+                _prev = okhist.get(k)
                 _verified = 0
                 if not _prev or str(_prev.get("date"))[:10] == today or float(_prev.get("mgn") or 0) < MIN_MARGIN:
                     _verified = 1
                 if mg > 0:
                     fast.append((0, _weak, _verified, _pk, -_mn, -sp, i, s))
                 else:
-                    fast.append((0, _weak, 2, 0.0, -_mn, -sp, i, s))
-                okhist[c] = {"speed": sp, "min": float(mn or sp), "drop": _dr, "mgn": mg, "date": today}
-                if s.get("hide") == 1 and c in mine and c not in probed_dead:
+                    fast.append((1, 0, 2, 0.0, -_mn, -sp, i, s))
+                okhist[k] = {"speed": sp, "min": float(mn or sp), "drop": _dr, "mgn": mg, "date": today}
+                if s.get("hide") == 1 and k in mine and k not in probed_dead:
                     s.pop("hide", None)
                     recovered.append("%s(%.0fKB/s)" % (name, sp))
-                mine.discard(c)
-                reason.pop(c, None)
+                mine.discard(k)
+                reason.pop(k, None)
                 continue
             why = "播放失败(%s)" % (d["note"] or "ok=false") if not d["ok"] else "速度%.0fKB/s" % sp
             if s.get("hide") != 1:
                 hidden_new.append("%s %s" % (name, why))
             s["hide"] = 1
-            mine.add(c)
-            reason[c] = why
+            mine.add(k)
+            reason[k] = why
             held.append((3, i, s))
             continue
 
         # 今天没测到：先看是不是本闸门之前就判过不合格/未测 → 维持隐藏（不因缺数据而复活）
-        if s.get("hide") == 1 and (c in probed_dead or (c in mine and d is None)):
+        if s.get("hide") == 1 and (k in probed_dead or (k in mine and d is None)):
             held.append((3, i, s))
             continue
 
@@ -444,24 +468,24 @@ def main():
                 _fm = float(fam_min.get(fam) or 0)
                 if _fm <= 0 or _fm > float(fsp):
                     _fm = float(fsp)
-                fast.append((0, 0, 2, 0.0, -_fm, -float(fsp), i, s))
-                okhist[c] = {"speed": float(fsp), "min": _fm, "drop": 1.0, "date": today}
-                if s.get("hide") == 1 and c in mine and c not in probed_dead:
+                fast.append((1, 0, 2, 0.0, -_fm, -float(fsp), i, s))
+                okhist[k] = {"speed": float(fsp), "min": _fm, "drop": 1.0, "date": today}
+                if s.get("hide") == 1 and k in mine and k not in probed_dead:
                     s.pop("hide", None)
                     recovered.append("%s(%dKB/s 同站)" % (name, fsp))
-                mine.discard(c)
-                reason.pop(c, None)
+                mine.discard(k)
+                reason.pop(k, None)
                 continue
             if s.get("hide") != 1:
                 hidden_new.append("%s 同站速度%dKB/s" % (name, fsp))
             s["hide"] = 1
-            mine.add(c)
-            reason[c] = "同站速度%dKB/s" % fsp
+            mine.add(k)
+            reason[k] = "同站速度%dKB/s" % fsp
             held.append((3, i, s))
             continue
 
         # 3) 今天没测到，但有历史通过记录且在有效期内
-        h = okhist.get(c)
+        h = okhist.get(k)
         if h and days_since(h.get("date")) <= KEEP_OK_DAYS:
             # 历史档也用"最差片优先"排，否则隔天构建会整体退回按平均速度排，
             # 360资源ZZ 这类"均值虚高、最慢片很慢"的站会重新窜到前列（2026-12-06 实测）。
@@ -477,32 +501,32 @@ def main():
             if _hg > 0:
                 fast.append((0, _weak, 0, _pk, -_hm, -_h, i, s))
             else:
-                fast.append((0, _weak, 1, 0.0, -_hm, -_h, i, s))
+                fast.append((1, 0, 2, 0.0, -_hm, -_h, i, s))
             expired.append((name, h.get("date")))
             continue
 
         # 3) 从没测过 → 宽限
         if c not in seen:
-            seen[c] = today
+            seen[k] = today
             grace.append((2, i, s))
             continue
-        if days_since(seen.get(c)) < NEW_SITE_GRACE_DAYS:
+        if days_since(seen.get(k)) < NEW_SITE_GRACE_DAYS:
             grace.append((2, i, s))
             continue
 
         # 4) 过了宽限仍无数据
         if s.get("hide") != 1:
-            hidden_new.append("%s 未测到(首次见 %s)" % (name, seen.get(c)))
+            hidden_new.append("%s 未测到(首次见 %s)" % (name, seen.get(k)))
         s["hide"] = 1
-        mine.add(c)
-        reason[c] = "未测到"
+        mine.add(k)
+        reason[k] = "未测到"
         held.append((3, i, s))
 
 
     fast.sort(key=lambda x: (x[0], x[1], x[2], x[3], x[4], x[5], x[6]))
     cfg["sites"] = [x[7] for x in fast] + [x[2] for x in grace] + [x[2] for x in feature] + [x[2] for x in held]
 
-    alive = {canon(s.get("api")) for s in cfg["sites"] if str(s.get("api") or "").lower().startswith("http")}
+    alive = {strip_at(canon(s.get("api"))) for s in cfg["sites"] if str(s.get("api") or "").lower().startswith("http")}
     state["hidden"] = sorted(mine & alive)
     state["seen"] = {k: v for k, v in seen.items() if k in alive}
     state["ok"] = {k: v for k, v in okhist.items() if k in alive}
@@ -513,9 +537,10 @@ def main():
 
     vis = [s for s in cfg["sites"] if s.get("hide") != 1]
     has_m = len([x for x in fast if x[2] == 0])
-    no_m = len([x for x in fast if x[2] == 1])
-    print("[速度] 下限 %.0fKB/s | 通过 %d（有余量数据 %d / 无 %d）| 新源宽限 %d | 功能源 %d | 今日隐藏 %d | 可见 %d"
-          % (SPEED_MIN, len(fast), has_m, no_m, len(grace), len(feature), len(hidden_new), len(vis)))
+    obs_n = len([x for x in fast if x[2] == 1])
+    no_m = len([x for x in fast if x[2] == 2])
+    print("[速度] 下限 %.0fKB/s | 通过 %d（已验证 %d / 观察 %d / 无余量 %d）| 新源宽限 %d | 功能源 %d | 今日隐藏 %d | 可见 %d"
+          % (SPEED_MIN, len(fast), has_m, obs_n, no_m, len(grace), len(feature), len(hidden_new), len(vis)))
     for n in hidden_new:
         print("  [隐藏]", n)
     for n in recovered:

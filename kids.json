@@ -1,14 +1,13 @@
 {
-  "spider": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg",
+  "spider": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg",
   "sites": [
     {
       "key": "src531",
-      "name": "光速资源",
+      "name": "光速 采集",
       "type": 1,
-      "api": "http://api.guangsuapi.com/api.php/provide/vod",
+      "api": "http://api.guangsuapi.com/api.php/provide/vod/",
       "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 15,
+      "changeable": 1,
       "categories": [
         "电影",
         "动作片",
@@ -49,7 +48,8 @@
         "脑洞悬疑",
         "擦边短剧",
         "AI漫剧"
-      ]
+      ],
+      "timeout": 15
     },
     {
       "key": "src28",
@@ -132,7 +132,7 @@
       ]
     },
     {
-      "key": "src491",
+      "key": "src496",
       "name": "第一 资源",
       "type": 1,
       "api": "https://caiji.diyizy.net/api.php/provide/vod/",
@@ -177,7 +177,7 @@
       ]
     },
     {
-      "key": "src538",
+      "key": "src557",
       "name": "天涯API",
       "type": 1,
       "api": "https://tyyszyapi.com/api.php/provide/vod",

@@ -8502,26 +8502,6 @@
    "_gh_seen": "2026-12-12"
   },
   {
-   "key": "红果短剧",
-   "name": "🍎红果丨短剧爽看",
-   "type": 3,
-   "api": "https://wget.la/raw.githubusercontent.com/tushen6/Tattoo/main/OK/py/hongguo.py",
-   "genre": "shortdrama",
-   "_gh_key": "wget.la/raw.githubusercontent.com/tushen6/tattoo/main/ok/py/hongguo.py",
-   "_gh_added": "2026-12-12",
-   "_gh_seen": "2026-12-12"
-  },
-  {
-   "key": "py聚合短剧",
-   "name": "🍑短剧丨聚合短剧",
-   "type": 3,
-   "api": "https://wget.la/raw.githubusercontent.com/tushen6/Tomorrow/refs/heads/master/py/短剧聚合2.py",
-   "changeable": 1,
-   "_gh_key": "wget.la/raw.githubusercontent.com/tushen6/tomorrow/refs/heads/master/py/短剧聚合2.py",
-   "_gh_added": "2026-12-12",
-   "_gh_seen": "2026-12-12"
-  },
-  {
    "key": "球通体育",
    "name": "⚽球通｜体育直播",
    "type": 3,
@@ -8531,58 +8511,6 @@
     "ratio": 1.0009
    },
    "_gh_key": "csp_sportsqiutong",
-   "_gh_added": "2026-12-12",
-   "_gh_seen": "2026-12-12"
-  },
-  {
-   "key": "爱听音乐",
-   "name": "🎶爱听｜音乐歌曲",
-   "type": 3,
-   "api": "https://wget.la/raw.githubusercontent.com/tushen6/Tomorrow/master/py/aiting.py",
-   "_gh_key": "wget.la/raw.githubusercontent.com/tushen6/tomorrow/master/py/aiting.py",
-   "_gh_added": "2026-12-12",
-   "_gh_seen": "2026-12-12"
-  },
-  {
-   "key": "枫叶音乐",
-   "name": "🍁枫叶丨音乐合集",
-   "type": 3,
-   "api": "https://mpimg.cn/down.php/2090fedb67387ea1a1ad908a94eb0aa6.py",
-   "searchable": 1,
-   "changeable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "mpimg.cn/down.php/2090fedb67387ea1a1ad908a94eb0aa6.py",
-   "_gh_added": "2026-12-12",
-   "_gh_seen": "2026-12-12"
-  },
-  {
-   "key": "kwms",
-   "name": "🎶裤硪丨音乐合集",
-   "type": 3,
-   "api": "https://wget.la/raw.githubusercontent.com/tushen6/Tomorrow/master/py/kuwo.py",
-   "_gh_key": "wget.la/raw.githubusercontent.com/tushen6/tomorrow/master/py/kuwo.py",
-   "_gh_added": "2026-12-12",
-   "_gh_seen": "2026-12-12"
-  },
-  {
-   "key": "音乐",
-   "name": "🎶听海丨音乐合集",
-   "type": 3,
-   "api": "https://wget.la/raw.githubusercontent.com/tushen6/Tomorrow/master/JS/tinghai.js",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "wget.la/raw.githubusercontent.com/tushen6/tomorrow/master/js/tinghai.js",
-   "_gh_added": "2026-12-12",
-   "_gh_seen": "2026-12-12"
-  },
-  {
-   "key": "275听书",
-   "name": "📖275听书｜小说听书",
-   "type": 3,
-   "api": "https://wget.la/raw.githubusercontent.com/tushen6/Tomorrow/master/py/275听书.py",
-   "_gh_key": "wget.la/raw.githubusercontent.com/tushen6/tomorrow/master/py/275听书.py",
    "_gh_added": "2026-12-12",
    "_gh_seen": "2026-12-12"
   },
@@ -9680,6 +9608,139 @@
    "quickSearch": 1,
    "filterable": 0,
    "_gh_key": "api.wwzy.tv/api.php/provide/vod",
+   "_gh_added": "2026-12-12",
+   "_gh_seen": "2026-12-12"
+  },
+  {
+   "key": "zhaixing",
+   "name": "《星星🔹影院》",
+   "type": 3,
+   "api": "csp_AppZX",
+   "jar": "./jars/csp_JPYY.jar",
+   "playerType": 2,
+   "_gh_key": "csp_appzx",
+   "_gh_added": "2026-12-12",
+   "_gh_seen": "2026-12-12"
+  },
+  {
+   "key": "csp_XSX",
+   "name": "《视讯🔹秒播》",
+   "type": 3,
+   "searchable": 1,
+   "changeable": 1,
+   "quickSearch": 1,
+   "api": "csp_Xsx",
+   "jar": "./jars/csp_JPYY.jar",
+   "playerType": 2,
+   "filterable": 1,
+   "ext": "",
+   "_gh_key": "csp_xsx",
+   "_gh_added": "2026-12-12",
+   "_gh_seen": "2026-12-12"
+  },
+  {
+   "key": "csp_zhufan",
+   "name": "《追剧🔹秒播》",
+   "searchable": 1,
+   "quickSearch": 1,
+   "type": 3,
+   "api": "csp_MiTo",
+   "jar": "./jars/csp_JPYY.jar",
+   "ext": {
+    "url": "http://103.88.35.251:8989",
+    "dataKey": "aassddwwxxllsx1x",
+    "playKey": "bbssqdbbssll25sx",
+    "version": "2.1.0"
+   },
+   "_gh_key": "csp_mito",
+   "_gh_added": "2026-12-12",
+   "_gh_seen": "2026-12-12"
+  },
+  {
+   "key": "csp_UC",
+   "name": "《小米🔹UC4K》",
+   "type": 3,
+   "api": "csp_MiUc",
+   "jar": "./jars/csp_JPYY.jar",
+   "filterable": 1,
+   "ext": {
+    "site_urls": [
+     "http://www.mucpan.cc",
+     "http://ucmi.fun",
+     "http://www.ucmi.fun"
+    ],
+    "url_key": "MiUc",
+    "threadinfo": {
+     "chunksize": 450,
+     "threads": 10
+    }
+   },
+   "_gh_key": "csp_miuc",
+   "_gh_added": "2026-12-12",
+   "_gh_seen": "2026-12-12"
+  },
+  {
+   "key": "影视仓",
+   "name": "《七星🔹影仓》",
+   "type": 3,
+   "api": "csp_AppMr",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "./jars/影视仓.jar",
+   "_gh_key": "csp_appmr",
+   "_gh_added": "2026-12-12",
+   "_gh_seen": "2026-12-12"
+  },
+  {
+   "key": "火狐",
+   "name": "🦊茶杯狐",
+   "type": 1,
+   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 1,
+   "categories": [
+    "内地剧",
+    "动作片",
+    "科幻片",
+    "战争片",
+    "喜剧片",
+    "爱情片",
+    "恐怖片",
+    "犯罪片",
+    "剧情片",
+    "冒险片",
+    "记录片",
+    "韩剧",
+    "香港剧",
+    "台湾剧",
+    "欧美剧",
+    "日剧",
+    "马泰剧",
+    "体育赛事",
+    "综艺",
+    "动画片",
+    "中国动漫",
+    "日本动漫",
+    "欧美动漫",
+    "伦理片"
+   ],
+   "_gh_key": "hhzyapi.com/api.php/provide/vod",
+   "_gh_added": "2026-12-12",
+   "_gh_seen": "2026-12-12"
+  },
+  {
+   "key": "虎牙",
+   "name": "🐯虎牙采集",
+   "type": 1,
+   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+   "searchable": 1,
+   "quickSearch": 1,
+   "categories": [
+    "伦理片"
+   ],
+   "_gh_key": "www.huyaapi.com/api.php/provide/vod/from/hym3u8",
    "_gh_added": "2026-12-12",
    "_gh_seen": "2026-12-12"
   }

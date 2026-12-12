@@ -1,16 +1,10 @@
 {
- "updated": "2026-12-12T13:03:58+08:00",
+ "updated": "2026-12-12T13:10:15+08:00",
  "active_total": 20,
  "new_total": 3,
  "rot_total": 2,
  "revive_total": 1,
  "items": [
-  {
-   "name": "爱奇艺",
-   "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
-   "kind": "active",
-   "key": "s12756d16"
-  },
   {
    "name": "百花资源",
    "api": "https://bhziyuan.com/api.php/provide/vod/",
@@ -42,12 +36,6 @@
    "key": "src390"
   },
   {
-   "name": "爱奇艺资源站采集接口",
-   "api": "https://www.iqiyizyapi.com/api.php/provide/vod/at/xml/",
-   "kind": "active",
-   "key": "src356"
-  },
-  {
    "name": "🤣魔都┃动漫",
    "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
    "kind": "active",
@@ -64,18 +52,6 @@
    "api": "https://aosikazy.com/api.php/provide/vod/",
    "kind": "active",
    "key": "src512"
-  },
-  {
-   "name": "爱奇艺资源",
-   "api": "https://iqiyizyapi.com/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src304"
-  },
-  {
-   "name": "🥑┃量子┃资源",
-   "api": "https://lzizy1.com/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src109"
   },
   {
    "name": "[1273ms|xn--6orr3pi6g9uu] 速播┃资源",
@@ -108,12 +84,6 @@
    "key": "src510"
   },
   {
-   "name": "[149ms|5] 非凡影视",
-   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
-   "kind": "active",
-   "key": "src569"
-  },
-  {
    "name": "[137ms|我的] 天涯API",
    "api": "https://tyyszyapi.com/api.php/provide/vod",
    "kind": "active",
@@ -126,16 +96,46 @@
    "key": "src491"
   },
   {
-   "name": "魔都动漫资源采集网采集接口",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
-   "kind": "rot",
-   "key": "src382"
+   "name": "[487ms|123] 天涯资源",
+   "api": "http://tyyszy.com/api.php/provide/vod",
+   "kind": "active",
+   "key": "src578"
+  },
+  {
+   "name": "[137ms|我的] 360资源ZZ",
+   "api": "https://360zyzz.com/api.php/provide/vod",
+   "kind": "active",
+   "key": "src516"
   },
   {
    "name": "[487ms|123] 樱花资源",
    "api": "https://api.ukuapi88.com/api.php/provide/vod/",
-   "kind": "rot",
+   "kind": "active",
    "key": "src584"
+  },
+  {
+   "name": "魔都动漫资源采集网采集接口",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
+   "kind": "active",
+   "key": "src382"
+  },
+  {
+   "name": "爱坤联盟资源网采集接口",
+   "api": "https://www.jkunzyapi.com/api.php/provide/vod/at/xml/",
+   "kind": "active",
+   "key": "src389"
+  },
+  {
+   "name": "🍀｜360｜采集",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "kind": "rot",
+   "key": "360资源"
+  },
+  {
+   "name": "[143ms|apple] 🔞大地av",
+   "api": "https://dadiapi.com/apple_m3u8.php",
+   "kind": "rot",
+   "key": "src508"
   },
   {
    "name": "天涯资源",
@@ -150,10 +150,10 @@
    "key": "src574"
   },
   {
-   "name": "🍀｜360｜采集",
-   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "name": "U酷影视",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/json",
    "kind": "new",
-   "key": "360资源"
+   "key": "U酷影视"
   },
   {
    "name": "[143ms|apple] *91麻豆",

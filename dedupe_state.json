@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:04:15+08:00",
+ "updated": "2026-12-12T13:10:49+08:00",
  "groups": [
   {
    "kept": "成人01",
@@ -9,10 +9,18 @@
    ]
   },
   {
-   "kept": "魔都资源",
+   "kept": "155资源",
    "members": [
-    "魔都资源",
-    "魔都动漫资源采集网采集接口"
+    "155资源",
+    "155资源站采集接口"
+   ]
+  },
+  {
+   "kept": "红牛 资源",
+   "members": [
+    "红牛 资源",
+    "索尼资源",
+    "红牛"
    ]
   },
   {
@@ -20,6 +28,13 @@
    "members": [
     "番号资源(卡切)",
     "9号资源"
+   ]
+  },
+  {
+   "kept": "天涯API",
+   "members": [
+    "天涯API",
+    "天涯影视资源网采集接口"
    ]
   }
  ],
@@ -32,9 +47,23 @@
    "kept_speed": 0.0
   },
   {
-   "name": "魔都动漫资源采集网采集接口",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "魔都资源",
+   "name": "155资源站采集接口",
+   "api": "https://155api.com/api.php/provide/vod/at/xml/",
+   "kept": "155资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "索尼资源",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list",
+   "kept": "红牛 资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "红牛",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/at/xml/",
+   "kept": "红牛 资源",
    "speed": 0.0,
    "kept_speed": 0.0
   },
@@ -42,6 +71,13 @@
    "name": "9号资源",
    "api": "http://fhapi9.com/api.php/provide/vod/at/xml/",
    "kept": "番号资源(卡切)",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "天涯影视资源网采集接口",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "天涯API",
    "speed": 0.0,
    "kept_speed": 0.0
   }

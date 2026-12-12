@@ -13,6 +13,7 @@
       "ext": "",
       "isActive": true,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "变态另类",
         "强奸乱伦",
@@ -74,11 +75,15 @@
       ]
     },
     {
+      "key": "src547",
       "name": "巨量资源网",
-      "api": "https://api.juliang.live/api/provide/vod/at/xml/",
       "type": 0,
+      "api": "https://api.juliang.live/api/provide/vod/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
       "timeout": 15,
-      "key": "s5384b8a8",
+      "hide": 1,
       "categories": [
         "动作片",
         "喜剧片",
@@ -213,7 +218,8 @@
         "其他赛事",
         "网球",
         "AI漫剧"
-      ]
+      ],
+      "hide": 1
     },
     {
       "key": "src107",
@@ -254,14 +260,16 @@
         "电影/悬疑片",
         "电影/纪录片"
       ],
-      "timeout": 15
+      "timeout": 15,
+      "hide": 1
     },
     {
       "name": "百度",
       "api": "https://api.apibdzy.com/api.php/provide/vod/at/xml/",
       "type": 0,
       "timeout": 15,
-      "key": "sdf9da9d1"
+      "key": "sdf9da9d1",
+      "hide": 1
     },
     {
       "key": "src494",
@@ -272,6 +280,7 @@
       "searchable": 1,
       "changeable": 1,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "中文字幕",
         "日本有码",
@@ -317,7 +326,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 15
+      "timeout": 15,
+      "hide": 1
     },
     {
       "id": "105",
@@ -331,7 +341,6 @@
       "ext": "",
       "isActive": true,
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "动作片",
         "喜剧片",
@@ -423,7 +432,8 @@
       "type": 0,
       "ext": "",
       "isActive": true,
-      "timeout": 15
+      "timeout": 15,
+      "hide": 1
     },
     {
       "key": "src512",
@@ -434,6 +444,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "国产视频",
         "中文字幕",
@@ -473,6 +484,7 @@
       "ext": "",
       "isActive": true,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "国产视频",
         "中文字幕",
@@ -522,6 +534,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "综艺",
         "动漫",
@@ -569,6 +582,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "动作片",
         "喜剧片",
@@ -637,6 +651,7 @@
       "ext": "",
       "isActive": true,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "精品推荐",
         "国产主播",
@@ -776,7 +791,8 @@
       "type": 0,
       "ext": "",
       "isActive": true,
-      "timeout": 15
+      "timeout": 15,
+      "hide": 1
     },
     {
       "key": "360资源",
@@ -994,14 +1010,15 @@
       ]
     },
     {
-      "key": "src484",
+      "key": "src578",
       "name": "天涯资源",
       "type": 1,
-      "api": "https://tyyszy.com/api.php/provide/vod/",
+      "api": "https://tyyszy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "动作片",
         "喜剧片",
@@ -1047,6 +1064,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "国产动漫",
         "日韩动漫",
@@ -1098,6 +1116,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "国产动漫",
         "日韩动漫",
@@ -1276,7 +1295,8 @@
         "古装仙侠",
         "女频恋爱",
         "成长逆袭"
-      ]
+      ],
+      "hide": 1
     },
     {
       "key": "360資源資源",
@@ -1345,6 +1365,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "伦理片",
         "动作片",
@@ -1446,7 +1467,8 @@
         "擦边短剧",
         "AI漫剧"
       ],
-      "timeout": 15
+      "timeout": 15,
+      "hide": 1
     },
     {
       "id": "138",
@@ -1460,6 +1482,7 @@
       "ext": "",
       "isActive": true,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "伦理片",
         "动作片",
@@ -1515,6 +1538,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "伦理片",
         "动作片",
@@ -1609,11 +1633,17 @@
       "timeout": 15
     },
     {
+      "id": "94",
+      "key": "src345",
       "name": "黄色仓库",
       "api": "https://hsckzy.vip/api.php/provide/vod/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
       "type": 1,
+      "ext": "",
+      "isActive": true,
       "timeout": 15,
-      "key": "s291f2543",
       "categories": [
         "网红主播",
         "国产传媒",
@@ -1756,13 +1786,12 @@
       "hide": 1
     },
     {
-      "key": "src531",
-      "name": "光速资源",
+      "key": "src29",
+      "name": "光速 资源",
       "type": 1,
-      "api": "http://api.guangsuapi.com/api.php/provide/vod",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
       "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 15,
+      "filterable": 0,
       "categories": [
         "电影",
         "动作片",
@@ -1804,7 +1833,8 @@
         "脑洞悬疑",
         "擦边短剧",
         "AI漫剧"
-      ]
+      ],
+      "timeout": 15
     },
     {
       "id": "53",
@@ -1818,7 +1848,6 @@
       "ext": "",
       "isActive": true,
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "国产动漫",
         "日韩动漫",

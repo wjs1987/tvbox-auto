@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:00:35+08:00",
+ "updated": "2026-12-12T21:08:40+08:00",
  "hidden": [
   "155api.com/api.php/provide/vod",
   "360zy.com/api.php/provide/vod",
@@ -43,8 +43,8 @@
   "api.guangsuapi.com/api.php/provide/vod": "2026-12-06",
   "ffzy.tv/api.php/provide/vod": "2026-12-10",
   "api.juliang.live/api/provide/vod": "2026-12-10",
-  "www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8": "2026-12-12",
-  "caiji.maotaizy.cc/api.php/provide/vod/at/josn": "2026-12-12"
+  "www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8": "2026-12-11",
+  "zuidazy.me/api.php/provide/vod": "2026-12-12"
  },
  "ok": {
   "360zy.com/api.php/provide/vod": {
@@ -62,8 +62,8 @@
    "date": "2026-12-11"
   },
   "tyyszyapi.com/api.php/provide/vod": {
-   "speed": 269.0,
-   "min": 113.6,
+   "speed": 272.0,
+   "min": 186.9,
    "drop": 1.0,
    "date": "2026-12-12"
   },
@@ -287,40 +287,42 @@
  },
  "reason": {
   "fhapi9.com/api.php/provide/vod": "播放失败(noplay)",
-  "www.jkunzyapi.com/api.php/provide/vod": "余量不足(0.83×)",
+  "www.jkunzyapi.com/api.php/provide/vod": "余量不足(0.67×)",
   "dadiapi.com/api.php": "速度198KB/s",
   "xingba222.com/api.php/provide/vod": "速度165KB/s",
   "aosikazy.com/api.php/provide/vod": "播放失败(noseg)",
   "subocj.com/api.php/provide/vod/from/subm3u8": "速度140KB/s",
-  "taopianapi.com/cjapi/mc/vod/json.html": "速度152KB/s",
-  "hsckzy.vip/api.php/provide/vod": "速度102KB/s",
+  "taopianapi.com/cjapi/mc/vod/json.html": "速度190KB/s",
+  "hsckzy.vip/api.php/provide/vod": "速度90KB/s",
   "ckzy.me/api.php/provide/vod": "速度45KB/s",
   "www.hongniuzy2.com/api.php/provide/vod": "速度133KB/s",
   "caiji.diyizy.net/api.php/provide/vod": "余量不足(0.61×)",
-  "155api.com/api.php/provide/vod": "速度175KB/s",
-  "slapibf.com/api.php/provide/vod": "速度197KB/s",
-  "subocj.com/api.php/provide/vod": "余量不足(0.72×)",
-  "api.juliang.live/api/provide/vod": "速度64KB/s",
+  "155api.com/api.php/provide/vod": "速度126KB/s",
+  "slapibf.com/api.php/provide/vod": "余量不足(0.61×)",
+  "subocj.com/api.php/provide/vod": "播放失败(download)",
+  "api.juliang.live/api/provide/vod": "速度167KB/s",
   "www.qlys.cc/api.php/provide/vod": "速度161KB/s",
   "dadiapi.com/apple_m3u8.php": "速度131KB/s",
   "api.guangsuapi.com/api.php/provide/vod": "播放失败(download)",
   "ffzy.tv/api.php/provide/vod": "未测到",
   "360zy.com/api.php/provide/vod": "播放失败(noseg)",
-  "www.mdzyapi.com/api.php/provide/vod": "余量不足(0.44×)",
-  "tyyszy.com/api.php/provide/vod": "余量不足(0.44×)",
+  "tyyszy.com/api.php/provide/vod": "速度197KB/s",
   "api.niuniuzy.me/api.php/provide/vod/from/nnm3u8": "余量不足(0.56×)",
   "apidanaizi.com/api.php/provide/vod": "余量不足(0.55×)",
   "caiji.moduapi.cc/api.php/provide/vod": "余量不足(0.40×)",
   "api.ukuapi88.com/api.php/provide/vod/from/ukm3u8": "余量不足(0.59×)",
-  "jkunzyapi.com/api.php/provide/vod": "余量不足(0.54×)",
   "api.apibdzy.com/api.php/provide/vod": "播放失败(noplay)",
-  "360zyzz.com/api.php/provide/vod": "余量不足(0.54×)",
-  "hhzyapi.com/api.php/provide/vod": "速度53KB/s",
+  "360zyzz.com/api.php/provide/vod": "播放失败(noseg)",
+  "api.ffzyapi.com/api.php/provide/vod/from/ffm3u8": "余量不足(0.98×)",
+  "hhzyapi.com/api.php/provide/vod": "速度34KB/s",
   "www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8": "同站速度133KB/s",
   "bhziyuan.com/api.php/provide/vod": "掉速(稳态692 最慢71KB/s)",
   "360zy.com/api.php/provide/vod/from/360zy": "余量不足(0.36×)",
-  "360zy.com/api.php/seaxml/vod": "余量不足(0.37×)",
-  "apiyutu.com/api.php/provide/vod": "余量不足(0.36×)"
+  "api.ukuapi88.com/api.php/provide/vod": "余量不足(0.18×)",
+  "360zy.com/api.php/seaxml/vod": "余量不足(0.39×)",
+  "www.mdzyapi.com/api.php/provide/vod": "余量不足(0.30×)",
+  "jkunzyapi.com/api.php/provide/vod": "速度121KB/s",
+  "apiyutu.com/api.php/provide/vod": "速度122KB/s"
  },
  "note": "2026-12-10 清洗：删除 min>speed 的脏历史档（同族兜底混值导致榜首错误）"
 }

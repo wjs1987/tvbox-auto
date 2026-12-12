@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:56:31+08:00",
+ "updated": "2026-12-12T22:54:40+08:00",
  "groups": [
   {
    "kept": "成人01",
@@ -24,8 +24,9 @@
    ]
   },
   {
-   "kept": "天涯API",
+   "kept": "天涯资源",
    "members": [
+    "天涯资源",
     "天涯API",
     "天涯影视资源网采集接口"
    ]
@@ -35,6 +36,13 @@
    "members": [
     "番号资源(卡切)",
     "9号资源"
+   ]
+  },
+  {
+   "kept": "奥斯卡 采集",
+   "members": [
+    "奥斯卡 采集",
+    "奥斯卡资源API采集接口大全"
    ]
   }
  ],
@@ -68,9 +76,16 @@
    "kept_speed": 0.0
   },
   {
+   "name": "天涯API",
+   "api": "https://tyyszyapi.com/api.php/provide/vod",
+   "kept": "天涯资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
    "name": "天涯影视资源网采集接口",
    "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "天涯API",
+   "kept": "天涯资源",
    "speed": 0.0,
    "kept_speed": 0.0
   },
@@ -78,6 +93,13 @@
    "name": "9号资源",
    "api": "http://fhapi9.com/api.php/provide/vod/at/xml/",
    "kept": "番号资源(卡切)",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "奥斯卡资源API采集接口大全",
+   "api": "https://aosikazy.com/api.php/provide/vod/at/xml/",
+   "kept": "奥斯卡 采集",
    "speed": 0.0,
    "kept_speed": 0.0
   }

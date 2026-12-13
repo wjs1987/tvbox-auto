@@ -900,10 +900,13 @@ def auto_mode(args):
     alive_sites = [r for r in site_results if r["ok"]]
     dead_sites = [r for r in site_results if not r["ok"]]
 
-    # GitHub 累计源的健康记录：连续 3 次测不过的，由 discover_github.py 下一轮剔除
+    # GitHub 累计源的健康记录（2026-12-13 改口径）：连续 3 **天** 测不过的才淘汰，
+    # 由 discover_github.py 下一轮剔除。原口径是"连续 3 次"——同一天重跑两次就凑够，
+    # 单日抖动会把好源删掉；改成按自然日计数（fd = 连续失败天数），当天重复失败只算一天。
     try:
         hp = Path("github_health.json")
         health = json.loads(hp.read_text(encoding="utf-8")) if hp.exists() else {}
+        today_s = time.strftime("%Y-%m-%d")
         for r in site_results:
             s = r["site"]
             if s.get("_src") != "github":
@@ -915,14 +918,17 @@ def auto_mode(args):
             rec = health.get(k) or {"fail": 0, "ok": 0}
             if r["ok"]:
                 rec["fail"] = 0
+                rec["fd"] = 0
                 rec["ok"] = rec.get("ok", 0) + 1
             else:
                 rec["fail"] = rec.get("fail", 0) + 1
-            rec["t"] = time.strftime("%Y-%m-%d")
+                if str(rec.get("t") or "") != today_s:
+                    rec["fd"] = int(rec.get("fd") or 0) + 1
+            rec["t"] = today_s
             health[k] = rec
         hp.write_text(json.dumps(health, ensure_ascii=False), encoding="utf-8")
-        bad = sum(1 for v in health.values() if v.get("fail", 0) >= 3)
-        print(f"[健康] GitHub 源记录 {len(health)} 条，其中待淘汰 {bad} 个")
+        bad = sum(1 for v in health.values() if int(v.get("fd") or 0) >= 3)
+        print(f"[健康] GitHub 源记录 {len(health)} 条，其中连续 3 天失败待淘汰 {bad} 个")
     except Exception as e:
         print(f"[健康] 记录失败（忽略）: {e}")
 
@@ -960,9 +966,12 @@ def auto_mode(args):
                              -min(r["count"], 50), -(r.get("cdn_speed") or 0), r["ms"] or 99999))
     selected_sites = []
     seen_cn = set()
-    # 有 jar 候选时给 type 3 高级源预留 3 个名额，避免普通源占满后高级源无位可进
-    reserve = min(3, len(jar_candidates)) if jar_candidates else 0
-    cap = max(1, args.top - reserve)
+    # 2026-12-13 起：采集站（type 0/1）**全量入选，不再按 --top 截断**。
+    # 排序搬到设备侧（魔屏 App 按本机实测重排 local.json），仓库只负责"把名单发全"。
+    # 只做三件硬过滤：结构体检判死、家宽实测不可用（观察区/排除名单）、站名重复。
+    # type 3（依赖 jar 的引擎源）仍按 jar 配对单独处理，并保留 TYPE3_CAP 个名额——
+    # 这类源没有对应引擎包点开必空白，不加限制会塞进几百个死入口。
+    TYPE3_CAP = 60
     for r in good:
         if r["site"].get("type", 0) != 0 and r["site"].get("type", 0) != 1:
             continue  # type 3 后面按 jar 配对单独处理
@@ -973,8 +982,6 @@ def auto_mode(args):
             continue
         seen_cn.add(cn)
         selected_sites.append(r["site"])
-        if len(selected_sites) >= cap:
-            break
 
     # ===== 补源：家宽实测通过、但本次爬取没抓到的站 =====
     # 配置源（GitHub）把某个源删了/临时挂了，不代表它不能用。只要 registry 里还留有
@@ -1032,14 +1039,16 @@ def auto_mode(args):
             t3 = [r for r in good if r["site"].get("type", 0) == 3
                   and r["site"].get("_spider") == spider_url]
             t3.sort(key=lambda r: r["ms"] or 99999)
+            _t3 = sum(1 for s0 in selected_sites if s0.get("type", 0) == 3)
             for r in t3:
-                if len(selected_sites) >= args.top:
+                if _t3 >= TYPE3_CAP:
                     break
                 cn = clean_name(r["site"].get("name", ""))
                 if cn in seen_cn or not cn:
                     continue
                 seen_cn.add(cn)
                 selected_sites.append(r["site"])
+                _t3 += 1
             print(f"[jar] 复活 type 3 源 {len(selected_sites)} 个总数中包含的 type3: "
                   f"{sum(1 for s in selected_sites if s.get('type', 0) == 3)}")
         else:
@@ -1079,8 +1088,6 @@ def auto_mode(args):
             cand.sort(key=lambda r: -_rv2(r))
             n_add = 0
             for r in cand:
-                if len(selected_sites) >= args.top + 10:
-                    break
                 a = _api_norm(r["api"])
                 if a in have_api:
                     continue

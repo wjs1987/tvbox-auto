@@ -16,7 +16,7 @@ LIVE = Path(sys.argv[1] if len(sys.argv) > 1 else "live.txt")
 SPEED = Path(sys.argv[2] if len(sys.argv) > 2 else "live_speed.json")
 SKIP_GROUPS = ("更新时间",)
 MIN_MARGIN = 1.3  # 余量下限：实测 kb < 播放码率 1.3 倍 = 隐性卡顿，同档内降一级
-MAX_LINES = 5   # 与 live_backup.py 一致：每台最多 5 条
+MAX_LINES = 8   # 与 live_backup.py 一致：每台最多 8 条（2026-12-13 由 5 放大）
 
 
 def main():

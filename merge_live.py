@@ -13,7 +13,7 @@ import sys
 import urllib.request
 
 UA = {"User-Agent": "okHttp/Mod-1.5.0.0"}
-MAX_LINES = 4
+MAX_LINES = 8   # 2026-12-13 由 4 放大到 8：GitHub 抓到的新线路也要能进来
 GROUP_ORDER = ["央视频道", "卫视频道", "地方频道", "港澳台", "影视轮播", "少儿动漫", "体育", "国际频道", "其他"]
 
 

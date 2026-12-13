@@ -5,7 +5,7 @@
 规则：
 - 每天轮换 8 个仓库、抓 30 个没抓过的配置文件（github_state.json 记录已抓过的）；
 - 抓到的点播接口/直播地址累积进 github_merged.json，已存在的只更新"最近一次见到"；
-- 连续 3 次测速不过（github_health.json，由 check_sources.py 记录）的源自动删除；
+- 连续 3 天测速不过（github_health.json 的 fd 字段，由 check_sources.py 按自然日记录）的源自动删除；
 - 30 天没在任何配置里再出现的源也删除，防止仓库过期后一直拖着。
 """
 import base64
@@ -247,9 +247,11 @@ def main():
                     lives[u] = {"name": nm, "url": u, "_gh_added": d, "_gh_seen": d}
                     new_l += 1
 
-    # 5) 淘汰：连续 3 次测不过 / 30 天没再出现
+    # 5) 淘汰：连续 3 **天** 探活失败 / 30 天没再出现
+    # 2026-12-13 改口径：原按"连续 3 次"计数，同一天重跑两次就凑够，单日抖动会误删好源；
+    # 现在只认 fd（连续失败天数，由 check_sources.py 按自然日累计）。老记录没有 fd 的一律保留。
     def keep_site(r):
-        if (health.get(r.get("_gh_key") or "") or {}).get("fail", 0) >= 3:
+        if int((health.get(r.get("_gh_key") or "") or {}).get("fd") or 0) >= 3:
             return False
         last = r.get("_gh_seen") or r.get("_gh_added") or d
         return (time.mktime(time.strptime(last, "%Y-%m-%d"))

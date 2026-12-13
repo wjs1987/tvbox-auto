@@ -92,12 +92,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python discover_github.py
 
-      - name: Crawl + Test + Build latest.json
+      - name: Crawl + Test + Build latest.json (full list)
+        # 2026-12-13：不再按 --top 截断采集站，体检通过的 type 0/1 全量入名单（type 3 引擎源另有限额）。
         run: |
           POOL=sources_pool.json
           [ -f sources_pool_full.json ] && POOL=sources_pool_full.json
           echo "使用候选池: $POOL"
-          python check_sources.py --auto --pool "$POOL" --workers 30 --timeout 8 --top 50
+          python check_sources.py --auto --pool "$POOL" --workers 30 --timeout 8 --top 0
 
       - name: Sync registry + build test queue
         # 用今天的爬取快照 candidates.json 更新名单（新/已测/已排除三态），
@@ -119,9 +120,10 @@ jobs:
         # 手机端退役后 home_probe.json 无人产出，脚本内 2 天闸门会自动跳过这一步。
         run: python apply_probe.py latest.json home_probe.json probe_state.json || true
 
-      - name: Speed gate (fast first)
-        # 口径：测过且通、>=200KB/s（稳态）才可见并按 min（单站最差分片速率）排序；播放失败/太慢 hide（可恢复）；
-        # 新源给 1 天宽限；历史通过记录 3 天有效期；数据超 2 天未更新走"停摆兜底"；csp 功能源不参与测速
+      - name: Visibility gate (no sorting, 3-day probe rule)
+        # 2026-12-13 改口径：GitHub 侧**不再排序**（排序搬到设备侧，魔屏 App 按本机实测重排 local.json）。
+        # 这里只做两件事：①顺序固定（旧站保位、新站追加）；②只有"连续 3 次探活失败"才 hide（可恢复，不删数据）。
+        # 探活数据来自本轮 candidates.json 的 alive/play；csp 功能源不参与判定。
         run: python speed_gate.py latest.json home_speed_rank.json speed_state.json home_results.json probe_state.json candidates.json || true
 
       - name: Dedupe same-library entries

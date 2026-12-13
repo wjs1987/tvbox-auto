@@ -1,19 +1,12 @@
 {
- "updated": "2026-12-13T10:31:07+08:00",
+ "updated": "2026-12-13T10:36:10+08:00",
  "groups": [
   {
    "kept": "天涯资源",
    "members": [
     "天涯资源",
     "影视 天涯",
-    "天涯API"
-   ]
-  },
-  {
-   "kept": "非凡影视",
-   "members": [
-    "非凡影视",
-    "影视 非凡[直连]"
+    "天涯影视资源网采集接口"
    ]
   },
   {
@@ -38,9 +31,9 @@
    ]
   },
   {
-   "kept": "火狐采集",
+   "kept": "豪华 资源",
    "members": [
-    "火狐采集",
+    "豪华 资源",
     "豪华资源站【绿】"
    ]
   },
@@ -71,48 +64,41 @@
    "name": "影视 天涯",
    "api": "http://tyyszy.com/api.php/provide/vod",
    "kept": "天涯资源",
-   "speed": 256.3,
-   "kept_speed": 302.9
+   "speed": 0.0,
+   "kept_speed": 504.6
   },
   {
-   "name": "天涯API",
-   "api": "https://tyyszyapi.com/api.php/provide/vod",
+   "name": "天涯影视资源网采集接口",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
    "kept": "天涯资源",
    "speed": 0.0,
-   "kept_speed": 302.9
-  },
-  {
-   "name": "影视 非凡[直连]",
-   "api": "http://ffzy.tv/api.php/provide/vod/at/xml/",
-   "kept": "非凡影视",
-   "speed": 0.0,
-   "kept_speed": 246.2
+   "kept_speed": 504.6
   },
   {
    "name": "鸡坤 采集",
    "api": "https://jkunzyapi.com/api.php/provide/vod/",
    "kept": "爱坤联盟资源网采集接口",
    "speed": 0.0,
-   "kept_speed": 298.3
+   "kept_speed": 0.0
   },
   {
    "name": "成人01",
    "api": "http://dadiapi.com/api.php",
    "kept": "大地av",
    "speed": 0.0,
-   "kept_speed": 170.9
+   "kept_speed": 0.0
   },
   {
    "name": "樱花资源",
    "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
    "kept": "U酷影视",
-   "speed": 69.4,
-   "kept_speed": 307
+   "speed": 0.0,
+   "kept_speed": 211.2
   },
   {
    "name": "豪华资源站【绿】",
    "api": "https://haohuazy.com/api.php/provide/vod",
-   "kept": "火狐采集",
+   "kept": "豪华 资源",
    "speed": 0.0,
    "kept_speed": 0.0
   },

@@ -111,3 +111,31 @@
 - 组列表不写死白名单：**"不是央视频道就是周测"**，`live.txt` 以后新增组（如新开一个"戏曲频道"）会自动纳入周测，不会漏掉永远不测。
 - `live_speed.json` 的旧组数据由 `mergeOld` 保留 10 天，所以"每周一次"不会出现数据断档，`apply_live_speed.py` 在没测的那几天照常按旧成绩排。
 - App 版本 3.9.7 → 3.9.8。
+
+---
+
+## 测速与排序本地化（方案 B，2026-12-13）
+
+用户提出"测速太被动"，希望 GitHub 只出名单、本机测速本机排序。已确认 FongMi 配置地址支持本地路径，据此落地。
+
+**分工**
+- GitHub Actions：只负责采集源、出 `latest.json` / `kids.json` / `live.txt`，**不再承担排序职责**（线上排序逻辑保留不动，作为兜底和对照）。
+- 魔屏本机：测速 → 写本机成绩库 → 重签名单 → OK影视 读本机文件。
+
+**App 侧（3.9.8 → 3.9.9）**
+- 新增 `LocalCfg.java`：拉 `latest.json` / `kids.json` / `live.txt`，用本机成绩库 `local_scores.json` 重排 `sites`，写 `/sdcard/tvbox-speed/local.json`、`local_kids.json`、`live_local.txt`（成功率低时退回 GitHub 原地址）。
+- 成绩库 `local_scores.json` **累积**：每天测到的站更新覆盖，没测到的保留旧成绩，超过 30 天自动失效（降级为"无成绩"排最后，不删除站点）。
+- 排序口径与线上 `speed_gate.py` 一致：及格（`mgn≥1.3` 且 `min≥100` 且 `drop≥0.7`）组按 `min` 降序，不及格组按 `mgn` 降序，无成绩保持原顺序垫底。
+- 接口键归一 `key()`：去协议 / 查询串 / 尾斜杠 / `/at/…` 后缀，`.../vod`、`.../vod/at/xml`、`.../vod/at/?ac=list` 视为同一站。实测线上 `speed_state.ok` 37/37、`home_speed_rank` 15/15 全部命中。
+- 本地配置里 `lives` 改写为 `file:///sdcard/tvbox-speed/live_local.txt`，直播不再依赖 GitHub 直连。
+- 主界面新增「生成本地配置」按钮：不测速，只按已有成绩重签名单，便于单独验证。
+- `Vod` 增加 `lastItems`，测速结束把结果交给 `LocalCfg.mergeScores`。
+
+**OK影视 侧**
+- 配置地址填 `file:///sdcard/tvbox-speed/local.json`（少儿用 `local_kids.json`）。
+- 首次装上是"没有本机成绩"的状态，此时顺序 = GitHub 原顺序；随着每天测速，成绩库逐渐覆盖，排序才逐步转为本机实测。
+- 覆盖速度：每天 26 个站，109 站约 4-5 天全量覆盖一轮，此后按成绩保鲜滚动。
+
+**已知取舍**
+- 魔屏与小米电视各自一套本机成绩，互不相通（多设备一致性问题保留待议）。
+- 不及格组在"全部不及格"时仍会出现"第一名也偏卡"，这是及格制规则的结果，与线上一致；是否给不及格组加一条"最慢片底线"待定。

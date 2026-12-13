@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:36:06+08:00",
+ "updated": "2026-12-13T10:38:55+08:00",
  "active_total": 20,
  "new_total": 3,
  "rot_total": 2,
@@ -120,22 +120,28 @@
    "key": "src390"
   },
   {
+   "name": "[122ms|apple] 巨量资源网",
+   "api": "https://api.juliang.live/api/provide/vod/at/xml/",
+   "kind": "active",
+   "key": "src526"
+  },
+  {
+   "name": "速播 资源",
+   "api": "https://subocj.com/api.php/provide/vod/at/xml/",
+   "kind": "rot",
+   "key": "src595"
+  },
+  {
+   "name": "索尼采集站【绿】",
+   "api": "https://suonizy.net/api.php/provide/vod",
+   "kind": "rot",
+   "key": "zy_23"
+  },
+  {
    "name": "[122ms|apple] 天涯资源",
    "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-   "kind": "active",
+   "kind": "new",
    "key": "src529"
-  },
-  {
-   "name": "百花资源",
-   "api": "https://bhziyuan.com/api.php/provide/vod/",
-   "kind": "rot",
-   "key": "src348"
-  },
-  {
-   "name": "🚀深林",
-   "api": "https://slapibf.com/api.php/provide/vod/at/json",
-   "kind": "rot",
-   "key": "src397"
   },
   {
    "name": "天涯资源",

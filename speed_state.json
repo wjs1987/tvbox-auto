@@ -1,8 +1,10 @@
 {
  "updated": "2026-12-13T09:06:16+08:00",
  "hidden": [
+  "155api.com/api.php/provide/vod",
   "360zy.com/api.php/provide/vod",
   "360zy.com/api.php/provide/vod/from/360zy",
+  "360zy.com/api.php/seaxml/vod",
   "aosikazy.com/api.php/provide/vod",
   "api.ffzyapi.com/api.php/provide/vod/from/ffm3u8",
   "api.guangsuapi.com/api.php/provide/vod",
@@ -318,6 +320,7 @@
   "apiyutu.com/api.php/provide/vod": "速度122KB/s",
   "zuidazy.me/api.php/provide/vod": "未测到",
   "tyyszyapi.com/api.php/provide/vod": "余量不足(0.46×)",
+  "360zy.com/api.php/seaxml/vod": "余量不足(0.85×)",
   "aosikazy.com/api.php/provide/vod": "余量不足(0.70×)"
  },
  "note": "2026-12-10 清洗：删除 min>speed 的脏历史档（同族兜底混值导致榜首错误）"

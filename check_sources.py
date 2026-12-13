@@ -1371,6 +1371,22 @@ def auto_mode(args):
     except Exception as e:
         print(f"[家宽排名] 套用失败（沿用默认排序）: {e}")
 
+    # ===== 同接口去重：保底合并/复活阶段可能把同一个 api 用不同 key 又加回来 =====
+    # 2026-12-13 撞到：csp_PanSearch 同时存在 src38（新抓）与 p_pan_search（上一轮），
+    # latest 里两条，kids 里保留的却是另一条，kids_parity 直接拦停整轮推送。
+    _seen_api2, _uniq2, _dups2 = set(), [], []
+    for _s in latest.get("sites", []):
+        _a2 = str(_s.get("api") or "").strip().lower()
+        if _a2 and _a2 in _seen_api2:
+            _dups2.append(str(_s.get("name") or _a2))
+            continue
+        if _a2:
+            _seen_api2.add(_a2)
+        _uniq2.append(_s)
+    if _dups2:
+        latest["sites"] = _uniq2
+        print(f"[去重] 同接口重复站 {len(_dups2)} 个已合并: {', '.join(_dups2[:8])}")
+
     # ===== type3 终检闸门：类名必须合法 + 包必须真的含这个类 =====
     # 2026-12-13 用 OK影视 自带的 9978「爬蟲測試」通道逐站实测，发现两类漏网：
     # 1) api 类名以数字开头（如 csp_4KZhinan）—— dex 里确实有这个类名，但

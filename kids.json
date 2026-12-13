@@ -2,19 +2,13 @@
   "spider": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg",
   "sites": [
     {
-      "key": "src227",
-      "name": "影视 天涯",
+      "key": "src484",
+      "name": "天涯资源",
       "type": 1,
-      "api": "http://tyyszy.com/api.php/provide/vod",
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
+      "api": "https://tyyszy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "changeable": 1,
-      "playerType": 2,
       "timeout": 15,
       "categories": [
         "动作片",
@@ -315,12 +309,14 @@
       "timeout": 15
     },
     {
-      "key": "src28",
-      "name": "红牛 资源",
+      "key": "src586",
+      "name": "索尼资源",
       "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
-      "filterable": 0,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15,
       "categories": [
         "电影",
         "动作片",
@@ -361,8 +357,7 @@
         "脑洞悬疑",
         "擦边短剧",
         "AI漫剧"
-      ],
-      "timeout": 15
+      ]
     },
     {
       "key": "src115",
@@ -420,13 +415,16 @@
       "timeout": 15
     },
     {
-      "key": "src483",
-      "name": "魔都资源",
-      "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
+      "id": "132",
+      "key": "src382",
+      "name": "魔都动漫资源采集网采集接口",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
+      "type": 0,
+      "ext": "",
+      "isActive": true,
       "timeout": 15,
       "categories": [
         "国产动漫",

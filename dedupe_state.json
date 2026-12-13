@@ -1,12 +1,18 @@
 {
- "updated": "2026-12-13T10:13:09+08:00",
+ "updated": "2026-12-13T10:25:32+08:00",
  "groups": [
   {
-   "kept": "影视 天涯",
+   "kept": "天涯资源",
    "members": [
-    "影视 天涯",
     "天涯资源",
-    "天涯影视资源网采集接口"
+    "天涯API"
+   ]
+  },
+  {
+   "kept": "360zy",
+   "members": [
+    "360zy",
+    "360 采集"
    ]
   },
   {
@@ -61,25 +67,25 @@
  ],
  "hidden": [
   {
-   "name": "天涯资源",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-   "kept": "影视 天涯",
-   "speed": 475.6,
-   "kept_speed": 486.9
+   "name": "天涯API",
+   "api": "https://tyyszyapi.com/api.php/provide/vod",
+   "kept": "天涯资源",
+   "speed": 0.0,
+   "kept_speed": 256.3
   },
   {
-   "name": "天涯影视资源网采集接口",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "影视 天涯",
-   "speed": 473.5,
-   "kept_speed": 486.9
+   "name": "360 采集",
+   "api": "https://360zy.com/api.php/provide/vod?",
+   "kept": "360zy",
+   "speed": 0.0,
+   "kept_speed": 423.3
   },
   {
    "name": "樱花资源",
    "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
    "kept": "U酷影视",
-   "speed": 404.7,
-   "kept_speed": 513.6
+   "speed": 69.4,
+   "kept_speed": 307
   },
   {
    "name": "爱坤联盟资源网采集接口",

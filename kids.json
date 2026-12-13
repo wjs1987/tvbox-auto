@@ -169,7 +169,7 @@
         "type": "list"
       },
       "timeout": 15,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg"
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg"
     },
     {
       "key": "p_src212",
@@ -179,7 +179,7 @@
       "searchable": 1,
       "changeable": 0,
       "timeout": 15,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg"
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg"
     },
     {
       "key": "p_src145",
@@ -190,7 +190,7 @@
       "quickSearch": 1,
       "changeable": 0,
       "timeout": 15,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg"
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg"
     },
     {
       "key": "p_src143",
@@ -211,14 +211,14 @@
       "searchable": 1,
       "changeable": 0,
       "timeout": 15,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg"
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg"
     },
     {
       "key": "p_pan_search",
       "name": "云盘搜索",
       "type": 3,
       "api": "csp_PanSearch",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
+      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -364,13 +364,12 @@
       "timeout": 15
     },
     {
-      "key": "src115",
-      "name": "火狐采集",
+      "key": "src27",
+      "name": "豪华 资源",
       "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
+      "quickSearch": 1,
       "categories": [
         "欧美剧",
         "香港剧",
@@ -1033,7 +1032,7 @@
         "type": "list"
       },
       "timeout": 15,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg"
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg"
     },
     {
       "key": "src199",
@@ -1113,56 +1112,6 @@
         "奇幻片",
         "犯罪片",
         "海外剧"
-      ]
-    },
-    {
-      "key": "src514",
-      "name": "影视 魔都",
-      "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "timeout": 15,
-      "categories": [
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "港台动漫",
-        "动漫电影",
-        "电影",
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "惊悚片",
-        "家庭片",
-        "古装片",
-        "历史片",
-        "悬疑片",
-        "犯罪片",
-        "灾难片",
-        "记录片",
-        "短片",
-        "国产剧",
-        "香港剧",
-        "韩国剧",
-        "欧美剧",
-        "台湾剧",
-        "日本剧",
-        "海外剧",
-        "泰国剧",
-        "大陆综艺",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺",
-        "短剧",
-        "足球",
-        "AI漫剧"
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:07:57+08:00",
+ "updated": "2026-12-13T01:10:16+08:00",
  "active_total": 20,
  "new_total": 3,
  "rot_total": 2,
@@ -36,6 +36,12 @@
    "key": "src568"
   },
   {
+   "name": "[122ms|apple] 天涯资源",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "kind": "active",
+   "key": "src529"
+  },
+  {
    "name": "[127ms|我的] 魔都资源",
    "api": "https://www.mdzyapi.com/api.php/provide/vod/",
    "kind": "active",
@@ -58,18 +64,6 @@
    "api": "https://360zyzz.com/api.php/provide/vod",
    "kind": "active",
    "key": "src518"
-  },
-  {
-   "name": "🍀｜360｜采集",
-   "api": "https://360zy.com/api.php/seaxml/vod/",
-   "kind": "active",
-   "key": "360资源"
-  },
-  {
-   "name": "[161ms|5] 牛牛影视",
-   "api": "https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/at/json",
-   "kind": "active",
-   "key": "src562"
   },
   {
    "name": "155资源站采集接口",
@@ -126,10 +120,10 @@
    "key": "src107"
   },
   {
-   "name": "🤣魔都┃动漫",
-   "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
-   "kind": "rot",
-   "key": "魔都资源"
+   "name": "155资源",
+   "api": "https://155api.com/api.php/provide/vod/",
+   "kind": "active",
+   "key": "src308"
   },
   {
    "name": "[122ms|apple] 🔞大地av",
@@ -138,16 +132,22 @@
    "key": "src505"
   },
   {
-   "name": "[122ms|apple] 天涯资源",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-   "kind": "new",
-   "key": "src529"
+   "name": "🎥┃红牛┃资源",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "kind": "rot",
+   "key": "src28"
   },
   {
    "name": "天涯资源",
    "api": "https://tyyszy.com/api.php/provide/vod/at/xml/",
    "kind": "new",
    "key": "src574"
+  },
+  {
+   "name": "U酷影视",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/json",
+   "kind": "new",
+   "key": "U酷影视"
   },
   {
    "name": "U酷影视",

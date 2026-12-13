@@ -2,10 +2,10 @@
   "spider": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg",
   "sites": [
     {
-      "key": "src580",
+      "key": "src484",
       "name": "天涯资源",
       "type": 1,
-      "api": "https://tyyszy.com/api.php/provide/vod/?ac=list",
+      "api": "https://tyyszy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -510,14 +510,15 @@
       "timeout": 15
     },
     {
-      "key": "p_seedhub",
-      "name": "SeedHub磁力",
+      "key": "p_src5",
+      "name": "SeedHub 4k",
       "type": 3,
       "api": "csp_SeedHub",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "playerType": 1,
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
       "timeout": 15
     },
     {
@@ -574,19 +575,6 @@
       "filterable": 1,
       "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
       "timeout": 15
-    },
-    {
-      "key": "p_new6v",
-      "name": "New6V磁力",
-      "type": 3,
-      "api": "csp_New6v",
-      "jar": "https://raw.githubusercontent.com/regtostudy/TVBox_warehouse/main/spider.jar",
-      "ext": "https://www.xb6v.com",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15,
-      "hide": 1
     },
     {
       "key": "src107",
@@ -720,6 +708,7 @@
       "searchable": 1,
       "changeable": 1,
       "categories": [
+        "电影",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -788,8 +777,8 @@
       "isActive": true,
       "timeout": 15,
       "categories": [
-        "AV区",
         "欧美区",
+        "动漫区",
         "网红主播",
         "国产传媒",
         "探花系列",
@@ -813,7 +802,6 @@
         "电车痴汉",
         "淫欲痴女",
         "AI换脸",
-        "其他区",
         "网曝门",
         "TS专区",
         "女性向系列",
@@ -932,13 +920,12 @@
       ]
     },
     {
-      "key": "src115",
-      "name": "火狐采集",
+      "key": "src27",
+      "name": "豪华 资源",
       "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
+      "quickSearch": 1,
       "categories": [
         "欧美剧",
         "香港剧",
@@ -1001,7 +988,7 @@
       "hide": 1
     },
     {
-      "key": "src517",
+      "key": "src483",
       "name": "魔都资源",
       "type": 1,
       "api": "https://www.mdzyapi.com/api.php/provide/vod/",
@@ -2428,20 +2415,6 @@
       "timeout": 15
     },
     {
-      "key": "src129",
-      "name": "配置 中心",
-      "type": 3,
-      "api": "csp_PanConfigGuard",
-      "searchable": 0,
-      "changeable": 0,
-      "indexs": 0,
-      "style": {
-        "type": "list"
-      },
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg",
-      "timeout": 15
-    },
-    {
       "key": "src128",
       "name": "【免费分享】",
       "type": 3,
@@ -3219,12 +3192,17 @@
       ]
     },
     {
-      "key": "src489",
-      "name": "360 采集",
+      "id": "9",
+      "key": "src268",
+      "name": "360资源",
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod?",
-      "searchable": 1,
-      "changeable": 1,
+      "ext": "",
+      "isActive": true,
+      "timeout": 15,
       "categories": [
         "伦理片",
         "动作片",
@@ -3270,8 +3248,7 @@
         "古装仙侠",
         "女频恋爱",
         "成长逆袭"
-      ],
-      "timeout": 15
+      ]
     },
     {
       "key": "360資源資源",
@@ -3423,7 +3400,7 @@
       "name": "米搜 网盘",
       "type": 3,
       "api": "csp_MiSou",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
       "timeout": 15
     },
     {
@@ -3557,7 +3534,7 @@
       "type": 3,
       "playerType": "2",
       "api": "csp_Dm84",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
       "timeout": 15
     },
     {
@@ -3612,7 +3589,7 @@
       "name": "360 官源",
       "type": 3,
       "api": "csp_SP360",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
       "timeout": 15
     },
     {
@@ -3643,7 +3620,7 @@
       "type": 3,
       "api": "csp_Gz360",
       "playerType": 2,
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
       "timeout": 15
     },
     {
@@ -3652,7 +3629,7 @@
       "type": 3,
       "api": "csp_SaoHuo",
       "playerType": 2,
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
       "timeout": 15
     },
     {
@@ -3684,7 +3661,7 @@
       "api": "csp_Jianpian",
       "type": 3,
       "playerType": "2",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
       "timeout": 15
     },
     {
@@ -3699,7 +3676,7 @@
       "style": {
         "type": "list"
       },
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
       "timeout": 15
     },
     {
@@ -3718,7 +3695,7 @@
       "name": "金牌 影视",
       "type": 3,
       "api": "csp_Jpys",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
       "timeout": 15
     },
     {
@@ -3728,7 +3705,7 @@
       "api": "csp_Kugou",
       "playerType": 2,
       "ext": "{\"classes\": [{\"type_name\": \"酷狗\", \"type_id\": \"kugou\"}]}",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
       "timeout": 15
     },
     {
@@ -3736,7 +3713,7 @@
       "name": "蔬菜 APP",
       "type": 3,
       "api": "csp_AppGet",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
       "timeout": 15
     },
     {
@@ -3751,7 +3728,7 @@
         "ratio": 3.8
       },
       "gridview": "0-0-4.1",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
       "timeout": 15
     },
     {
@@ -3919,19 +3896,6 @@
       "timeout": 15
     },
     {
-      "key": "src194",
-      "name": "瓜子 体育",
-      "type": 3,
-      "api": "csp_SportAiGuaZiGuard",
-      "searchable": 1,
-      "changeable": 0,
-      "style": {
-        "type": "list"
-      },
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg",
-      "timeout": 15
-    },
-    {
       "key": "src162",
       "name": "爱看 采集",
       "type": 3,
@@ -3972,7 +3936,7 @@
       "api": "csp_AList",
       "searchable": 1,
       "changeable": 0,
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
+      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
       "timeout": 15
     },
     {
@@ -3983,6 +3947,334 @@
       "searchable": 1,
       "changeable": 0,
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "p_src6",
+      "name": "磁力 4K",
+      "type": 3,
+      "api": "csp_SixV",
+      "searchable": 1,
+      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
+      "timeout": 15
+    },
+    {
+      "key": "p_src21",
+      "name": "奈飞 秒播",
+      "type": 3,
+      "api": "csp_XYQHiker",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "p_src4",
+      "name": "Mp4 4k",
+      "type": 3,
+      "api": "csp_Mp4Mov",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://raw.githubusercontent.com/regtostudy/TVBox_warehouse/main/spider.jar",
+      "timeout": 15
+    },
+    {
+      "key": "p_src71",
+      "name": "Lib 秒播",
+      "type": 3,
+      "api": "csp_Libvio",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}",
+      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
+      "timeout": 15
+    },
+    {
+      "name": "360 采集",
+      "api": "https://360zy.com/api.php/seaxml/vod/",
+      "type": 1,
+      "timeout": 15,
+      "key": "s2b6a7be1",
+      "hide": 1,
+      "categories": [
+        "伦理片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "香港剧",
+        "韩国剧",
+        "欧美剧",
+        "NBA",
+        "惊悚片",
+        "家庭篇",
+        "古装片",
+        "历史片",
+        "悬疑片",
+        "犯罪片",
+        "灾难片",
+        "纪录片",
+        "短片",
+        "动画片",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "欧美动漫",
+        "日韩动漫",
+        "足球",
+        "未分类",
+        "西部片",
+        "爽文短剧",
+        "现代都市",
+        "脑洞悬疑",
+        "年代穿越",
+        "古装仙侠",
+        "女频恋爱",
+        "成长逆袭"
+      ]
+    },
+    {
+      "key": "src18",
+      "name": "农民 直连",
+      "type": 3,
+      "api": "csp_Nmys",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
+      "timeout": 15
+    },
+    {
+      "key": "src7",
+      "name": "七新 2K",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "src44",
+      "name": "配置 中心",
+      "type": 3,
+      "api": "csp_Config",
+      "playerType": 2,
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
+      "timeout": 15
+    },
+    {
+      "key": "src15",
+      "name": "小柚 App",
+      "type": 3,
+      "api": "csp_AppSK",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
+      "timeout": 15
+    },
+    {
+      "key": "src41",
+      "name": "推送",
+      "type": 3,
+      "api": "csp_PushAgent",
+      "playerType": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "src39",
+      "name": "七夜 搜索",
+      "type": 3,
+      "api": "csp_Dovx",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
+      "timeout": 15
+    },
+    {
+      "key": "src26",
+      "name": "赛文 资源",
+      "type": 3,
+      "api": "csp_AppYsV2",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "src37",
+      "name": "Up搜 搜索",
+      "type": 3,
+      "api": "csp_UpYun",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
+      "timeout": 15
+    },
+    {
+      "key": "src36",
+      "name": "盘搜 搜索",
+      "type": 3,
+      "api": "csp_PanSou",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "src9",
+      "name": "竞技 直播",
+      "type": 3,
+      "api": "csp_Yj1211",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
+      "timeout": 15
+    },
+    {
+      "key": "src35",
+      "name": "测 玩我 哥哥",
+      "type": 3,
+      "api": "csp_XYQHikerAL",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://raw.githubusercontent.com/regtostudy/TVBox_warehouse/main/spider.jar",
+      "timeout": 15
+    },
+    {
+      "key": "s4d3d69f9",
+      "name": "美剧迷",
+      "type": 3,
+      "api": "csp_MeijuMi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "filterable": 1,
+      "timeout": 15
+    },
+    {
+      "key": "src64",
+      "name": "瓜子 体育",
+      "type": 3,
+      "api": "csp_GuaziTY",
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "timeout": 12,
+      "order_num": 0,
+      "changeable": 0,
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png"
+    },
+    {
+      "key": "src20",
+      "name": "七七 App",
+      "type": 3,
+      "api": "csp_Kunyu77",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
+      "timeout": 15
+    },
+    {
+      "key": "src102",
+      "name": "快看 影视",
+      "type": 3,
+      "api": "csp_Kuaikan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
+      "timeout": 15
+    },
+    {
+      "key": "src17",
+      "name": "南瓜 App",
+      "type": 3,
+      "api": "csp_NanGua",
+      "playerType": 2,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
+      "timeout": 15
+    },
+    {
+      "key": "src12",
+      "name": "央视 经典",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "src52",
+      "name": "一起 APP",
+      "type": 3,
+      "api": "csp_AppYQK",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
+      "timeout": 15
+    },
+    {
+      "key": "src16",
+      "name": "南坊 App",
+      "type": 3,
+      "api": "csp_AppMao",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
+      "timeout": 15
+    },
+    {
+      "key": "src51",
+      "name": "韩圈 APP",
+      "type": 3,
+      "api": "csp_Hxq",
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
+      "timeout": 15
+    },
+    {
+      "key": "src100",
+      "name": "唐人街 飞",
+      "type": 3,
+      "api": "csp_Tangrenjie",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
       "timeout": 15
     }
   ],

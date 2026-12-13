@@ -2,13 +2,19 @@
   "spider": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg",
   "sites": [
     {
-      "key": "src484",
-      "name": "天涯资源",
+      "key": "src227",
+      "name": "影视 天涯",
       "type": 1,
-      "api": "https://tyyszy.com/api.php/provide/vod/",
+      "api": "http://tyyszy.com/api.php/provide/vod",
+      "style": {
+        "type": "rect",
+        "ratio": 1.33
+      },
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "changeable": 1,
+      "playerType": 2,
       "timeout": 15,
       "categories": [
         "动作片",
@@ -162,7 +168,8 @@
       "style": {
         "type": "list"
       },
-      "timeout": 15
+      "timeout": 15,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg"
     },
     {
       "key": "p_src212",
@@ -171,7 +178,8 @@
       "api": "csp_SoAiQuanPanGuard",
       "searchable": 1,
       "changeable": 0,
-      "timeout": 15
+      "timeout": 15,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg"
     },
     {
       "key": "p_src145",
@@ -181,7 +189,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "timeout": 15
+      "timeout": 15,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg"
     },
     {
       "key": "p_src143",
@@ -191,6 +200,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg",
       "timeout": 15
     },
     {
@@ -200,14 +210,15 @@
       "api": "csp_SoAiPanSooGuard",
       "searchable": 1,
       "changeable": 0,
-      "timeout": 15
+      "timeout": 15,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg"
     },
     {
       "key": "p_pan_search",
       "name": "云盘搜索",
       "type": 3,
       "api": "csp_PanSearch",
-      "jar": "https://raw.githubusercontent.com/regtostudy/TVBox_warehouse/main/spider.jar",
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -262,7 +273,6 @@
       "searchable": 1,
       "changeable": 1,
       "categories": [
-        "电影",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -312,7 +322,6 @@
       "searchable": 1,
       "filterable": 0,
       "categories": [
-        "电影",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -363,7 +372,6 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [
-        "电影",
         "欧美剧",
         "香港剧",
         "韩剧",
@@ -1024,21 +1032,11 @@
       "style": {
         "type": "list"
       },
-      "timeout": 15
+      "timeout": 15,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1b63c0ddac24b1adf33b52993c400c5d.jpg"
     },
     {
-      "key": "sbb236d1e",
-      "name": "优汐(网盘搜索)",
-      "type": 3,
-      "api": "csp_UuSs",
-      "searchable": 0,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}",
-      "timeout": 15
-    },
-    {
-      "key": "src197",
+      "key": "src199",
       "name": "115 分享‍",
       "type": 3,
       "api": "csp_FakeAi115ShareGuard",
@@ -1047,19 +1045,21 @@
       "timeout": 50,
       "style": {
         "type": "list"
-      }
+      },
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg"
     },
     {
-      "key": "src201",
+      "key": "src203",
       "name": "WebDav DIY",
       "type": 3,
       "api": "csp_WebDAVGuard",
       "searchable": 1,
       "changeable": 0,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg",
       "timeout": 15
     },
     {
-      "key": "src202",
+      "key": "src204",
       "name": "Vod DIY",
       "type": 3,
       "api": "csp_DiyVodGuard",
@@ -1068,15 +1068,17 @@
       "style": {
         "type": "list"
       },
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg",
       "timeout": 15
     },
     {
-      "key": "src200",
+      "key": "src202",
       "name": "Alist DIY",
       "type": 3,
       "api": "csp_AListGuard",
       "searchable": 1,
       "changeable": 0,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg",
       "timeout": 15
     },
     {
@@ -1114,13 +1116,14 @@
       ]
     },
     {
-      "key": "魔都资源",
-      "name": "魔都 动漫",
+      "key": "src514",
+      "name": "影视 魔都",
       "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "changeable": 1,
       "timeout": 15,
       "categories": [
         "国产动漫",
@@ -1263,6 +1266,50 @@
         "古装仙侠",
         "女频恋爱",
         "成长逆袭"
+      ]
+    },
+    {
+      "key": "src529",
+      "name": "天涯资源",
+      "type": 1,
+      "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15,
+      "categories": [
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "欧美剧",
+        "韩国剧",
+        "日本剧",
+        "港台剧",
+        "台湾剧",
+        "泰国剧",
+        "纪录片",
+        "海外剧",
+        "大陆综艺",
+        "日韩综艺",
+        "港台综艺",
+        "欧美综艺",
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "动画片",
+        "港台动漫",
+        "女频恋爱",
+        "反转爽剧",
+        "古装仙侠",
+        "年代穿越",
+        "脑洞悬疑",
+        "现代都市",
+        "ai短剧"
       ]
     }
   ],

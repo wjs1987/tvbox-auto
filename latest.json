@@ -10,6 +10,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "动作片",
         "喜剧片",
@@ -767,6 +768,7 @@
       "searchable": 1,
       "changeable": 1,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "中文字幕",
         "日本有码",
@@ -918,6 +920,7 @@
       "isActive": true,
       "timeout": 15,
       "categories": [
+        "欧美区",
         "网红主播",
         "国产传媒",
         "探花系列",
@@ -941,6 +944,7 @@
         "电车痴汉",
         "淫欲痴女",
         "AI换脸",
+        "其他区",
         "网曝门",
         "TS专区",
         "女性向系列",
@@ -1127,8 +1131,7 @@
       "type": 0,
       "ext": "",
       "isActive": true,
-      "timeout": 15,
-      "hide": 1
+      "timeout": 15
     },
     {
       "id": "132",
@@ -1250,7 +1253,8 @@
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
         "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
       },
-      "timeout": 15
+      "timeout": 15,
+      "hide": 1
     },
     {
       "id": "109",
@@ -1356,8 +1360,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "timeout": 15,
-      "hide": 1
+      "timeout": 15
     },
     {
       "key": "src521",
@@ -2086,7 +2089,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 15
+      "timeout": 15,
+      "hide": 1
     },
     {
       "key": "番号资源",
@@ -3343,14 +3347,13 @@
       ]
     },
     {
-      "key": "src514",
-      "name": "影视 魔都",
+      "key": "魔都资源",
+      "name": "魔都 动漫",
       "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "changeable": 1,
       "timeout": 15,
       "categories": [
         "国产动漫",
@@ -3635,12 +3638,69 @@
         "女频恋爱",
         "成长逆袭"
       ],
-      "timeout": 15,
-      "hide": 1
+      "timeout": 15
     },
     {
       "key": "360資源資源",
       "name": "360資源資源",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "综合-采集站",
+      "timeout": 15,
+      "categories": [
+        "伦理片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "香港剧",
+        "韩国剧",
+        "欧美剧",
+        "NBA",
+        "惊悚片",
+        "家庭篇",
+        "古装片",
+        "历史片",
+        "悬疑片",
+        "犯罪片",
+        "灾难片",
+        "纪录片",
+        "短片",
+        "动画片",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "欧美动漫",
+        "日韩动漫",
+        "足球",
+        "未分类",
+        "西部片",
+        "爽文短剧",
+        "现代都市",
+        "脑洞悬疑",
+        "年代穿越",
+        "古装仙侠",
+        "女频恋爱",
+        "成长逆袭"
+      ],
+      "hide": 1
+    },
+    {
+      "key": "src529",
+      "name": "天涯资源",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod/at/json",
       "searchable": 1,

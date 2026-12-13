@@ -1,18 +1,33 @@
 {
- "updated": "2026-12-13T10:25:32+08:00",
+ "updated": "2026-12-13T10:31:07+08:00",
  "groups": [
   {
    "kept": "天涯资源",
    "members": [
     "天涯资源",
+    "影视 天涯",
     "天涯API"
    ]
   },
   {
-   "kept": "360zy",
+   "kept": "非凡影视",
    "members": [
-    "360zy",
-    "360 采集"
+    "非凡影视",
+    "影视 非凡[直连]"
+   ]
+  },
+  {
+   "kept": "爱坤联盟资源网采集接口",
+   "members": [
+    "爱坤联盟资源网采集接口",
+    "鸡坤 采集"
+   ]
+  },
+  {
+   "kept": "大地av",
+   "members": [
+    "大地av",
+    "成人01"
    ]
   },
   {
@@ -23,24 +38,10 @@
    ]
   },
   {
-   "kept": "鸡坤 采集",
-   "members": [
-    "鸡坤 采集",
-    "爱坤联盟资源网采集接口"
-   ]
-  },
-  {
    "kept": "火狐采集",
    "members": [
     "火狐采集",
     "豪华资源站【绿】"
-   ]
-  },
-  {
-   "kept": "成人01",
-   "members": [
-    "成人01",
-    "大地av"
    ]
   },
   {
@@ -67,18 +68,39 @@
  ],
  "hidden": [
   {
+   "name": "影视 天涯",
+   "api": "http://tyyszy.com/api.php/provide/vod",
+   "kept": "天涯资源",
+   "speed": 256.3,
+   "kept_speed": 302.9
+  },
+  {
    "name": "天涯API",
    "api": "https://tyyszyapi.com/api.php/provide/vod",
    "kept": "天涯资源",
    "speed": 0.0,
-   "kept_speed": 256.3
+   "kept_speed": 302.9
   },
   {
-   "name": "360 采集",
-   "api": "https://360zy.com/api.php/provide/vod?",
-   "kept": "360zy",
+   "name": "影视 非凡[直连]",
+   "api": "http://ffzy.tv/api.php/provide/vod/at/xml/",
+   "kept": "非凡影视",
    "speed": 0.0,
-   "kept_speed": 423.3
+   "kept_speed": 246.2
+  },
+  {
+   "name": "鸡坤 采集",
+   "api": "https://jkunzyapi.com/api.php/provide/vod/",
+   "kept": "爱坤联盟资源网采集接口",
+   "speed": 0.0,
+   "kept_speed": 298.3
+  },
+  {
+   "name": "成人01",
+   "api": "http://dadiapi.com/api.php",
+   "kept": "大地av",
+   "speed": 0.0,
+   "kept_speed": 170.9
   },
   {
    "name": "樱花资源",
@@ -88,23 +110,9 @@
    "kept_speed": 307
   },
   {
-   "name": "爱坤联盟资源网采集接口",
-   "api": "https://www.jkunzyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "鸡坤 采集",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
    "name": "豪华资源站【绿】",
    "api": "https://haohuazy.com/api.php/provide/vod",
    "kept": "火狐采集",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "大地av",
-   "api": "https://dadiapi.com/apple_m3u8.php",
-   "kept": "成人01",
    "speed": 0.0,
    "kept_speed": 0.0
   },

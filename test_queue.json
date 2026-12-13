@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:25:28+08:00",
+ "updated": "2026-12-13T10:31:02+08:00",
  "active_total": 20,
  "new_total": 3,
  "rot_total": 2,
@@ -126,22 +126,16 @@
    "key": "s941cd8d2"
   },
   {
-   "name": "速播 资源",
-   "api": "https://subocj.com/api.php/provide/vod/at/xml/",
-   "kind": "rot",
-   "key": "src595"
-  },
-  {
-   "name": "索尼采集站【绿】",
-   "api": "https://suonizy.net/api.php/provide/vod",
-   "kind": "rot",
-   "key": "zy_23"
-  },
-  {
    "name": "[122ms|apple] 天涯资源",
    "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-   "kind": "new",
+   "kind": "rot",
    "key": "src529"
+  },
+  {
+   "name": "黄色仓库",
+   "api": "https://hsckzy.vip/api.php/provide/vod/",
+   "kind": "rot",
+   "key": "src345"
   },
   {
    "name": "天涯资源",

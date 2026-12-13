@@ -147,7 +147,23 @@ def main():
     indexed.sort(key=lambda t: (pos.get(strip_at(canon(t[1].get("api"))), big), t[0]))
     cfg["sites"] = [s for _, s in indexed]
 
-    # ---------- 5. 落盘 ----------
+    # ---------- 5. 同接口去重：同一 canon 接口只留第一个可见，其余 hide（可恢复，不删） ----------
+    # 全量名单后同一接口常以不同写法被抓进来两次（https/http、尾斜杠、?ac=list），
+    # 在 OK影视 里就是两个同名入口。这里按"排序后的第一个"保留，后面的打 hide。
+    # 不算进 state.hidden：下一轮重算（保留者若消失，第二个会自动顶上）。
+    seen_api, dup_n = set(), []
+    for s in cfg["sites"]:
+        k = strip_at(canon(s.get("api")))
+        if not k:
+            continue
+        if k in seen_api:
+            if s.get("hide") != 1:
+                s["hide"] = 1
+                dup_n.append(s.get("name"))
+        else:
+            seen_api.add(k)
+
+    # ---------- 6. 落盘 ----------
     keep = {strip_at(canon(s.get("api"))) for s in cfg["sites"]}
     state["alive"] = {k: v for k, v in alive.items() if k in keep}
     state["hidden"] = sorted(mine & keep)
@@ -158,8 +174,8 @@ def main():
 
     vis = [s for s in cfg["sites"] if s.get("hide") != 1]
     fail_rec = sum(1 for v in state["alive"].values() if int(v.get("streak") or 0) > 0)
-    print("[可见性] 探活记录 %d 条（本轮 %d 条有结论）| 连续失败>=%d 隐藏 %d | 恢复 %d | 可见 %d / 共 %d"
-          % (len(state["alive"]), len(probe), FAIL_DAYS, len(newly), len(recovered), len(vis), len(cfg["sites"])))
+    print("[可见性] 探活记录 %d 条（本轮 %d 条有结论）| 连续失败>=%d 隐藏 %d | 恢复 %d | 同接口重复隐藏 %d | 可见 %d / 共 %d"
+          % (len(state["alive"]), len(probe), FAIL_DAYS, len(newly), len(recovered), len(dup_n), len(vis), len(cfg["sites"])))
     for n in newly[:10]:
         print("  [隐藏]", n)
     for n in recovered[:10]:

@@ -168,3 +168,31 @@
 **待办**
 - host 是 CDN 域名（如 `sd8.taopianplay1.com`），与站点 api 域名不同，需要一张 host→站点映射表才能把成绩写回 `local.json` 排序。可行做法：主动测速时顺便记录"站点 → 播放直链 host"。
 - 探针成绩如何参与排序（权重、是否与主动测速混合、累计几次生效）待数据积累后定。
+
+---
+
+## 本地配置在 OK影视 里怎么加载（2026-12-13 实测通过）
+
+**手动加载路径（魔屏，OK影视 5.9.1 魔改版）**
+1. 设置 → 点「点播」那一行（不要按菜单键，直接点行）弹出对话框：输入框 + 「远程输入 / 选择 / 确定 / 取消」。
+2. 点「选择」→ 进内置文件浏览器（从 `/sdcard` 根开始，**目录排在最前、文件在后面**，按名字排序，区分大小写忽略）。
+3. 向下滚到 `tvbox-speed` 目录（在 `TV`、`TVBox` 之后）→ 遥控器确定键进入 → 选 `local.json`（儿童版选 `local_kids.json`）。
+4. 选中后界面显示 `file://tvbox-speed/local.json`（路径被自动缩成相对 sdcard 根），**点播和直播两栏会同时被改成这个文件**，无需再点「确定」即已保存并重载。
+
+**踩过的坑：`lives` 必须是数组**
+- 症状：配置指向 local.json 后，点播按钮点了没反应、「最近观看/更新推荐」空白；logcat 出现
+  `ClassCastException: com.google.gson.JsonPrimitive cannot be cast to com.google.gson.JsonArray`
+  at `com.github.catvod.utils.Json.safeListElement`。
+- 根因：3.9.10 及以前，`LocalCfg.build()` 把直播源写成字符串 `root.put("lives", "file:///sdcard/tvbox-speed/live_local.txt")`。
+  FongMi 用 `Json.safeListElement(object, "lives")` 解析 lives/sites/parses 三个字段，非数组一律抛异常，整份配置解析中断。
+- 修复（3.9.11）：lives 写成数组，继承 latest.json 第一条直播源的 name/ua/timeout，只把 url 换成本地文件：
+  ```json
+  "lives":[{"name":"自建直播","url":"file:///sdcard/tvbox-speed/live_local.txt","ua":"okHttp/Mod-1.5.0.0","timeout":10}]
+  ```
+- 修复后实测：点播 106 站分类正常、封面能出；直播频道表正常出现（`001 CCTV-1 综合`），
+  但 CCTV-1 各线路仍连不上（与探针 12-13 记录的 42.9% 卡顿后 Network Connection Failed 一致，属源本身问题，与配置无关）。
+
+**检查清单（以后怀疑配置问题时按这个顺序看）**
+- `adb shell ls -l /sdcard/tvbox-speed/local.json` 看生成时间对不对；
+- 顶层键 `spider/sites/lives/parses/flags/ads` 的类型：sites/lives/parses 必须是数组；
+- `adb logcat -d --pid=$(pidof com.fongmi.android.tv) | grep ClassCast` 有无报错。

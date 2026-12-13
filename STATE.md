@@ -139,3 +139,32 @@
 **已知取舍**
 - 魔屏与小米电视各自一套本机成绩，互不相通（多设备一致性问题保留待议）。
 - 不及格组在"全部不及格"时仍会出现"第一名也偏卡"，这是及格制规则的结果，与线上一致；是否给不及格组加一条"最慢片底线"待定。
+
+---
+
+## 播放探针：不改 App，靠 OK影视 自己的接口观察真实播放（2026-12-13）
+
+用户放弃改 APK（FongMi 半开源，mpv 播放库不公开，5.1.5 与 5.9.3 都编不出完整包），改为在魔屏 App 上做"旁观者"。
+
+**依据（两版本接口一致，已逐项对比）**
+- OK影视 加载配置时起一个局域网 HTTP 服务（`VodConfig`/`LiveConfig` → `Server.get().start()`，`HomeActivity.onDestroy` → `stop()`），端口 9978–9998 顺序试。
+- `/media` 返回 `{url,state,speed,title,artist,artwork,duration,position}`。
+- 5.1.5（本地 `v515` 分支 `Media.java` 逐项 `addProperty`）与 5.9.3（`snapshot` + `meta` 写法）**字段完全相同**，探针一套解析通吃。
+- 实测：`state` 为 `PlaybackStateCompat` 常量（3 播放、6 缓冲、2 暂停），`duration/position` 单位毫秒，未就绪时可能出现 `Long.MIN_VALUE`。
+
+**App 侧（3.9.9 → 3.9.10，`ProbeService.java`）**
+- 独立前台服务，开机与启动 App 都自动拉起，无需手动开。
+- 每 1.5 秒读一次 `/media`：取正在播放的 url（据此判站/线路）、state、position、duration；找不到服务时降频到 6 秒一次扫端口，避免空转。
+- 速率：优先 `TrafficStats.getUidRxBytes(OK影视 uid)`，不可用时退回 `getTotalRxBytes()` 做差（看片时设备基本只有播放器在跑），再退回 `NetworkStatsManager`。样本里带 `rxSrc` 标明来源。
+- 卡顿：`state==6` 记卡；播放中 position 连续 3 秒不动也记卡。
+- 会话：同一来源连续播放算一次，暂停不断会话，停播 12 秒结束；落 `probe_sessions.json`（host/片名/时长/接收字节/平均 KB/s/卡次/卡顿占比）。
+- 逐帧样本落 `probe.jsonl`（8MB 滚动覆盖）。
+- 需要 `PACKAGE_USAGE_STATS`（已用 `appops set ... allow` 授权；换机需重新授权一次）。
+
+**实测结果（2026-12-13 首日）**
+- 点播《双城记 2026》→ `sd8.taopianplay1.com`，播放 51.8 秒，接收 9.89 MB，平均 186.5 KB/s，卡 1 次（占 5.9%），与 1080p 码率体感吻合。
+- 直播 CCTV-1 → `38.75.136.137`，卡顿占比 42.9% 后报 Network Connection Failed，探针如实记录了这次失败。
+
+**待办**
+- host 是 CDN 域名（如 `sd8.taopianplay1.com`），与站点 api 域名不同，需要一张 host→站点映射表才能把成绩写回 `local.json` 排序。可行做法：主动测速时顺便记录"站点 → 播放直链 host"。
+- 探针成绩如何参与排序（权重、是否与主动测速混合、累计几次生效）待数据积累后定。

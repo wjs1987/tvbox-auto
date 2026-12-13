@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:48:07+08:00",
+ "updated": "2026-12-13T14:57:36+08:00",
  "groups": [
   {
    "kept": "天涯资源",
@@ -48,6 +48,13 @@
    "members": [
     "玉兔资源",
     "老色逼资源站采集接口"
+   ]
+  },
+  {
+   "kept": "360资源",
+   "members": [
+    "360资源",
+    "360 采集"
    ]
   }
  ],
@@ -98,6 +105,13 @@
    "name": "老色逼资源站采集接口",
    "api": "https://apilsbzy1.com/api.php/provide/vod/at/xml/",
    "kept": "玉兔资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "360 采集",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "kept": "360资源",
    "speed": 0.0,
    "kept_speed": 0.0
   }

@@ -2,10 +2,10 @@
   "spider": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg",
   "sites": [
     {
-      "key": "src580",
+      "key": "src484",
       "name": "天涯资源",
       "type": 1,
-      "api": "https://tyyszy.com/api.php/provide/vod/?ac=list",
+      "api": "https://tyyszy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -413,12 +413,13 @@
       "timeout": 15
     },
     {
-      "key": "src517",
+      "key": "src483",
       "name": "魔都资源",
       "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15,
       "categories": [
         "国产动漫",
@@ -935,7 +936,6 @@
         "日韩综艺",
         "欧美综艺",
         "短剧",
-        "体育",
         "足球",
         "AI漫剧"
       ]
@@ -950,7 +950,7 @@
       "quickSearch": 1,
       "timeout": 15,
       "categories": [
-        "动漫",
+        "电影",
         "纪录片",
         "动作片",
         "爱情片",
@@ -1221,12 +1221,17 @@
       ]
     },
     {
-      "key": "src489",
-      "name": "360 采集",
+      "id": "9",
+      "key": "src268",
+      "name": "360资源",
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod?",
-      "searchable": 1,
-      "changeable": 1,
+      "ext": "",
+      "isActive": true,
+      "timeout": 15,
       "categories": [
         "动作片",
         "喜剧片",
@@ -1271,8 +1276,7 @@
         "古装仙侠",
         "女频恋爱",
         "成长逆袭"
-      ],
-      "timeout": 15
+      ]
     }
   ],
   "lives": [

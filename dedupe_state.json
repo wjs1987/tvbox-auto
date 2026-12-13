@@ -1,41 +1,19 @@
 {
- "updated": "2026-12-13T10:08:27+08:00",
+ "updated": "2026-12-13T10:13:09+08:00",
  "groups": [
   {
    "kept": "影视 天涯",
    "members": [
     "影视 天涯",
     "天涯资源",
-    "天涯影视资源网采集接口",
-    "天涯API"
-   ]
-  },
-  {
-   "kept": "360zy",
-   "members": [
-    "360zy",
-    "360 采集"
-   ]
-  },
-  {
-   "kept": "360资源ZZ",
-   "members": [
-    "360资源ZZ",
-    "360资源站采集接口"
+    "天涯影视资源网采集接口"
    ]
   },
   {
    "kept": "U酷影视",
    "members": [
     "U酷影视",
-    "U酷资源"
-   ]
-  },
-  {
-   "kept": "奥斯卡 采集",
-   "members": [
-    "奥斯卡 采集",
-    "奥斯卡资源API采集接口大全"
+    "樱花资源"
    ]
   },
   {
@@ -46,24 +24,10 @@
    ]
   },
   {
-   "kept": "红牛 资源",
+   "kept": "火狐采集",
    "members": [
-    "红牛 资源",
-    "索尼资源"
-   ]
-  },
-  {
-   "kept": "豪华 资源",
-   "members": [
-    "豪华 资源",
+    "火狐采集",
     "豪华资源站【绿】"
-   ]
-  },
-  {
-   "kept": "魔都资源",
-   "members": [
-    "魔都资源",
-    "魔都动漫资源采集网采集接口"
    ]
   },
   {
@@ -88,17 +52,9 @@
    ]
   },
   {
-   "kept": "番号资源(卡切)",
-   "members": [
-    "番号资源(卡切)",
-    "9号资源"
-   ]
-  },
-  {
    "kept": "玉兔资源",
    "members": [
     "玉兔资源",
-    "玉兔",
     "老色逼资源站采集接口"
    ]
   }
@@ -119,39 +75,11 @@
    "kept_speed": 486.9
   },
   {
-   "name": "天涯API",
-   "api": "https://tyyszyapi.com/api.php/provide/vod",
-   "kept": "影视 天涯",
-   "speed": 377,
-   "kept_speed": 486.9
-  },
-  {
-   "name": "360 采集",
-   "api": "https://360zy.com/api.php/provide/vod?",
-   "kept": "360zy",
-   "speed": 1257.2,
-   "kept_speed": 1491.4
-  },
-  {
-   "name": "360资源站采集接口",
-   "api": "https://360zyzz.com/api.php/provide/vod/at/xml/",
-   "kept": "360资源ZZ",
-   "speed": 1564.4,
-   "kept_speed": 1629.7
-  },
-  {
-   "name": "U酷资源",
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+   "name": "樱花资源",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
    "kept": "U酷影视",
    "speed": 404.7,
    "kept_speed": 513.6
-  },
-  {
-   "name": "奥斯卡资源API采集接口大全",
-   "api": "https://aosikazy.com/api.php/provide/vod/at/xml/",
-   "kept": "奥斯卡 采集",
-   "speed": 256.7,
-   "kept_speed": 805.2
   },
   {
    "name": "爱坤联盟资源网采集接口",
@@ -161,23 +89,9 @@
    "kept_speed": 0.0
   },
   {
-   "name": "索尼资源",
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list",
-   "kept": "红牛 资源",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
    "name": "豪华资源站【绿】",
    "api": "https://haohuazy.com/api.php/provide/vod",
-   "kept": "豪华 资源",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "魔都动漫资源采集网采集接口",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "魔都资源",
+   "kept": "火狐采集",
    "speed": 0.0,
    "kept_speed": 0.0
   },
@@ -199,20 +113,6 @@
    "name": "最大 采集",
    "api": "https://zuida.xyz/api.php/provide/vod/",
    "kept": "55-最大",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "9号资源",
-   "api": "http://fhapi9.com/api.php/provide/vod/at/xml/",
-   "kept": "番号资源(卡切)",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "玉兔",
-   "api": "https://apiyutu.com/api.php/provide/vod/at/json",
-   "kept": "玉兔资源",
    "speed": 0.0,
    "kept_speed": 0.0
   },

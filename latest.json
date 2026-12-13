@@ -127,7 +127,6 @@
       "ext": "",
       "isActive": true,
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "伦理片",
         "动作片",
@@ -183,6 +182,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "伦理片",
         "动作片",
@@ -720,7 +720,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 15
+      "timeout": 15,
+      "hide": 1
     },
     {
       "key": "src107",
@@ -847,12 +848,12 @@
       ]
     },
     {
-      "key": "src29",
-      "name": "光速 资源",
+      "key": "src531",
+      "name": "光速 采集",
       "type": 1,
-      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "api": "http://api.guangsuapi.com/api.php/provide/vod/",
       "searchable": 1,
-      "filterable": 0,
+      "changeable": 1,
       "categories": [
         "电影",
         "动作片",
@@ -917,7 +918,7 @@
       "timeout": 15,
       "key": "s291f2543",
       "categories": [
-        "AV区",
+        "国产区",
         "动漫区",
         "网红主播",
         "国产传媒",
@@ -1062,12 +1063,13 @@
       ]
     },
     {
-      "key": "src27",
-      "name": "豪华 资源",
+      "key": "src115",
+      "name": "火狐采集",
       "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
       "searchable": 1,
-      "quickSearch": 1,
+      "quickSearch": 0,
+      "filterable": 1,
       "categories": [
         "电影",
         "欧美剧",
@@ -1447,6 +1449,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "电影",
         "体育赛事",
@@ -2159,6 +2162,7 @@
         "港台动漫",
         "动漫电影",
         "里番动漫",
+        "电影",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -3121,6 +3125,7 @@
       "ext": "",
       "isActive": true,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "无码专区",
         "麻豆传媒",
@@ -3187,16 +3192,13 @@
       ]
     },
     {
-      "id": "8",
-      "key": "src267",
-      "name": "U酷资源",
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
+      "key": "src583",
+      "name": "樱花资源",
       "type": 1,
-      "ext": "",
-      "isActive": true,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15,
       "hide": 1,
       "categories": [
@@ -3344,13 +3346,14 @@
       ]
     },
     {
-      "key": "魔都资源",
-      "name": "魔都 动漫",
+      "key": "src514",
+      "name": "影视 魔都",
       "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "changeable": 1,
       "timeout": 15,
       "categories": [
         "国产动漫",

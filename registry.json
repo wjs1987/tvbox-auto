@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:05:13+08:00",
+ "updated": "2026-12-13T01:07:57+08:00",
  "excluded_cap": 2000,
  "sites": {
   "xhztv.top/xhz/js/lib/drpy.min.js": {
@@ -11,7 +11,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 153,
+    "ms": 142,
     "play": null,
     "count": 0,
     "count_server": null
@@ -29,7 +29,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 228,
+    "ms": 202,
     "play": null,
     "count": 0,
     "count_server": null
@@ -47,7 +47,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 288,
+    "ms": 55,
     "play": true,
     "count": 20,
     "count_server": null
@@ -73,7 +73,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": false,
-    "ms": 171,
+    "ms": 132,
     "play": false,
     "count": 0,
     "count_server": null,
@@ -100,7 +100,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1359,
+    "ms": 637,
     "play": null,
     "count": 0,
     "count_server": null,
@@ -115,7 +115,7 @@
   },
   "hhzyapi.com/api.php/provide/vod": {
    "api": "https://hhzyapi.com/api.php/provide/vod/",
-   "name": "🦊火狐采集",
+   "name": "豪华资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-13",
    "status": "ok",
@@ -123,7 +123,7 @@
     "checked": "2026-12-13",
     "alive": true,
     "ms": 310,
-    "play": true,
+    "play": null,
     "count": 20,
     "count_server": null
    },
@@ -135,19 +135,19 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src115",
-   "type": 1
+   "key": "opentv_vod_3076144e71",
+   "type": "cms"
   },
   "suoniapi.com/api.php/provide/vod": {
    "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
-   "name": "🐉┃索尼┃高清",
+   "name": "🎥┃索尼┃资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-13",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 96,
+    "ms": 76,
     "play": true,
     "count": 20,
     "count_server": null
@@ -159,7 +159,7 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src106",
+   "key": "src31",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-11-30"
@@ -173,7 +173,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 160,
+    "ms": 144,
     "play": true,
     "count": 20,
     "count_server": null
@@ -198,7 +198,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 3693,
+    "ms": 1151,
     "play": null,
     "count": 0,
     "count_server": null,
@@ -218,7 +218,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 174,
+    "ms": 179,
     "play": true,
     "count": 20,
     "count_server": null
@@ -244,7 +244,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 209,
+    "ms": 208,
     "play": true,
     "count": 20,
     "count_server": null
@@ -270,7 +270,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 4305,
+    "ms": 1759,
     "play": null,
     "count": 0,
     "count_server": null
@@ -288,7 +288,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 193,
+    "ms": 156,
     "play": true,
     "count": 20,
     "count_server": null
@@ -313,7 +313,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 226,
+    "ms": 19,
     "play": true,
     "count": 20,
     "count_server": null
@@ -339,7 +339,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 286,
+    "ms": 267,
     "play": true,
     "count": 20,
     "count_server": null
@@ -365,7 +365,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 181,
+    "ms": 145,
     "play": true,
     "count": 20,
     "count_server": null
@@ -391,7 +391,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 175,
+    "ms": 294,
     "play": true,
     "count": 20,
     "count_server": null
@@ -417,7 +417,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 702,
+    "ms": 554,
     "play": true,
     "count": 20,
     "count_server": null
@@ -443,7 +443,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 615,
+    "ms": 611,
     "play": true,
     "count": 30,
     "count_server": null
@@ -468,7 +468,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 122,
+    "ms": 241,
     "play": true,
     "count": 20,
     "count_server": null
@@ -493,7 +493,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": false,
-    "ms": 229,
+    "ms": 231,
     "play": false,
     "count": 0,
     "count_server": null,
@@ -515,14 +515,14 @@
   },
   "bfzyapi.com/api.php/provide/vod": {
    "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
-   "name": "影视 | 暴風[直连]",
+   "name": "暴风资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-13",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 635,
+    "ms": 518,
     "play": true,
     "count": 20,
     "count_server": null
@@ -534,7 +534,7 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src233",
+   "key": "src283",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-11-30"
@@ -548,7 +548,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 478,
+    "ms": 111,
     "play": true,
     "count": 20,
     "count_server": null
@@ -573,7 +573,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 260,
+    "ms": 818,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -601,7 +601,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 245,
+    "ms": 255,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -628,7 +628,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 169,
+    "ms": 619,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -656,7 +656,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 207,
+    "ms": 598,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -682,7 +682,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 574,
+    "ms": 568,
     "play": true,
     "count": 20,
     "count_server": null
@@ -709,7 +709,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 423,
+    "ms": 670,
     "play": true,
     "count": 20,
     "count_server": null
@@ -735,7 +735,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 251,
+    "ms": 301,
     "play": true,
     "count": 20,
     "count_server": null
@@ -761,7 +761,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 501,
+    "ms": 434,
     "play": true,
     "count": 20,
     "count_server": null
@@ -787,7 +787,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1184,
+    "ms": 1316,
     "play": true,
     "count": 20,
     "count_server": null
@@ -805,14 +805,14 @@
   },
   "cj.lziapi.com/api.php/provide/vod": {
    "api": "http://cj.lziapi.com/api.php/provide/vod/",
-   "name": "[448ms|123] 量子资源",
+   "name": "[972ms|直播] 🐝量子资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-13",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1097,
+    "ms": 537,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -825,7 +825,7 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src585",
+   "key": "src589",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-12-02"
@@ -839,7 +839,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 826,
+    "ms": 438,
     "play": true,
     "count": 20,
     "count_server": null
@@ -865,7 +865,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 217,
+    "ms": 221,
     "play": true,
     "count": 20,
     "count_server": null
@@ -891,7 +891,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 263,
+    "ms": 260,
     "play": true,
     "count": 10,
     "count_server": null,
@@ -917,7 +917,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 79,
+    "ms": 66,
     "play": true,
     "count": 20,
     "count_server": null
@@ -942,7 +942,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1114,
+    "ms": 973,
     "play": true,
     "count": 20,
     "count_server": null
@@ -968,7 +968,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 655,
+    "ms": 634,
     "play": true,
     "count": 20,
     "count_server": null
@@ -994,7 +994,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 294,
+    "ms": 181,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1019,7 +1019,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 176,
+    "ms": 169,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -1047,7 +1047,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 692,
+    "ms": 889,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1073,7 +1073,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 430,
+    "ms": 151,
     "play": null,
     "count": 20,
     "count_server": null,
@@ -1100,7 +1100,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 846,
+    "ms": 1315,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1125,7 +1125,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 303,
+    "ms": 206,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -1147,7 +1147,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 138,
+    "ms": 92,
     "play": null,
     "count": 20,
     "count_server": null,
@@ -1174,7 +1174,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 855,
+    "ms": 821,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1199,7 +1199,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 278,
+    "ms": 74,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1225,7 +1225,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 250,
+    "ms": 251,
     "play": null,
     "count": 0,
     "count_server": null
@@ -1243,7 +1243,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 398,
+    "ms": 36,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1268,7 +1268,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 714,
+    "ms": 237,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1294,7 +1294,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 826,
+    "ms": 829,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1320,7 +1320,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 324,
+    "ms": 150,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -1348,7 +1348,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 855,
+    "ms": 793,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1373,7 +1373,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 309,
+    "ms": 303,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1400,7 +1400,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 161,
+    "ms": 171,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1426,7 +1426,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1458,
+    "ms": 1300,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -1454,7 +1454,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 489,
+    "ms": 117,
     "play": true,
     "count": 10,
     "count_server": null,
@@ -1481,7 +1481,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 580,
+    "ms": 238,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1506,7 +1506,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 866,
+    "ms": 484,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -1532,7 +1532,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 571,
+    "ms": 268,
     "play": true,
     "count": 10,
     "count_server": null,
@@ -1552,7 +1552,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 851,
+    "ms": 805,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1578,7 +1578,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 465,
+    "ms": 47,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1603,7 +1603,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 114,
+    "ms": 104,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1628,7 +1628,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1232,
+    "ms": 1041,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1654,7 +1654,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 563,
+    "ms": 567,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1679,7 +1679,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 616,
+    "ms": 597,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1706,7 +1706,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1045,
+    "ms": 1000,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1732,7 +1732,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 377,
+    "ms": 357,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1759,7 +1759,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 755,
+    "ms": 727,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1784,7 +1784,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 446,
+    "ms": 616,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -1811,7 +1811,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 279,
+    "ms": 404,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1837,7 +1837,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 542,
+    "ms": 725,
     "play": true,
     "count": 50,
     "count_server": null,
@@ -1865,7 +1865,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1227,
+    "ms": 1317,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1892,7 +1892,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 76,
+    "ms": 49,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1918,7 +1918,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1135,
+    "ms": 1076,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1944,7 +1944,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 467,
+    "ms": 170,
     "play": true,
     "count": 10,
     "count_server": null,
@@ -1964,7 +1964,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 137,
+    "ms": 40,
     "play": true,
     "count": 20,
     "count_server": null
@@ -1990,8 +1990,8 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 702,
-    "play": true,
+    "ms": 631,
+    "play": null,
     "count": 50,
     "count_server": null
    },
@@ -2016,7 +2016,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 521,
+    "ms": 518,
     "play": true,
     "count": 50,
     "count_server": null,
@@ -2043,7 +2043,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1211,
+    "ms": 1195,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2069,7 +2069,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 232,
+    "ms": 219,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2096,7 +2096,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 299,
+    "ms": 286,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2122,7 +2122,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1000,
+    "ms": 1050,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2148,7 +2148,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 297,
+    "ms": 275,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2173,7 +2173,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 443,
+    "ms": 434,
     "play": true,
     "count": 50,
     "count_server": null
@@ -2198,7 +2198,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 3092,
+    "ms": 1353,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2224,7 +2224,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 218,
+    "ms": 80,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2249,7 +2249,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1019,
+    "ms": 532,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2276,7 +2276,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 264,
+    "ms": 270,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2301,7 +2301,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 877,
+    "ms": 356,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2326,7 +2326,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1421,
+    "ms": 1434,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2353,7 +2353,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 384,
+    "ms": 387,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -2379,7 +2379,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 166,
+    "ms": 134,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2404,7 +2404,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 387,
+    "ms": 386,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2430,7 +2430,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 668,
+    "ms": 337,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2455,7 +2455,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 151,
+    "ms": 157,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2507,7 +2507,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 253,
+    "ms": 139,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2532,10 +2532,10 @@
    "status": "excluded",
    "gh": {
     "checked": "2026-12-13",
-    "alive": true,
+    "alive": false,
     "ms": 410,
-    "play": true,
-    "count": 50,
+    "play": false,
+    "count": 0,
     "count_server": null,
     "note": "超时/连接失败"
    },
@@ -2560,7 +2560,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 657,
+    "ms": 667,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2612,7 +2612,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 3234,
+    "ms": 1488,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -2639,7 +2639,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1219,
+    "ms": 1179,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2664,7 +2664,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 185,
+    "ms": 204,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2689,7 +2689,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 327,
+    "ms": 278,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2714,7 +2714,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 376,
+    "ms": 401,
     "play": true,
     "count": 50,
     "count_server": null
@@ -2740,7 +2740,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 615,
+    "ms": 572,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2766,7 +2766,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1251,
+    "ms": 1048,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -2793,7 +2793,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 225,
+    "ms": 148,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2819,7 +2819,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 248,
+    "ms": 324,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2845,7 +2845,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 474,
+    "ms": 467,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -2867,7 +2867,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 222,
+    "ms": 249,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2893,7 +2893,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 168,
+    "ms": 163,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2918,7 +2918,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 284,
+    "ms": 43,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2944,7 +2944,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 356,
+    "ms": 98,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2969,7 +2969,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 244,
+    "ms": 67,
     "play": true,
     "count": 20,
     "count_server": null
@@ -2988,14 +2988,14 @@
   },
   "caiji.kuaichezy.org/api.php/provide/vod": {
    "api": "https://caiji.kuaichezy.org/api.php/provide/vod/?ac=list",
-   "name": "[127ms|我的] 快车资源",
+   "name": "快车资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-13",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 411,
+    "ms": 207,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3007,7 +3007,7 @@
     "fails": 2,
     "note": "list"
    },
-   "key": "src552",
+   "key": "kuaiche",
    "type": 1,
    "reason": "home-fail:list",
    "excluded_at": "2026-12-03"
@@ -3021,7 +3021,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 207,
+    "ms": 387,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -3048,7 +3048,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1685,
+    "ms": 1251,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3073,7 +3073,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1294,
+    "ms": 1277,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3099,7 +3099,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 343,
+    "ms": 352,
     "play": true,
     "count": 50,
     "count_server": null
@@ -3124,7 +3124,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 394,
+    "ms": 586,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3149,7 +3149,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 724,
+    "ms": 603,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3175,7 +3175,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 458,
+    "ms": 453,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -3202,7 +3202,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 790,
+    "ms": 724,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3228,7 +3228,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 975,
+    "ms": 948,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3254,7 +3254,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 183,
+    "ms": 159,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -3275,9 +3275,9 @@
    "status": "excluded",
    "gh": {
     "checked": "2026-12-13",
-    "alive": false,
-    "ms": 157,
-    "play": false,
+    "alive": true,
+    "ms": 84,
+    "play": null,
     "count": 0,
     "count_server": null,
     "note": "ext 不可达"
@@ -3304,7 +3304,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 233,
+    "ms": 140,
     "play": null,
     "count": 0,
     "count_server": null
@@ -3330,7 +3330,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 358,
+    "ms": 326,
     "play": null,
     "count": 20,
     "count_server": null
@@ -3374,7 +3374,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 605,
+    "ms": 462,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3418,7 +3418,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 205,
+    "ms": 229,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -3446,7 +3446,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 519,
+    "ms": 707,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3473,7 +3473,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1028,
+    "ms": 881,
     "play": true,
     "count": 50,
     "count_server": null,
@@ -3502,7 +3502,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 920,
+    "ms": 924,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -3529,9 +3529,9 @@
    "status": "excluded",
    "gh": {
     "checked": "2026-12-13",
-    "alive": false,
-    "ms": 1070,
-    "play": false,
+    "alive": true,
+    "ms": 1495,
+    "play": null,
     "count": 0,
     "count_server": null,
     "note": "ext 不可达"
@@ -3558,7 +3558,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 952,
+    "ms": 910,
     "play": true,
     "count": 30,
     "count_server": null,
@@ -3586,7 +3586,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 673,
+    "ms": 992,
     "play": null,
     "count": 0,
     "count_server": null
@@ -3612,7 +3612,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 144,
+    "ms": 366,
     "play": null,
     "count": 0,
     "count_server": null
@@ -3638,7 +3638,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1221,
+    "ms": 297,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3664,7 +3664,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 101,
+    "ms": 793,
     "play": null,
     "count": 0,
     "count_server": null
@@ -3690,7 +3690,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 759,
+    "ms": 693,
     "play": true,
     "count": 30,
     "count_server": null,
@@ -3718,7 +3718,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1387,
+    "ms": 1094,
     "play": null,
     "count": 0,
     "count_server": null,
@@ -3746,7 +3746,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1349,
+    "ms": 1385,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3771,7 +3771,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1024,
+    "ms": 932,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3797,7 +3797,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 335,
+    "ms": 484,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3824,7 +3824,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1915,
+    "ms": 997,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -3852,7 +3852,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 310,
+    "ms": 277,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3877,7 +3877,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1228,
+    "ms": 1096,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -3896,15 +3896,15 @@
   },
   "www.qlys.cc/api.php/provide/vod": {
    "api": "https://www.qlys.cc/api.php/provide/vod/",
-   "name": "[1380ms|xn--6orr3pi6g9uu] 麒麟┃影音",
+   "name": "麒麟影音",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-13",
    "status": "ok",
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1002,
-    "play": true,
+    "ms": 1426,
+    "play": null,
     "count": 20,
     "count_server": null,
     "note": "超时/连接失败"
@@ -3917,8 +3917,8 @@
     "fails": 0,
     "note": ""
    },
-   "key": "src493",
-   "type": 1
+   "key": "opentv_vod_e93b49acf5",
+   "type": "cms"
   },
   "shayuapi.com/api.php/seacms/vod": {
    "api": "https://shayuapi.com/api.php/Seacms/vod",
@@ -3929,7 +3929,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1188,
+    "ms": 1237,
     "play": true,
     "count": 20,
     "count_server": null
@@ -3947,7 +3947,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1215,
+    "ms": 1009,
     "play": true,
     "count": 20,
     "count_server": null
@@ -4017,7 +4017,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 269,
+    "ms": 270,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -4043,7 +4043,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 858,
+    "ms": 824,
     "play": true,
     "count": 20,
     "count_server": null
@@ -4068,7 +4068,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 944,
+    "ms": 969,
     "play": true,
     "count": 20,
     "count_server": null
@@ -4093,7 +4093,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 921,
+    "ms": 976,
     "play": true,
     "count": 20,
     "count_server": null
@@ -4119,7 +4119,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1719,
+    "ms": 664,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -4356,7 +4356,7 @@
     "play": true,
     "count": 20,
     "note": "超时/连接失败",
-    "ms": 169,
+    "ms": 48,
     "count_server": null
    },
    "home": {
@@ -4383,7 +4383,7 @@
     "play": true,
     "count": 20,
     "note": "超时/连接失败",
-    "ms": 149,
+    "ms": 355,
     "count_server": null
    },
    "home": {},
@@ -4675,22 +4675,22 @@
   },
   "www.huyaapi.com/api.php/provide/vod": {
    "api": "https://www.huyaapi.com/api.php/provide/vod/",
-   "name": "[448ms|123] 虎牙资源",
+   "name": "虎牙资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-13",
    "status": "excluded",
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "play": true,
+    "play": null,
     "count": 20,
     "note": "超时/连接失败",
-    "ms": 165,
+    "ms": 546,
     "count_server": null
    },
    "home": {},
-   "key": "src584",
-   "type": 1,
+   "key": "opentv_vod_da035aaad2",
+   "type": "cms",
    "gh_fails": 5,
    "reason": "gh-unreachable",
    "excluded_at": "2026-11-29"
@@ -4707,11 +4707,11 @@
     "play": true,
     "count": 20,
     "note": "超时/连接失败",
-    "ms": 172,
+    "ms": 103,
     "count_server": null
    },
    "home": {},
-   "key": "src286",
+   "key": "jinying",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -5429,7 +5429,7 @@
     "play": true,
     "count": 20,
     "note": "超时/连接失败",
-    "ms": 521,
+    "ms": 400,
     "count_server": null
    },
    "home": {},
@@ -5791,7 +5791,7 @@
     "play": true,
     "count": 20,
     "note": "超时/连接失败",
-    "ms": 558,
+    "ms": 146,
     "count_server": null
    },
    "home": {
@@ -6321,7 +6321,7 @@
     "play": true,
     "count": 20,
     "note": "超时/连接失败",
-    "ms": 720,
+    "ms": 49,
     "count_server": null
    },
    "home": {},
@@ -6921,7 +6921,7 @@
   },
   "dbzy.tv/api.php/provide/vod": {
    "api": "https://dbzy.tv/api.php/provide/vod/?ac=list",
-   "name": "🎬豆瓣资源",
+   "name": "[448ms|123] 豆瓣资源",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-13",
    "status": "excluded",
@@ -6933,7 +6933,7 @@
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "dbzy",
+   "key": "src580",
    "type": 1,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -8641,7 +8641,7 @@
   },
   "catbox.n13.club/t9/bili.php": {
    "api": "https://catbox.n13.club/t9/bili.php?id=2024",
-   "name": "[844ms|00000] B站-高中(T4)",
+   "name": "[844ms|00000] B站-美食(T4)",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-13",
    "status": "excluded",
@@ -8653,7 +8653,7 @@
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src896",
+   "key": "src904",
    "type": 4,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -9381,7 +9381,7 @@
   },
   "so.yinpai.xyz/api.php": {
    "api": "https://so.yinpai.xyz/api.php?type=uc",
-   "name": "[10426ms|2] 天翼┃网盘推送",
+   "name": "[10426ms|2] 阿里┃网盘搜索",
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-13",
    "status": "excluded",
@@ -9393,7 +9393,7 @@
     "note": "JSON 无片单"
    },
    "home": {},
-   "key": "src1003",
+   "key": "src1004",
    "type": 4,
    "gh_fails": 5,
    "reason": "gh-unreachable",
@@ -9992,7 +9992,7 @@
     "alive": false,
     "play": false,
     "count": 0,
-    "note": "内容非 XML/JSON"
+    "note": "超时/连接失败"
    },
    "home": {},
    "key": "src98",
@@ -10792,7 +10792,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 552,
+    "ms": 557,
     "play": true,
     "count": 20,
     "count_server": null
@@ -10872,21 +10872,21 @@
   },
   "cj.lziapi.com/api.php/provide/vod/at/xml": {
    "api": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
-   "name": "[137ms|我的] 量子资源",
+   "name": "量子",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "new",
    "gh": {
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "alive": true,
-    "ms": 4100,
+    "ms": 1228,
     "play": true,
-    "count": 16,
+    "count": 20,
     "count_server": null,
     "note": "超时/连接失败"
    },
    "home": {},
-   "key": "src533",
+   "key": "量子",
    "type": 0,
    "gh_fails": 1
   },
@@ -10899,7 +10899,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 586,
+    "ms": 414,
     "play": true,
     "count": 20,
     "count_server": null
@@ -10951,7 +10951,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 358,
+    "ms": 161,
     "play": true,
     "count": 20,
     "count_server": null
@@ -10976,7 +10976,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1076,
+    "ms": 1035,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -11030,7 +11030,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1502,
+    "ms": 1575,
     "play": true,
     "count": 20,
     "count_server": null
@@ -13981,13 +13981,13 @@
    "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8",
    "name": "最大资源",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-13",
    "status": "excluded",
    "gh": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-13",
     "alive": true,
-    "ms": 28,
-    "play": true,
+    "ms": 742,
+    "play": null,
     "count": 20,
     "count_server": null
    },
@@ -13998,8 +13998,8 @@
     "fails": 2,
     "note": "noseg2"
    },
-   "key": "最大资源",
-   "type": 1,
+   "key": "opentv_vod_86420ee22f",
+   "type": "cms",
    "reason": "home-fail:noseg2",
    "excluded_at": "2026-11-30"
   },
@@ -14111,7 +14111,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 887,
+    "ms": 406,
     "play": true,
     "count": 20,
     "count_server": null
@@ -15074,7 +15074,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 970,
+    "ms": 961,
     "play": true,
     "count": 20,
     "count_server": null
@@ -15092,7 +15092,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 712,
+    "ms": 1043,
     "play": true,
     "count": 20,
     "count_server": null,
@@ -15194,7 +15194,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1170,
+    "ms": 1072,
     "play": true,
     "count": 20,
     "count_server": null
@@ -15500,7 +15500,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 253,
+    "ms": 147,
     "play": true,
     "count": 20,
     "count_server": null
@@ -15603,21 +15603,21 @@
   },
   "150.109.94.44:1112/api.php/provide/vod": {
    "api": "http://150.109.94.44:1112/api.php/provide/vod/",
-   "name": "👭聚合👭",
+   "name": "聚合资源",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "status": "new",
    "gh": {
-    "checked": "2026-12-10",
+    "checked": "2026-12-13",
     "alive": true,
-    "ms": 484,
-    "play": true,
+    "ms": 1127,
+    "play": null,
     "count": 21,
     "count_server": null
    },
    "home": {},
-   "key": "聚合CMS",
-   "type": 1
+   "key": "opentv_vod_8c22917bd3",
+   "type": "cms"
   },
   "api.dyttcj.com/api.php/provide/vod": {
    "api": "https://api.dyttcj.com/api.php/provide/vod",
@@ -17569,18 +17569,18 @@
    "api": "https://hongniuzy2.com/api.php/provide/vod",
    "name": "红牛资源",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "status": "new",
    "gh": {
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "alive": true,
-    "ms": 253,
+    "ms": 254,
     "play": true,
     "count": 20,
     "count_server": null
    },
    "home": {},
-   "key": "pocket_af8e085c7f2740c4",
+   "key": "hongniu",
    "type": 1
   },
   "huyazy.com/api.php/provide/vod": {
@@ -19640,7 +19640,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 304,
+    "ms": 646,
     "play": true,
     "count": 20,
     "count_server": null
@@ -19658,7 +19658,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 1429,
+    "ms": 282,
     "play": true,
     "count": 20,
     "count_server": null
@@ -21857,21 +21857,21 @@
   },
   "caiji.xgzyapi.com/api.php/provide/vod": {
    "api": "https://caiji.xgzyapi.com/api.php/provide/vod/",
-   "name": "🎉西瓜|采集",
+   "name": "西瓜资源",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "new",
    "gh": {
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "alive": true,
-    "ms": 309,
-    "play": true,
+    "ms": 873,
+    "play": null,
     "count": 20,
     "count_server": null
    },
    "home": {},
-   "key": "xigua",
-   "type": 1
+   "key": "opentv_vod_b6f7ea224d",
+   "type": "cms"
   },
   "bycj.rytvapi.com/api.php/provide/vod": {
    "api": "https://bycj.rytvapi.com/api.php/provide/vod",
@@ -22800,7 +22800,7 @@
    "gh": {
     "checked": "2026-12-13",
     "alive": true,
-    "ms": 252,
+    "ms": 229,
     "play": true,
     "count": 20,
     "count_server": null
@@ -23039,7 +23039,7 @@
    "home": {},
    "key": "采集集合",
    "type": 1,
-   "gh_fails": 1
+   "gh_fails": 2
   },
   "gitee.com/yuyu10588/tt/raw/t/t/drpy2.min.js": {
    "api": "https://gitee.com/yuyu10588/tt/raw/t/t/drpy2.min.js",
@@ -23057,7 +23057,7 @@
    "home": {},
    "key": "tt",
    "type": 3,
-   "gh_fails": 1
+   "gh_fails": 2
   },
   "gh.clun.top/raw.githubusercontent.com/bestpvp/source/refs/heads/main/py/py_guowaiju.py": {
    "api": "https://gh.clun.top/raw.githubusercontent.com/bestpvp/source/refs/heads/main/py/py_guowaiju.py",
@@ -23075,7 +23075,7 @@
    "home": {},
    "key": "py_国外",
    "type": 3,
-   "gh_fails": 1
+   "gh_fails": 2
   },
   "py.doube.eu.org/spider": {
    "api": "https://py.doube.eu.org/spider?site=DianYingTanTang",
@@ -23093,7 +23093,61 @@
    "home": {},
    "key": "py_DianYingTanTang",
    "type": 4,
-   "gh_fails": 1
+   "gh_fails": 2
+  },
+  "ikunzyapi.com/api.php/seaxml/vod": {
+   "api": "https://ikunzyapi.com/api.php/seaxml/vod",
+   "name": "IKUN资源",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "status": "new",
+   "gh": {
+    "checked": "2026-12-13",
+    "alive": true,
+    "ms": 164,
+    "play": null,
+    "count": 20,
+    "count_server": null
+   },
+   "home": {},
+   "key": "opentv_vod_e0339cb17e",
+   "type": "cms"
+  },
+  "iqiyizyapi.com/api.php/provide/vod/at/json": {
+   "api": "https://iqiyizyapi.com/api.php/provide/vod/at/json",
+   "name": "爱奇艺采集",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "status": "new",
+   "gh": {
+    "checked": "2026-12-13",
+    "alive": true,
+    "ms": 1049,
+    "play": null,
+    "count": 20,
+    "count_server": null
+   },
+   "home": {},
+   "key": "opentv_vod_8831f7563d",
+   "type": "cms"
+  },
+  "mujiziyuan00.com/api.php/provide/vod": {
+   "api": "https://mujiziyuan00.com/api.php/provide/vod",
+   "name": "木吉资源",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "status": "new",
+   "gh": {
+    "checked": "2026-12-13",
+    "alive": true,
+    "ms": 2663,
+    "play": null,
+    "count": 20,
+    "count_server": null
+   },
+   "home": {},
+   "key": "opentv_vod_8245528581",
+   "type": "cms"
   }
  },
  "excluded": [

@@ -1371,6 +1371,73 @@ def auto_mode(args):
     except Exception as e:
         print(f"[家宽排名] 套用失败（沿用默认排序）: {e}")
 
+    # ===== type3 终检闸门：类名必须合法 + 包必须真的含这个类 =====
+    # 2026-12-13 用 OK影视 自带的 9978「爬蟲測試」通道逐站实测，发现两类漏网：
+    # 1) api 类名以数字开头（如 csp_4KZhinan）—— dex 里确实有这个类名，但
+    #    FongMi/catvod 反射加载时按 Java 类名规则校验，直接抛
+    #    "Invalid Java crawler class"；点开必失败。
+    # 2) jar 本身下载不下来（7moor 那个包稳定 403），"保守保留"分支把它留在
+    #    配置里，设备侧同样加载失败。
+    # 上面两条都逃过了 build_latest 的类名比对（因为上一轮 latest.json 里的站点
+    # 会被"保底合并"原样收回），所以在写盘前统一再核一遍。
+    try:
+        import re as _re3
+        _clsname_re = _re3.compile(r"^[A-Za-z_$][A-Za-z0-9_$]*$")
+        # 复核本轮的包外 URL：只有 HTTP 403/404（明确取不到）才算不可用，
+        # 网络抖动/超时按"判断不了"处理，避免误杀。
+        _jar_bad = set()
+        _need = {str(s.get("jar") or "").strip() for s in latest.get("sites", [])
+                 if s.get("type") == 3 and str(s.get("jar") or "").startswith("http")}
+        for _u in list(_need - set(jar_cls)):
+            _body, _st = b"", None
+            try:
+                _rq = urllib.request.Request(ascii_url(_u), headers={"User-Agent": UA_OKHTTP})
+                with OPENER.open(_rq, timeout=20) as _r:
+                    _body = _r.read(4_000_000)
+                _st = 200
+            except urllib.error.HTTPError as _e:
+                _st = _e.code
+            except Exception:
+                _st = None
+            if _body[:4] == b"PK\x03\x04" and len(_body) >= 10_000:
+                jar_cls[_u] = dex_spider_classes(_body)
+                print(f"[type3闸门] 复核包 …{_u[-36:]} → 类 {len(jar_cls[_u])} 个")
+            elif _st in (403, 404):
+                _jar_bad.add(_u)
+                print(f"[type3闸门] 复核包 …{_u[-36:]} → HTTP {_st}，包不可用")
+            else:
+                print(f"[type3闸门] 复核包 …{_u[-36:]} → 取不到（{_st}），保留不动")
+        _keep, _drop = [], []
+        for _s in latest.get("sites", []):
+            if _s.get("type") != 3:
+                _keep.append(_s)
+                continue
+            _a = str(_s.get("api") or "")
+            _c = _a[4:] if _a.startswith("csp_") else _a
+            _j = str(_s.get("jar") or "").strip()
+            if not _clsname_re.match(_c):
+                _drop.append(f"{_s.get('name', '')}(csp_{_c}) 类名不合法")
+            elif not _j.startswith("http"):
+                _drop.append(f"{_s.get('name', '')}(csp_{_c}) 缺爬虫包")
+            elif _j in _jar_bad:
+                _drop.append(f"{_s.get('name', '')}(csp_{_c}) 爬虫包 HTTP 403/404")
+            elif _j in jar_cls and _c not in jar_cls[_j]:
+                _drop.append(f"{_s.get('name', '')}(csp_{_c}) 包里没有该类")
+            else:
+                _keep.append(_s)
+        if _drop:
+            latest["sites"] = _keep
+            print(f"[type3闸门] 剔除 {len(_drop)} 个 type3 站: {', '.join(_drop[:8])}")
+            try:
+                with open("jar_unavailable.txt", "a", encoding="utf-8") as _f:
+                    _f.write("\n# 2026-12-13 设备实测加载失败的 type3 站"
+                             "（类名不合法 / 包下不来 / 包里没该类）\n")
+                    _f.write("\n".join(_drop) + "\n")
+            except Exception:
+                pass
+    except Exception as e:
+        print(f"[type3闸门] 复核失败（保留原样）: {e}")
+
     Path(args.out).write_text(json.dumps(latest, ensure_ascii=False, indent=2), encoding="utf-8")
     write_report(args.report, alive_sites, dead_sites, alive_ch, dead_ch, failed, crawl_stats, selected_sites)
 

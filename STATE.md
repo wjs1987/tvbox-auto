@@ -228,3 +228,26 @@ GitHub 后续抓到的新线路会自动并进同名频道，最多到 8 条。�
 - `adb shell ls -l /sdcard/tvbox-speed/local.json` 看生成时间对不对；
 - 顶层键 `spider/sites/lives/parses/flags/ads` 的类型：sites/lives/parses 必须是数组；
 - `adb logcat -d --pid=$(pidof com.fongmi.android.tv) | grep ClassCast` 有无报错。
+
+## 2026-12-13 type3 终检闸门（爬虫加载失败收尾）
+
+**怎么发现的**：拿 OK影视 515 版自带的局域网「爬蟲測試」页（`http://<设备IP>:9978/spider.html`）当验证通道，
+逐站 POST `/spider-api/load`（body `api/jar/ext/timeout`，timeout 只能 1–300 秒），再 `GET /spider-api`
+轮询到非 loading。设备实测抓出两类漏网：
+
+1. `csp_4KZhinan`（指南 4K）→ `java.lang.IllegalArgumentException: Invalid Java crawler class`。
+   dex 里确实有这个类名，但 catvod 反射加载按 Java 类名规则校验，**首字符是数字直接非法**。
+2. 6 个站（玩偶 4K① / 测 玩我 哥哥 / 七新 2K / 短剧 视频 / 农民 直连 / 公众号：聚玩盒）的包
+   `https://fs-im-kefu.7moor-fs1.com/.../fan.txt` 稳定 **HTTP 403**，build 的"保守保留"分支把它留在配置里，
+   设备侧加载必失败。
+
+**为什么前面两轮没抓到**：`build_latest` 里做了类名校验，但后面还有「保底合并 → 线上现有站点原样留下」，
+上一轮 latest.json 里的坏站被无条件收回，绕过了校验。
+
+**改法**（`check_sources.py` 写盘前新增 type3 终检闸门）：
+- 类名必须匹配 `^[A-Za-z_$][A-Za-z0-9_$]*$`；
+- 本轮已解析出类名的包，必须含该类；
+- 本轮没解析到的包，现场复核一次：只有 **403/404** 判不可用，超时/抖动按"判断不了"保留，避免误杀；
+- 剔除名单追加进 `jar_unavailable.txt`（可恢复，不删站）。
+
+**预演结果**（对 run 49101422387 的 latest.json）：122 个 type3 → 剔除 7 个（指南 4K + 6 个 403 站），保留 115 个。

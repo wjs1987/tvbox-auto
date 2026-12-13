@@ -4,7 +4,6 @@
   "155api.com/api.php/provide/vod",
   "360zy.com/api.php/provide/vod",
   "360zy.com/api.php/provide/vod/from/360zy",
-  "360zy.com/api.php/seaxml/vod",
   "aosikazy.com/api.php/provide/vod",
   "api.ffzyapi.com/api.php/provide/vod/from/ffm3u8",
   "api.guangsuapi.com/api.php/provide/vod",
@@ -280,13 +279,6 @@
    "drop": 0.9,
    "mgn": 0.98,
    "date": "2026-12-12"
-  },
-  "tyyszyapi.com/api.php/provide/vod/at": {
-   "speed": 475.6,
-   "min": 358.5,
-   "drop": 1.09,
-   "mgn": 1.15,
-   "date": "2026-12-13"
   }
  },
  "reason": {
@@ -320,7 +312,6 @@
   "apiyutu.com/api.php/provide/vod": "速度122KB/s",
   "zuidazy.me/api.php/provide/vod": "未测到",
   "tyyszyapi.com/api.php/provide/vod": "余量不足(0.46×)",
-  "360zy.com/api.php/seaxml/vod": "余量不足(0.85×)",
   "aosikazy.com/api.php/provide/vod": "余量不足(0.70×)"
  },
  "note": "2026-12-10 清洗：删除 min>speed 的脏历史档（同族兜底混值导致榜首错误）"

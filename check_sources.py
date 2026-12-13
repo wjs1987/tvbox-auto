@@ -515,8 +515,10 @@ def _prev_apis() -> set:
     return _PREV_APIS
 
 
-def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, live_refs: list, spider_url: str) -> dict:
+def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, live_refs: list,
+                 spider_url: str, ok_jars=None) -> dict:
     sites = []
+    skipped_jar = []
     used_names = set()
     used_apis = set()
     used_keys = set()
@@ -545,6 +547,16 @@ def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, liv
             used_apis.add(ak)
         s = dict(s)
         s["name"] = cn
+        # type3（csp_ 爬虫站）必须带上它自己那个仓的爬虫包。
+        # 2026-12-13 之前的坑：所有 type3 共用一个"全局 spider"（从某个仓随便挑的），
+        # 于是 AiPan / PanBaidu 这类站去那个包里去加载类，直接 ClassNotFoundException
+        # → OK影视 弹"爬虫加载失败"。FongMi 的 Site 支持站点级 jar，这里按来源写回去。
+        _sp = str(s.get("_spider") or "").strip()
+        if s.get("type", 0) == 3 and _sp.startswith("http"):
+            if ok_jars is not None and _sp not in ok_jars:
+                skipped_jar.append(cn)
+                continue
+            s["jar"] = _sp
         # 去掉所有内部标记字段（_src / _spider / _gh_key 等），只把 OK影视 认识的字段写进配置
         for _k in [k for k in list(s.keys()) if k.startswith("_")]:
             s.pop(_k, None)
@@ -603,6 +615,9 @@ def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, liv
         {"key": "new6v", "name": "New6V磁力", "type": 3, "api": "csp_New6v", "jar": PAN_JAR,
          "ext": "https://www.xb6v.com", "searchable": 1, "quickSearch": 1, "filterable": 1, "timeout": 15},
     ])
+    if skipped_jar:
+        print(f"[jar] 跳过爬虫包打不开的 type3 站 {len(skipped_jar)} 个: "
+              f"{', '.join(skipped_jar[:8])}")
     if skipped_blocked:
         print(f"[黑名单] 跳过家宽打不开的 {len(skipped_blocked)} 个站: "
               f"{', '.join(skipped_blocked[:8])}")
@@ -1013,6 +1028,7 @@ def auto_mode(args):
 
     # ===== spider jar 测试：让 type 3 高质量源复活 =====
     spider_url = ""
+    jar_results = []
     if jar_candidates:
         print(f"[jar] 测试 {len(jar_candidates)} 个爬虫包 ...")
         jar_results = []
@@ -1154,7 +1170,8 @@ def auto_mode(args):
             seed_cfg = parse_config_text(Path(args.seed).read_text(encoding="utf-8-sig")) or {}
         except Exception:
             pass
-    latest = build_latest(seed_cfg, selected_sites, alive_ch, alive_refs, spider_url)
+    latest = build_latest(seed_cfg, selected_sites, alive_ch, alive_refs, spider_url,
+                          set(jar_results) if jar_results else None)
     # 自建直播：本地实测过的 live.json 优先；没有则用流水线抓取的 live_raw.json（未测速）
     for live_name in ("live.json", "live_raw.json"):
         live_path = Path(live_name)

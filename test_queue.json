@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:04:55+08:00",
+ "updated": "2026-12-13T10:08:22+08:00",
  "active_total": 20,
  "new_total": 3,
  "rot_total": 2,
@@ -34,6 +34,12 @@
    "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
    "kind": "active",
    "key": "src568"
+  },
+  {
+   "name": "[122ms|apple] 天涯资源",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "kind": "active",
+   "key": "src529"
   },
   {
    "name": "[127ms|我的] 魔都资源",
@@ -120,28 +126,16 @@
    "key": "src308"
   },
   {
-   "name": "9号资源",
-   "api": "http://fhapi9.com/api.php/provide/vod/at/xml/",
-   "kind": "active",
-   "key": "src118"
-  },
-  {
-   "name": "速播 资源",
-   "api": "https://subocj.com/api.php/provide/vod/at/xml/",
+   "name": "[122ms|apple] 🔞大地av",
+   "api": "https://dadiapi.com/apple_m3u8.php",
    "kind": "rot",
-   "key": "src595"
+   "key": "src505"
   },
   {
-   "name": "索尼采集站【绿】",
-   "api": "https://suonizy.net/api.php/provide/vod",
+   "name": "🎥┃红牛┃资源",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "kind": "rot",
-   "key": "zy_23"
-  },
-  {
-   "name": "[122ms|apple] 天涯资源",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-   "kind": "new",
-   "key": "src529"
+   "key": "src28"
   },
   {
    "name": "天涯资源",
@@ -154,6 +148,12 @@
    "api": "https://360zy.com/api.php/seaxml/vod/",
    "kind": "new",
    "key": "s2b6a7be1"
+  },
+  {
+   "name": "U酷影视",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/json",
+   "kind": "new",
+   "key": "U酷影视"
   },
   {
    "name": "光速资源站采集接口地址",

@@ -1,16 +1,10 @@
 {
- "updated": "2026-12-13T12:59:11+08:00",
+ "updated": "2026-12-13T12:38:33+08:00",
  "active_total": 20,
  "new_total": 3,
  "rot_total": 2,
  "revive_total": 1,
  "items": [
-  {
-   "name": "360 采集",
-   "api": "https://360zy.com/api.php/seaxml/vod/",
-   "kind": "active",
-   "key": "s2b6a7be1"
-  },
   {
    "name": "[188ms|我的] 360资源ZZ",
    "api": "https://360zyzz.com/api.php/provide/vod",
@@ -126,16 +120,22 @@
    "key": "src390"
   },
   {
-   "name": "iQIYI｜采集",
-   "api": "https://www.iqiyizyapi.com/api.php/provide/vod/?ac=list",
-   "kind": "rot",
-   "key": "iQIYI采集网"
+   "name": "[146ms|apple] 巨量资源网",
+   "api": "https://api.juliang.live/api/provide/vod/at/xml/",
+   "kind": "active",
+   "key": "src534"
   },
   {
-   "name": "[98ms|vv] 影视 • 星光4K[直连]",
-   "api": "https://xkykmovie.com/api/maccms",
+   "name": "玉兔资源",
+   "api": "https://apiyutu.com/api.php/provide/vod/",
    "kind": "rot",
-   "key": "src528"
+   "key": "src322"
+  },
+  {
+   "name": "百花资源",
+   "api": "https://bhziyuan.com/api.php/provide/vod/",
+   "kind": "rot",
+   "key": "src348"
   },
   {
    "name": "[146ms|apple] 天涯资源",
@@ -150,10 +150,10 @@
    "key": "src574"
   },
   {
-   "name": "U酷影视",
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/json",
+   "name": "360 采集",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
    "kind": "new",
-   "key": "U酷影视"
+   "key": "s2b6a7be1"
   },
   {
    "name": "光速资源站采集接口地址",

@@ -1407,7 +1407,7 @@ def auto_mode(args):
                 print(f"[type3闸门] 复核包 …{_u[-36:]} → HTTP {_st}，包不可用")
             else:
                 print(f"[type3闸门] 复核包 …{_u[-36:]} → 取不到（{_st}），保留不动")
-        _keep, _drop = [], []
+        _keep, _drop, _swap = [], [], []
         for _s in latest.get("sites", []):
             if _s.get("type") != 3:
                 _keep.append(_s)
@@ -1419,12 +1419,22 @@ def auto_mode(args):
                 _drop.append(f"{_s.get('name', '')}(csp_{_c}) 类名不合法")
             elif not _j.startswith("http"):
                 _drop.append(f"{_s.get('name', '')}(csp_{_c}) 缺爬虫包")
-            elif _j in _jar_bad:
-                _drop.append(f"{_s.get('name', '')}(csp_{_c}) 爬虫包 HTTP 403/404")
-            elif _j in jar_cls and _c not in jar_cls[_j]:
-                _drop.append(f"{_s.get('name', '')}(csp_{_c}) 包里没有该类")
+            elif _j in _jar_bad or (_j in jar_cls and _c not in jar_cls[_j]):
+                # 这个包用不了（403/404，或包里根本没有这个类）：先在其它可用包里找同类
+                _alt = next((u for u, cs in jar_cls.items()
+                             if _c in cs and u not in _jar_bad), "")
+                if _alt:
+                    _s["jar"] = _alt
+                    _keep.append(_s)
+                    _swap.append(f"{_s.get('name', '')}(csp_{_c}) → …{_alt[-24:]}")
+                else:
+                    _why = "爬虫包 HTTP 403/404" if _j in _jar_bad else "包里没有该类"
+                    _drop.append(f"{_s.get('name', '')}(csp_{_c}) {_why}，也没有其它包含该类")
             else:
                 _keep.append(_s)
+        if _swap:
+            latest["sites"] = _keep
+            print(f"[type3闸门] 换包救活 {len(_swap)} 个 type3 站: {', '.join(_swap[:6])}")
         if _drop:
             latest["sites"] = _keep
             print(f"[type3闸门] 剔除 {len(_drop)} 个 type3 站: {', '.join(_drop[:8])}")

@@ -85,6 +85,27 @@ def fetch_bytes(url: str, timeout: float = 8, headers: dict = None,
         return None, int((time.perf_counter() - t0) * 1000)
 
 
+def dex_spider_classes(body: bytes) -> set:
+    """读出 jar 里 classes*.dex 中 com.github.catvod.spider.* 的类名。
+
+    OK影视(FongMi) 的 JarLoader 按「api 去掉 csp_ 前缀」当类名反射加载，所以判断
+    一个 type3 站能不能用，只看它的 jar 里有没有这个类名就够了。2026-12-13 的坑：
+    配置里写的 spider 包不一定含这个站要的类（一批站共用一个加固包，包里只有
+    MusicAiLunHui / XxxGuard，没有 AiPan / PanBaidu），点进去就弹「爬虫加载失败」。
+    """
+    import io as _io, re as _re, zipfile as _zip
+    pat = _re.compile(rb"Lcom/github/catvod/spider/([A-Za-z0-9_$]+);")
+    out = set()
+    try:
+        with _zip.ZipFile(_io.BytesIO(body)) as z:
+            for n in z.namelist():
+                if n.endswith(".dex"):
+                    out |= {m.decode() for m in pat.findall(z.read(n))}
+    except Exception:
+        return set()
+    return out
+
+
 def parse_config_text(text: str):
     """容错解析配置 JSON（跳过 # 注释行、容忍尾逗号——TVBox 配置常见写法）。"""
     import re as _re
@@ -516,7 +537,7 @@ def _prev_apis() -> set:
 
 
 def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, live_refs: list,
-                 spider_url: str, ok_jars=None) -> dict:
+                 spider_url: str, ok_jars=None, jar_cls=None) -> dict:
     sites = []
     skipped_jar = []
     used_names = set()
@@ -552,11 +573,28 @@ def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, liv
         # 于是 AiPan / PanBaidu 这类站去那个包里去加载类，直接 ClassNotFoundException
         # → OK影视 弹"爬虫加载失败"。FongMi 的 Site 支持站点级 jar，这里按来源写回去。
         _sp = str(s.get("_spider") or "").strip()
-        if s.get("type", 0) == 3 and _sp.startswith("http"):
-            if ok_jars is not None and _sp not in ok_jars:
-                skipped_jar.append(cn)
-                continue
-            s["jar"] = _sp
+        if s.get("type", 0) == 3:
+            if jar_cls:
+                # 有类名表时按类校验：包里有这个类才收录，否则点开必弹「爬虫加载失败」
+                _cls = str(s.get("api") or "")
+                _cls = _cls[4:] if _cls.startswith("csp_") else _cls
+                if _sp.startswith("http") and _sp not in jar_cls:
+                    s["jar"] = _sp      # 包没下下来，判断不了，保守保留原样
+                else:
+                    _jar = _sp if (_sp.startswith("http") and _sp in jar_cls) else ""
+                    if not (_jar and _cls in (jar_cls.get(_jar) or set())):
+                        _jar = next((u for u, cs in jar_cls.items() if _cls in cs), "")
+                    if not _jar:
+                        skipped_jar.append(cn)
+                        if not os.environ.get("KEEP_T3_ALL"):
+                            continue
+                    else:
+                        s["jar"] = _jar
+            elif _sp.startswith("http"):
+                if ok_jars is not None and _sp not in ok_jars:
+                    skipped_jar.append(cn)
+                    continue
+                s["jar"] = _sp
         # 去掉所有内部标记字段（_src / _spider / _gh_key 等），只把 OK影视 认识的字段写进配置
         for _k in [k for k in list(s.keys()) if k.startswith("_")]:
             s.pop(_k, None)
@@ -1029,6 +1067,8 @@ def auto_mode(args):
     # ===== spider jar 测试：让 type 3 高质量源复活 =====
     spider_url = ""
     jar_results = []
+    jar_cls = {}          # jar url -> 包里 com.github.catvod.spider.* 的类名集合
+    t3_no_class = []      # 类不在任何可用包里的 type3 站（点了必然弹「爬虫加载失败」）
     if jar_candidates:
         print(f"[jar] 测试 {len(jar_candidates)} 个爬虫包 ...")
         jar_results = []
@@ -1040,7 +1080,9 @@ def auto_mode(args):
                 # jar 是 ZIP 包（PK\x03\x04 头），按字节校验：decode 后字节数会失真，
                 # 用 str 比较 "PK" 也可能把 HTML 错误页误判为可用包
                 if body and len(body) >= 10_000 and body[:4] == b"PK\x03\x04":
-                    jar_results.append(futs[f])
+                    u = futs[f]
+                    jar_results.append(u)
+                    jar_cls[u] = dex_spider_classes(body)
         if jar_results:
             # 选出能配对最多 type 3 存活源的 jar（并列时取源响应最快的）
             from collections import Counter as _C
@@ -1051,22 +1093,59 @@ def auto_mode(args):
                 else jar_results[0]
             print(f"[jar] 可用 {len(jar_results)} 个，选用: {spider_url[:60]}"
                   f"（配对 {jar2cnt.get(spider_url, 0)} 个 type3 存活源）")
-            # 加入与该 jar 配对的 type 3 源（如 玩偶/哔哩/Emby 等高级源）
-            t3 = [r for r in good if r["site"].get("type", 0) == 3
-                  and r["site"].get("_spider") == spider_url]
+
+            def _want_class(site: dict) -> str:
+                a = str(site.get("api") or "")
+                return a[4:] if a.startswith("csp_") else a
+
+            def pick_jar(site: dict) -> str:
+                """挑一个真正含这个站要的类的包；一个都没有就返回空。"""
+                cls = _want_class(site)
+                own = str(site.get("_spider") or "")
+                if own.startswith("http") and own not in jar_cls:
+                    return own      # 这个包本轮没下下来，判断不了，保守保留原样
+                if not cls:
+                    return ""
+                if own in jar_cls and cls in jar_cls[own]:
+                    return own
+                for u in jar_results:
+                    if cls in (jar_cls.get(u) or set()):
+                        return u
+                return ""
+
+            # 所有存活 type3 源都按「类在不在包里」决定去留（不再只收与选中包配对的那批）
+            t3 = [r for r in good if r["site"].get("type", 0) == 3]
             t3.sort(key=lambda r: r["ms"] or 99999)
             _t3 = sum(1 for s0 in selected_sites if s0.get("type", 0) == 3)
             for r in t3:
+                site = r["site"]
                 if _t3 >= TYPE3_CAP:
                     break
-                cn = clean_name(r["site"].get("name", ""))
+                cn = clean_name(site.get("name", ""))
                 if cn in seen_cn or not cn:
                     continue
+                pj = pick_jar(site)
+                if not pj:
+                    t3_no_class.append(f"{cn}(csp_{_want_class(site)})")
+                    # 想临时放回全部 type3 站：workflow 里设 KEEP_T3_ALL=1
+                    if not os.environ.get("KEEP_T3_ALL"):
+                        continue
+                if pj != str(site.get("_spider") or ""):
+                    site["_spider"] = pj        # 换成真正含该类的包
                 seen_cn.add(cn)
-                selected_sites.append(r["site"])
+                selected_sites.append(site)
                 _t3 += 1
             print(f"[jar] 复活 type 3 源 {len(selected_sites)} 个总数中包含的 type3: "
                   f"{sum(1 for s in selected_sites if s.get('type', 0) == 3)}")
+            if t3_no_class:
+                print(f"[jar] 类不在任何可用包里的 type3 站 {len(t3_no_class)} 个已排除: "
+                      f"{', '.join(t3_no_class[:8])}")
+                try:
+                    Path("jar_unavailable.txt").write_text(
+                        "# 包里的 classes.dex 找不到对应类的 type3 站（点开必弹「爬虫加载失败」，已排除）\n"
+                        + "\n".join(t3_no_class) + "\n", encoding="utf-8")
+                except Exception:
+                    pass
         else:
             print("[jar] 无可用爬虫包，type 3 源全部排除")
 
@@ -1171,7 +1250,8 @@ def auto_mode(args):
         except Exception:
             pass
     latest = build_latest(seed_cfg, selected_sites, alive_ch, alive_refs, spider_url,
-                          set(jar_results) if jar_results else None)
+                          set(jar_results) if jar_results else None,
+                          jar_cls if jar_cls else None)
     # 自建直播：本地实测过的 live.json 优先；没有则用流水线抓取的 live_raw.json（未测速）
     for live_name in ("live.json", "live_raw.json"):
         live_path = Path(live_name)

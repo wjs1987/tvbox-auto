@@ -270,3 +270,35 @@ GitHub 后续抓到的新线路会自动并进同名频道，最多到 8 条。�
 **为什么以后会自愈**：`merge_live.py` 会每小时把外部列表里抓到的同名频道线路重新追加到末尾（最多 8 条），
 `apply_live_speed.py` 再按设备回传的 `live_speed.json` 把实测失败的线路剔除。所以死链即使回来也只排在尾位，
 设备测一轮就被清掉，主线路顺序不会被打乱。
+
+## 2026-12-13 直播线路「尾环」：末条 = 首条
+
+**用户问题**：上次停在最后一条线路，今天这条挂了，画面就死在那儿，不会回到第一条。
+
+**源码依据**（FongMi/TV，分支 `fongmi`，`playback/live/LivePlaybackController.java`）：
+
+```java
+private void fallbackAfterError() {
+    Channel channel = state.getChannel();
+    if (!LiveSetting.isChange() || channel == null || channel.isLast()) return;
+    nextLine(true);
+}
+```
+
+出错自动切下一条，但**当前是最后一条时直接 return**，不绕回。手动切线路 `Channel.switchLine()` 是取模循环的，所以只有"自动"这条路径缺了回卷。
+另外 `Live.setKeep()` 把「组 + 频道名 + 当前线路地址」写进 Home.keep，下次打开按地址找回（`LiveConfig.findKeepPosition` → `Channel.setIndex(String)`），所以会记住上次那条。
+
+**配置层解法**（`live_loop.py`，放在 `apply_live_speed.py` 之后）：
+每个多线路频道的列表末尾追加一份第 1 条线路的地址。于是
+- 切到末条 = 播首条，通常就是最稳那条；
+- 收藏按地址找回，末条地址与首条相同 → 落到第 1 条；
+- 地址若被我们从列表剔除，`setIndex` 找不到 → 自动回落 index 0。
+幂等：先按地址去重（保留首次出现位置），再追加到末尾；线路数 <2 或已满 8 条的频道不动。
+
+**每日直播源的来源**（回答"GitHub 每天会不会重爬"）：
+1. `discover_github.py` 按关键词（含 `tvbox live`）搜仓库，把配置里的 `lives` 记进 `github_merged.json/live_refs`（上限 200）；
+2. `merge_live.py` 把这些 m3u 拉下来解析，同名频道按台名合并，最多 8 条；
+3. `live_backup.py` 再从 iptv-api / fanmingming / aptv 三个公开列表补 1–3 条备线；
+4. `apply_live_speed.py` 按设备回传实测排序、剔死线。
+**但这四步都不会去扫国内 IPTV 的 tsfile 编号通道** —— 2026-12-13 换的那批央视源是手工全量探测写进去的，
+靠 live.txt 本身留存。要不要加每日自动探测，待定。

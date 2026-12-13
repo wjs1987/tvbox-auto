@@ -170,6 +170,13 @@ jobs:
         # 按实测速度排序、剔除实测失败的备线，保证"切线路"切到的都是通的
         run: python apply_live_speed.py live.txt live_speed.json
 
+      - name: Loop live lines (last = first)
+        # FongMi 直播出错自动换线时，当前是最后一条就直接放弃、不会绕回第一条
+        # （LivePlaybackController.fallbackAfterError 里 channel.isLast() 提前 return）。
+        # 所以把第 1 条线路镜像到列表末尾：切到末条 = 播首条；收藏按地址找回也会落到第 1 条。
+        # 必须放在 apply_live_speed 之后，否则排序会把镜像项挪到中间。
+        run: python live_loop.py live.txt
+
       - name: Validate configs
         # 两个配置文件都必须结构正确才允许提交，避免"修好一个、另一个挂掉"
         run: python validate_config.py

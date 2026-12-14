@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:23:55+08:00",
+ "updated": "2026-12-14T14:29:26+08:00",
  "active_total": 20,
  "new_total": 3,
  "rot_total": 2,
@@ -108,6 +108,12 @@
    "key": "src573"
   },
   {
+   "name": "360 采集",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "kind": "active",
+   "key": "s2b6a7be1"
+  },
+  {
    "name": "[158ms|https://clun.top/fun.json] 奥斯卡 | 采集",
    "api": "https://aosikazy.com/api.php/provide/vod/",
    "kind": "active",
@@ -120,28 +126,16 @@
    "key": "魔都资源"
   },
   {
-   "name": "[126ms|apple] 巨量资源网",
-   "api": "https://api.juliang.live/api/provide/vod/at/xml/",
-   "kind": "active",
-   "key": "src527"
-  },
-  {
-   "name": "14-量子",
-   "api": "https://lzizy4.com/api.php/provide/vod/",
+   "name": "43-HG",
+   "api": "https://hong.hgyx.vip/api.php/provide/vod",
    "kind": "rot",
-   "key": "14量子"
+   "key": "43HG"
   },
   {
-   "name": "17-量子",
-   "api": "https://lzizy5.com/api.php/provide/vod/",
+   "name": "hongniu3",
+   "api": "https://hongniuzy3.com/api.php/provide/vod",
    "kind": "rot",
-   "key": "17量子"
-  },
-  {
-   "name": "[126ms|apple] 天涯资源",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-   "kind": "new",
-   "key": "src530"
+   "key": "hongniu3"
   },
   {
    "name": "天涯资源",
@@ -154,6 +148,12 @@
    "api": "https://360zy.com/api.php/seaxml/vod/",
    "kind": "new",
    "key": "s2b6a7be1"
+  },
+  {
+   "name": "⚡ 红牛秒播 [329ms]",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
+   "kind": "new",
+   "key": "tim_hnzy"
   },
   {
    "name": "光速资源站采集接口地址",

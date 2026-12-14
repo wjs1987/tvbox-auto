@@ -1,11 +1,13 @@
 {
- "updated": "2026-12-13T22:56:37+08:00",
+ "updated": "2026-12-14T14:24:08+08:00",
  "groups": [
   {
-   "kept": "影视 天涯",
+   "kept": "非凡影视",
    "members": [
-    "影视 天涯",
-    "天涯影视资源网采集接口"
+    "非凡影视",
+    "6-非凡",
+    "7-非凡",
+    "非凡秒播 [1225ms]"
    ]
   },
   {
@@ -16,10 +18,28 @@
    ]
   },
   {
+   "kept": "黄色仓库",
+   "members": [
+    "黄色仓库",
+    "X色仓库"
+   ]
+  },
+  {
+   "kept": "红牛 资源",
+   "members": [
+    "红牛 资源",
+    "红牛秒播 [329ms]",
+    "红牛资源 转码",
+    "hongniu3"
+   ]
+  },
+  {
    "kept": "火狐采集",
    "members": [
     "火狐采集",
-    "豪华资源站【绿】"
+    "豪华资源站【绿】",
+    "火狐秒播 [372ms]",
+    "豪华"
    ]
   },
   {
@@ -30,17 +50,17 @@
    ]
   },
   {
-   "kept": "金鹰资源【绿】",
+   "kept": "越南资源站【绿】",
    "members": [
-    "金鹰资源【绿】",
-    "金鹰点播【绿】"
+    "越南资源站【绿】",
+    "越南(直连)"
    ]
   },
   {
-   "kept": "55-最大",
+   "kept": "茅台资源",
    "members": [
-    "55-最大",
-    "最大 采集"
+    "茅台资源",
+    "茅台资源站"
    ]
   },
   {
@@ -49,13 +69,67 @@
     "玉兔资源",
     "老色逼资源站采集接口"
    ]
+  },
+  {
+   "kept": "樱花资源",
+   "members": [
+    "樱花资源",
+    "U酷秒播 [171ms]"
+   ]
+  },
+  {
+   "kept": "新极品资源站 直连",
+   "members": [
+    "新极品资源站 直连",
+    "新极品"
+   ]
+  },
+  {
+   "kept": "360 一伊影视",
+   "members": [
+    "360 一伊影视",
+    "66-360*"
+   ]
+  },
+  {
+   "kept": "极速资源2",
+   "members": [
+    "极速资源2",
+    "极速 一伊影视"
+   ]
+  },
+  {
+   "kept": "15-量子",
+   "members": [
+    "15-量子",
+    "16-量子",
+    "19-量子",
+    "20-量子",
+    "17-量子",
+    "14-量子",
+    "量子资源"
+   ]
   }
  ],
  "hidden": [
   {
-   "name": "天涯影视资源网采集接口",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "影视 天涯",
+   "name": "6-非凡",
+   "api": "https://ffzy3.tv/api.php/provide/vod",
+   "kept": "非凡影视",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "7-非凡",
+   "api": "https://ffzy4.tv/api.php/provide/vod",
+   "kept": "非凡影视",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "非凡秒播 [1225ms]",
+   "api": "http://ffzy5.tv/api.php/provide/vod/from/ffm3u8/",
+   "kept": "非凡影视",
    "speed": 0.0,
    "kept_speed": 0.0
   },
@@ -67,8 +141,50 @@
    "kept_speed": 0.0
   },
   {
+   "name": "X色仓库",
+   "api": "https://hsckzy888.com/api.php/provide/vod",
+   "kept": "黄色仓库",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "红牛秒播 [329ms]",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
+   "kept": "红牛 资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "红牛资源 转码",
+   "api": "https://www.hongniuzy3.com/api.php/provide/vod/",
+   "kept": "红牛 资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "hongniu3",
+   "api": "https://hongniuzy3.com/api.php/provide/vod",
+   "kept": "红牛 资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
    "name": "豪华资源站【绿】",
    "api": "https://haohuazy.com/api.php/provide/vod",
+   "kept": "火狐采集",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "火狐秒播 [372ms]",
+   "api": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8/",
+   "kept": "火狐采集",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "豪华",
+   "api": "https://www.haohuazy.com/api.php/provide/vod",
    "kept": "火狐采集",
    "speed": 0.0,
    "kept_speed": 0.0
@@ -81,16 +197,16 @@
    "kept_speed": 0.0
   },
   {
-   "name": "金鹰点播【绿】",
-   "api": "https://jyzyapi.com/provide/vod/from/jinyingyun",
-   "kept": "金鹰资源【绿】",
+   "name": "越南(直连)",
+   "api": "https://vnzyz.com/api.php/provide/vod/?ac=list",
+   "kept": "越南资源站【绿】",
    "speed": 0.0,
    "kept_speed": 0.0
   },
   {
-   "name": "最大 采集",
-   "api": "https://zuida.xyz/api.php/provide/vod/",
-   "kept": "55-最大",
+   "name": "茅台资源站",
+   "api": "https://mtzy5.com/api.php/provide/vod",
+   "kept": "茅台资源",
    "speed": 0.0,
    "kept_speed": 0.0
   },
@@ -98,6 +214,76 @@
    "name": "老色逼资源站采集接口",
    "api": "https://apilsbzy1.com/api.php/provide/vod/at/xml/",
    "kept": "玉兔资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "U酷秒播 [171ms]",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/",
+   "kept": "樱花资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "新极品",
+   "api": "https://jipinvip1.com/api.php/provide/vod",
+   "kept": "新极品资源站 直连",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "66-360*",
+   "api": "https://360zy.tv/api.php/provide/vod",
+   "kept": "360 一伊影视",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "极速 一伊影视",
+   "api": "https://jisuzy.com/api.php/provide/vod",
+   "kept": "极速资源2",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "16-量子",
+   "api": "https://lzizy2.com/api.php/provide/vod",
+   "kept": "15-量子",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "19-量子",
+   "api": "https://lzizy.net/api.php/provide/vod",
+   "kept": "15-量子",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "20-量子",
+   "api": "https://lzizy3.com/api.php/provide/vod",
+   "kept": "15-量子",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "17-量子",
+   "api": "https://lzizy5.com/api.php/provide/vod",
+   "kept": "15-量子",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "14-量子",
+   "api": "https://lzizy4.com/api.php/provide/vod",
+   "kept": "15-量子",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "量子资源",
+   "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+   "kept": "15-量子",
    "speed": 0.0,
    "kept_speed": 0.0
   }

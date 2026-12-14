@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:29:26+08:00",
+ "updated": "2026-12-14T14:46:32+08:00",
  "active_total": 20,
  "new_total": 3,
  "rot_total": 2,
@@ -108,12 +108,6 @@
    "key": "src573"
   },
   {
-   "name": "360 采集",
-   "api": "https://360zy.com/api.php/seaxml/vod/",
-   "kind": "active",
-   "key": "s2b6a7be1"
-  },
-  {
    "name": "[158ms|https://clun.top/fun.json] 奥斯卡 | 采集",
    "api": "https://aosikazy.com/api.php/provide/vod/",
    "kind": "active",
@@ -126,16 +120,22 @@
    "key": "魔都资源"
   },
   {
-   "name": "43-HG",
-   "api": "https://hong.hgyx.vip/api.php/provide/vod",
-   "kind": "rot",
-   "key": "43HG"
+   "name": "[126ms|apple] 巨量资源网",
+   "api": "https://api.juliang.live/api/provide/vod/at/xml/",
+   "kind": "active",
+   "key": "src527"
   },
   {
-   "name": "hongniu3",
-   "api": "https://hongniuzy3.com/api.php/provide/vod",
+   "name": "蛋蛋魔法影视·直连",
+   "api": "https://ddmf.net/api.php/provide/vod/",
    "kind": "rot",
-   "key": "hongniu3"
+   "key": "ddmf"
+  },
+  {
+   "name": "分享爬虫",
+   "api": "https://dy.7772888.xyz/api.php/tvbox",
+   "kind": "rot",
+   "key": "分享爬虫"
   },
   {
    "name": "天涯资源",
@@ -150,10 +150,10 @@
    "key": "s2b6a7be1"
   },
   {
-   "name": "⚡ 红牛秒播 [329ms]",
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
+   "name": "U酷影视",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/json",
    "kind": "new",
-   "key": "tim_hnzy"
+   "key": "U酷影视"
   },
   {
    "name": "光速资源站采集接口地址",

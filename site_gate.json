@@ -1,20 +1,14 @@
 {
- "updated": "2026-12-14T23:09:19+08:00",
+ "updated": "2026-12-15T23:04:06+08:00",
  "counts": {
-  "ok": 104,
-  "unknown": 170,
-  "suspect": 3,
+  "ok": 106,
+  "unknown": 169,
+  "suspect": 2,
   "dead": 0
  },
  "sites": {
-  "csp_AiNewMuOuGuard": {
-   "name": "木偶 4K",
-   "verdict": "unknown",
-   "reason": "内置爬虫/无接口，内容不可判定",
-   "kind": 3
-  },
-  "csp_SoAiQuanPanGuard": {
-   "name": "全盘 综合",
+  "csp_PanAli": {
+   "name": "阿里 云盘",
    "verdict": "unknown",
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
@@ -25,20 +19,14 @@
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
   },
-  "csp_Yidong4K": {
-   "name": "移动 4K",
+  "csp_Jike": {
+   "name": "即刻 4K",
    "verdict": "unknown",
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
   },
-  "csp_ShuangXing": {
-   "name": "双星 4K",
-   "verdict": "unknown",
-   "reason": "内置爬虫/无接口，内容不可判定",
-   "kind": 3
-  },
-  "csp_PanUC": {
-   "name": "UC 网盘",
+  "csp_AiNewMuOuGuard": {
+   "name": "木偶 4K",
    "verdict": "unknown",
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
@@ -49,56 +37,8 @@
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
   },
-  "csp_WexAppV7Guard": {
-   "name": "师兄 秒播",
-   "verdict": "unknown",
-   "reason": "内置爬虫/无接口，内容不可判定",
-   "kind": 3
-  },
-  "csp_SoKaKaGuard": {
-   "name": "卡卡 综合",
-   "verdict": "unknown",
-   "reason": "内置爬虫/无接口，内容不可判定",
-   "kind": 3
-  },
-  "csp_AiPan1MeGuard": {
-   "name": "盘迷 4K",
-   "verdict": "unknown",
-   "reason": "内置爬虫/无接口，内容不可判定",
-   "kind": 3
-  },
-  "csp_MyPanGuard": {
-   "name": "我的 网盘",
-   "verdict": "unknown",
-   "reason": "内置爬虫/无接口，内容不可判定",
-   "kind": 3
-  },
-  "csp_WexAiDuBoKuGuard": {
-   "name": "独播 秒播",
-   "verdict": "unknown",
-   "reason": "内置爬虫/无接口，内容不可判定",
-   "kind": 3
-  },
-  "csp_WexFengYe4KGuard": {
-   "name": "小枫 秒播",
-   "verdict": "unknown",
-   "reason": "内置爬虫/无接口，内容不可判定",
-   "kind": 3
-  },
-  "csp_AiNewGuanYingGuard": {
-   "name": "‍观影 4K‍",
-   "verdict": "unknown",
-   "reason": "内置爬虫/无接口，内容不可判定",
-   "kind": 3
-  },
-  "csp_WexAiGuLuGuard": {
-   "name": "咕噜 秒播",
-   "verdict": "unknown",
-   "reason": "内置爬虫/无接口，内容不可判定",
-   "kind": 3
-  },
-  "csp_PanQuark": {
-   "name": "夸克 网盘",
+  "csp_Yidong4K": {
+   "name": "移动 4K",
    "verdict": "unknown",
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
@@ -109,8 +49,20 @@
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
   },
-  "csp_SeedHub": {
-   "name": "SeedHub磁力",
+  "csp_PanBaidu": {
+   "name": "百度 网盘",
+   "verdict": "unknown",
+   "reason": "内置爬虫/无接口，内容不可判定",
+   "kind": 3
+  },
+  "csp_PanUC": {
+   "name": "UC 网盘",
+   "verdict": "unknown",
+   "reason": "内置爬虫/无接口，内容不可判定",
+   "kind": 3
+  },
+  "csp_PanQuark": {
+   "name": "夸克 网盘",
    "verdict": "unknown",
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
@@ -121,38 +73,32 @@
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
   },
-  "csp_PanSearch": {
-   "name": "云盘搜索",
+  "csp_MyPanGuard": {
+   "name": "我的 网盘",
    "verdict": "unknown",
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
   },
-  "csp_AiNewZhiNan4KGuard": {
-   "name": "‍原盘 4K‍",
+  "csp_WexAiGuLuGuard": {
+   "name": "咕噜 秒播",
    "verdict": "unknown",
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
   },
-  "csp_Jike": {
-   "name": "即刻 4K",
+  "csp_ShuangXing": {
+   "name": "双星 4K",
    "verdict": "unknown",
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
   },
-  "csp_SoAiPanSooGuard": {
-   "name": "九七 综合",
+  "csp_WexAiDuBoKuGuard": {
+   "name": "独播 秒播",
    "verdict": "unknown",
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
   },
-  "csp_AiNewHuaJuanGuard": {
-   "name": "花卷 4K‍",
-   "verdict": "unknown",
-   "reason": "内置爬虫/无接口，内容不可判定",
-   "kind": 3
-  },
-  "csp_PanBaidu": {
-   "name": "百度 网盘",
+  "csp_SoKaKaGuard": {
+   "name": "卡卡 综合",
    "verdict": "unknown",
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
@@ -163,8 +109,32 @@
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
   },
-  "csp_PanAli": {
-   "name": "阿里 云盘",
+  "csp_AiNewZhiNan4KGuard": {
+   "name": "‍原盘 4K‍",
+   "verdict": "unknown",
+   "reason": "内置爬虫/无接口，内容不可判定",
+   "kind": 3
+  },
+  "csp_PanSearch": {
+   "name": "云盘搜索",
+   "verdict": "unknown",
+   "reason": "内置爬虫/无接口，内容不可判定",
+   "kind": 3
+  },
+  "csp_SeedHub": {
+   "name": "SeedHub磁力",
+   "verdict": "unknown",
+   "reason": "内置爬虫/无接口，内容不可判定",
+   "kind": 3
+  },
+  "csp_WexFengYe4KGuard": {
+   "name": "小枫 秒播",
+   "verdict": "unknown",
+   "reason": "内置爬虫/无接口，内容不可判定",
+   "kind": 3
+  },
+  "csp_WexAppV7Guard": {
+   "name": "师兄 秒播",
    "verdict": "unknown",
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
@@ -187,11 +157,35 @@
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
   },
-  "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list": {
-   "name": "索尼资源",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
+  "csp_AiPan1MeGuard": {
+   "name": "盘迷 4K",
+   "verdict": "unknown",
+   "reason": "内置爬虫/无接口，内容不可判定",
+   "kind": 3
+  },
+  "csp_SoAiPanSooGuard": {
+   "name": "九七 综合",
+   "verdict": "unknown",
+   "reason": "内置爬虫/无接口，内容不可判定",
+   "kind": 3
+  },
+  "csp_AiNewHuaJuanGuard": {
+   "name": "花卷 4K‍",
+   "verdict": "unknown",
+   "reason": "内置爬虫/无接口，内容不可判定",
+   "kind": 3
+  },
+  "csp_AiNewGuanYingGuard": {
+   "name": "‍观影 4K‍",
+   "verdict": "unknown",
+   "reason": "内置爬虫/无接口，内容不可判定",
+   "kind": 3
+  },
+  "csp_SoAiQuanPanGuard": {
+   "name": "全盘 综合",
+   "verdict": "unknown",
+   "reason": "内置爬虫/无接口，内容不可判定",
+   "kind": 3
   },
   "https://ckzy.me/api.php/provide/vod/at/xml/": {
    "name": "CK资源采集接口",
@@ -199,26 +193,20 @@
    "reason": "",
    "kind": 0
   },
-  "https://www.hongniuzy2.com/api.php/provide/vod/": {
-   "name": "红牛 资源",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
-  "https://360zyzz.com/api.php/provide/vod": {
-   "name": "360资源ZZ",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
   "https://jkunzyapi.com/api.php/provide/vod/": {
    "name": "鸡坤 采集",
    "verdict": "ok",
    "reason": "",
    "kind": 1
   },
-  "http://tyyszy.com/api.php/provide/vod": {
-   "name": "影视 天涯",
+  "https://www.hongniuzy2.com/api.php/provide/vod/": {
+   "name": "红牛 资源",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://tyyszy.com/api.php/provide/vod/": {
+   "name": "天涯资源",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -229,56 +217,20 @@
    "reason": "",
    "kind": 1
   },
+  "https://360zyzz.com/api.php/provide/vod": {
+   "name": "360资源ZZ",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list": {
+   "name": "索尼资源",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
   "https://slapibf.com/api.php/provide/vod/at/json": {
    "name": "深林",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
-  "https://www.mdzyapi.com/api.php/provide/vod/": {
-   "name": "魔都资源",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
-  "https://www.mdzyapi.com/api.php/provide/vod/at/json": {
-   "name": "魔都动漫资源",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
-  "https://360zyzz.com/api.php/provide/vod/at/xml/": {
-   "name": "360资源站采集接口",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 0
-  },
-  "https://hhzyapi.com/api.php/provide/vod/": {
-   "name": "火狐采集",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
-  "https://www.mdzyapi.com/api.php/provide/vod/at/xml/": {
-   "name": "魔都动漫资源采集网采集接口",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 0
-  },
-  "http://jyzyapi.com/provide/vod/from/jinyingm3u8": {
-   "name": "金鹰资源【绿】",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
-  "https://www.jkunzyapi.com/api.php/provide/vod/at/xml/": {
-   "name": "爱坤联盟资源网采集接口",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 0
-  },
-  "https://jyzyapi.com/provide/vod/from/jinyingyun": {
-   "name": "金鹰点播【绿】",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -289,20 +241,80 @@
    "reason": "",
    "kind": 0
   },
+  "https://www.mdzyapi.com/api.php/provide/vod/at/xml/": {
+   "name": "魔都动漫资源采集网采集接口",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 0
+  },
+  "http://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/": {
+   "name": "非凡资源",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://360zyzz.com/api.php/provide/vod/at/xml/": {
+   "name": "360资源站采集接口",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 0
+  },
+  "https://www.jkunzyapi.com/api.php/provide/vod/at/xml/": {
+   "name": "爱坤联盟资源网采集接口",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 0
+  },
+  "https://www.mdzyapi.com/api.php/provide/vod/?ac=list": {
+   "name": "魔都资源",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "http://jyzyapi.com/provide/vod/from/jinyingm3u8": {
+   "name": "金鹰资源【绿】",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
   "https://taopianapi.com/cjapi/mc/vod/json.html": {
    "name": "淘片 采集",
    "verdict": "ok",
    "reason": "",
    "kind": 1
   },
-  "https://api.vnzyz.com/api.php/provide/vod": {
-   "name": "越南资源站【绿】",
+  "https://www.mdzyapi.com/api.php/provide/vod/at/json": {
+   "name": "魔都动漫资源",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://jyzyapi.com/provide/vod/from/jinyingyun": {
+   "name": "金鹰点播【绿】",
    "verdict": "ok",
    "reason": "",
    "kind": 1
   },
   "http://kuaichezy.com/api.php/provide/vod/": {
    "name": "快车",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://hhzyapi.com/api.php/provide/vod/": {
+   "name": "火狐采集",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://xingba222.com/api.php/provide/vod/at/xml/": {
+   "name": "杏吧资源站采集接口",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 0
+  },
+  "https://api.vnzyz.com/api.php/provide/vod": {
+   "name": "越南资源站【绿】",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -325,14 +337,20 @@
    "reason": "",
    "kind": 0
   },
+  "https://zuidazy.me/api.php/provide/vod/": {
+   "name": "55-最大",
+   "verdict": "suspect",
+   "reason": "HTTP 520",
+   "kind": 1
+  },
   "https://zuida.xyz/api.php/provide/vod/": {
    "name": "最大 采集",
    "verdict": "suspect",
    "reason": "HTTP 520",
    "kind": 1
   },
-  "https://xingba222.com/api.php/provide/vod/at/xml/": {
-   "name": "杏吧资源站采集接口",
+  "https://cdn.dzzyapi.com/api.php/provide/vod/at/xml/": {
+   "name": "大众资源",
    "verdict": "ok",
    "reason": "",
    "kind": 0
@@ -349,24 +367,6 @@
    "reason": "",
    "kind": 0
   },
-  "https://cdn.dzzyapi.com/api.php/provide/vod/at/xml/": {
-   "name": "大众资源",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 0
-  },
-  "https://zuidazy.me/api.php/provide/vod/": {
-   "name": "55-最大",
-   "verdict": "suspect",
-   "reason": "HTTP 520",
-   "kind": 1
-  },
-  "https://huyazy.net/api.php/provide/vod": {
-   "name": "虎牙资源站【绿】",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
   "https://haohuazy.com/api.php/provide/vod": {
    "name": "豪华资源站【绿】",
    "verdict": "ok",
@@ -379,20 +379,32 @@
    "reason": "",
    "kind": 0
   },
-  "https://apiyutu.com/api.php/provide/vod/": {
-   "name": "玉兔资源",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
   "https://dadiapi.com/apple_m3u8.php": {
    "name": "大地av",
    "verdict": "ok",
    "reason": "",
    "kind": 0
   },
-  "https://apiyutu.com/api.php/provide/vod/at/json": {
-   "name": "玉兔",
+  "https://huyazy.net/api.php/provide/vod": {
+   "name": "虎牙资源站【绿】",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://apiyutu.com/api.php/provide/vod/": {
+   "name": "玉兔资源",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "http://fhapi9.com/api.php/provide/vod/at/json": {
+   "name": "番号资源(卡切)",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://apilsbzy1.com/api.php/provide/vod": {
+   "name": "老色X资源站",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -637,32 +649,8 @@
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
   },
-  "https://api.juliang.live/api/provide/vod/": {
-   "name": "影视 巨量",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
   "http://fhapi9.com/api.php/provide/vod/at/xml/": {
    "name": "9号资源",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 0
-  },
-  "http://fhapi9.com/api.php/provide/vod/at/json": {
-   "name": "番号资源(卡切)",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
-  "https://caiji.semaozy.net/inc/api.php/provide/vod/at/xml/": {
-   "name": "色猫资源网采集接口",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 0
-  },
-  "https://api.juliang.live/api/provide/vod/at/xml/": {
-   "name": "巨量资源网",
    "verdict": "ok",
    "reason": "",
    "kind": 0
@@ -673,17 +661,35 @@
    "reason": "",
    "kind": 0
   },
-  "https://api.ukuapi88.com/api.php/provide/vod/?ac=list": {
-   "name": "樱花资源",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
   "https://155api.com/api.php/provide/vod/at/xml/": {
    "name": "155资源站采集接口",
    "verdict": "ok",
    "reason": "",
    "kind": 0
+  },
+  "https://caiji.semaozy.net/inc/api.php/provide/vod/at/xml/": {
+   "name": "色猫资源网采集接口",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 0
+  },
+  "http://ffzy.tv/api.php/provide/vod/at/xml/": {
+   "name": "影视 非凡[直连]",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 0
+  },
+  "https://155api.com/api.php/provide/vod/": {
+   "name": "155资源",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://api.ukuapi88.com/api.php/provide/vod/?ac=list": {
+   "name": "樱花资源",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
   },
   "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/": {
    "name": "U酷秒播 [171ms]",
@@ -697,17 +703,23 @@
    "reason": "",
    "kind": 0
   },
-  "https://xkykmovie.com/api/maccms": {
-   "name": "影视 星光4K[直连]",
+  "https://apiyutu.com/api.php/provide/vod/at/json": {
+   "name": "玉兔",
    "verdict": "ok",
    "reason": "",
    "kind": 1
   },
-  "https://155api.com/api.php/provide/vod/": {
-   "name": "155资源",
+  "https://api.juliang.live/api/provide/vod/at/xml/": {
+   "name": "巨量资源网",
    "verdict": "ok",
    "reason": "",
-   "kind": 1
+   "kind": 0
+  },
+  "https://api.apibdzy.com/api.php/provide/vod/at/xml/": {
+   "name": "百度",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 0
   },
   "https://caiji.maotaizy.cc/api.php/provide/vod/at/josn/": {
    "name": "茅台资源",
@@ -715,23 +727,23 @@
    "reason": "",
    "kind": 1
   },
-  "https://aosikazy.com/api.php/provide/vod/": {
-   "name": "奥斯卡 采集",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
-  "https://caiji.diyizy.net/api.php/provide/vod/": {
-   "name": "第一 资源",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
-  "https://api.apibdzy.com/api.php/provide/vod/at/xml/": {
-   "name": "百度",
+  "https://subocj.com/api.php/provide/vod/at/xml/": {
+   "name": "速播 资源",
    "verdict": "ok",
    "reason": "",
    "kind": 0
+  },
+  "https://www.iqiyizyapi.com/api.php/provide/vod/?ac=list": {
+   "name": "iQIYI 采集",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://caiji.moduapi.cc/api.php/provide/vod/": {
+   "name": "影视 魔都",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
   },
   "csp_SoAiHaiYinGuard": {
    "name": "盘搜 综合",
@@ -751,26 +763,8 @@
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
   },
-  "csp_AiNewJuTouGuard": {
-   "name": "剧透 4K",
-   "verdict": "unknown",
-   "reason": "内置爬虫/无接口，内容不可判定",
-   "kind": 3
-  },
   "csp_Bttwoo": {
    "name": "Btt 秒播",
-   "verdict": "unknown",
-   "reason": "内置爬虫/无接口，内容不可判定",
-   "kind": 3
-  },
-  "csp_AiNewLaBiGuard": {
-   "name": "蜡笔 4K",
-   "verdict": "unknown",
-   "reason": "内置爬虫/无接口，内容不可判定",
-   "kind": 3
-  },
-  "csp_AiNewKuaiYingGuard": {
-   "name": "快影 4K",
    "verdict": "unknown",
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
@@ -783,12 +777,6 @@
   },
   "csp_MiSou": {
    "name": "米搜 网盘",
-   "verdict": "unknown",
-   "reason": "内置爬虫/无接口，内容不可判定",
-   "kind": 3
-  },
-  "csp_AiNewDuoDuoGuard": {
-   "name": "多多 4K",
    "verdict": "unknown",
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
@@ -1231,29 +1219,23 @@
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
   },
-  "https://tyyszyapi.com/api.php/provide/vod": {
-   "name": "天涯API",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
   "csp_SoAiAiPanSoGuard": {
    "name": "爱盘 综合",
    "verdict": "unknown",
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
   },
-  "https://subocj.com/api.php/provide/vod/at/xml/": {
-   "name": "速播 资源",
+  "https://caiji.diyizy.net/api.php/provide/vod/": {
+   "name": "第一 资源",
    "verdict": "ok",
    "reason": "",
-   "kind": 0
+   "kind": 1
   },
-  "http://ffzy.tv/api.php/provide/vod/at/xml/": {
-   "name": "影视 非凡[直连]",
-   "verdict": "suspect",
-   "reason": "HTTP 403",
-   "kind": 0
+  "https://tyyszyapi.com/api.php/provide/vod": {
+   "name": "天涯API",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
   },
   "https://tyyszyapi.com/api.php/provide/vod/at/xml/": {
    "name": "天涯影视资源网采集接口",
@@ -1261,20 +1243,20 @@
    "reason": "",
    "kind": 0
   },
-  "https://www.iqiyizyapi.com/api.php/provide/vod/?ac=list": {
-   "name": "iQIYI 采集",
+  "https://api.juliang.live/api/provide/vod/": {
+   "name": "影视 巨量",
    "verdict": "ok",
    "reason": "",
    "kind": 1
   },
-  "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list": {
-   "name": "天涯资源",
+  "https://aosikazy.com/api.php/provide/vod/at/xml/": {
+   "name": "奥斯卡资源API采集接口大全",
    "verdict": "ok",
    "reason": "",
-   "kind": 1
+   "kind": 0
   },
-  "https://caiji.moduapi.cc/api.php/provide/vod/": {
-   "name": "影视 魔都",
+  "https://aosikazy.com/api.php/provide/vod/": {
+   "name": "奥斯卡 采集",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -1285,14 +1267,14 @@
    "reason": "",
    "kind": 1
   },
-  "https://apidanaizi.com/api.php/provide/vod/": {
-   "name": "大奶子资源",
+  "https://360zy.com/api.php/provide/vod?": {
+   "name": "360 采集",
    "verdict": "ok",
    "reason": "",
    "kind": 1
   },
-  "https://360zy.com/api.php/provide/vod?": {
-   "name": "360 采集",
+  "https://maoyanzy.com/api.php/provide/vod/": {
+   "name": "猫眼资源站 转码",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -1303,14 +1285,8 @@
    "reason": "",
    "kind": 1
   },
-  "http://ffzy5.tv/api.php/provide/vod/from/ffm3u8/": {
-   "name": "非凡秒播 [1225ms]",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
-  "https://maoyanzy.com/api.php/provide/vod/": {
-   "name": "猫眼资源站 转码",
+  "https://apidanaizi.com/api.php/provide/vod/": {
+   "name": "大奶子资源",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -1333,8 +1309,8 @@
    "reason": "",
    "kind": 1
   },
-  "https://360zy5.com/api.php/provide/vod": {
-   "name": "360 一伊影视",
+  "https://json.xingba222.com/api.php/provide/vod/": {
+   "name": "杏吧资源站 直连",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -1345,8 +1321,20 @@
    "reason": "",
    "kind": 1
   },
-  "https://json.xingba222.com/api.php/provide/vod/": {
-   "name": "杏吧资源站 直连",
+  "https://xkykmovie.com/api/maccms": {
+   "name": "影视 星光4K[直连]",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://360zy5.com/api.php/provide/vod": {
+   "name": "360 一伊影视",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://ffzy4.tv/api.php/provide/vod": {
+   "name": "7-非凡",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -1357,8 +1345,20 @@
    "reason": "",
    "kind": 1
   },
+  "https://ffzy3.tv/api.php/provide/vod": {
+   "name": "6-非凡",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
   "http://api.11bat.com/api.php/provide/vod/": {
    "name": "辣椒资源 直连",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://xifanys.com/api.php/provide/vod": {
+   "name": "稀饭影视",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -1375,8 +1375,8 @@
    "reason": "",
    "kind": 1
   },
-  "https://www.hongniuzy3.com/api.php/provide/vod/": {
-   "name": "红牛资源 转码",
+  "https://jisuzy.com/api.php/provide/vod": {
+   "name": "极速 一伊影视",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -1387,14 +1387,8 @@
    "reason": "",
    "kind": 1
   },
-  "https://xifanys.com/api.php/provide/vod": {
-   "name": "稀饭影视",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
-  "https://jisuzy.com/api.php/provide/vod": {
-   "name": "极速 一伊影视",
+  "https://www.hongniuzy3.com/api.php/provide/vod/": {
+   "name": "红牛资源 转码",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -1405,20 +1399,8 @@
    "reason": "",
    "kind": 1
   },
-  "http://cmsyun2.qijiyun.vip/api.php/provide/vod/": {
-   "name": "影视综合站(cmsyun2) 直连",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
   "http://bfzy1.tv/api.php/provide/vod/": {
    "name": "暴风秒播 [498ms]",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
-  "https://lzizy3.com/api.php/provide/vod": {
-   "name": "20-量子",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -1429,14 +1411,38 @@
    "reason": "",
    "kind": 1
   },
-  "https://lzizy2.com/api.php/provide/vod": {
-   "name": "16-量子",
+  "https://lzizy3.com/api.php/provide/vod": {
+   "name": "20-量子",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "http://cmsyun2.qijiyun.vip/api.php/provide/vod/": {
+   "name": "影视综合站(cmsyun2) 直连",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://hong.hgyx.vip/api.php/provide/vod": {
+   "name": "43-HG",
    "verdict": "ok",
    "reason": "",
    "kind": 1
   },
   "https://lzizy.net/api.php/provide/vod": {
    "name": "19-量子",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://lzizy2.com/api.php/provide/vod": {
+   "name": "16-量子",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://www.haohuazy.com/api.php/provide/vod": {
+   "name": "豪华",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -1453,32 +1459,8 @@
    "reason": "",
    "kind": 1
   },
-  "https://hong.hgyx.vip/api.php/provide/vod": {
-   "name": "43-HG",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
-  "https://www.haohuazy.com/api.php/provide/vod": {
-   "name": "豪华",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
-  "https://aosikazy.com/api.php/provide/vod/at/xml/": {
-   "name": "奥斯卡资源API采集接口大全",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 0
-  },
-  "https://ffzy3.tv/api.php/provide/vod": {
-   "name": "6-非凡",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
-  "https://ffzy4.tv/api.php/provide/vod": {
-   "name": "7-非凡",
+  "http://ffzy5.tv/api.php/provide/vod/from/ffm3u8/": {
+   "name": "非凡秒播 [1225ms]",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -1531,8 +1513,8 @@
    "reason": "",
    "kind": 1
   },
-  "https://360zy.tv/api.php/provide/vod": {
-   "name": "66-360*",
+  "https://www.suboziyuan.net/api.php/provide/vod": {
+   "name": "速播 (suboziyuan.net 2)",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -1573,23 +1555,11 @@
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
   },
-  "csp_XYQHikerAL": {
-   "name": "测 玩我 哥哥",
-   "verdict": "unknown",
-   "reason": "内置爬虫/无接口，内容不可判定",
-   "kind": 3
-  },
   "csp_Push": {
    "name": "QQ频道：肥猫宝贝",
    "verdict": "unknown",
    "reason": "内置爬虫/无接口，内容不可判定",
    "kind": 3
-  },
-  "https://www.suboziyuan.net/api.php/provide/vod": {
-   "name": "速播 (suboziyuan.net 2)",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
   },
   "https://jisuzy1.com/api.php/provide/vod": {
    "name": "极速2",
@@ -1597,20 +1567,50 @@
    "reason": "",
    "kind": 1
   },
-  "csp_PanConfigGuard": {
-   "name": "配置 中心",
-   "verdict": "unknown",
-   "reason": "内置爬虫/无接口，内容不可判定",
-   "kind": 3
-  },
   "https://hsckzy.vip/api.php/provide/vod/": {
    "name": "黄色仓库",
    "verdict": "ok",
    "reason": "",
    "kind": 1
   },
+  "csp_XYQHiker": {
+   "name": "奈飞 秒播",
+   "verdict": "unknown",
+   "reason": "内置爬虫/无接口，内容不可判定",
+   "kind": 3
+  },
+  "csp_AppQi": {
+   "name": "肥猫 APP",
+   "verdict": "unknown",
+   "reason": "内置爬虫/无接口，内容不可判定",
+   "kind": 3
+  },
+  "csp_Kunyu77": {
+   "name": "七七 App",
+   "verdict": "unknown",
+   "reason": "内置爬虫/无接口，内容不可判定",
+   "kind": 3
+  },
+  "csp_Config": {
+   "name": "配置 中心",
+   "verdict": "unknown",
+   "reason": "内置爬虫/无接口，内容不可判定",
+   "kind": 3
+  },
+  "csp_Music": {
+   "name": "世纪 音乐",
+   "verdict": "unknown",
+   "reason": "内置爬虫/无接口，内容不可判定",
+   "kind": 3
+  },
   "https://dy.7772888.xyz/api.php/tvbox": {
    "name": "分享爬虫",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://360zy.tv/api.php/provide/vod": {
+   "name": "66-360*",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -1623,6 +1623,12 @@
   },
   "https://cj.lzcaiji.com/api.php/provide/vod": {
    "name": "量子资源",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://ddmf.net/api.php/provide/vod/": {
+   "name": "蛋蛋魔法影视 直连",
    "verdict": "ok",
    "reason": "",
    "kind": 1
@@ -1645,20 +1651,14 @@
    "reason": "",
    "kind": 1
   },
-  "https://mtzy5.com/api.php/provide/vod": {
-   "name": "茅台资源站",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
-  "https://ddmf.net/api.php/provide/vod/": {
-   "name": "蛋蛋魔法影视 直连",
-   "verdict": "ok",
-   "reason": "",
-   "kind": 1
-  },
   "https://qp.69mini.com/api.php/provide/vod": {
    "name": "分享迷你",
+   "verdict": "ok",
+   "reason": "",
+   "kind": 1
+  },
+  "https://mtzy5.com/api.php/provide/vod": {
+   "name": "茅台资源站",
    "verdict": "ok",
    "reason": "",
    "kind": 1

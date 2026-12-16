@@ -152,21 +152,72 @@ def main() -> int:
         if len(grp) > 1:
             groups.append(grp)
 
+    # ── 自愈补丁 2026-12-16：原来只在本组"≥2 条可见"时合并，
+    # 导致留下的那条哪天挂了（被别的闸门隐藏/接口失效），组里活着的镜像永远上不来，
+    # 整组变死。现在改成：可见的那条活着就按速度挑最快的可见；可见的全挂就从
+    # "上一轮被本脚本隐藏的成员"里把活着的、最快的顶回来（绝不碰其他闸门判死的站）。
+    prev_mine = set()
+    try:
+        for h in (json.loads(state_path.read_text(encoding="utf-8")).get("hidden") or []):
+            prev_mine.add(canon(h.get("api")))
+    except Exception:
+        pass
+
+    alive_set = set()
+    try:
+        for r in (json.loads(res_path.read_text(encoding="utf-8")).get("results") or []):
+            if str(r.get("ids") or "").strip():
+                alive_set.add(canon(r.get("api")))
+    except Exception:
+        pass
+    try:
+        for it in (json.loads(rank_path.read_text(encoding="utf-8")).get("rank") or []):
+            if (it.get("speed") or 0) > 0:
+                alive_set.add(canon(it.get("api")))
+    except Exception:
+        pass
+
+    def is_alive(s):
+        c = canon(s.get("api"))
+        return (c in alive_set) or speed_of(s) > 0
+
     kept, hidden, report = [], [], []
     for grp in groups:
-        vis = [(s, speed_of(s)) for _, s, _ in grp if s.get("hide") != 1]
-        if len(vis) < 2:
-            continue        # 只有一条可见，没什么可合并的（其余本来就不露出）
-        vis.sort(key=lambda x: -x[1])
-        keep = vis[0][0]
-        kept.append({"name": keep.get("name"), "api": keep.get("api")})
-        names = [v[0].get("name") for v in vis]
-        for s, sp in vis[1:]:
+        members = [(s, speed_of(s)) for _, s, _ in grp]
+        vis_all = [(s, sp) for s, sp in members if s.get("hide") != 1]
+        vis_alive = [(s, sp) for s, sp in vis_all if is_alive(s)]
+        if vis_alive:
+            vis_alive.sort(key=lambda x: -x[1])
+            keep = vis_alive[0][0]
+        else:
+            pool = [(s, sp) for s, sp in members
+                    if s.get("hide") == 1 and canon(s.get("api")) in prev_mine
+                    and is_alive(s)]
+            if not pool:
+                continue                      # 全组没一条实测活着，保持原状等明天
+            pool.sort(key=lambda x: -x[1])
+            keep = pool[0][0]
+            keep.pop("hide", None)
+            print(f"  [同库自愈] 组内可见入口全不通，顶回 {keep.get('name')}")
+
+        kn = keep.get("name")
+        kept.append({"name": kn, "api": keep.get("api")})
+        for s, sp in members:
+            if s is keep:
+                continue
+            c = canon(s.get("api"))
+            if s.get("hide") == 1:
+                # 之前被本脚本隐藏的：继续记账（下次它才是可被顶回的候选）
+                if c in prev_mine:
+                    hidden.append({"name": s.get("name"), "api": s.get("api"),
+                                   "kept": kn, "speed": sp,
+                                   "kept_speed": speed_of(keep)})
+                continue
             s["hide"] = 1
             hidden.append({"name": s.get("name"), "api": s.get("api"),
-                           "kept": keep.get("name"), "speed": sp,
-                           "kept_speed": vis[0][1]})
-        report.append({"kept": keep.get("name"), "members": names})
+                           "kept": kn, "speed": sp,
+                           "kept_speed": speed_of(keep)})
+        report.append({"kept": kn, "members": [m[0].get("name") for m in members]})
 
     # 清掉临时字段，配置里不留脏数据
     for s in sites:

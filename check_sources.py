@@ -945,6 +945,12 @@ def auto_mode(args):
         ch_deduped = ch_deduped[:min(args.limit, 50)]
         print(f"[限制] 本次仅测前 {args.limit} 个")
 
+    if os.environ.get("DROP_TYPE3", "0") == "1":
+        _b = len(deduped)
+        deduped = [s for s in deduped if s.get("type", 0) != 3]
+        if _b != len(deduped):
+            print(f"[DROP_TYPE3] 体检前先剔除 {_b - len(deduped)} 个爬虫站，只测纯接口站")
+
     print(f"[检测] 点播源并发测试（{args.workers} 线程）...")
     site_results = []
     with ThreadPoolExecutor(max_workers=args.workers) as ex:
@@ -1072,6 +1078,9 @@ def auto_mode(args):
     jar_results = []
     jar_cls = {}          # jar url -> 包里 com.github.catvod.spider.* 的类名集合
     t3_no_class = []      # 类不在任何可用包里的 type3 站（点了必然弹「爬虫加载失败」）
+    if jar_candidates and os.environ.get("DROP_TYPE3", "0") == "1":
+        print(f"[jar] 本次已整体剔除爬虫站，跳过 {len(jar_candidates)} 个爬虫包的下载与校验")
+        jar_candidates = set()
     if jar_candidates:
         print(f"[jar] 测试 {len(jar_candidates)} 个爬虫包 ...")
         jar_results = []
@@ -1431,7 +1440,7 @@ def auto_mode(args):
                 print(f"[type3闸门] 复核包 …{_u[-36:]} → HTTP {_st}，包不可用")
             else:
                 print(f"[type3闸门] 复核包 …{_u[-36:]} → 取不到（{_st}），保留不动")
-        _keep, _drop, _swap = [], [], []
+        _keep, _drop = [], []
         for _s in latest.get("sites", []):
             if _s.get("type") != 3:
                 _keep.append(_s)
@@ -1450,9 +1459,6 @@ def auto_mode(args):
                 _drop.append(f"{_s.get('name', '')}(csp_{_c}) {_why}（不借包顶替）")
             else:
                 _keep.append(_s)
-        if _swap:
-            latest["sites"] = _keep
-            print(f"[type3闸门] 换包救活 {len(_swap)} 个 type3 站: {', '.join(_swap[:6])}")
         if _drop:
             latest["sites"] = _keep
             print(f"[type3闸门] 剔除 {len(_drop)} 个 type3 站: {', '.join(_drop[:8])}")

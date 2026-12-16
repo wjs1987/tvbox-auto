@@ -1,39 +1,48 @@
 {
- "updated": "2026-12-16T06:07:39+08:00",
+ "updated": "2026-12-16T14:43:57+08:00",
  "groups": [
+  {
+   "kept": "天涯资源",
+   "members": [
+    "天涯资源",
+    "天涯影视资源网采集接口"
+   ]
+  },
+  {
+   "kept": "360资源ZZ",
+   "members": [
+    "360资源ZZ",
+    "360资源站采集接口"
+   ]
+  },
+  {
+   "kept": "红牛 资源",
+   "members": [
+    "红牛 资源",
+    "索尼资源"
+   ]
+  },
   {
    "kept": "魔都资源",
    "members": [
     "魔都资源",
+    "魔都动漫资源采集网采集接口",
     "魔都 动漫"
    ]
   },
   {
-   "kept": "火狐采集",
+   "kept": "奥斯卡 采集",
    "members": [
-    "火狐采集",
-    "豪华资源站【绿】"
+    "奥斯卡 采集",
+    "奥斯卡资源API采集接口大全"
    ]
   },
   {
-   "kept": "成人01",
+   "kept": "360 采集",
    "members": [
-    "成人01",
-    "大地av"
-   ]
-  },
-  {
-   "kept": "杏吧资源站采集接口",
-   "members": [
-    "杏吧资源站采集接口",
-    "杏吧资源站 直连"
-   ]
-  },
-  {
-   "kept": "X色仓库",
-   "members": [
-    "X色仓库",
-    "黄色仓库"
+    "360資源資源",
+    "360资源",
+    "360 采集"
    ]
   }
  ],
@@ -44,34 +53,6 @@
    "kept": "魔都资源",
    "speed": 361.9,
    "kept_speed": 462.8
-  },
-  {
-   "name": "豪华资源站【绿】",
-   "api": "https://haohuazy.com/api.php/provide/vod",
-   "kept": "火狐采集",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "大地av",
-   "api": "https://dadiapi.com/apple_m3u8.php",
-   "kept": "成人01",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "杏吧资源站 直连",
-   "api": "https://json.xingba222.com/api.php/provide/vod/",
-   "kept": "杏吧资源站采集接口",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "黄色仓库",
-   "api": "https://hsckzy.vip/api.php/provide/vod/",
-   "kept": "X色仓库",
-   "speed": 0.0,
-   "kept_speed": 0.0
   }
  ]
 }

@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-16T13:34:38+08:00",
+ "updated": "2026-12-16T22:26:41+08:00",
  "groups": [
-  {
-   "kept": "360zy",
-   "members": [
-    "360zy",
-    "360资源"
-   ]
-  },
   {
    "kept": "爱坤联盟资源网采集接口",
    "members": [
@@ -44,30 +37,9 @@
     "155资源站采集接口",
     "155资源"
    ]
-  },
-  {
-   "kept": "U酷影视",
-   "members": [
-    "U酷影视",
-    "樱花资源"
-   ]
-  },
-  {
-   "kept": "天涯API",
-   "members": [
-    "天涯API",
-    "天涯资源"
-   ]
   }
  ],
  "hidden": [
-  {
-   "name": "360资源",
-   "api": "https://360zy.com/api.php/provide/vod/",
-   "kept": "360zy",
-   "speed": 0.0,
-   "kept_speed": 321
-  },
   {
    "name": "鸡坤 采集",
    "api": "https://jkunzyapi.com/api.php/provide/vod/",
@@ -88,20 +60,6 @@
    "kept": "subozy",
    "speed": 315.2,
    "kept_speed": 358.2
-  },
-  {
-   "name": "樱花资源",
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
-   "kept": "U酷影视",
-   "speed": 0.0,
-   "kept_speed": 348.1
-  },
-  {
-   "name": "天涯资源",
-   "api": "https://tyyszy.com/api.php/provide/vod/?ac=list",
-   "kept": "天涯API",
-   "speed": 0.0,
-   "kept_speed": 280.5
   }
  ]
 }

@@ -1,58 +1,91 @@
 {
- "updated": "2026-12-16T14:43:57+08:00",
+ "updated": "2026-12-16T06:43:02+08:00",
  "groups": [
   {
    "kept": "天涯资源",
    "members": [
     "天涯资源",
-    "天涯影视资源网采集接口"
-   ]
-  },
-  {
-   "kept": "360资源ZZ",
-   "members": [
-    "360资源ZZ",
-    "360资源站采集接口"
-   ]
-  },
-  {
-   "kept": "红牛 资源",
-   "members": [
-    "红牛 资源",
-    "索尼资源"
+    "影视 天涯"
    ]
   },
   {
    "kept": "魔都资源",
    "members": [
     "魔都资源",
-    "魔都动漫资源采集网采集接口",
-    "魔都 动漫"
+    "影视 魔都"
    ]
   },
   {
    "kept": "奥斯卡 采集",
    "members": [
-    "奥斯卡 采集",
-    "奥斯卡资源API采集接口大全"
+    "火狐采集",
+    "豪华资源"
    ]
   },
   {
    "kept": "360 采集",
    "members": [
-    "360資源資源",
-    "360资源",
-    "360 采集"
+    "成人01",
+    "大地av"
+   ]
+  },
+  {
+   "kept": "红牛影视②",
+   "members": [
+    "红牛影视②",
+    "红牛资源 hnm3u8"
+   ]
+  },
+  {
+   "kept": "X色仓库",
+   "members": [
+    "X色仓库",
+    "黄色仓库"
    ]
   }
  ],
  "hidden": [
   {
-   "name": "魔都 动漫",
-   "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
+   "name": "影视 天涯",
+   "api": "http://tyyszy.com/api.php/provide/vod",
+   "kept": "天涯资源",
+   "speed": 195,
+   "kept_speed": 348.4
+  },
+  {
+   "name": "影视 魔都",
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
    "kept": "魔都资源",
    "speed": 361.9,
    "kept_speed": 462.8
+  },
+  {
+   "name": "豪华资源",
+   "api": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8/at/json",
+   "kept": "火狐采集",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "大地av",
+   "api": "https://dadiapi.com/apple_m3u8.php",
+   "kept": "成人01",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "红牛资源 hnm3u8",
+   "api": "https://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+   "kept": "红牛影视②",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "黄色仓库",
+   "api": "https://hsckzy.vip/api.php/provide/vod/",
+   "kept": "X色仓库",
+   "speed": 0.0,
+   "kept_speed": 0.0
   }
  ]
 }

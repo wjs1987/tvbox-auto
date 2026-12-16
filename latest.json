@@ -772,10 +772,10 @@
       "timeout": 15
     },
     {
-      "key": "src486",
+      "key": "src518",
       "name": "魔都资源",
       "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -1964,6 +1964,8 @@
       "timeout": 15,
       "categories": [
         "电影",
+        "连续剧",
+        "综艺片",
         "纪录片",
         "动作片",
         "爱情片",
@@ -1992,6 +1994,7 @@
         "海外动漫",
         "伦理片",
         "体育赛事",
+        "短剧大全",
         "篮球",
         "足球",
         "网球",
@@ -2808,8 +2811,7 @@
         "古装仙侠",
         "女频恋爱",
         "成长逆袭"
-      ],
-      "hide": 1
+      ]
     },
     {
       "id": "9",
@@ -2972,6 +2974,7 @@
         "喜剧片",
         "动作片",
         "爱情片",
+        "科幻片",
         "恐怖片",
         "剧情片",
         "战争片",
@@ -3211,7 +3214,6 @@
       "quickSearch": 1,
       "filterable": 0,
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "伦理片",
         "动作片",
@@ -3317,8 +3319,7 @@
         "伦理片",
         "短剧"
       ],
-      "timeout": 15,
-      "hide": 1
+      "timeout": 15
     },
     {
       "key": "hsckzy888com-c558",
@@ -3490,7 +3491,6 @@
       "quickSearch": 1,
       "filterable": 0,
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "电影",
         "动作片",
@@ -3627,7 +3627,6 @@
         "短剧",
         "动画片"
       ],
-      "hide": 1,
       "timeout": 15
     },
     {
@@ -4294,7 +4293,6 @@
       "quickSearch": 1,
       "filterable": 0,
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "电影片",
         "动作片",
@@ -4392,7 +4390,6 @@
       "quickSearch": 1,
       "filterable": 0,
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "电影片",
         "动作片",
@@ -4442,7 +4439,6 @@
       "quickSearch": 1,
       "filterable": 0,
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "伦理片",
         "动作片",
@@ -4568,6 +4564,7 @@
       "categories": [
         "电影",
         "连续剧",
+        "综艺片",
         "纪录片",
         "动作片",
         "爱情片",
@@ -4596,6 +4593,7 @@
         "海外动漫",
         "伦理片",
         "体育赛事",
+        "短剧大全",
         "篮球",
         "足球",
         "网球",
@@ -4941,7 +4939,8 @@
         "古装仙侠",
         "女频恋爱",
         "成长逆袭"
-      ]
+      ],
+      "hide": 1
     },
     {
       "key": "doudouzy",

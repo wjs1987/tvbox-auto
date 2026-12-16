@@ -163,6 +163,12 @@ jobs:
         # 点进去必然 0 条的空 tab）。配置自带的 categories 常错序，会点开空白
         run: python fix_categories.py latest.json categories.json || true
 
+      - name: Probe search coverage
+        # 搜索面复核：配置源里的 searchable 常是打包者随手写的，接口站其实支持 wd= 检索却被标成 0。
+        # 这里实测一次，能搜的直接打开——用户已把重点转到"搜得到多少"，这是最直接的扩面手段。
+        # 必须在 make_kids 之前，儿童版才能继承同一份 searchable。
+        run: python search_probe.py latest.json || true
+
       - name: Reconcile visibility (no unexplained hide)
         # hide 只能来自"有记录的依据"，否则会一轮轮继承成永久隐身：
         # 2026-12-16 实测 116 个接口站里 53 个不露出，其中 47 个在任何闸门里都查不到原因。

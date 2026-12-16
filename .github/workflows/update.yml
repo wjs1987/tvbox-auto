@@ -153,6 +153,13 @@ jobs:
         # 点进去必然 0 条的空 tab）。配置自带的 categories 常错序，会点开空白
         run: python fix_categories.py latest.json categories.json || true
 
+      - name: Reconcile visibility (no unexplained hide)
+        # hide 只能来自"有记录的依据"，否则会一轮轮继承成永久隐身：
+        # 2026-12-16 实测 116 个接口站里 53 个不露出，其中 47 个在任何闸门里都查不到原因。
+        # 这里对无依据的 hide 现场轻探活一次：通的放出来、不通的保留并补记进 speed_state，
+        # 从此可被速度闸门在转好时自动恢复。必须排在 make_kids 之前。
+        run: python visibility_reconcile.py latest.json speed_state.json dedupe_state.json site_gate.json
+
       - name: Apply device spider-failure list
         # 设备实测加载失败的 type3 站（spider_failed.json）压成 hide=1 + searchable=0，不删除。
         # 为什么必须做在构建侧：这类站失败不是抛异常，是 DexNative.getSpider 返回 null →

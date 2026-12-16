@@ -1,48 +1,78 @@
 {
- "updated": "2026-12-16T12:58:01+08:00",
+ "updated": "2026-12-16T13:04:50+08:00",
  "groups": [
   {
-   "kept": "天涯资源",
+   "kept": "360zy",
    "members": [
-    "天涯资源",
-    "天涯影视资源网采集接口"
+    "360zy",
+    "360資源資源"
    ]
   },
   {
-   "kept": "360资源ZZ",
+   "kept": "爱坤联盟资源网采集接口",
    "members": [
-    "360资源ZZ",
-    "360资源站采集接口"
+    "爱坤联盟资源网采集接口",
+    "鸡坤 采集"
    ]
   },
   {
-   "kept": "红牛 资源",
+   "kept": "魔都动漫资源",
    "members": [
-    "红牛 资源",
-    "索尼资源"
-   ]
-  },
-  {
-   "kept": "影视 魔都",
-   "members": [
+    "魔都动漫资源",
     "魔都资源",
     "魔都动漫资源采集网采集接口",
     "影视 魔都"
    ]
   },
   {
-   "kept": "奥斯卡 采集",
+   "kept": "杏吧资源站采集接口",
    "members": [
-    "奥斯卡 采集",
-    "奥斯卡资源API采集接口大全"
+    "杏吧资源站采集接口",
+    "杏吧资源站 直连"
+   ]
+  },
+  {
+   "kept": "subozy",
+   "members": [
+    "subozy",
+    "速播 (suboziyuan.net 2)",
+    "速播 资源"
+   ]
+  },
+  {
+   "kept": "巨量资源网",
+   "members": [
+    "巨量资源网",
+    "影视 巨量"
+   ]
+  },
+  {
+   "kept": "155资源站采集接口",
+   "members": [
+    "155资源站采集接口",
+    "155资源"
+   ]
+  },
+  {
+   "kept": "U酷影视",
+   "members": [
+    "U酷影视",
+    "樱花资源"
+   ]
+  },
+  {
+   "kept": "天涯API",
+   "members": [
+    "天涯API",
+    "天涯资源"
    ]
   },
   {
    "kept": "360 采集",
    "members": [
-    "360资源",
-    "360資源資源",
-    "360 采集"
+    "360 采集",
+    "360 一伊影视",
+    "66-360*"
    ]
   },
   {
@@ -62,25 +92,74 @@
  ],
  "hidden": [
   {
-   "name": "360资源",
-   "api": "https://360zy.com/api.php/provide/vod/",
-   "kept": "360 采集",
+   "name": "360資源資源",
+   "api": "https://360zy.com/api.php/provide/vod/at/json",
+   "kept": "360zy",
    "speed": 0.0,
-   "kept_speed": 589.1
+   "kept_speed": 321
+  },
+  {
+   "name": "鸡坤 采集",
+   "api": "https://jkunzyapi.com/api.php/provide/vod/",
+   "kept": "爱坤联盟资源网采集接口",
+   "speed": 0.0,
+   "kept_speed": 174.1
+  },
+  {
+   "name": "影视 魔都",
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+   "kept": "魔都动漫资源",
+   "speed": 541.5,
+   "kept_speed": 543.5
   },
   {
    "name": "杏吧资源站 直连",
    "api": "https://json.xingba222.com/api.php/provide/vod/",
    "kept": "杏吧资源站采集接口",
    "speed": 0.0,
-   "kept_speed": 0.0
+   "kept_speed": 397
+  },
+  {
+   "name": "速播 (suboziyuan.net 2)",
+   "api": "https://www.suboziyuan.net/api.php/provide/vod",
+   "kept": "subozy",
+   "speed": 315.2,
+   "kept_speed": 358.2
   },
   {
    "name": "速播 资源",
    "api": "https://subocj.com/api.php/provide/vod/at/xml/",
-   "kept": "速播 (suboziyuan.net 2)",
+   "kept": "subozy",
    "speed": 0.0,
-   "kept_speed": 0.0
+   "kept_speed": 358.2
+  },
+  {
+   "name": "樱花资源",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
+   "kept": "U酷影视",
+   "speed": 0.0,
+   "kept_speed": 348.1
+  },
+  {
+   "name": "天涯资源",
+   "api": "https://tyyszy.com/api.php/provide/vod/?ac=list",
+   "kept": "天涯API",
+   "speed": 0.0,
+   "kept_speed": 280.5
+  },
+  {
+   "name": "360 一伊影视",
+   "api": "https://360zy5.com/api.php/provide/vod",
+   "kept": "360 采集",
+   "speed": 0.0,
+   "kept_speed": 589.1
+  },
+  {
+   "name": "66-360*",
+   "api": "https://360zy.tv/api.php/provide/vod",
+   "kept": "360 采集",
+   "speed": 0.0,
+   "kept_speed": 589.1
   }
  ]
 }

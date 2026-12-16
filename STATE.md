@@ -321,3 +321,25 @@ private void fallbackAfterError() {
 
 **实测可行性**（关键）：GitHub Actions runner 出口**能访问**这批国内 IPTV 地址，
 一次跑 372 个地址存活 120（云主机 110），耗时约 1 分 40 秒 —— 所以不需要依赖云主机定时任务。
+
+## 2026-12-16 「搜索时反复加载配置」= App 被坏站炸掉重启（spider_failed 闸门）
+
+**现象**：手机/电视用线上配置（`gh-proxy.com/.../latest.json`）搜索时，跳到别的站后画面一闪回到启动，配置重新加载一遍。
+
+**真相**：不是配置在重新拉，是 App **进程被杀**后系统拉起。
+- dropbox 里 11 次 `data_app_native_crash`，abort 信息完全一致：`JNI DETECTED ERROR IN APPLICATION: obj == null in call to CallObjectMethod from DexNative.getSpider`。
+- 堆栈：`com.fongmi.android.tv.bean.Site.spider` → `MyDriveGuard.<init>` → `BaseSpiderGuard.<init>` → `Init.getSpider` → `DexNative.getSpider` 返回 null → JNI abort（SIGABRT）。
+- 时间点与用户搜索完全重合：12-14 07:46/07:47/07:48/07:48/07:49、09:08/09:11，12-15 23:09，12-16 13:24/13:28/13:36。
+- 搜索时 App 会**并行实例化所有 jar 站**，撞到一个坏站就整机崩；所以表现为"搜一下就重新加载配置"。
+
+**元凶**：`csp_MyDriveGuard`「我的云盘 我配置」，jar=`https://szyyds.cn/tv/x.jpg`，ext=`{"Cloud-drive": "tvfan/Cloud-drive.txt"}`（别人的网盘配置模板，不是这个包里的爬虫类）。
+
+**为什么静态查不出来**：`csp_*Guard` 的真实实现在 jar 的 `assets/*.guard` 里加密（该包 858KB 的 `ftyshinidie.guard` 无明文类名），PC 侧 dex 只看得到 Guard 外壳，`dex_spider_classes` 的"包里有没有这个类"必然放行。**只能设备实测。**
+
+**机制（新增）**：
+- `spider_failed.json`：设备实测加载失败的 type3 站名单，**按 api 类名匹配**（key 每轮爬取会变），附崩溃证据。
+- `apply_spider_failed.py`：命中即 `hide=1` + `searchable=0`，**不删除**（项目规则②）；修好后从 items 删掉该条，下一轮自动恢复。
+- 流水线位置：`Normalize config` 之后、`Build kids.json` 之前 → 儿童版同源继承隐藏态。
+- `validate_config.py` 新增硬拦：名单里的 api 若以可搜索状态出现，整轮构建失败、不提交——防止顺序错乱把坏站又发到电视/魔屏。
+
+**教训**：type3 闸门只能判"类名对不对、包下不下得来"，判不了"包里的加密实现能不能真的构造出来"。这类失败在 OK影视 里是进程级崩溃，不是异常，所以必须当作**发布阻断项**处理，而不是"点开才发现加载失败"。

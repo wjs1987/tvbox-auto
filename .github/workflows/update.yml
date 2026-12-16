@@ -148,6 +148,15 @@ jobs:
         # 点进去必然 0 条的空 tab）。配置自带的 categories 常错序，会点开空白
         run: python fix_categories.py latest.json categories.json || true
 
+      - name: Apply device spider-failure list
+        # 设备实测加载失败的 type3 站（spider_failed.json）压成 hide=1 + searchable=0，不删除。
+        # 为什么必须做在构建侧：这类站失败不是抛异常，是 DexNative.getSpider 返回 null →
+        # JNI abort → 进程被杀 → App 重启后重新加载配置；用户看到的就是"搜一下就反复加载配置"。
+        # 搜索时 App 会并行实例化所有 jar 站，一个坏站就能炸掉整机，所以名单必须随配置一起
+        # 发出去——电视、魔屏、手机拉的是同一份，谁都躲不掉。
+        # 必须排在 make_kids 之前，儿童版才能同源继承隐藏态。
+        run: python apply_spider_failed.py latest.json spider_failed.json
+
       - name: Build kids.json
         # 儿童版：成人分类多的整站删；只有个别成人分类的保留站点、写 categories 白名单
         run: python make_kids.py latest.json kids.json categories.json site_gate.json

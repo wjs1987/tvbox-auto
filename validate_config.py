@@ -77,9 +77,42 @@ ADULT_WORDS = ["伦理", "理论片", "里番", "无码", "有码", "番号", "�
                "av明星", "裸", "淫", "骚", "调教", "重口", "援交"]
 
 
+def check_spider_failed(errs: list, warns: list) -> None:
+    """设备实测加载失败的 type3 站必须处于隐藏态。
+
+    这类站的失败不是报错而是 JNI abort（进程被杀→重启→重新加载配置），
+    所以只要它在配置里还能被搜索/点开，电视、魔屏、手机上都会崩。
+    这里作为发布前卫兵：名单里的 api 若以可搜索状态出现，直接拦停本轮提交。
+    """
+    p = Path("spider_failed.json")
+    if not p.exists():
+        return
+    try:
+        items = json.loads(p.read_text(encoding="utf-8")).get("items") or []
+    except Exception as e:
+        warns.append(f"spider_failed.json 解析失败: {e}")
+        return
+    bad = {str(i.get("api") or "").strip() for i in items if i.get("api")}
+    if not bad:
+        return
+    for path in ("latest.json", "kids.json"):
+        try:
+            d = json.loads(Path(path).read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        for s in d.get("sites", []):
+            if str(s.get("api") or "").strip() not in bad:
+                continue
+            if s.get("hide") == 1 and s.get("searchable") == 0:
+                continue
+            errs.append(f"{path} {s.get('name')}({s.get('api')}) 在设备实测失败名单里，"
+                        f"却仍可搜索/打开（hide={s.get('hide')} searchable={s.get('searchable')}）")
+
+
 def main() -> int:
     warns = []
     errs = check("latest.json", 20, warns) + check("kids.json", 3, warns)
+    check_spider_failed(errs, warns)
     try:
         kid = json.loads(Path("kids.json").read_text(encoding="utf-8"))
         for s in kid.get("sites", []):
@@ -97,7 +130,10 @@ def main() -> int:
         # 只有"文件根本不能用"才算致命：不存在 / JSON 解析失败 / 顶层结构错 / sites 不是数组。
         # 其余（缺 key、api 形态、站点数偏少、kids 分类）只提醒不拦截——
         # 历史上因为一个重名/一个截断 api 就整轮不提交，连续多天配置没更新。
-        fatal_marks = ("不存在", "JSON 解析失败", "顶层不是对象", "sites 不是数组")
+        # 历史教训之外再加一条硬拦：设备实测会让 App 崩的站，绝不能以可搜索状态发出去
+        # （电视/魔屏拉的是同一份配置，漏一个就整机重启）。
+        fatal_marks = ("不存在", "JSON 解析失败", "顶层不是对象", "sites 不是数组",
+                       "设备实测失败名单")
         hard = [e for e in errs if any(m in e for m in fatal_marks)]
         soft = [e for e in errs if e not in hard]
         if soft:

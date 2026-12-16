@@ -1,0 +1,17 @@
+{
+  "_说明": "设备实测爬虫加载失败的 type3 站名单。来源：OK影视 原生崩溃（JNI abort）、9978 爬虫测试、手机 TV-search 日志。构建时命中即 hide=1 + searchable=0（保留记录、不删除，修好后从 items 里删掉即可恢复）。按 api 类名匹配，因为 key 每轮爬取会变。",
+  "_为什么必须设备侧实测": "csp_*Guard 类爬虫包的真正实现是加密在 assets/*.guard 里的（如 ftyshinidie.guard 858KB 无明文类名），PC 侧只能看到 dex 里的 Guard 外壳，没法静态判断包里到底有没有那个内部爬虫。所以只能以设备实测为准。",
+  "_崩溃特征": "失败时不是抛异常，而是 DexNative.getSpider 返回 null → JNI abort（SIGABRT）→ 整个进程被杀 → 系统重启 App → 重新加载配置。搜索时 App 会并行实例化所有 jar 站，撞到一个就整机崩，所以表现为搜索过程中反复‘重新加载配置’。",
+  "updated": "2026-12-16",
+  "items": [
+    {
+      "api": "csp_MyDriveGuard",
+      "name": "我的云盘 我配置",
+      "jar": "https://szyyds.cn/tv/x.jpg",
+      "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\"}",
+      "reason": "ext 是别人的网盘配置模板（Cloud-drive 不是本包里的爬虫类），构造时 Init.getSpider 拿到 null，触发 JNI abort，App 崩溃重启",
+      "evidence": "Redmi 24069RA21C / OK影视 5.9.1：2026-12-14 07:46/07:47/07:48/07:48/07:49、09:08/09:11，12-15 23:09，12-16 13:24/13:28/13:36 共 11 次 data_app_native_crash，abort 信息完全一致；堆栈 MyDriveGuard.<init> → BaseSpiderGuard.<init> → Init.getSpider → DexNative.getSpider",
+      "since": "2026-12-16"
+    }
+  ]
+}

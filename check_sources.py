@@ -1466,6 +1466,16 @@ def auto_mode(args):
     except Exception as e:
         print(f"[type3闸门] 复核失败（保留原样）: {e}")
 
+    # ===== 可选：整体剔除 type3 爬虫站（2026-12-16 起默认开启，用户要求先只用纯接口站）=====
+    # 爬虫包的实现是加密的加固 .so，构造失败时会直接把整个 App 进程干掉（JNI abort / SIGSEGV），
+    # 用户实测"没加爬虫之前很稳"。这里做成开关，随时可以 DROP_TYPE3=0 放回来。
+    if os.environ.get("DROP_TYPE3", "0") == "1":
+        _before = len(latest.get("sites", []))
+        latest["sites"] = [x for x in latest.get("sites", []) if x.get("type") != 3]
+        _n = _before - len(latest["sites"])
+        if _n:
+            print(f"[DROP_TYPE3] 已整体剔除 {_n} 个爬虫站(type3)，剩 {len(latest['sites'])} 个纯接口站")
+
     Path(args.out).write_text(json.dumps(latest, ensure_ascii=False, indent=2), encoding="utf-8")
     write_report(args.report, alive_sites, dead_sites, alive_ch, dead_ch, failed, crawl_stats, selected_sites)
 

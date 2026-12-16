@@ -94,10 +94,15 @@ jobs:
 
       - name: Crawl + Test + Build latest.json (full list)
         # 2026-12-13：不再按 --top 截断采集站，体检通过的 type 0/1 全量入名单（type 3 引擎源另有限额）。
+        env:
+          # 2026-12-16：用户要求先只用纯接口站。爬虫包（type3）是加密加固 .so，
+          # 构造失败会把整个 App 进程干掉，实测"没加爬虫之前很稳"。
+          # 想放回来：把这个值改成 0（或删掉这行，脚本默认也是 0 = 不剔除）。
+          DROP_TYPE3: '1'
         run: |
           POOL=sources_pool.json
           [ -f sources_pool_full.json ] && POOL=sources_pool_full.json
-          echo "使用候选池: $POOL"
+          echo "使用候选池: $POOL（DROP_TYPE3=$DROP_TYPE3）"
           python check_sources.py --auto --pool "$POOL" --workers 30 --timeout 8 --top 0
 
       - name: Sync registry + build test queue

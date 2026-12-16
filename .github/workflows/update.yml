@@ -99,6 +99,12 @@ jobs:
           # 构造失败会把整个 App 进程干掉，实测"没加爬虫之前很稳"。
           # 想放回来：把这个值改成 0（或删掉这行，脚本默认也是 0 = 不剔除）。
           DROP_TYPE3: '1'
+          # 只把「网盘类」放回来（用户点名：其它爬虫继续挡着，网盘先试）。
+          # 口径是按 csp_ 类名关键词放行，不是按站名白名单：
+          #   pan=PanBaidu/PanAli/PanQuark/PanUC/PanSearch/PanMarket/AiPanSo…
+          #   mypan/quanpan/qupan/misou/alist/emby/mydrive/ai115/haiyin/pianku 各自对应一个网盘实现
+          # 想全放回来：把 DROP_TYPE3 改成 '0'；想再收紧：删掉对应关键词即可。
+          KEEP_TYPE3_KEYWORDS: 'pan,mypan,quanpan,qupan,misou,alist,emby,mydrive,ai115,haiyin,pianku'
         run: |
           POOL=sources_pool.json
           [ -f sources_pool_full.json ] && POOL=sources_pool_full.json

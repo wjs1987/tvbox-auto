@@ -70,6 +70,28 @@ def fetch(url: str, timeout: float = 8, ua: str = UA_OKHTTP, max_bytes: int = 3_
         return None
 
 
+# ===== 爬虫站（type3）准入：2026-12-16 =====
+# DROP_TYPE3=1 时整体不收爬虫站；KEEP_TYPE3_KEYWORDS 里的关键词（逗号分隔，匹配 csp_ 后面的类名）
+# 是"例外放行"的类别——例如只放回网盘类：KEEP_TYPE3_KEYWORDS=pan,mypan,quanpan,qupan,misou,alist,emby
+# 口径是"按类别/类名"，不是按站名拉白名单，符合"规则化准入"。
+def _type3_keywords():
+    return [k.strip().lower() for k in (os.environ.get("KEEP_TYPE3_KEYWORDS") or "").split(",") if k.strip()]
+
+
+def keep_type3(site) -> bool:
+    """这 个 type3 站本轮要不要收：不整体剔除 → 全收；整体剔除 → 只有命中关键词的类别放行。"""
+    if int(site.get("type") or 0) != 3:
+        return True
+    if os.environ.get("DROP_TYPE3", "0") != "1":
+        return True
+    kws = _type3_keywords()
+    if not kws:
+        return False
+    api = str(site.get("api") or "")
+    cls = api[4:].lower() if api.startswith("csp_") else api.lower()
+    return any(k in cls for k in kws)
+
+
 def fetch_bytes(url: str, timeout: float = 8, headers: dict = None,
                 max_bytes: int = 3_000_000):
     """抓原始字节（jar/zip 校验用）。返回 (bytes|None, 耗时ms)，避免 decode 后字节数失真。"""
@@ -947,9 +969,10 @@ def auto_mode(args):
 
     if os.environ.get("DROP_TYPE3", "0") == "1":
         _b = len(deduped)
-        deduped = [s for s in deduped if s.get("type", 0) != 3]
+        deduped = [x for x in deduped if keep_type3(x)]
         if _b != len(deduped):
-            print(f"[DROP_TYPE3] 体检前先剔除 {_b - len(deduped)} 个爬虫站，只测纯接口站")
+            print(f"[准入] 剔除 {_b - len(deduped)} 个不在放行类别里的爬虫站"
+                  f"（放行关键词: {','.join(_type3_keywords()) or '无'}）")
 
     print(f"[检测] 点播源并发测试（{args.workers} 线程）...")
     site_results = []
@@ -1078,7 +1101,7 @@ def auto_mode(args):
     jar_results = []
     jar_cls = {}          # jar url -> 包里 com.github.catvod.spider.* 的类名集合
     t3_no_class = []      # 类不在任何可用包里的 type3 站（点了必然弹「爬虫加载失败」）
-    if jar_candidates and os.environ.get("DROP_TYPE3", "0") == "1":
+    if jar_candidates and os.environ.get("DROP_TYPE3", "0") == "1" and not _type3_keywords():
         print(f"[jar] 本次已整体剔除爬虫站，跳过 {len(jar_candidates)} 个爬虫包的下载与校验")
         jar_candidates = set()
     if jar_candidates:
@@ -1477,10 +1500,10 @@ def auto_mode(args):
     # 用户实测"没加爬虫之前很稳"。这里做成开关，随时可以 DROP_TYPE3=0 放回来。
     if os.environ.get("DROP_TYPE3", "0") == "1":
         _before = len(latest.get("sites", []))
-        latest["sites"] = [x for x in latest.get("sites", []) if x.get("type") != 3]
+        latest["sites"] = [x for x in latest.get("sites", []) if keep_type3(x)]
         _n = _before - len(latest["sites"])
         if _n:
-            print(f"[DROP_TYPE3] 已整体剔除 {_n} 个爬虫站(type3)，剩 {len(latest['sites'])} 个纯接口站")
+            print(f"[准入] 写盘前再剔除 {_n} 个爬虫站，剩 {len(latest['sites'])} 个站")
 
     Path(args.out).write_text(json.dumps(latest, ensure_ascii=False, indent=2), encoding="utf-8")
     write_report(args.report, alive_sites, dead_sites, alive_ch, dead_ch, failed, crawl_stats, selected_sites)

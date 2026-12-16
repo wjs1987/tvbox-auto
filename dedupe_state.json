@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-16T10:37:16+08:00",
+ "updated": "2026-12-16T12:58:01+08:00",
  "groups": [
   {
    "kept": "天涯资源",
    "members": [
     "天涯资源",
     "天涯影视资源网采集接口"
+   ]
+  },
+  {
+   "kept": "360资源ZZ",
+   "members": [
+    "360资源ZZ",
+    "360资源站采集接口"
    ]
   },
   {
@@ -16,7 +23,7 @@
    ]
   },
   {
-   "kept": "魔都资源",
+   "kept": "影视 魔都",
    "members": [
     "魔都资源",
     "魔都动漫资源采集网采集接口",
@@ -31,20 +38,49 @@
    ]
   },
   {
-   "kept": "360資源資源",
+   "kept": "360 采集",
    "members": [
+    "360资源",
     "360資源資源",
     "360 采集"
+   ]
+  },
+  {
+   "kept": "杏吧资源站采集接口",
+   "members": [
+    "杏吧资源站采集接口",
+    "杏吧资源站 直连"
+   ]
+  },
+  {
+   "kept": "速播 (suboziyuan.net 2)",
+   "members": [
+    "速播 资源",
+    "速播 (suboziyuan.net 2)"
    ]
   }
  ],
  "hidden": [
   {
-   "name": "影视 魔都",
-   "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-   "kept": "魔都资源",
-   "speed": 361.9,
-   "kept_speed": 462.8
+   "name": "360资源",
+   "api": "https://360zy.com/api.php/provide/vod/",
+   "kept": "360 采集",
+   "speed": 0.0,
+   "kept_speed": 589.1
+  },
+  {
+   "name": "杏吧资源站 直连",
+   "api": "https://json.xingba222.com/api.php/provide/vod/",
+   "kept": "杏吧资源站采集接口",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "速播 资源",
+   "api": "https://subocj.com/api.php/provide/vod/at/xml/",
+   "kept": "速播 (suboziyuan.net 2)",
+   "speed": 0.0,
+   "kept_speed": 0.0
   }
  ]
 }

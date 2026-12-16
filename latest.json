@@ -1,15 +1,22 @@
 {
-  "spider": "http://oss4liview.moji.com/thd_file/2026/12/14/c1f772f2051e812636c91653d30093c2.jpg",
+  "spider": "http://oss4liview.moji.com/thd_file/2026/12/15/77c2cd9ffb1e53d47244018db2fdafca.jpg",
   "sites": [
     {
-      "key": "src586",
-      "name": "天涯资源",
+      "key": "src230",
+      "name": "影视 天涯",
       "type": 1,
-      "api": "https://tyyszy.com/api.php/provide/vod/?ac=list",
+      "api": "http://tyyszy.com/api.php/provide/vod",
+      "style": {
+        "type": "rect",
+        "ratio": 1.33
+      },
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "changeable": 1,
+      "playerType": 2,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "动作片",
         "喜剧片",
@@ -1964,7 +1971,6 @@
       "categories": [
         "电影",
         "连续剧",
-        "综艺片",
         "纪录片",
         "动作片",
         "爱情片",
@@ -1993,7 +1999,6 @@
         "海外动漫",
         "伦理片",
         "体育赛事",
-        "短剧大全",
         "篮球",
         "足球",
         "网球",
@@ -4216,23 +4221,6 @@
       ]
     },
     {
-      "key": "43HG",
-      "name": "43-HG",
-      "type": 1,
-      "api": "https://hong.hgyx.vip/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "timeout": 15,
-      "categories": [
-        "影视片",
-        "影视剧",
-        "综艺",
-        "动漫",
-        "短剧"
-      ]
-    },
-    {
       "key": "suboziyuannet-3b5c",
       "name": "速播 (suboziyuan.net 2)",
       "type": 1,
@@ -4571,7 +4559,6 @@
       "categories": [
         "电影",
         "连续剧",
-        "综艺片",
         "纪录片",
         "动作片",
         "爱情片",
@@ -4600,7 +4587,6 @@
         "海外动漫",
         "伦理片",
         "体育赛事",
-        "短剧大全",
         "篮球",
         "足球",
         "网球",
@@ -5130,20 +5116,6 @@
       "timeout": 15
     },
     {
-      "key": "src133",
-      "name": "配置 中心",
-      "type": 3,
-      "api": "csp_PanConfigGuard",
-      "searchable": 0,
-      "changeable": 0,
-      "indexs": 0,
-      "style": {
-        "type": "list"
-      },
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/15/77c2cd9ffb1e53d47244018db2fdafca.jpg",
-      "timeout": 15
-    },
-    {
       "key": "src47",
       "name": "闪电 优汐",
       "type": 3,
@@ -5152,19 +5124,6 @@
       "timeout": 30,
       "ext": "{\"site_urls\": [\"http://sd.sduc.live/\", \"http://go.sduc.store/\"], \"threadinfo\": {\"chunksize\": 512, \"threads\": 16}, \"url_key\": \"FeiMaoUC\"}",
       "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png"
-    },
-    {
-      "key": "src130",
-      "name": "装歌APP",
-      "type": 3,
-      "api": "csp_PanWebShare",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": "{\"site\": [\"https://ogkk.nxog.eu.org\"]}",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
-      "timeout": 15
     },
     {
       "key": "src206",
@@ -5188,6 +5147,51 @@
         "type": "list"
       },
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/15/77c2cd9ffb1e53d47244018db2fdafca.jpg"
+    },
+    {
+      "key": "src535",
+      "name": "天涯资源",
+      "type": 1,
+      "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15,
+      "categories": [
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "欧美剧",
+        "韩国剧",
+        "日本剧",
+        "港台剧",
+        "台湾剧",
+        "泰国剧",
+        "纪录片",
+        "海外剧",
+        "大陆综艺",
+        "日韩综艺",
+        "港台综艺",
+        "欧美综艺",
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "动画片",
+        "港台动漫",
+        "伦理",
+        "女频恋爱",
+        "反转爽剧",
+        "古装仙侠",
+        "年代穿越",
+        "脑洞悬疑",
+        "现代都市",
+        "ai短剧"
+      ]
     }
   ],
   "lives": [

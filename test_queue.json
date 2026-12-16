@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:55:41+08:00",
+ "updated": "2026-12-16T08:50:03+08:00",
  "active_total": 20,
  "new_total": 3,
  "rot_total": 2,
@@ -108,12 +108,6 @@
    "key": "src582"
   },
   {
-   "name": "360 采集",
-   "api": "https://360zy.com/api.php/seaxml/vod/",
-   "kind": "active",
-   "key": "s2b6a7be1"
-  },
-  {
    "name": "[108ms|https://clun.top/fun.json] 奥斯卡 | 采集",
    "api": "https://aosikazy.com/api.php/provide/vod/",
    "kind": "active",
@@ -126,16 +120,22 @@
    "key": "src524"
   },
   {
-   "name": "14-量子",
-   "api": "https://lzizy4.com/api.php/provide/vod/",
-   "kind": "rot",
-   "key": "14量子"
+   "name": "[62ms|apple] 巨量资源网",
+   "api": "https://api.juliang.live/api/provide/vod/at/xml/",
+   "kind": "active",
+   "key": "src532"
   },
   {
-   "name": "17-量子",
-   "api": "https://lzizy5.com/api.php/provide/vod/",
+   "name": "魔都动漫资源",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
    "kind": "rot",
-   "key": "17量子"
+   "key": "pocket_275acd6551209e29"
+  },
+  {
+   "name": "速播 (suboziyuan.net 2)",
+   "api": "https://www.suboziyuan.net/api.php/provide/vod",
+   "kind": "rot",
+   "key": "suboziyuannet-3b5c"
   },
   {
    "name": "黄色仓库",

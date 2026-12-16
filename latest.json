@@ -1,5 +1,5 @@
 {
-  "spider": "",
+  "spider": "http://oss4liview.moji.com/thd_file/2026/12/14/c1f772f2051e812636c91653d30093c2.jpg",
   "sites": [
     {
       "key": "src586",
@@ -9,10 +9,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "changeable": 1,
-      "playerType": 2,
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "动作片",
         "喜剧片",
@@ -1031,7 +1028,6 @@
       "timeout": 15,
       "categories": [
         "电影",
-        "动漫",
         "体育赛事",
         "动作片",
         "喜剧片",
@@ -1109,7 +1105,6 @@
       "hide": 1,
       "categories": [
         "电影",
-        "动漫",
         "体育赛事",
         "动作片",
         "喜剧片",
@@ -1350,6 +1345,7 @@
         "足球",
         "预告片",
         "影视解说",
+        "爽文短剧",
         "伦理",
         "港台三级",
         "韩国伦理",
@@ -1567,6 +1563,7 @@
         "足球",
         "预告片",
         "影视解说",
+        "爽文短剧",
         "伦理",
         "港台三级",
         "韩国伦理",
@@ -1630,6 +1627,7 @@
         "足球",
         "预告片",
         "影视解说",
+        "爽文短剧",
         "伦理",
         "港台三级",
         "韩国伦理",
@@ -1919,6 +1917,7 @@
         "动漫电影",
         "里番动漫",
         "电影",
+        "综艺",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -2814,18 +2813,12 @@
       ]
     },
     {
-      "id": "9",
-      "key": "src271",
-      "name": "360资源",
-      "api": "https://360zy.com/api.php/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
+      "key": "src492",
+      "name": "360 采集",
       "type": 1,
-      "ext": "",
-      "isActive": true,
-      "timeout": 15,
-      "hide": 1,
+      "api": "https://360zy.com/api.php/provide/vod?",
+      "searchable": 1,
+      "changeable": 1,
       "categories": [
         "伦理片",
         "动作片",
@@ -2871,7 +2864,9 @@
         "古装仙侠",
         "女频恋爱",
         "成长逆袭"
-      ]
+      ],
+      "timeout": 15,
+      "hide": 1
     },
     {
       "key": "maoyanzy",
@@ -3862,7 +3857,6 @@
       "changeable": 1,
       "playerType": 2,
       "categories": [
-        "电影片",
         "动作片",
         "喜剧片",
         "恐怖片",
@@ -3872,7 +3866,6 @@
         "战争片",
         "纪录片",
         "理论片",
-        "连续剧",
         "国产剧",
         "欧美剧",
         "香港剧",
@@ -3887,7 +3880,6 @@
         "欧美动漫",
         "港台动漫",
         "海外动漫",
-        "综艺片",
         "大陆综艺",
         "港台综艺",
         "日韩综艺",
@@ -3899,6 +3891,7 @@
         "篮球",
         "网球",
         "斯诺克",
+        "短剧大全",
         "重生民国",
         "穿越年代",
         "现代言情",
@@ -3922,6 +3915,8 @@
       "timeout": 15,
       "categories": [
         "电影片",
+        "综艺片",
+        "动漫片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -3971,6 +3966,8 @@
       "timeout": 15,
       "categories": [
         "电影片",
+        "综艺片",
+        "动漫片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -4020,6 +4017,8 @@
       "timeout": 15,
       "categories": [
         "电影片",
+        "综艺片",
+        "动漫片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -4069,6 +4068,8 @@
       "timeout": 15,
       "categories": [
         "电影片",
+        "综艺片",
+        "动漫片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -4118,6 +4119,8 @@
       "timeout": 15,
       "categories": [
         "电影片",
+        "综艺片",
+        "动漫片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -4295,6 +4298,8 @@
       "timeout": 15,
       "categories": [
         "电影片",
+        "综艺片",
+        "动漫片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -4392,6 +4397,8 @@
       "timeout": 15,
       "categories": [
         "电影片",
+        "综艺片",
+        "动漫片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -4745,7 +4752,6 @@
       "jar": "",
       "timeout": 15,
       "categories": [
-        "综艺",
         "动漫",
         "福利视频",
         "动作片",
@@ -4889,60 +4895,6 @@
       ]
     },
     {
-      "name": "360 采集",
-      "api": "https://360zy.com/api.php/seaxml/vod/",
-      "type": 1,
-      "timeout": 15,
-      "key": "s2b6a7be1",
-      "categories": [
-        "伦理片",
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "国产剧",
-        "香港剧",
-        "韩国剧",
-        "欧美剧",
-        "NBA",
-        "惊悚片",
-        "家庭篇",
-        "古装片",
-        "历史片",
-        "悬疑片",
-        "犯罪片",
-        "灾难片",
-        "纪录片",
-        "短片",
-        "动画片",
-        "台湾剧",
-        "日本剧",
-        "海外剧",
-        "泰国剧",
-        "大陆综艺",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺",
-        "国产动漫",
-        "欧美动漫",
-        "日韩动漫",
-        "足球",
-        "未分类",
-        "西部片",
-        "爽文短剧",
-        "现代都市",
-        "脑洞悬疑",
-        "年代穿越",
-        "古装仙侠",
-        "女频恋爱",
-        "成长逆袭"
-      ],
-      "hide": 1
-    },
-    {
       "key": "doudouzy",
       "name": "豆豆",
       "type": 1,
@@ -5032,6 +4984,210 @@
         "擦边短剧",
         "AI漫剧"
       ]
+    },
+    {
+      "key": "src69",
+      "name": "米搜 网盘",
+      "type": 3,
+      "api": "csp_MiSou",
+      "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png",
+      "timeout": 15
+    },
+    {
+      "key": "p_src212",
+      "name": "九七 综合",
+      "type": 3,
+      "api": "csp_SoAiPanSooGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/15/77c2cd9ffb1e53d47244018db2fdafca.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "p_src205",
+      "name": "Emby001 4K",
+      "type": 3,
+      "api": "csp_EmbyDiyGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "ext": "{\"embynumber\": 0}",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/15/77c2cd9ffb1e53d47244018db2fdafca.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "p_src211",
+      "name": "盘搜 综合",
+      "type": 3,
+      "api": "csp_SoAiHaiYinGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/15/77c2cd9ffb1e53d47244018db2fdafca.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "p_src204",
+      "name": "Emby 4K",
+      "type": 3,
+      "api": "csp_EmbyGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/15/77c2cd9ffb1e53d47244018db2fdafca.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "src45",
+      "name": "网盘 应用",
+      "type": 3,
+      "timeout": 30,
+      "api": "csp_PanMarket",
+      "searchable": 0,
+      "style": {
+        "type": "list"
+      },
+      "ext": "{\"categories\": [{\"name\": \"肥猫本地包\", \"url\": \"https://pan.quark.cn/s/3b4132a01b9e\"}, {\"name\": \"Fongmi影视\", \"url\": \"https://pan.quark.cn/s/7129866d8655\"}, {\"name\": \"OK影视\", \"url\": \"https://pan.quark.cn/s/cc286c991136\"}, {\"name\": \"Kazumi\", \"url\": \"https://pan.quark.cn/s/e77ca870e15e\"}, {\"name\": \"LxMusic\", \"url\": \"https://pan.quark.cn/s/c24085164146\"}]}",
+      "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png"
+    },
+    {
+      "key": "p_src149",
+      "name": "盘迷 4K",
+      "type": 3,
+      "api": "csp_AiPan1MeGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/15/77c2cd9ffb1e53d47244018db2fdafca.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "p_src226",
+      "name": "我的云盘 我配置",
+      "type": 3,
+      "api": "csp_MyDriveGuard",
+      "changeable": 0,
+      "indexs": 0,
+      "searchable": 0,
+      "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\"}",
+      "jar": "https://szyyds.cn/tv/x.jpg",
+      "timeout": 15,
+      "hide": 1
+    },
+    {
+      "key": "p_src139",
+      "name": "盘库 4K",
+      "type": 3,
+      "api": "csp_AiNewPianKuGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/15/77c2cd9ffb1e53d47244018db2fdafca.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "p_src215",
+      "name": "全盘 综合",
+      "type": 3,
+      "api": "csp_SoAiQuanPanGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/15/77c2cd9ffb1e53d47244018db2fdafca.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "src134",
+      "name": "我的 网盘",
+      "type": 3,
+      "api": "csp_MyPanGuard",
+      "searchable": 0,
+      "changeable": 0,
+      "indexs": 0,
+      "style": {
+        "type": "list"
+      },
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/15/77c2cd9ffb1e53d47244018db2fdafca.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "p_src213",
+      "name": "爱盘 综合",
+      "type": 3,
+      "api": "csp_SoAiAiPanSoGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/15/77c2cd9ffb1e53d47244018db2fdafca.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "p_pan_search",
+      "name": "云盘搜索",
+      "type": 3,
+      "api": "csp_PanSearch",
+      "jar": "https://raw.githubusercontent.com/regtostudy/TVBox_warehouse/main/spider.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 15
+    },
+    {
+      "key": "src133",
+      "name": "配置 中心",
+      "type": 3,
+      "api": "csp_PanConfigGuard",
+      "searchable": 0,
+      "changeable": 0,
+      "indexs": 0,
+      "style": {
+        "type": "list"
+      },
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/15/77c2cd9ffb1e53d47244018db2fdafca.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "src47",
+      "name": "闪电 优汐",
+      "type": 3,
+      "api": "csp_Duopan",
+      "filterable": 1,
+      "timeout": 30,
+      "ext": "{\"site_urls\": [\"http://sd.sduc.live/\", \"http://go.sduc.store/\"], \"threadinfo\": {\"chunksize\": 512, \"threads\": 16}, \"url_key\": \"FeiMaoUC\"}",
+      "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png"
+    },
+    {
+      "key": "src130",
+      "name": "装歌APP",
+      "type": 3,
+      "api": "csp_PanWebShare",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": "{\"site\": [\"https://ogkk.nxog.eu.org\"]}",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "src206",
+      "name": "Alist DIY",
+      "type": 3,
+      "api": "csp_AListGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/15/77c2cd9ffb1e53d47244018db2fdafca.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "src203",
+      "name": "115 分享‍",
+      "type": 3,
+      "api": "csp_FakeAi115ShareGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "timeout": 50,
+      "style": {
+        "type": "list"
+      },
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/15/77c2cd9ffb1e53d47244018db2fdafca.jpg"
     }
   ],
   "lives": [

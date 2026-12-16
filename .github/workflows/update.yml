@@ -104,7 +104,8 @@ jobs:
           #   pan=PanBaidu/PanAli/PanQuark/PanUC/PanSearch/PanMarket/AiPanSo…
           #   mypan/quanpan/qupan/misou/alist/emby/mydrive/ai115/haiyin/pianku 各自对应一个网盘实现
           # 想全放回来：把 DROP_TYPE3 改成 '0'；想再收紧：删掉对应关键词即可。
-          KEEP_TYPE3_KEYWORDS: 'pan,mypan,quanpan,qupan,misou,alist,emby,mydrive,ai115,haiyin,pianku'
+          # 精确到网盘实现类的前缀，避免 'pan' 这种宽关键词把「配置中心 / 装歌APP」这类也放进来
+          KEEP_TYPE3_KEYWORDS: 'mypan,quanpan,qupan,misou,alist,emby,mydrive,ai115,haiyin,pianku,aipan,pansearch,panmarket,panbaidu,duopan,soaipan'
         run: |
           POOL=sources_pool.json
           [ -f sources_pool_full.json ] && POOL=sources_pool_full.json

@@ -1,15 +1,11 @@
 {
-  "spider": "http://oss4liview.moji.com/thd_file/2026/12/14/c1f772f2051e812636c91653d30093c2.jpg",
+  "spider": "",
   "sites": [
     {
-      "key": "src230",
-      "name": "影视 天涯",
+      "key": "src586",
+      "name": "天涯资源",
       "type": 1,
-      "api": "http://tyyszy.com/api.php/provide/vod",
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
+      "api": "https://tyyszy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -1021,8 +1017,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "timeout": 15,
-      "hide": 1
+      "timeout": 15
     },
     {
       "key": "src552",
@@ -1968,6 +1963,7 @@
       "quickSearch": 1,
       "timeout": 15,
       "categories": [
+        "电影",
         "纪录片",
         "动作片",
         "爱情片",
@@ -3635,15 +3631,14 @@
       "timeout": 15
     },
     {
-      "key": "pocket_cc611d7a1de5c292",
-      "name": "豪华资源",
+      "key": "pocket_9d92918f594d3f71",
+      "name": "云播火狐电影",
       "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8/at/json",
+      "api": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "电影",
         "欧美剧",
@@ -3692,10 +3687,10 @@
       ]
     },
     {
-      "key": "pocket_9d92918f594d3f71",
-      "name": "云播火狐电影",
+      "key": "pocket_cc611d7a1de5c292",
+      "name": "豪华资源",
       "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8",
+      "api": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8/at/json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -4571,6 +4566,8 @@
       "filterable": 0,
       "timeout": 15,
       "categories": [
+        "电影",
+        "连续剧",
         "纪录片",
         "动作片",
         "爱情片",
@@ -4804,7 +4801,6 @@
       "ext": "",
       "isActive": true,
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "网红主播",
         "国产传媒",
@@ -4995,7 +4991,6 @@
       "quickSearch": 1,
       "filterable": 0,
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "电影",
         "动作片",
@@ -5037,51 +5032,6 @@
         "脑洞悬疑",
         "擦边短剧",
         "AI漫剧"
-      ]
-    },
-    {
-      "key": "src535",
-      "name": "天涯资源",
-      "type": 1,
-      "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-      "playUrl": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 15,
-      "categories": [
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "国产剧",
-        "欧美剧",
-        "韩国剧",
-        "日本剧",
-        "港台剧",
-        "台湾剧",
-        "泰国剧",
-        "纪录片",
-        "海外剧",
-        "大陆综艺",
-        "日韩综艺",
-        "港台综艺",
-        "欧美综艺",
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "动画片",
-        "港台动漫",
-        "伦理",
-        "女频恋爱",
-        "反转爽剧",
-        "古装仙侠",
-        "年代穿越",
-        "脑洞悬疑",
-        "现代都市",
-        "ai短剧"
       ]
     }
   ],

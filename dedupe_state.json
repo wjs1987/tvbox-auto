@@ -1,17 +1,25 @@
 {
- "updated": "2026-12-16T06:43:02+08:00",
+ "updated": "2026-12-16T06:49:57+08:00",
  "groups": [
   {
    "kept": "天涯资源",
    "members": [
     "天涯资源",
-    "影视 天涯"
+    "天涯影视资源网采集接口"
+   ]
+  },
+  {
+   "kept": "红牛 资源",
+   "members": [
+    "红牛 资源",
+    "索尼资源"
    ]
   },
   {
    "kept": "魔都资源",
    "members": [
     "魔都资源",
+    "魔都动漫资源采集网采集接口",
     "影视 魔都"
    ]
   },
@@ -45,13 +53,6 @@
   }
  ],
  "hidden": [
-  {
-   "name": "影视 天涯",
-   "api": "http://tyyszy.com/api.php/provide/vod",
-   "kept": "天涯资源",
-   "speed": 195,
-   "kept_speed": 348.4
-  },
   {
    "name": "影视 魔都",
    "api": "https://caiji.moduapi.cc/api.php/provide/vod/",

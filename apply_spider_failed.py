@@ -36,19 +36,23 @@ def main():
         print(f"[spider闸门] {FAILED} 解析失败: {e}")
         return 0
 
-    bad_api = {}
+    # 失败指纹 = (类名, 包)。只封"这个包里的这个爬虫"，换了包自动放行——
+    # 因为真正坏的是"包与爬虫的配对"，不是这个站名。这样不会变成永久黑名单。
+    bad = {}
     for it in items:
         api = str(it.get("api") or "").strip()
+        jar = str(it.get("jar") or "").strip()
         if api:
-            bad_api[api] = it.get("reason") or "设备实测加载失败"
-    if not bad_api:
+            bad[(api, jar)] = it.get("reason") or "设备实测加载失败"
+    if not bad:
         print("[spider闸门] 名单为空，跳过")
         return 0
 
     hit, already = [], []
     for s in cfg.get("sites", []):
         api = str(s.get("api") or "").strip()
-        why = bad_api.get(api)
+        jar = str(s.get("jar") or "").strip()
+        why = bad.get((api, jar))
         if not why:
             continue
         if s.get("hide") == 1 and s.get("searchable") == 0:
@@ -66,7 +70,7 @@ def main():
     if already:
         print(f"[spider闸门] 已是隐藏态 {len(already)} 个: {', '.join(already)}")
     if not hit and not already:
-        print(f"[spider闸门] 名单 {len(bad_api)} 类，但配置里没有这些站")
+        print(f"[spider闸门] 名单 {len(bad)} 个(类+包)指纹，但配置里没有完全匹配的站")
     return 0
 
 

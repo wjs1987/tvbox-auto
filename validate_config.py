@@ -92,7 +92,9 @@ def check_spider_failed(errs: list, warns: list) -> None:
     except Exception as e:
         warns.append(f"spider_failed.json 解析失败: {e}")
         return
-    bad = {str(i.get("api") or "").strip() for i in items if i.get("api")}
+    # 指纹 = 类名 + 包：换到正确的包就自动放行，不做永久黑名单
+    bad = {(str(i.get("api") or "").strip(), str(i.get("jar") or "").strip())
+           for i in items if i.get("api")}
     if not bad:
         return
     for path in ("latest.json", "kids.json"):
@@ -101,7 +103,7 @@ def check_spider_failed(errs: list, warns: list) -> None:
         except Exception:
             continue
         for s in d.get("sites", []):
-            if str(s.get("api") or "").strip() not in bad:
+            if (str(s.get("api") or "").strip(), str(s.get("jar") or "").strip()) not in bad:
                 continue
             if s.get("hide") == 1 and s.get("searchable") == 0:
                 continue

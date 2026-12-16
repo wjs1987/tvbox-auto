@@ -580,16 +580,19 @@ def build_latest(seed_cfg: dict, selected_sites: list, alive_channels: list, liv
                 _cls = _cls[4:] if _cls.startswith("csp_") else _cls
                 if _sp.startswith("http") and _sp not in jar_cls:
                     s["jar"] = _sp      # 包没下下来，判断不了，保守保留原样
-                else:
-                    _jar = _sp if (_sp.startswith("http") and _sp in jar_cls) else ""
-                    if not (_jar and _cls in (jar_cls.get(_jar) or set())):
-                        _jar = next((u for u, cs in jar_cls.items() if _cls in cs), "")
-                    if not _jar:
+                elif _sp.startswith("http"):
+                    # 【标准化 2026-12-16】只认来源自己的包，绝不跨源借包。
+                    # 借包 = 拿一个"dex 里有同名外壳类、但加密实现里没有这个爬虫"的包顶替，
+                    # 构造时 DexNative.getSpider 返回 null → JNI abort → 整个 App 被杀重启。
+                    # 自己的包里没有这个类，就说明这个来源没提供可用引擎，宁可不要这个站。
+                    if not _cls or _cls in (jar_cls.get(_sp) or set()):
+                        s["jar"] = _sp
+                    else:
                         skipped_jar.append(cn)
                         if not os.environ.get("KEEP_T3_ALL"):
                             continue
-                    else:
-                        s["jar"] = _jar
+                else:
+                    pass    # 来源没带包 → App 内置爬虫，按原样保留
             elif _sp.startswith("http"):
                 if ok_jars is not None and _sp not in ok_jars:
                     skipped_jar.append(cn)
@@ -1098,20 +1101,22 @@ def auto_mode(args):
                 a = str(site.get("api") or "")
                 return a[4:] if a.startswith("csp_") else a
 
-            def pick_jar(site: dict) -> str:
-                """挑一个真正含这个站要的类的包；一个都没有就返回空。"""
+            def pick_jar(site: dict):
+                """只认来源自己的包：返回 None=该来源给不出引擎（丢弃），""=不需要包。
+
+                2026-12-16 起不再"跨源借包救活"：借来的包 dex 里也许有同名外壳类，
+                但加密实现里没有这个爬虫，构造时直接 JNI abort 把整个 App 干掉。
+                自己的包下不下来时保守保留（判断不了），其余情况一律不借。
+                """
                 cls = _want_class(site)
                 own = str(site.get("_spider") or "")
-                if own.startswith("http") and own not in jar_cls:
-                    return own      # 这个包本轮没下下来，判断不了，保守保留原样
-                if not cls:
-                    return ""
-                if own in jar_cls and cls in jar_cls[own]:
+                if not own.startswith("http"):
+                    return ""            # 来源没带包 → App 内置爬虫
+                if own not in jar_cls:
+                    return own           # 本轮没下下来，判断不了，保守保留原样
+                if not cls or cls in (jar_cls.get(own) or set()):
                     return own
-                for u in jar_results:
-                    if cls in (jar_cls.get(u) or set()):
-                        return u
-                return ""
+                return None
 
             # 所有存活 type3 源都按「类在不在包里」决定去留（不再只收与选中包配对的那批）
             t3 = [r for r in good if r["site"].get("type", 0) == 3]
@@ -1125,8 +1130,11 @@ def auto_mode(args):
                 if cn in seen_cn or not cn:
                     continue
                 pj = pick_jar(site)
-                if not pj:
-                    t3_no_class.append(f"{cn}(csp_{_want_class(site)})")
+                if pj is None:
+                    t3_no_class.append(f"{cn}(csp_{_want_class(site)}) 来源包内无此类(不借包)")
+                    if not os.environ.get("KEEP_T3_ALL"):
+                        continue
+                    pj = ""
                     # 想临时放回全部 type3 站：workflow 里设 KEEP_T3_ALL=1
                     if not os.environ.get("KEEP_T3_ALL"):
                         continue
@@ -1436,16 +1444,10 @@ def auto_mode(args):
             elif not _j.startswith("http"):
                 _drop.append(f"{_s.get('name', '')}(csp_{_c}) 缺爬虫包")
             elif _j in _jar_bad or (_j in jar_cls and _c not in jar_cls[_j]):
-                # 这个包用不了（403/404，或包里根本没有这个类）：先在其它可用包里找同类
-                _alt = next((u for u, cs in jar_cls.items()
-                             if _c in cs and u not in _jar_bad), "")
-                if _alt:
-                    _s["jar"] = _alt
-                    _keep.append(_s)
-                    _swap.append(f"{_s.get('name', '')}(csp_{_c}) → …{_alt[-24:]}")
-                else:
-                    _why = "爬虫包 HTTP 403/404" if _j in _jar_bad else "包里没有该类"
-                    _drop.append(f"{_s.get('name', '')}(csp_{_c}) {_why}，也没有其它包含该类")
+                # 【标准化 2026-12-16】不再跨包救活：借来的包容易"有壳无实现"，
+                # 一构造就 JNI abort 把 App 杀掉。来源包不可用就丢弃这个站。
+                _why = "爬虫包 HTTP 403/404" if _j in _jar_bad else "包里没有该类"
+                _drop.append(f"{_s.get('name', '')}(csp_{_c}) {_why}（不借包顶替）")
             else:
                 _keep.append(_s)
         if _swap:

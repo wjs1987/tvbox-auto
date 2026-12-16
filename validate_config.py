@@ -93,8 +93,9 @@ def check_spider_failed(errs: list, warns: list) -> None:
         warns.append(f"spider_failed.json 解析失败: {e}")
         return
     # 指纹 = 类名 + 包：换到正确的包就自动放行，不做永久黑名单
+    # enforce=false → 只留案底、暂停拦截（如「换内核版本后复测」），校验同步放行
     bad = {(str(i.get("api") or "").strip(), str(i.get("jar") or "").strip())
-           for i in items if i.get("api")}
+           for i in items if i.get("api") and i.get("enforce") is not False}
     if not bad:
         return
     for path in ("latest.json", "kids.json"):

@@ -12,7 +12,9 @@
       "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\"}",
       "reason": "跨源借包配出来的坏配对：该站在来源配置（饭太硬 / ReneT3 单仓聚合）里没有站点级 jar，靠的是各仓自己的全局 spider；我们曾用「找个含同类的包」把它配到 szyyds 这个包上，而这个包的加密实现里没有 MyDrive，构造时 Init.getSpider 拿到 null → JNI abort。已在 check_sources.py 取消跨包借用，下一轮按来源自己的包重新配对或直接不收录。",
       "evidence": "Redmi 24069RA21C / OK影视 5.9.1：2026-12-14 07:46/07:47/07:48/07:48/07:49、09:08/09:11，12-15 23:09，12-16 13:24/13:28/13:36 共 11 次 data_app_native_crash，abort 信息完全一致；堆栈 MyDriveGuard.<init> → BaseSpiderGuard.<init> → Init.getSpider → DexNative.getSpider",
-      "since": "2026-12-16"
+      "since": "2026-12-16",
+      "enforce": false,
+      "_暂停说明": "2026-12-16 晚：用户实测「官方版崩、OK影视 515 版不崩」，怀疑与内核版本有关，要求把这个站放出来自己登录网盘复测。此处只暂停执行，证据与指纹全部保留，enforce 改回 true 即恢复拦截。"
     }
   ]
 }

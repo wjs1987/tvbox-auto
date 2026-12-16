@@ -39,11 +39,19 @@ def main():
     # 失败指纹 = (类名, 包)。只封"这个包里的这个爬虫"，换了包自动放行——
     # 因为真正坏的是"包与爬虫的配对"，不是这个站名。这样不会变成永久黑名单。
     bad = {}
+    paused = []
     for it in items:
         api = str(it.get("api") or "").strip()
         jar = str(it.get("jar") or "").strip()
+        # enforce=false：保留案底但不封站（用于「换内核版本后复测」这类场景）
+        if it.get("enforce") is False:
+            if api:
+                paused.append(it.get("name") or api)
+            continue
         if api:
             bad[(api, jar)] = it.get("reason") or "设备实测加载失败"
+    if paused:
+        print(f"[spider闸门] 暂停执行 {len(paused)} 条（enforce=false）: {'、'.join(paused)}")
     if not bad:
         print("[spider闸门] 名单为空，跳过")
         return 0

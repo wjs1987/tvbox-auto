@@ -187,7 +187,7 @@ def main() -> int:
         vis_all = [(s, sp) for s, sp in members if s.get("hide") != 1]
         vis_alive = [(s, sp) for s, sp in vis_all if is_alive(s)]
         if vis_alive:
-            vis_alive.sort(key=lambda x: -x[1])
+            # 2026-12-16：不再按速度挑"留哪条"（用户拍板取消测速），按名单原顺序留第一条活着的
             keep = vis_alive[0][0]
         else:
             pool = [(s, sp) for s, sp in members
@@ -195,7 +195,6 @@ def main() -> int:
                     and is_alive(s)]
             if not pool:
                 continue                      # 全组没一条实测活着，保持原状等明天
-            pool.sort(key=lambda x: -x[1])
             keep = pool[0][0]
             keep.pop("hide", None)
             print(f"  [同库自愈] 组内可见入口全不通，顶回 {keep.get('name')}")

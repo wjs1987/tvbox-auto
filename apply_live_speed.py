@@ -3,13 +3,14 @@
 """
 把手机实测结果（live_speed.json）应用到 live.txt：
 - 处理 live_speed.json 里测过的所有频道组（央视/卫视每日测，其余组每周一次）；
-- 同一频道内按实测速度排序：可用线路（快→慢）在前，未测的新备线次之，实测失败的剔除；
+- 2026-12-16：默认不再按速度排序（用户拍板：哪条流畅自己选）。只做"活/死"分层：
+  可用线路按原顺序在前，未测新备线次之，实测失败的剔除；想恢复按速度排：LIVE_SORT_BY_SPEED=1。
 - 若某频道所有线路都失败，则原样保留（避免整条频道消失）；
 - 每频道最多 4 条线路。
 
 没有 live_speed.json 时直接跳过，不影响正常构建。
 """
-import json, sys, time
+import json, os, sys, time
 from pathlib import Path
 
 LIVE = Path(sys.argv[1] if len(sys.argv) > 1 else "live.txt")
@@ -78,7 +79,8 @@ def main():
             # 余量不足 = 隐性卡顿（实测吞吐还不到播放码率的 1.3 倍），同档内降到后面
             weak = 1 if (br > 0 and kb < br * MIN_MARGIN) else 0
             return (weak, -kb)
-        ok.sort(key=_rank)
+        if os.environ.get("LIVE_SORT_BY_SPEED", "0") == "1":
+            ok.sort(key=_rank)
         # 排序口径：真直播且够快 → 未测的新备线 → （无通线时才用到）其余原有线+录像。
         # 录像/回看永远垫底、不占"默认播放"的第一条：它就是"能快进的整段视频冒充直播"，
         # 排第一时用户点进去必然是几小时前的老节目。但也不删，避免整台消失。

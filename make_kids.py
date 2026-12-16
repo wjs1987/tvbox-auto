@@ -117,6 +117,11 @@ def main() -> int:
         if s.get("hide"):
             dropped.append((s.get("name"), "主版已隐藏(hide=1)"))
             continue
+        # 儿童版一律不收爬虫站（type3）：爬虫包是加密加固 .so，构造失败会把整个 App
+        # 进程干掉（JNI abort），儿童版是给孩子用的，稳定性优先，只收纯接口站。
+        if int(s.get("type") or 0) == 3:
+            dropped.append((s.get("name"), "儿童版不收爬虫站(type3)"))
+            continue
         # 网盘 / DIY 类：无分类可判，白名单整站放行（先于闸门判定，否则会被 unknown 挡掉）
         if api in PAN_ALLOW:
             kept.append(s)

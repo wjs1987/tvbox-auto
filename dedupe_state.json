@@ -1,13 +1,12 @@
 {
- "updated": "2026-12-18T13:12:30+08:00",
+ "updated": "2026-12-18T14:07:56+08:00",
  "groups": [
   {
-   "kept": "影视 天涯",
+   "kept": "天涯资源",
    "members": [
-    "影视 天涯",
+    "天涯资源",
     "天涯影视资源网采集接口",
-    "天涯API",
-    "天涯资源"
+    "天涯API"
    ]
   },
   {
@@ -15,8 +14,7 @@
    "members": [
     "魔都资源",
     "魔都动漫资源采集网采集接口",
-    "魔都动漫资源",
-    "影视 魔都"
+    "魔都动漫资源"
    ]
   },
   {
@@ -27,22 +25,11 @@
    ]
   },
   {
-   "kept": "索尼资源",
-   "members": [
-    "红牛",
-    "红牛资源 超清极速",
-    "索尼资源",
-    "红牛影视②",
-    "hongniu3",
-    "红牛资源 转码",
-    "红牛资源 hnm3u8"
-   ]
-  },
-  {
    "kept": "U酷影视",
    "members": [
     "樱花资源",
-    "U酷影视"
+    "U酷影视",
+    "优酷资源（直连）"
    ]
   },
   {
@@ -53,13 +40,20 @@
    ]
   },
   {
-   "kept": "360资源",
+   "kept": "360 采集",
    "members": [
     "360 采集",
     "資源資源（直连）",
-    "360资源",
-    "360 一伊影视",
-    "66-360*"
+    "360资源"
+   ]
+  },
+  {
+   "kept": "索尼资源",
+   "members": [
+    "索尼资源",
+    "红牛影视②",
+    "hongniu3",
+    "红牛资源 hnm3u8"
    ]
   }
  ],
@@ -67,23 +61,9 @@
   {
    "name": "天涯影视资源网采集接口",
    "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "影视 天涯",
+   "kept": "天涯资源",
    "speed": 212.1,
    "kept_speed": 360.7
-  },
-  {
-   "name": "天涯资源",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-   "kept": "影视 天涯",
-   "speed": 248.1,
-   "kept_speed": 360.7
-  },
-  {
-   "name": "影视 魔都",
-   "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-   "kept": "魔都资源",
-   "speed": 0.0,
-   "kept_speed": 351.2
   },
   {
    "name": "杏吧资源站",
@@ -91,6 +71,20 @@
    "kept": "杏吧资源站采集接口",
    "speed": 0.0,
    "kept_speed": 396
+  },
+  {
+   "name": "优酷资源（直连）",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/at/json",
+   "kept": "U酷影视",
+   "speed": 0.0,
+   "kept_speed": 328.5
+  },
+  {
+   "name": "360资源",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "kept": "360 采集",
+   "speed": 363.7,
+   "kept_speed": 318.6
   },
   {
    "name": "红牛影视②",
@@ -107,32 +101,11 @@
    "kept_speed": 0.0
   },
   {
-   "name": "红牛资源 转码",
-   "api": "https://www.hongniuzy3.com/api.php/provide/vod/",
-   "kept": "索尼资源",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
    "name": "红牛资源 hnm3u8",
    "api": "https://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
    "kept": "索尼资源",
    "speed": 0.0,
    "kept_speed": 0.0
-  },
-  {
-   "name": "360 一伊影视",
-   "api": "https://360zy5.com/api.php/provide/vod",
-   "kept": "360资源",
-   "speed": 0.0,
-   "kept_speed": 363.7
-  },
-  {
-   "name": "66-360*",
-   "api": "https://360zy.tv/api.php/provide/vod",
-   "kept": "360资源",
-   "speed": 0.0,
-   "kept_speed": 363.7
   }
  ]
 }

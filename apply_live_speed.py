@@ -17,7 +17,8 @@ LIVE = Path(sys.argv[1] if len(sys.argv) > 1 else "live.txt")
 SPEED = Path(sys.argv[2] if len(sys.argv) > 2 else "live_speed.json")
 SKIP_GROUPS = ("更新时间",)
 MIN_MARGIN = 1.3  # 余量下限：实测 kb < 播放码率 1.3 倍 = 隐性卡顿，同档内降一级
-MAX_LINES = 8   # 与 live_backup.py 一致：每台最多 8 条（2026-12-13 由 5 放大）
+STALE_DAYS = 30   # 测速结果超过这么多天就不再用它删线/排序（魔屏已停测速，结果迟早会过期）
+MAX_LINES = 16  # 每台最多 16 条（2026-12-19 由 8 放大：候选主机池扩到 1000+ 台，多留切换余地）
 
 
 def main():
@@ -29,6 +30,18 @@ def main():
         return 0
 
     data = json.loads(SPEED.read_text(encoding="utf-8"))
+    # 魔屏 2026-12-19 起不再跑测速 App，live_speed.json 不会再更新。
+    # 旧结果只代表"当时那一条宽带"，过期后仍拿它删线会把好线误杀，所以超期直接不用。
+    stale = False
+    try:
+        upd = time.mktime(time.strptime(data.get("updated", "")[:19], "%Y-%m-%dT%H:%M:%S"))
+        stale = (time.time() - upd) / 86400 > STALE_DAYS
+    except Exception:
+        stale = False
+    if stale:
+        print("[直播排序] live_speed.json 已过期（%s，超过 %d 天），本轮不按它删线/排序"
+              % (data.get("updated", "?"), STALE_DAYS))
+        return 0
     chans = data.get("channels") or {}
     if not chans:
         print("[直播排序] live_speed.json 为空，跳过")
@@ -106,13 +119,24 @@ def main():
     LIVE.write_text("\n".join(out) + "\n", encoding="utf-8")
 
     # 隐藏清单落盘：只从 live.txt 移出、不删除，随时可以手工粘回对应频道行
+    # 隐藏清单落盘：只从 live.txt 移出、不删除，随时可以手工粘回对应频道行。
+    # 2026-12-19：改成「合并」而不是「重写」——某轮没有新隐藏线路时，不能把历史清单清空
+    # （历史条目已经不在 live.txt 里了，不会再被检测到，重写就等于永久丢档）。
     hp = LIVE.with_name("live_hidden.txt")
+    old_entries = []
+    if hp.exists():
+        for ln in hp.read_text(encoding="utf-8").splitlines():
+            if ln.strip().startswith("["):
+                old_entries.append(ln.rstrip())
+    fresh = ["[%s] %s  %s  %s" % (g, n, why, u) for g, n, why, u in hidden]
+    seen = []
+    for ln in fresh + old_entries:
+        if ln not in seen:
+            seen.append(ln)
     hlines = ["# 直播隐藏线路（可恢复）：从 live.txt 移出的线路，按频道记录",
               "# 恢复：把地址粘回 live.txt 里同名频道那一行的 # 分隔列表中即可",
-              "# 生成 %s" % time.strftime("%Y-%m-%d %H:%M:%S")]
-    for g, n, why, u in hidden:
-        hlines.append("[%s] %s  %s  %s" % (g, n, why, u))
-    hp.write_text("\n".join(hlines) + "\n", encoding="utf-8")
+              "# 更新 %s" % time.strftime("%Y-%m-%d %H:%M:%S")]
+    hp.write_text("\n".join(hlines + seen) + "\n", encoding="utf-8")
 
     data["channels"] = chans
     print("[直播排序] 频道 %d 个参与排序，隐藏线路 %d 条（录像 %d / 不可用 %d），保留可用线路 %d 条"

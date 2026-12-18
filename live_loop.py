@@ -19,7 +19,7 @@
 """
 import sys
 
-MAX_LINES = 8
+MAX_LINES = 16   # 与其它环节一致（2026-12-19 由 8 放大）
 SKIP_GROUPS = ("更新时间",)
 
 

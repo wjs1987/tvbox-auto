@@ -13,7 +13,7 @@ import re
 import sys
 from pathlib import Path
 
-MAX_LINES = 8
+MAX_LINES = 16   # 2026-12-19 由 8 放大
 LIVE = Path(sys.argv[1] if len(sys.argv) > 1 else "live.txt")
 PROBE = Path(sys.argv[2] if len(sys.argv) > 2 else "tsfile_probe.json")
 

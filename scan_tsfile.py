@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""扫一遍 live.txt 里出现过的 tsfile 服务器 × 频道号，把活着的线路记录下来。
+"""扫一遍 tsfile 主机池 × 频道号，把活着的线路记录下来。
 
 背景：国内 IPTV 的 `/tsfile/live/{编号}_{线号}.m3u8` 通道里，**0001–0017 是央视 1–17 台**
 （多台服务器抓帧核对过台标）。这套地址不在任何公开直播列表里，只能自己探。
 
 做法：
-1. 从 live.txt 反推出「服务器 → 访问参数」和「服务器+编号 → 台名」；
-2. 对每台服务器探 0001–0017，返回 #EXTM3U 就算活；
+1. 主机池 = live.txt 里出现过的服务器 + tsfile_hosts.txt 里的种子主机
+   （2026-12-19 起：魔屏不再跑测速 App，候选池由仓库自己维护，从公开列表全量收割）；
+2. 先对每台服务器抽 0001/0006 两个台号做存活预筛（1087 台全量探 17 个台号太贵），
+   活的再探 0001–0017，返回 #EXTM3U 就算活；
 3. 对「该台当前列表里还没有」的活线再下首个分片估速度（用于排序）；
 4. 结果写 tsfile_probe.json，由构建里的 apply_tsfile_probe.py 补进 live.txt。
 
@@ -15,19 +17,49 @@
 这个脚本可以由云主机定时跑，只提交一个 json。
 """
 import concurrent.futures as cf
+import os
 import json
 import re
 import sys
 import time
 import urllib.request
 from collections import Counter, defaultdict
+from pathlib import Path
 
 UA = {"User-Agent": "okhttp/3.15"}
 NUM_MIN, NUM_MAX = 1, 17          # 央视 1–17
 AMBIGUOUS = {6}                   # 0006 在个别服务器是 CCTV-5+，没历史记录就不补
 PROBE_TIMEOUT = 8
+DEFAULT_Q = "?key=txiptv&playlive=1&authid=0"
+HOSTS_FILE = "tsfile_hosts.txt"
+VERIFIED6_FILE = "tsfile_verified6.txt"
+PRESCAN_NUMS = ("0001", "0006")   # 存活预筛用的台号
 SPEED_TIMEOUT = 12
 SPEED_CAP = 400_000               # 测速最多读 400KB，够判断快慢
+
+
+def load_seeds(path=HOSTS_FILE):
+    """种子主机：一行一个 base，可选用空格跟查询串。返回 {base: q}。"""
+    seeds = {}
+    p = Path(path)
+    if not p.exists():
+        return seeds
+    for ln in p.read_text(encoding="utf-8").splitlines():
+        s = ln.strip()
+        if not s or s.startswith("#"):
+            continue
+        parts = s.split()
+        base = parts[0].rstrip("/")
+        seeds[base] = parts[1] if len(parts) > 1 else DEFAULT_Q
+    return seeds
+
+
+def load_verified6(path=VERIFIED6_FILE):
+    p = Path(path)
+    if not p.exists():
+        return set()
+    return {ln.strip().rstrip("/") for ln in p.read_text(encoding="utf-8").splitlines()
+            if ln.strip() and not ln.strip().startswith("#")}
 
 
 def load_live(path="live.txt"):
@@ -103,35 +135,62 @@ def measure(u):
 def main(live_path="live.txt", out_path="tsfile_probe.json"):
     entries = load_live(live_path)
     srv_q, srv_num_name, num_name, have = build_maps(entries)
+    verified6 = load_verified6()
 
+    # 种子主机并进来：live.txt 里有记录的优先用它的查询串，其余用默认模板
+    seeds = load_seeds()
+    added_seed = 0
+    for base, q in seeds.items():
+        if base not in srv_q:
+            srv_q[base][q] += 1
+            added_seed += 1
+    print("[探测] 主机池 %d 台（live.txt %d + 种子新增 %d）"
+          % (len(srv_q), len(srv_q) - added_seed, added_seed))
+
+    # 第一轮：存活预筛。每台只试 2 个台号，一台都不通的直接跳过，
+    # 免得 1000+ 台 × 17 个台号全量扑空（那是 1.8 万个请求）。
+    def _prenum(base):
+        q = srv_q[base].most_common(1)[0][0]
+        return [(base, n, "%s/tsfile/live/%s_1.m3u8%s" % (base, n, q)) for n in PRESCAN_NUMS]
+
+    pre_jobs = [j for base in srv_q for j in _prenum(base)]
+    alive_bases = set()
+    workers = int(os.environ.get("PROBE_WORKERS", "64"))
+    with cf.ThreadPoolExecutor(workers) as ex:
+        futs = {ex.submit(http_ok, j[2]): j for j in pre_jobs}
+        for f in cf.as_completed(futs):
+            if f.result():
+                alive_bases.add(futs[f][0])
+    print("[预筛] %d 台有响应 / %d 台（每台试 %s）"
+          % (len(alive_bases), len(srv_q), "/".join(PRESCAN_NUMS)))
+
+    # 第二轮：活下来的主机全量探 0001–0017
     jobs = []   # (base, q, num, 台名, 是否新增)
-    for base, qc in srv_q.items():
-        q = qc.most_common(1)[0][0]
+    for base in sorted(alive_bases):
+        q = srv_q[base].most_common(1)[0][0]
         for num in range(NUM_MIN, NUM_MAX + 1):
             key = "%04d" % num
-            # 台名优先级：该服务器上有历史记录 > 全局投票
             names = srv_num_name.get((base, key))
             name = names.most_common(1)[0][0] if names else (
                 num_name[key].most_common(1)[0][0] if key in num_name else None)
             if not name:
                 continue
-            if num in AMBIGUOUS and not names:
-                continue          # 0006 有 CCTV-5+/CCTV-6 两种，没本地记录就不瞎补
+            if num in AMBIGUOUS and not names and base not in verified6:
+                continue          # 0006 有 CCTV-5+/CCTV-6 两种，没核对过不瞎补
             u = "%s/tsfile/live/%s_1.m3u8%s" % (base, key, q)
             jobs.append((base, key, name, u, u not in have.get(name, set())))
 
-    print("[探测] 服务器 %d 台 × 央视 1–17 = %d 个地址（新增候选 %d）"
-          % (len(srv_q), len(jobs), sum(1 for j in jobs if j[4])))
+    print("[探测] %d 个地址（其中新增候选 %d）" % (len(jobs), sum(1 for j in jobs if j[4])))
 
     alive = []
-    with cf.ThreadPoolExecutor(16) as ex:
+    with cf.ThreadPoolExecutor(workers // 2) as ex:
         futs = {ex.submit(http_ok, j[3]): j for j in jobs}
         for f in cf.as_completed(futs):
             if f.result():
                 alive.append(futs[f])
     print("[探测] 存活 %d/%d" % (len(alive), len(jobs)))
 
-    # 只对新增候选测速；已在列表里的不用再测（那是 App 的活）
+    # 只对新增候选测速；已在列表里的不用再测（排序交给播放端自己学）
     fresh = [a for a in alive if a[4]]
     speeds = {}
     if fresh:
@@ -152,6 +211,7 @@ def main(live_path="live.txt", out_path="tsfile_probe.json"):
     out = {
         "generated": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
         "servers": len(srv_q),
+        "alive_servers": len(alive_bases),
         "tested": len(jobs),
         "alive": len(alive),
         "channels": channels,

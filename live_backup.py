@@ -21,7 +21,7 @@ LISTS = [
      "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"),
 ]
 TARGET_GROUPS = ("央视频道", "卫视频道")
-MAX_LINES = 8   # 央视/卫视每台最多 8 条（2026-12-13 由 5 放大），留给手动切换+新线路
+MAX_LINES = 16  # 央视/卫视每台最多 16 条（2026-12-19 由 8 放大），留给手动切换+新线路
 
 
 def key(name):

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:07:56+08:00",
+ "updated": "2026-12-18T16:43:11+08:00",
  "groups": [
   {
    "kept": "天涯资源",
@@ -28,8 +28,7 @@
    "kept": "U酷影视",
    "members": [
     "樱花资源",
-    "U酷影视",
-    "优酷资源（直连）"
+    "U酷影视"
    ]
   },
   {
@@ -40,11 +39,10 @@
    ]
   },
   {
-   "kept": "360 采集",
+   "kept": "360资源",
    "members": [
-    "360 采集",
-    "資源資源（直连）",
-    "360资源"
+    "360资源",
+    "資源資源（直连）"
    ]
   },
   {
@@ -53,7 +51,7 @@
     "索尼资源",
     "红牛影视②",
     "hongniu3",
-    "红牛资源 hnm3u8"
+    "红牛采集"
    ]
   }
  ],
@@ -73,20 +71,6 @@
    "kept_speed": 396
   },
   {
-   "name": "优酷资源（直连）",
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/at/json",
-   "kept": "U酷影视",
-   "speed": 0.0,
-   "kept_speed": 328.5
-  },
-  {
-   "name": "360资源",
-   "api": "https://360zy.com/api.php/seaxml/vod/",
-   "kept": "360 采集",
-   "speed": 363.7,
-   "kept_speed": 318.6
-  },
-  {
    "name": "红牛影视②",
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
    "kept": "索尼资源",
@@ -101,8 +85,8 @@
    "kept_speed": 0.0
   },
   {
-   "name": "红牛资源 hnm3u8",
-   "api": "https://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+   "name": "红牛采集",
+   "api": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8/at/json",
    "kept": "索尼资源",
    "speed": 0.0,
    "kept_speed": 0.0

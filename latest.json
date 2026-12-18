@@ -2,10 +2,10 @@
   "spider": "http://oss4liview.moji.com/thd_file/2026/12/17/74a8b1cf80050a3170e365ac2bf8e255.jpg",
   "sites": [
     {
-      "key": "src583",
+      "key": "src487",
       "name": "天涯资源",
       "type": 1,
-      "api": "https://tyyszy.com/api.php/provide/vod/?ac=list",
+      "api": "https://tyyszy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -636,12 +636,13 @@
       "hide": 1
     },
     {
-      "key": "src27",
-      "name": "豪华 资源",
+      "key": "src119",
+      "name": "火狐采集",
       "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
       "searchable": 1,
-      "quickSearch": 1,
+      "quickSearch": 0,
+      "filterable": 1,
       "categories": [
         "欧美剧",
         "香港剧",
@@ -758,12 +759,13 @@
       "searchable": 1
     },
     {
-      "key": "src522",
+      "key": "src486",
       "name": "魔都资源",
       "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15,
       "categories": [
         "国产动漫",
@@ -1016,6 +1018,7 @@
       "timeout": 15,
       "categories": [
         "短剧",
+        "体育赛事",
         "AI制作",
         "动作片",
         "喜剧片",
@@ -1093,6 +1096,7 @@
       "hide": 1,
       "categories": [
         "短剧",
+        "体育赛事",
         "AI制作",
         "动作片",
         "喜剧片",
@@ -1940,6 +1944,7 @@
       "quickSearch": 1,
       "timeout": 15,
       "categories": [
+        "动漫",
         "纪录片",
         "动作片",
         "爱情片",
@@ -1968,6 +1973,7 @@
         "海外动漫",
         "伦理片",
         "体育赛事",
+        "短剧大全",
         "篮球",
         "足球",
         "网球",
@@ -2299,8 +2305,7 @@
         "奇幻片",
         "犯罪片",
         "海外剧"
-      ],
-      "hide": 1
+      ]
     },
     {
       "key": "src588",
@@ -2733,12 +2738,17 @@
       "searchable": 1
     },
     {
-      "key": "src492",
-      "name": "360 采集",
+      "id": "9",
+      "key": "src271",
+      "name": "360资源",
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "playUrl": "",
+      "search": 1,
+      "group": "影视",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod?",
-      "searchable": 1,
-      "changeable": 1,
+      "ext": "",
+      "isActive": true,
+      "timeout": 15,
       "categories": [
         "伦理片",
         "动作片",
@@ -2785,7 +2795,7 @@
         "女频恋爱",
         "成长逆袭"
       ],
-      "timeout": 15
+      "searchable": 1
     },
     {
       "key": "360資源資源",
@@ -4278,6 +4288,7 @@
       "filterable": 0,
       "timeout": 15,
       "categories": [
+        "动漫",
         "纪录片",
         "动作片",
         "爱情片",
@@ -4306,6 +4317,7 @@
         "海外动漫",
         "伦理片",
         "体育赛事",
+        "短剧大全",
         "篮球",
         "足球",
         "网球",
@@ -4456,6 +4468,7 @@
       "jar": "",
       "timeout": 15,
       "categories": [
+        "综艺",
         "动漫",
         "福利视频",
         "动作片",
@@ -4587,10 +4600,10 @@
       ]
     },
     {
-      "key": "pocket_efbc564c28f2a017",
-      "name": "红牛资源 hnm3u8",
+      "key": "pocket_1083a4da6ad60b4b",
+      "name": "红牛采集",
       "type": 1,
-      "api": "https://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+      "api": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8/at/json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -4638,10 +4651,10 @@
       ]
     },
     {
-      "key": "pocket_1083a4da6ad60b4b",
-      "name": "红牛采集",
+      "key": "pocket_efbc564c28f2a017",
+      "name": "红牛资源 hnm3u8",
       "type": 1,
-      "api": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8/at/json",
+      "api": "https://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -5348,7 +5361,7 @@
       "api": "csp_AnimeXiFanGuard",
       "searchable": 1,
       "changeable": 0,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/15/77c2cd9ffb1e53d47244018db2fdafca.jpg",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/17/74a8b1cf80050a3170e365ac2bf8e255.jpg",
       "timeout": 15
     },
     {
@@ -5896,7 +5909,7 @@
       "filterable": 1,
       "timeout": 15,
       "categories": [
-        "日韩AV",
+        "异族风情",
         "动漫专栏",
         "强奸迷奸",
         "丝袜制服",
@@ -5926,6 +5939,7 @@
         "国产三级",
         "学生萝莉",
         "日韩三级",
+        "蓝光超清",
         "日韩精选",
         "国产精选",
         "欧美精选",
@@ -6487,61 +6501,6 @@
       "changeable": 0,
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/17/74a8b1cf80050a3170e365ac2bf8e255.jpg",
       "timeout": 15
-    },
-    {
-      "name": "360资源",
-      "api": "https://360zy.com/api.php/seaxml/vod/",
-      "type": 1,
-      "timeout": 15,
-      "key": "s2b6a7be1",
-      "hide": 1,
-      "categories": [
-        "伦理片",
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "国产剧",
-        "香港剧",
-        "韩国剧",
-        "欧美剧",
-        "NBA",
-        "惊悚片",
-        "家庭篇",
-        "古装片",
-        "历史片",
-        "悬疑片",
-        "犯罪片",
-        "灾难片",
-        "纪录片",
-        "短片",
-        "动画片",
-        "台湾剧",
-        "日本剧",
-        "海外剧",
-        "泰国剧",
-        "大陆综艺",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺",
-        "国产动漫",
-        "欧美动漫",
-        "日韩动漫",
-        "足球",
-        "未分类",
-        "西部片",
-        "爽文短剧",
-        "现代都市",
-        "脑洞悬疑",
-        "年代穿越",
-        "古装仙侠",
-        "女频恋爱",
-        "成长逆袭"
-      ],
-      "searchable": 1
     }
   ],
   "lives": [

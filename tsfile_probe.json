@@ -1,92 +1,20 @@
 {
- "generated": "2026-12-17T22:28:25+0000",
- "servers": 25,
- "tested": 401,
- "alive": 126,
+ "generated": "2026-12-18T13:09:22+0000",
+ "servers": 26,
+ "tested": 418,
+ "alive": 118,
  "channels": {
-  "CCTV-9 纪录": [
-   {
-    "u": "http://112.27.5.218:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 406.6,
-    "srv": "http://112.27.5.218:9901",
-    "num": "0009",
-    "new": true
-   },
-   {
-    "u": "http://218.13.170.98:9901/tsfile/live/0009_1.m3u8",
-    "kb": 267.7,
-    "srv": "http://218.13.170.98:9901",
-    "num": "0009",
-    "new": true
-   },
-   {
-    "u": "http://223.78.65.165:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 62.6,
-    "srv": "http://223.78.65.165:9901",
-    "num": "0009",
-    "new": true
-   },
-   {
-    "u": "http://112.123.243.37:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "kb": 0,
-    "srv": "http://112.123.243.37:50085",
-    "num": "0009",
-    "new": false
-   },
-   {
-    "u": "http://119.39.9.8:9901/tsfile/live/0009_1.m3u8",
-    "kb": 0,
-    "srv": "http://119.39.9.8:9901",
-    "num": "0009",
-    "new": false
-   },
-   {
-    "u": "http://222.134.245.16:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://222.134.245.16:9901",
-    "num": "0009",
-    "new": false
-   },
-   {
-    "u": "http://124.165.251.82:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://124.165.251.82:85",
-    "num": "0009",
-    "new": false
-   },
-   {
-    "u": "http://222.169.85.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://222.169.85.8:9901",
-    "num": "0009",
-    "new": false
-   },
-   {
-    "u": "http://tpc.x3322.net:9901/tsfile/live/0009_1.m3u8",
-    "kb": 0,
-    "srv": "http://tpc.x3322.net:9901",
-    "num": "0009",
-    "new": true
-   }
-  ],
   "CCTV-11 戏曲": [
    {
     "u": "http://112.27.5.218:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 362.9,
+    "kb": 131.7,
     "srv": "http://112.27.5.218:9901",
-    "num": "0011",
-    "new": true
-   },
-   {
-    "u": "http://222.169.85.8:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 298.3,
-    "srv": "http://222.169.85.8:9901",
     "num": "0011",
     "new": true
    },
    {
     "u": "http://218.13.170.98:9901/tsfile/live/0011_1.m3u8",
-    "kb": 193.2,
+    "kb": 89.9,
     "srv": "http://218.13.170.98:9901",
     "num": "0011",
     "new": true
@@ -127,198 +55,258 @@
     "new": false
    }
   ],
-  "CCTV-14 少儿": [
+  "CCTV-2 财经": [
    {
-    "u": "http://112.27.5.218:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 364.2,
-    "srv": "http://112.27.5.218:9901",
-    "num": "0014",
+    "u": "http://vip1.xinketongxun.fun:8082/tsfile/live/0002_1.m3u8",
+    "kb": 98.1,
+    "srv": "http://vip1.xinketongxun.fun:8082",
+    "num": "0002",
     "new": true
    },
    {
-    "u": "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "kb": 303.3,
-    "srv": "http://112.123.243.37:50085",
-    "num": "0014",
-    "new": true
-   },
-   {
-    "u": "http://223.78.65.165:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 68.1,
-    "srv": "http://223.78.65.165:9901",
-    "num": "0014",
-    "new": true
-   },
-   {
-    "u": "http://119.39.9.8:9901/tsfile/live/0014_1.m3u8",
-    "kb": 0,
-    "srv": "http://119.39.9.8:9901",
-    "num": "0014",
-    "new": false
-   },
-   {
-    "u": "http://222.134.245.16:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://222.134.245.16:9901",
-    "num": "0014",
-    "new": false
-   },
-   {
-    "u": "http://218.13.170.98:9901/tsfile/live/0014_1.m3u8",
-    "kb": 0,
+    "u": "http://218.13.170.98:9901/tsfile/live/0002_1.m3u8",
+    "kb": 78.2,
     "srv": "http://218.13.170.98:9901",
-    "num": "0014",
-    "new": false
-   },
-   {
-    "u": "http://124.165.251.82:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://124.165.251.82:85",
-    "num": "0014",
-    "new": false
-   },
-   {
-    "u": "http://222.169.85.8:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://222.169.85.8:9901",
-    "num": "0014",
-    "new": false
-   }
-  ],
-  "CCTV-10 科教": [
-   {
-    "u": "http://112.27.5.218:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 439.5,
-    "srv": "http://112.27.5.218:9901",
-    "num": "0010",
+    "num": "0002",
     "new": true
    },
    {
-    "u": "http://222.169.85.8:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 272.5,
-    "srv": "http://222.169.85.8:9901",
-    "num": "0010",
-    "new": true
-   },
-   {
-    "u": "http://222.134.245.16:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 163.1,
-    "srv": "http://222.134.245.16:9901",
-    "num": "0010",
-    "new": true
-   },
-   {
-    "u": "http://223.78.65.165:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "u": "http://223.78.65.165:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
     "kb": 0,
     "srv": "http://223.78.65.165:9901",
-    "num": "0010",
+    "num": "0002",
     "new": false
    },
    {
-    "u": "http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "u": "http://112.123.243.37:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
     "kb": 0,
     "srv": "http://112.123.243.37:50085",
-    "num": "0010",
+    "num": "0002",
     "new": false
    },
    {
-    "u": "http://119.39.9.8:9901/tsfile/live/0010_1.m3u8",
+    "u": "http://119.39.9.8:9901/tsfile/live/0002_1.m3u8",
     "kb": 0,
     "srv": "http://119.39.9.8:9901",
-    "num": "0010",
+    "num": "0002",
     "new": false
    },
    {
-    "u": "http://218.13.170.98:9901/tsfile/live/0010_1.m3u8",
-    "kb": 0,
-    "srv": "http://218.13.170.98:9901",
-    "num": "0010",
-    "new": false
-   },
-   {
-    "u": "http://124.165.251.82:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://124.165.251.82:85",
-    "num": "0010",
-    "new": false
-   },
-   {
-    "u": "http://221.7.175.154:8445/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://221.7.175.154:8445",
-    "num": "0010",
-    "new": false
-   }
-  ],
-  "CCTV-5 体育": [
-   {
-    "u": "http://112.27.5.218:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 363.0,
-    "srv": "http://112.27.5.218:9901",
-    "num": "0005",
-    "new": true
-   },
-   {
-    "u": "http://223.78.65.165:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 46.5,
-    "srv": "http://223.78.65.165:9901",
-    "num": "0005",
-    "new": true
-   },
-   {
-    "u": "http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "kb": 0,
-    "srv": "http://112.123.243.37:50085",
-    "num": "0005",
-    "new": false
-   },
-   {
-    "u": "http://119.39.9.8:9901/tsfile/live/0005_1.m3u8",
-    "kb": 0,
-    "srv": "http://119.39.9.8:9901",
-    "num": "0005",
-    "new": false
-   },
-   {
-    "u": "http://222.134.245.16:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "u": "http://222.134.245.16:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
     "kb": 0,
     "srv": "http://222.134.245.16:9901",
-    "num": "0005",
-    "new": false
+    "num": "0002",
+    "new": true
    },
    {
-    "u": "http://218.13.170.98:9901/tsfile/live/0005_1.m3u8",
-    "kb": 0,
-    "srv": "http://218.13.170.98:9901",
-    "num": "0005",
-    "new": false
-   },
-   {
-    "u": "http://124.165.251.82:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "u": "http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
     "kb": 0,
     "srv": "http://124.165.251.82:85",
-    "num": "0005",
+    "num": "0002",
     "new": false
    },
    {
-    "u": "http://222.169.85.8:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "u": "http://112.27.5.218:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
     "kb": 0,
-    "srv": "http://222.169.85.8:9901",
-    "num": "0005",
+    "srv": "http://112.27.5.218:9901",
+    "num": "0002",
     "new": false
    },
    {
-    "u": "http://tpc.x3322.net:9901/tsfile/live/0005_1.m3u8",
+    "u": "http://tpc.x3322.net:9901/tsfile/live/0002_1.m3u8",
     "kb": 0,
     "srv": "http://tpc.x3322.net:9901",
-    "num": "0005",
+    "num": "0002",
+    "new": true
+   }
+  ],
+  "CCTV-9 纪录": [
+   {
+    "u": "http://112.27.5.218:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 167.5,
+    "srv": "http://112.27.5.218:9901",
+    "num": "0009",
+    "new": true
+   },
+   {
+    "u": "http://218.13.170.98:9901/tsfile/live/0009_1.m3u8",
+    "kb": 111.2,
+    "srv": "http://218.13.170.98:9901",
+    "num": "0009",
+    "new": true
+   },
+   {
+    "u": "http://223.78.65.165:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://223.78.65.165:9901",
+    "num": "0009",
+    "new": true
+   },
+   {
+    "u": "http://112.123.243.37:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "kb": 0,
+    "srv": "http://112.123.243.37:50085",
+    "num": "0009",
+    "new": false
+   },
+   {
+    "u": "http://119.39.9.8:9901/tsfile/live/0009_1.m3u8",
+    "kb": 0,
+    "srv": "http://119.39.9.8:9901",
+    "num": "0009",
+    "new": false
+   },
+   {
+    "u": "http://222.134.245.16:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://222.134.245.16:9901",
+    "num": "0009",
+    "new": false
+   },
+   {
+    "u": "http://124.165.251.82:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://124.165.251.82:85",
+    "num": "0009",
+    "new": false
+   }
+  ],
+  "CCTV-8 电视剧": [
+   {
+    "u": "http://vip1.xinketongxun.fun:8082/tsfile/live/0008_1.m3u8",
+    "kb": 102.5,
+    "srv": "http://vip1.xinketongxun.fun:8082",
+    "num": "0008",
+    "new": true
+   },
+   {
+    "u": "http://223.78.65.165:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://223.78.65.165:9901",
+    "num": "0008",
+    "new": true
+   },
+   {
+    "u": "http://112.123.243.37:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "kb": 0,
+    "srv": "http://112.123.243.37:50085",
+    "num": "0008",
+    "new": false
+   },
+   {
+    "u": "http://119.39.9.8:9901/tsfile/live/0008_1.m3u8",
+    "kb": 0,
+    "srv": "http://119.39.9.8:9901",
+    "num": "0008",
+    "new": false
+   },
+   {
+    "u": "http://218.13.170.98:9901/tsfile/live/0008_1.m3u8",
+    "kb": 0,
+    "srv": "http://218.13.170.98:9901",
+    "num": "0008",
+    "new": false
+   },
+   {
+    "u": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://124.165.251.82:85",
+    "num": "0008",
+    "new": false
+   },
+   {
+    "u": "http://112.27.5.218:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://112.27.5.218:9901",
+    "num": "0008",
+    "new": false
+   }
+  ],
+  "CCTV5+": [
+   {
+    "u": "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://223.78.65.165:9901",
+    "num": "0006",
+    "new": false
+   }
+  ],
+  "CCTV-7 国防军事": [
+   {
+    "u": "http://vip1.xinketongxun.fun:8082/tsfile/live/0007_1.m3u8",
+    "kb": 145.9,
+    "srv": "http://vip1.xinketongxun.fun:8082",
+    "num": "0007",
+    "new": true
+   },
+   {
+    "u": "http://223.78.65.165:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://223.78.65.165:9901",
+    "num": "0007",
+    "new": true
+   },
+   {
+    "u": "http://112.123.243.37:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "kb": 0,
+    "srv": "http://112.123.243.37:50085",
+    "num": "0007",
+    "new": false
+   },
+   {
+    "u": "http://119.39.9.8:9901/tsfile/live/0007_1.m3u8",
+    "kb": 0,
+    "srv": "http://119.39.9.8:9901",
+    "num": "0007",
+    "new": false
+   },
+   {
+    "u": "http://222.134.245.16:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://222.134.245.16:9901",
+    "num": "0007",
+    "new": false
+   },
+   {
+    "u": "http://218.13.170.98:9901/tsfile/live/0007_1.m3u8",
+    "kb": 0,
+    "srv": "http://218.13.170.98:9901",
+    "num": "0007",
+    "new": false
+   },
+   {
+    "u": "http://124.165.251.82:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://124.165.251.82:85",
+    "num": "0007",
+    "new": false
+   },
+   {
+    "u": "http://112.27.5.218:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://112.27.5.218:9901",
+    "num": "0007",
+    "new": false
+   },
+   {
+    "u": "http://tpc.x3322.net:9901/tsfile/live/0007_1.m3u8",
+    "kb": 0,
+    "srv": "http://tpc.x3322.net:9901",
+    "num": "0007",
     "new": true
    }
   ],
   "CCTV-3 综艺": [
    {
+    "u": "http://vip1.xinketongxun.fun:8082/tsfile/live/0003_1.m3u8",
+    "kb": 95.1,
+    "srv": "http://vip1.xinketongxun.fun:8082",
+    "num": "0003",
+    "new": true
+   },
+   {
     "u": "http://218.13.170.98:9901/tsfile/live/0003_1.m3u8",
-    "kb": 293.6,
+    "kb": 86.1,
     "srv": "http://218.13.170.98:9901",
     "num": "0003",
     "new": true
@@ -366,184 +354,82 @@
     "new": false
    }
   ],
-  "CCTV-12 社会与法": [
+  "CCTV-5 体育": [
    {
-    "u": "http://222.169.85.8:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 302.8,
-    "srv": "http://222.169.85.8:9901",
-    "num": "0012",
-    "new": true
-   },
-   {
-    "u": "http://223.78.65.165:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 58.3,
-    "srv": "http://223.78.65.165:9901",
-    "num": "0012",
-    "new": true
-   },
-   {
-    "u": "http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "kb": 0,
-    "srv": "http://112.123.243.37:50085",
-    "num": "0012",
-    "new": false
-   },
-   {
-    "u": "http://222.134.245.16:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://222.134.245.16:9901",
-    "num": "0012",
-    "new": false
-   },
-   {
-    "u": "http://218.13.170.98:9901/tsfile/live/0012_1.m3u8",
-    "kb": 0,
-    "srv": "http://218.13.170.98:9901",
-    "num": "0012",
-    "new": false
-   },
-   {
-    "u": "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://124.165.251.82:85",
-    "num": "0012",
-    "new": false
-   },
-   {
-    "u": "http://112.27.5.218:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
+    "u": "http://112.27.5.218:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 164.7,
     "srv": "http://112.27.5.218:9901",
-    "num": "0012",
-    "new": false
-   }
-  ],
-  "CCTV-4 中文国际": [
-   {
-    "u": "http://223.78.65.165:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 72.2,
-    "srv": "http://223.78.65.165:9901",
-    "num": "0004",
+    "num": "0005",
     "new": true
    },
    {
-    "u": "http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "u": "http://vip1.xinketongxun.fun:8082/tsfile/live/0005_1.m3u8",
+    "kb": 73.4,
+    "srv": "http://vip1.xinketongxun.fun:8082",
+    "num": "0005",
+    "new": true
+   },
+   {
+    "u": "http://223.78.65.165:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://223.78.65.165:9901",
+    "num": "0005",
+    "new": true
+   },
+   {
+    "u": "http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
     "kb": 0,
     "srv": "http://112.123.243.37:50085",
-    "num": "0004",
+    "num": "0005",
     "new": false
    },
    {
-    "u": "http://119.39.9.8:9901/tsfile/live/0004_1.m3u8",
+    "u": "http://119.39.9.8:9901/tsfile/live/0005_1.m3u8",
     "kb": 0,
     "srv": "http://119.39.9.8:9901",
-    "num": "0004",
+    "num": "0005",
     "new": false
    },
    {
-    "u": "http://222.134.245.16:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "u": "http://222.134.245.16:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
     "kb": 0,
     "srv": "http://222.134.245.16:9901",
-    "num": "0004",
+    "num": "0005",
     "new": false
    },
    {
-    "u": "http://218.13.170.98:9901/tsfile/live/0004_1.m3u8",
+    "u": "http://218.13.170.98:9901/tsfile/live/0005_1.m3u8",
     "kb": 0,
     "srv": "http://218.13.170.98:9901",
-    "num": "0004",
+    "num": "0005",
     "new": false
    },
    {
-    "u": "http://124.165.251.82:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "u": "http://124.165.251.82:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
     "kb": 0,
     "srv": "http://124.165.251.82:85",
-    "num": "0004",
-    "new": false
-   },
-   {
-    "u": "http://112.27.5.218:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://112.27.5.218:9901",
-    "num": "0004",
-    "new": false
-   }
-  ],
-  "CCTV-8 电视剧": [
-   {
-    "u": "http://222.169.85.8:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 299.7,
-    "srv": "http://222.169.85.8:9901",
-    "num": "0008",
-    "new": true
-   },
-   {
-    "u": "http://223.78.65.165:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 66.5,
-    "srv": "http://223.78.65.165:9901",
-    "num": "0008",
-    "new": true
-   },
-   {
-    "u": "http://112.123.243.37:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "kb": 0,
-    "srv": "http://112.123.243.37:50085",
-    "num": "0008",
-    "new": false
-   },
-   {
-    "u": "http://119.39.9.8:9901/tsfile/live/0008_1.m3u8",
-    "kb": 0,
-    "srv": "http://119.39.9.8:9901",
-    "num": "0008",
-    "new": false
-   },
-   {
-    "u": "http://222.134.245.16:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://222.134.245.16:9901",
-    "num": "0008",
-    "new": false
-   },
-   {
-    "u": "http://218.13.170.98:9901/tsfile/live/0008_1.m3u8",
-    "kb": 0,
-    "srv": "http://218.13.170.98:9901",
-    "num": "0008",
-    "new": false
-   },
-   {
-    "u": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://124.165.251.82:85",
-    "num": "0008",
-    "new": false
-   },
-   {
-    "u": "http://112.27.5.218:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://112.27.5.218:9901",
-    "num": "0008",
+    "num": "0005",
     "new": false
    }
   ],
   "CCTV-1 综合": [
    {
-    "u": "http://222.169.85.8:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 295.7,
-    "srv": "http://222.169.85.8:9901",
-    "num": "0001",
-    "new": true
-   },
-   {
     "u": "http://112.27.5.218:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 269.3,
+    "kb": 196.1,
     "srv": "http://112.27.5.218:9901",
     "num": "0001",
     "new": true
    },
    {
+    "u": "http://vip1.xinketongxun.fun:8082/tsfile/live/0001_1.m3u8",
+    "kb": 184.6,
+    "srv": "http://vip1.xinketongxun.fun:8082",
+    "num": "0001",
+    "new": true
+   },
+   {
     "u": "http://124.165.251.82:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 80.3,
+    "kb": 94.2,
     "srv": "http://124.165.251.82:85",
     "num": "0001",
     "new": true
@@ -582,207 +468,26 @@
     "srv": "http://218.13.170.98:9901",
     "num": "0001",
     "new": false
-   }
-  ],
-  "CCTV-7 国防军事": [
-   {
-    "u": "http://222.169.85.8:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 275.5,
-    "srv": "http://222.169.85.8:9901",
-    "num": "0007",
-    "new": true
    },
    {
-    "u": "http://223.78.65.165:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 42.0,
-    "srv": "http://223.78.65.165:9901",
-    "num": "0007",
-    "new": true
-   },
-   {
-    "u": "http://112.123.243.37:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "kb": 0,
-    "srv": "http://112.123.243.37:50085",
-    "num": "0007",
-    "new": false
-   },
-   {
-    "u": "http://119.39.9.8:9901/tsfile/live/0007_1.m3u8",
-    "kb": 0,
-    "srv": "http://119.39.9.8:9901",
-    "num": "0007",
-    "new": false
-   },
-   {
-    "u": "http://222.134.245.16:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://222.134.245.16:9901",
-    "num": "0007",
-    "new": false
-   },
-   {
-    "u": "http://218.13.170.98:9901/tsfile/live/0007_1.m3u8",
-    "kb": 0,
-    "srv": "http://218.13.170.98:9901",
-    "num": "0007",
-    "new": false
-   },
-   {
-    "u": "http://124.165.251.82:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://124.165.251.82:85",
-    "num": "0007",
-    "new": false
-   },
-   {
-    "u": "http://112.27.5.218:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://112.27.5.218:9901",
-    "num": "0007",
-    "new": false
-   }
-  ],
-  "CCTV-13 新闻": [
-   {
-    "u": "http://112.27.5.218:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 404.2,
-    "srv": "http://112.27.5.218:9901",
-    "num": "0013",
-    "new": true
-   },
-   {
-    "u": "http://218.13.170.98:9901/tsfile/live/0013_1.m3u8",
-    "kb": 200.6,
-    "srv": "http://218.13.170.98:9901",
-    "num": "0013",
-    "new": true
-   },
-   {
-    "u": "http://223.78.65.165:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://223.78.65.165:9901",
-    "num": "0013",
-    "new": false
-   },
-   {
-    "u": "http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "kb": 0,
-    "srv": "http://112.123.243.37:50085",
-    "num": "0013",
-    "new": false
-   },
-   {
-    "u": "http://119.39.9.8:9901/tsfile/live/0013_1.m3u8",
-    "kb": 0,
-    "srv": "http://119.39.9.8:9901",
-    "num": "0013",
-    "new": false
-   },
-   {
-    "u": "http://222.134.245.16:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://222.134.245.16:9901",
-    "num": "0013",
-    "new": false
-   },
-   {
-    "u": "http://222.169.85.8:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://222.169.85.8:9901",
-    "num": "0013",
-    "new": false
-   },
-   {
-    "u": "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://124.165.251.82:85",
-    "num": "0013",
-    "new": false
-   },
-   {
-    "u": "http://tpc.x3322.net:9901/tsfile/live/0013_1.m3u8",
+    "u": "http://tpc.x3322.net:9901/tsfile/live/0001_1.m3u8",
     "kb": 0,
     "srv": "http://tpc.x3322.net:9901",
-    "num": "0013",
-    "new": true
-   }
-  ],
-  "CCTV-2 财经": [
-   {
-    "u": "http://222.169.85.8:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 281.1,
-    "srv": "http://222.169.85.8:9901",
-    "num": "0002",
-    "new": true
-   },
-   {
-    "u": "http://222.134.245.16:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 150.8,
-    "srv": "http://222.134.245.16:9901",
-    "num": "0002",
-    "new": true
-   },
-   {
-    "u": "http://218.13.170.98:9901/tsfile/live/0002_1.m3u8",
-    "kb": 67.2,
-    "srv": "http://218.13.170.98:9901",
-    "num": "0002",
-    "new": true
-   },
-   {
-    "u": "http://223.78.65.165:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://223.78.65.165:9901",
-    "num": "0002",
-    "new": false
-   },
-   {
-    "u": "http://112.123.243.37:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "kb": 0,
-    "srv": "http://112.123.243.37:50085",
-    "num": "0002",
-    "new": false
-   },
-   {
-    "u": "http://119.39.9.8:9901/tsfile/live/0002_1.m3u8",
-    "kb": 0,
-    "srv": "http://119.39.9.8:9901",
-    "num": "0002",
-    "new": false
-   },
-   {
-    "u": "http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://124.165.251.82:85",
-    "num": "0002",
-    "new": false
-   },
-   {
-    "u": "http://112.27.5.218:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://112.27.5.218:9901",
-    "num": "0002",
-    "new": false
-   },
-   {
-    "u": "http://tpc.x3322.net:9901/tsfile/live/0002_1.m3u8",
-    "kb": 0,
-    "srv": "http://tpc.x3322.net:9901",
-    "num": "0002",
+    "num": "0001",
     "new": true
    }
   ],
   "CCTV-16 奥林匹克": [
    {
     "u": "http://112.27.5.218:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 410.7,
+    "kb": 124.8,
     "srv": "http://112.27.5.218:9901",
     "num": "0016",
     "new": true
    },
    {
     "u": "http://223.78.65.165:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 51.7,
+    "kb": 0,
     "srv": "http://223.78.65.165:9901",
     "num": "0016",
     "new": true
@@ -807,57 +512,122 @@
     "srv": "http://218.13.170.98:9901",
     "num": "0016",
     "new": false
-   },
-   {
-    "u": "http://tpc.x3322.net:9901/tsfile/live/0016_1.m3u8",
-    "kb": 0,
-    "srv": "http://tpc.x3322.net:9901",
-    "num": "0016",
-    "new": false
    }
   ],
-  "CCTV-17 农业农村": [
+  "CCTV-14 少儿": [
    {
-    "u": "http://223.78.65.165:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 46.9,
-    "srv": "http://223.78.65.165:9901",
-    "num": "0017",
+    "u": "http://112.27.5.218:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 122.0,
+    "srv": "http://112.27.5.218:9901",
+    "num": "0014",
     "new": true
    },
    {
-    "u": "http://112.123.243.37:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "kb": 0,
+    "u": "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "kb": 107.0,
     "srv": "http://112.123.243.37:50085",
-    "num": "0017",
+    "num": "0014",
+    "new": true
+   },
+   {
+    "u": "http://223.78.65.165:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://223.78.65.165:9901",
+    "num": "0014",
+    "new": true
+   },
+   {
+    "u": "http://119.39.9.8:9901/tsfile/live/0014_1.m3u8",
+    "kb": 0,
+    "srv": "http://119.39.9.8:9901",
+    "num": "0014",
     "new": false
    },
    {
-    "u": "http://218.13.170.98:9901/tsfile/live/0017_1.m3u8",
+    "u": "http://222.134.245.16:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://222.134.245.16:9901",
+    "num": "0014",
+    "new": false
+   },
+   {
+    "u": "http://218.13.170.98:9901/tsfile/live/0014_1.m3u8",
     "kb": 0,
     "srv": "http://218.13.170.98:9901",
-    "num": "0017",
+    "num": "0014",
     "new": false
    },
    {
-    "u": "http://222.169.85.8:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "u": "http://124.165.251.82:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
     "kb": 0,
-    "srv": "http://222.169.85.8:9901",
-    "num": "0017",
+    "srv": "http://124.165.251.82:85",
+    "num": "0014",
     "new": false
+   }
+  ],
+  "CCTV-10 科教": [
+   {
+    "u": "http://112.27.5.218:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 132.1,
+    "srv": "http://112.27.5.218:9901",
+    "num": "0010",
+    "new": true
+   },
+   {
+    "u": "http://223.78.65.165:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://223.78.65.165:9901",
+    "num": "0010",
+    "new": false
+   },
+   {
+    "u": "http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "kb": 0,
+    "srv": "http://112.123.243.37:50085",
+    "num": "0010",
+    "new": false
+   },
+   {
+    "u": "http://119.39.9.8:9901/tsfile/live/0010_1.m3u8",
+    "kb": 0,
+    "srv": "http://119.39.9.8:9901",
+    "num": "0010",
+    "new": false
+   },
+   {
+    "u": "http://124.165.251.82:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://124.165.251.82:85",
+    "num": "0010",
+    "new": false
+   },
+   {
+    "u": "http://218.13.170.98:9901/tsfile/live/0010_1.m3u8",
+    "kb": 0,
+    "srv": "http://218.13.170.98:9901",
+    "num": "0010",
+    "new": false
+   },
+   {
+    "u": "http://221.7.175.154:8445/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://221.7.175.154:8445",
+    "num": "0010",
+    "new": false
+   },
+   {
+    "u": "http://tpc.x3322.net:9901/tsfile/live/0010_1.m3u8",
+    "kb": 0,
+    "srv": "http://tpc.x3322.net:9901",
+    "num": "0010",
+    "new": true
    }
   ],
   "CCTV-15 音乐": [
    {
     "u": "http://112.27.5.218:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 416.4,
+    "kb": 117.5,
     "srv": "http://112.27.5.218:9901",
-    "num": "0015",
-    "new": true
-   },
-   {
-    "u": "http://222.169.85.8:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 266.4,
-    "srv": "http://222.169.85.8:9901",
     "num": "0015",
     "new": true
    },
@@ -904,21 +674,195 @@
     "new": false
    }
   ],
+  "CCTV-13 新闻": [
+   {
+    "u": "http://112.27.5.218:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 115.1,
+    "srv": "http://112.27.5.218:9901",
+    "num": "0013",
+    "new": true
+   },
+   {
+    "u": "http://218.13.170.98:9901/tsfile/live/0013_1.m3u8",
+    "kb": 87.9,
+    "srv": "http://218.13.170.98:9901",
+    "num": "0013",
+    "new": true
+   },
+   {
+    "u": "http://223.78.65.165:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://223.78.65.165:9901",
+    "num": "0013",
+    "new": false
+   },
+   {
+    "u": "http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "kb": 0,
+    "srv": "http://112.123.243.37:50085",
+    "num": "0013",
+    "new": false
+   },
+   {
+    "u": "http://119.39.9.8:9901/tsfile/live/0013_1.m3u8",
+    "kb": 0,
+    "srv": "http://119.39.9.8:9901",
+    "num": "0013",
+    "new": false
+   },
+   {
+    "u": "http://222.134.245.16:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://222.134.245.16:9901",
+    "num": "0013",
+    "new": false
+   },
+   {
+    "u": "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://124.165.251.82:85",
+    "num": "0013",
+    "new": false
+   }
+  ],
+  "CCTV-4 中文国际": [
+   {
+    "u": "http://vip1.xinketongxun.fun:8082/tsfile/live/0004_1.m3u8",
+    "kb": 155.8,
+    "srv": "http://vip1.xinketongxun.fun:8082",
+    "num": "0004",
+    "new": true
+   },
+   {
+    "u": "http://223.78.65.165:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://223.78.65.165:9901",
+    "num": "0004",
+    "new": true
+   },
+   {
+    "u": "http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "kb": 0,
+    "srv": "http://112.123.243.37:50085",
+    "num": "0004",
+    "new": false
+   },
+   {
+    "u": "http://119.39.9.8:9901/tsfile/live/0004_1.m3u8",
+    "kb": 0,
+    "srv": "http://119.39.9.8:9901",
+    "num": "0004",
+    "new": false
+   },
+   {
+    "u": "http://222.134.245.16:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://222.134.245.16:9901",
+    "num": "0004",
+    "new": false
+   },
+   {
+    "u": "http://218.13.170.98:9901/tsfile/live/0004_1.m3u8",
+    "kb": 0,
+    "srv": "http://218.13.170.98:9901",
+    "num": "0004",
+    "new": false
+   },
+   {
+    "u": "http://124.165.251.82:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://124.165.251.82:85",
+    "num": "0004",
+    "new": false
+   },
+   {
+    "u": "http://112.27.5.218:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://112.27.5.218:9901",
+    "num": "0004",
+    "new": false
+   },
+   {
+    "u": "http://tpc.x3322.net:9901/tsfile/live/0004_1.m3u8",
+    "kb": 0,
+    "srv": "http://tpc.x3322.net:9901",
+    "num": "0004",
+    "new": true
+   }
+  ],
+  "CCTV-12 社会与法": [
+   {
+    "u": "http://223.78.65.165:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://223.78.65.165:9901",
+    "num": "0012",
+    "new": true
+   },
+   {
+    "u": "http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "kb": 0,
+    "srv": "http://112.123.243.37:50085",
+    "num": "0012",
+    "new": false
+   },
+   {
+    "u": "http://222.134.245.16:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://222.134.245.16:9901",
+    "num": "0012",
+    "new": false
+   },
+   {
+    "u": "http://218.13.170.98:9901/tsfile/live/0012_1.m3u8",
+    "kb": 0,
+    "srv": "http://218.13.170.98:9901",
+    "num": "0012",
+    "new": false
+   },
+   {
+    "u": "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://124.165.251.82:85",
+    "num": "0012",
+    "new": false
+   },
+   {
+    "u": "http://112.27.5.218:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "kb": 0,
+    "srv": "http://112.27.5.218:9901",
+    "num": "0012",
+    "new": false
+   },
+   {
+    "u": "http://tpc.x3322.net:9901/tsfile/live/0012_1.m3u8",
+    "kb": 0,
+    "srv": "http://tpc.x3322.net:9901",
+    "num": "0012",
+    "new": true
+   }
+  ],
+  "CCTV-17 农业农村": [
+   {
+    "u": "http://112.123.243.37:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "kb": 0,
+    "srv": "http://112.123.243.37:50085",
+    "num": "0017",
+    "new": false
+   },
+   {
+    "u": "http://218.13.170.98:9901/tsfile/live/0017_1.m3u8",
+    "kb": 0,
+    "srv": "http://218.13.170.98:9901",
+    "num": "0017",
+    "new": false
+   }
+  ],
   "CCTV-6 电影": [
    {
     "u": "http://124.165.251.82:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
     "kb": 0,
     "srv": "http://124.165.251.82:85",
     "num": "0006",
-    "new": false
-   }
-  ],
-  "CCTV3": [
-   {
-    "u": "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "kb": 0,
-    "srv": "http://222.169.85.8:9901",
-    "num": "0003",
     "new": false
    }
   ]

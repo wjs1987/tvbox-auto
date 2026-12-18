@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T22:25:42+08:00",
+ "updated": "2026-12-18T13:04:12+08:00",
  "groups": [
   {
-   "kept": "魔都动漫资源",
+   "kept": "魔都资源",
    "members": [
-    "魔都动漫资源",
     "魔都资源",
     "魔都动漫资源采集网采集接口",
+    "魔都动漫资源",
     "影视 魔都"
    ]
   },
@@ -18,17 +18,41 @@
    ]
   },
   {
-   "kept": "巨量资源网",
+   "kept": "影视 巨量",
    "members": [
-    "巨量资源网",
-    "影视 巨量"
+    "影视 巨量",
+    "巨量资源网"
    ]
   },
   {
-   "kept": "155资源站采集接口",
+   "kept": "155资源",
    "members": [
-    "155资源站采集接口",
-    "155资源"
+    "155资源",
+    "155资源站采集接口"
+   ]
+  },
+  {
+   "kept": "天涯资源",
+   "members": [
+    "天涯API",
+    "天涯资源"
+   ]
+  },
+  {
+   "kept": "影视 天涯",
+   "members": [
+    "影视 天涯",
+    "天涯影视资源网采集接口"
+   ]
+  },
+  {
+   "kept": "索尼资源",
+   "members": [
+    "索尼资源",
+    "红牛影视②",
+    "hongniu3",
+    "红牛",
+    "红牛采集"
    ]
   }
  ],
@@ -36,16 +60,51 @@
   {
    "name": "影视 魔都",
    "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-   "kept": "魔都动漫资源",
-   "speed": 541.5,
-   "kept_speed": 543.5
+   "kept": "魔都资源",
+   "speed": 0.0,
+   "kept_speed": 351.2
   },
   {
    "name": "速播 (suboziyuan.net 2)",
    "api": "https://www.suboziyuan.net/api.php/provide/vod",
    "kept": "subozy",
-   "speed": 315.2,
-   "kept_speed": 358.2
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "天涯影视资源网采集接口",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
+   "kept": "影视 天涯",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "红牛影视②",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+   "kept": "索尼资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "hongniu3",
+   "api": "https://hongniuzy3.com/api.php/provide/vod",
+   "kept": "索尼资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "红牛",
+   "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+   "kept": "索尼资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "红牛采集",
+   "api": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8/at/json",
+   "kept": "索尼资源",
+   "speed": 0.0,
+   "kept_speed": 0.0
   }
  ]
 }

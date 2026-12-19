@@ -1206,9 +1206,9 @@ def auto_mode(args):
             return False
         return any(host == h or host.endswith("." + h) for h in blocked_hosts)
 
-    # 1) 手机测速排名里的快源（>=10 说明家宽实测能播，不是网页占位）
+    # 1) 手机测速排名里的快源（已下线 2026-12-19，保留逻辑仅作回溯）
     try:
-        rank_path = Path(args.out).with_name("home_speed_rank.json")
+        rank_path = Path(args.out).with_name("home_speed_rank.retired")   # 手机测速已下线（2026-12-19）
         if rank_path.exists():
             hr = json.loads(rank_path.read_text(encoding="utf-8"))
             cand = [r for r in hr.get("rank", [])
@@ -1323,10 +1323,10 @@ def auto_mode(args):
     # 导致 OK影视 的直播列表出现 2-3 个入口，已移除，改由 live.txt 内部做同频道多线路。
 
 
-    # ---------- 套用家宽真实播放速度排名（手机定时测速上传 home_speed_rank.json）----------
+    # ---------- 套用家宽真实播放速度排名（手机测速已于 2026-12-19 下线，文件不再产出，此段恒跳过）----------
     # 匹配优先级: api地址(稳定,重建后key会重编号) > key > 名称去空格包含
     try:
-        rank_path = Path(args.out).with_name("home_speed_rank.json")
+        rank_path = Path(args.out).with_name("home_speed_rank.retired")   # 手机测速已下线（2026-12-19）
         if rank_path.exists():
             hr = json.loads(rank_path.read_text(encoding="utf-8"))
 

@@ -16,10 +16,10 @@
    成功一次即清零；同一天多次构建只计一次；当天没爬到该站（无记录）不计数也不清零。
 3. 连续失败 >= FAIL_DAYS(3) 次 → `hide:1`；恢复成功 → 自动取消 hide（只取消本闸门设的）。
 4. `csp_*` / type 3（依赖 jar 的功能源）不参与探活判定，保持可见。
-5. 不再看速度：`home_speed_rank.json` / `home_results.json` 两个参数仍然接收（工作流不变），
-   但只用于兜底打印，不参与任何判定。
+5. 不看速度：**2026-12-19 起手机测速下线**（`home_speed_rank.json` 不再产出，也不再接收），
+   排序全部搬到设备侧（魔屏 App 按本机实测重排），仓库只发名单。
 
-用法: python speed_gate.py latest.json home_speed_rank.json speed_state.json home_results.json probe_state.json candidates.json
+用法: python speed_gate.py latest.json speed_state.json candidates.json
 """
 import json
 import re
@@ -74,8 +74,8 @@ def load_json(path, default=None):
 
 def main():
     cfg_path = Path(sys.argv[1] if len(sys.argv) > 1 else "latest.json")
-    state_path = Path(sys.argv[3] if len(sys.argv) > 3 else "speed_state.json")
-    cand_path = Path(sys.argv[6] if len(sys.argv) > 6 else "candidates.json")
+    state_path = Path(sys.argv[2] if len(sys.argv) > 2 else "speed_state.json")
+    cand_path = Path(sys.argv[3] if len(sys.argv) > 3 else "candidates.json")
     if not cfg_path.exists():
         print("[可见性] 缺少 %s，跳过" % cfg_path)
         return 0

@@ -33,7 +33,7 @@ TSFILE = re.compile(r"^http://([\w\.\-]+):(\d+)/tsfile/live/(\d{4})_1\.m3u8")
 
 # 目标台允许比常规上限多放 2 条：这些是"核对过确实属于这个台"的线路，
 # 为一个硬上限把能用的线丢掉（或让它继续挂在错的台下面）都不划算。
-HARD_CAP = MAX_LINES + 2
+HARD_CAP = MAX_LINES  # 2026-12-19 与 merge_live/apply_tsfile_probe/live_loop 统一为 16
 
 
 def row_key(name):

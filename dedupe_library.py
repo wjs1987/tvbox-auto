@@ -15,7 +15,8 @@
 4. 指纹缺失 → 不动它（宁可留着重复，也不误删差异站）；
 5. 每天重算，天然自愈：留下的那条哪天掉线被速度闸门隐藏，组内次快的当天就会顶上来。
 
-用法: python dedupe_library.py latest.json home_results.json home_speed_rank.json dedupe_state.json
+用法: python dedupe_library.py latest.json home_results.json dedupe_state.json
+（2026-12-19 起手机测速下线：不再读 home_speed_rank.json，只用首页内容指纹判重）
 """
 import json
 import re
@@ -85,8 +86,10 @@ def jac(a: set, b: set) -> float:
 def main() -> int:
     src = Path(sys.argv[1] if len(sys.argv) > 1 else "latest.json")
     res_path = Path(sys.argv[2] if len(sys.argv) > 2 else "home_results.json")
-    rank_path = Path(sys.argv[3] if len(sys.argv) > 3 else "home_speed_rank.json")
-    state_path = Path(sys.argv[4] if len(sys.argv) > 4 else "dedupe_state.json")
+    state_path = Path(sys.argv[3] if len(sys.argv) > 3 else "dedupe_state.json")
+    # 2026-12-19 手机测速下线：home_speed_rank.json 不再产出。这里指向一个永不存在的名字，
+    # 下面两处继续走 try/except 兜底，既不会崩也不再引入测速数据。
+    rank_path = Path("home_speed_rank.retired")
     cfg = json.loads(src.read_text(encoding="utf-8"))
     fps = load_fingerprints(res_path)
 
@@ -107,7 +110,7 @@ def main() -> int:
         v = s.get("_speed")
         return v if isinstance(v, (int, float)) else 0.0
 
-    # 用 home_speed_rank 补速度（若存在）
+    # 用 home_speed_rank 补速度（2026-12-19 停用：手机测速下线，文件不再产出；保留分支便于回溯）
     if rank_path.exists():
         try:
             for it in (json.loads(rank_path.read_text(encoding="utf-8")).get("rank") or []):

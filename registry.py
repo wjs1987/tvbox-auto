@@ -241,7 +241,7 @@ def build_queue(d: dict, active_n: int, new_n: int, rot_n: int = 0, revive_n: in
     # 头部 20 必须按"和配置同样的口径"选，否则选出来的不是用户看到的前 20。
     # registry 的 home 只有 speed/ok，没有 min，所以优先读 home_speed_rank.json 的 min。
     rank_v = {}
-    RANK = Path("home_speed_rank.json")
+    RANK = Path("home_speed_rank.retired")   # 2026-12-19 手机测速下线：文件不再产出，此分支只留兜底
     if RANK.exists():
         try:
             for r in (json.loads(RANK.read_text(encoding="utf-8")).get("rank") or []):

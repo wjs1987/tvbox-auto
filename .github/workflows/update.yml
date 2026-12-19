@@ -139,13 +139,13 @@ jobs:
         # 2026-12-13 改口径：GitHub 侧**不再排序**（排序搬到设备侧，魔屏 App 按本机实测重排 local.json）。
         # 这里只做两件事：①顺序固定（旧站保位、新站追加）；②只有"连续 3 次探活失败"才 hide（可恢复，不删数据）。
         # 探活数据来自本轮 candidates.json 的 alive/play；csp 功能源不参与判定。
-        run: python speed_gate.py latest.json home_speed_rank.json speed_state.json home_results.json probe_state.json candidates.json || true
+        run: python speed_gate.py latest.json speed_state.json candidates.json || true
 
       - name: Dedupe same-library entries
         # 同一个资源库挂多个接口/域名时（360资源ZZ 与 360资源站采集接口、天涯/魔都/暴风/大众/爱蛋 等），
         # 只让最快的那条留在榜上，其余 hide 可恢复。判据是 App 回传的首页 vod_id 内容指纹，
         # 不按站名/域名——api.ukuapi88.com 上就同时挂着 U酷、樱花几个不同库。
-        run: python dedupe_library.py latest.json home_results.json home_speed_rank.json dedupe_state.json
+        run: python dedupe_library.py latest.json home_results.json dedupe_state.json
 
       - name: Fetch site categories
         # 配置里没有分类名，必须现场问接口（api?ac=list 的 class 字段）；
@@ -198,6 +198,13 @@ jobs:
         # 同名频道合并成一条，多线路用 # 串联（CCTV-1 只显示一个，卡了可切线路）
         run: python merge_live.py live.txt
 
+      - name: Clean live junk (watermark "channels" / 更新时间 group)
+        # 上游配置里混着两类假台：①台名是"支持作者/打赏"、地址是一支水印 mp4；
+        # ②整组"更新时间"，每行台名是时间戳或 www.izbds.com（同一支水印片）。
+        # 这些在魔屏上就是"点进去播广告/空白"。整组或整行移入 live_junk_removed.txt（留痕可恢复），
+        # 脚本幂等：复跑 0 变化。
+        run: python clean_live_junk.py live.txt
+
       - name: Probe tsfile servers (CCTV 1-17)
         # 国内 IPTV 的 /tsfile/live/{编号}_1 通道：0001–0017 = 央视 1–17 台（已多台抓帧核对台标）。
         # 这套地址不在任何公开直播列表里，只能自己探：拿 live.txt 里出现过的服务器 × 17 个编号
@@ -229,6 +236,17 @@ jobs:
         # 合并规则：同组内同一频道键 → 保留带中文名的行，另一行的线路按 URL 去重后接在后面，一条不删。
         # 顺序：必须排在 apply_chmap（搬线往目标行追加地址）之后、live_loop（按最终行重建尾环）之前。
         run: python merge_dup_rows.py live.txt
+
+      - name: Same URL on two channels (rename / keep owner / hide placeholder)
+        # 51 个地址同时挂在两个台名下 = 点 A 播 B。核对结论写在 url_owner_map.json（抽帧看台标），
+        # 本步执行：改名（数码时代→之江纪录）、只留在核对的那台、占位页隐藏、同一台不同写法并线；
+        # 台内 http/https 同一路流也去重（换线才有意义）。没核对结论的只登记原样不动。
+        run: python dedupe_url_rows.py live.txt
+
+      - name: Cap lines per channel (16)
+        # 口径统一：merge_live / apply_tsfile_probe / apply_chmap / live_loop 都是 16 条，
+        # 这里做最后一道，超出部分写入 live_hidden.txt（可恢复），避免单台 24 条把换线和自测拖慢。
+        run: python cap_live_lines.py live.txt
 
       - name: Loop live lines (last = first)
         # FongMi 直播出错自动换线时，当前是最后一条就直接放弃、不会绕回第一条
@@ -277,6 +295,6 @@ jobs:
         # jsDelivr 对 @main 分支有静态缓存（实测能落后 9~10 小时），配置更新后不主动刷新，
         # 用 jsDelivr 地址的客户端会拿到旧配置。
         run: |
-          for f in latest.json kids.json live.txt registry.json test_queue.json home_speed_rank.json site_gate.json dedupe_state.json; do
+          for f in latest.json kids.json live.txt registry.json test_queue.json site_gate.json dedupe_state.json; do
             curl -fsS --max-time 20 "https://purge.jsdelivr.net/gh/WJS1987/tvbox-auto@main/$f" >/dev/null 2>&1 || true
           done

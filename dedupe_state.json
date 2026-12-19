@@ -1,25 +1,11 @@
 {
- "updated": "2026-12-19T17:04:43+08:00",
+ "updated": "2026-12-19T17:16:18+08:00",
  "groups": [
-  {
-   "kept": "天涯资源",
-   "members": [
-    "天涯资源",
-    "天涯API"
-   ]
-  },
-  {
-   "kept": "非凡资源",
-   "members": [
-    "非凡资源",
-    "7-非凡",
-    "6-非凡"
-   ]
-  },
   {
    "kept": "360zy",
    "members": [
     "360zy",
+    "資源資源（直连）",
     "360 采集",
     "360资源",
     "360 影视库",
@@ -43,10 +29,24 @@
   {
    "kept": "影视 魔都",
    "members": [
-    "魔都资源",
+    "魔都动漫资源",
     "魔都动漫资源采集网采集接口",
     "影视 魔都",
-    "魔都动漫资源"
+    "魔都资源"
+   ]
+  },
+  {
+   "kept": "大地av",
+   "members": [
+    "大地av",
+    "成人01"
+   ]
+  },
+  {
+   "kept": "影视 巨量",
+   "members": [
+    "影视 巨量",
+    "巨量资源网"
    ]
   },
   {
@@ -57,49 +57,29 @@
    ]
   },
   {
-   "kept": "量子 二号",
+   "kept": "玉兔资源",
    "members": [
-    "量子 二号",
-    "量子资源"
+    "玉兔资源",
+    "老色逼(直连)"
    ]
   },
   {
-   "kept": "速播资源站【绿】",
+   "kept": "天涯API",
    "members": [
-    "速播资源站【绿】",
-    "速博资源"
+    "天涯API",
+    "天涯资源",
+    "影视 天涯"
    ]
   },
   {
-   "kept": "茅台资源站",
+   "kept": "爱奇艺",
    "members": [
-    "茅台资源站",
-    "茅台资源"
+    "爱奇艺",
+    "iqiyi资源"
    ]
   }
  ],
  "hidden": [
-  {
-   "name": "天涯API",
-   "api": "https://tyyszyapi.com/api.php/provide/vod",
-   "kept": "天涯资源",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "7-非凡",
-   "api": "https://ffzy4.tv/api.php/provide/vod",
-   "kept": "非凡资源",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "6-非凡",
-   "api": "https://ffzy3.tv/api.php/provide/vod",
-   "kept": "非凡资源",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
   {
    "name": "360 采集",
    "api": "https://360zy.com/api.php/provide/vod?",
@@ -136,9 +116,16 @@
    "kept_speed": 0.0
   },
   {
-   "name": "魔都动漫资源",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
+   "name": "魔都资源",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
    "kept": "影视 魔都",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "成人01",
+   "api": "http://dadiapi.com/api.php",
+   "kept": "大地av",
    "speed": 0.0,
    "kept_speed": 0.0
   },
@@ -150,23 +137,30 @@
    "kept_speed": 0.0
   },
   {
-   "name": "量子资源",
-   "api": "https://tv2.910501.xyz/clean/lzi/?ac=list",
-   "kept": "量子 二号",
+   "name": "老色逼(直连)",
+   "api": "https://apilsbzy1.com/api.php/provide/vod/?ac=list",
+   "kept": "玉兔资源",
    "speed": 0.0,
    "kept_speed": 0.0
   },
   {
-   "name": "速博资源",
-   "api": "https://tv2.910501.xyz/clean/subocaiji/?ac=list",
-   "kept": "速播资源站【绿】",
+   "name": "天涯资源",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "kept": "天涯API",
    "speed": 0.0,
    "kept_speed": 0.0
   },
   {
-   "name": "茅台资源",
-   "api": "https://caiji.maotaizy.cc/api.php/provide/vod/at/josn/",
-   "kept": "茅台资源站",
+   "name": "影视 天涯",
+   "api": "http://tyyszy.com/api.php/provide/vod",
+   "kept": "天涯API",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "iqiyi资源",
+   "api": "https://www.iqiyizyapi.com/api.php/provide/vod",
+   "kept": "爱奇艺",
    "speed": 0.0,
    "kept_speed": 0.0
   }

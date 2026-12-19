@@ -2,14 +2,21 @@
   "spider": "http://oss4liview.moji.com/thd_file/2026/12/18/2dc2895ed77d94cfb368acd4bae8cde7.jpg",
   "sites": [
     {
-      "key": "src582",
-      "name": "天涯资源",
+      "key": "src230",
+      "name": "影视 天涯",
       "type": 1,
-      "api": "https://tyyszy.com/api.php/provide/vod/?ac=list",
+      "api": "http://tyyszy.com/api.php/provide/vod",
+      "style": {
+        "type": "rect",
+        "ratio": 1.33
+      },
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "changeable": 1,
+      "playerType": 2,
       "timeout": 15,
+      "hide": 1,
       "categories": [
         "动作片",
         "喜剧片",
@@ -759,6 +766,58 @@
       "searchable": 1
     },
     {
+      "key": "src497",
+      "name": "魔都资源",
+      "type": 1,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15,
+      "hide": 1,
+      "categories": [
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "港台动漫",
+        "动漫电影",
+        "里番动漫",
+        "电影",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "惊悚片",
+        "家庭片",
+        "古装片",
+        "历史片",
+        "悬疑片",
+        "犯罪片",
+        "灾难片",
+        "记录片",
+        "短片",
+        "国产剧",
+        "香港剧",
+        "韩国剧",
+        "欧美剧",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "短剧",
+        "伦理片",
+        "足球",
+        "AI漫剧"
+      ]
+    },
+    {
       "key": "pocket_275acd6551209e29",
       "name": "魔都动漫资源",
       "type": 1,
@@ -809,58 +868,6 @@
         "AI漫剧"
       ],
       "hide": 1
-    },
-    {
-      "key": "src486",
-      "name": "魔都资源",
-      "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15,
-      "hide": 1,
-      "categories": [
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "港台动漫",
-        "动漫电影",
-        "里番动漫",
-        "电影",
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "惊悚片",
-        "家庭片",
-        "古装片",
-        "历史片",
-        "悬疑片",
-        "犯罪片",
-        "灾难片",
-        "记录片",
-        "短片",
-        "国产剧",
-        "香港剧",
-        "韩国剧",
-        "欧美剧",
-        "台湾剧",
-        "日本剧",
-        "海外剧",
-        "泰国剧",
-        "大陆综艺",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺",
-        "短剧",
-        "伦理片",
-        "足球",
-        "AI漫剧"
-      ]
     },
     {
       "id": "132",
@@ -933,7 +940,8 @@
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
         "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
       },
-      "timeout": 15
+      "timeout": 15,
+      "hide": 1
     },
     {
       "id": "109",
@@ -1299,10 +1307,10 @@
       ]
     },
     {
-      "key": "pocket_406dadf6af626fed",
-      "name": "红牛资源 超清极速",
+      "key": "pocket_d1748edcb3696c8c",
+      "name": "红牛影视②",
       "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/at/json",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -1349,10 +1357,10 @@
       ]
     },
     {
-      "key": "pocket_d1748edcb3696c8c",
-      "name": "红牛影视②",
+      "key": "pocket_406dadf6af626fed",
+      "name": "红牛资源 超清极速",
       "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/at/json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -1523,7 +1531,6 @@
       "filterable": 1,
       "timeout": 15,
       "categories": [
-        "电视剧",
         "欧美剧",
         "香港剧",
         "韩剧",
@@ -1688,7 +1695,8 @@
         "伦理片",
         "足球",
         "AI漫剧"
-      ]
+      ],
+      "hide": 1
     },
     {
       "key": "src502",
@@ -1699,7 +1707,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "纪录片",
         "动作片",
@@ -1849,7 +1856,8 @@
         "国产人妻",
         "探花嫖娼",
         "同性恋"
-      ]
+      ],
+      "hide": 1
     },
     {
       "id": "135",
@@ -2358,7 +2366,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "动作片",
         "喜剧片",
@@ -3054,7 +3061,6 @@
       "filterable": 0,
       "flag": "feifan",
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "动作片",
         "喜剧片",
@@ -3095,7 +3101,6 @@
       "filterable": 0,
       "flag": "feifan",
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "动作片",
         "喜剧片",
@@ -3450,6 +3455,7 @@
       "timeout": 15,
       "categories": [
         "电影片",
+        "综艺片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -3500,6 +3506,7 @@
       "timeout": 15,
       "categories": [
         "电影片",
+        "综艺片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -3550,6 +3557,7 @@
       "timeout": 15,
       "categories": [
         "电影片",
+        "综艺片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -3600,6 +3608,7 @@
       "timeout": 15,
       "categories": [
         "电影片",
+        "综艺片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -3649,6 +3658,7 @@
       "timeout": 15,
       "categories": [
         "电影片",
+        "综艺片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -3749,6 +3759,7 @@
       "timeout": 15,
       "categories": [
         "电影片",
+        "综艺片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -4481,7 +4492,7 @@
       "timeout": 15
     },
     {
-      "key": "p_src146",
+      "key": "src146",
       "name": "立播 4K",
       "type": 3,
       "api": "csp_AiNewLibvioGuard",
@@ -5501,7 +5512,7 @@
       "filterable": 1,
       "timeout": 15,
       "categories": [
-        "异族风情",
+        "欧美精品",
         "动漫专栏",
         "强奸迷奸",
         "丝袜制服",
@@ -6264,7 +6275,6 @@
       },
       "ext": "",
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "动作片",
         "喜剧片",
@@ -6380,7 +6390,6 @@
       },
       "ext": "",
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "纪录片",
         "动作片",
@@ -7038,6 +7047,52 @@
         "脑洞悬疑",
         "擦边短剧",
         "AI漫剧"
+      ]
+    },
+    {
+      "key": "src532",
+      "name": "天涯资源",
+      "type": 1,
+      "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 15,
+      "hide": 1,
+      "categories": [
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "欧美剧",
+        "韩国剧",
+        "日本剧",
+        "港台剧",
+        "台湾剧",
+        "泰国剧",
+        "纪录片",
+        "海外剧",
+        "大陆综艺",
+        "日韩综艺",
+        "港台综艺",
+        "欧美综艺",
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "动画片",
+        "港台动漫",
+        "伦理",
+        "女频恋爱",
+        "反转爽剧",
+        "古装仙侠",
+        "年代穿越",
+        "脑洞悬疑",
+        "现代都市",
+        "ai短剧"
       ]
     },
     {

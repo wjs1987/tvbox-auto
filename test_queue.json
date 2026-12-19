@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:04:24+08:00",
+ "updated": "2026-12-19T17:16:08+08:00",
  "active_total": 20,
  "new_total": 3,
  "rot_total": 2,
@@ -42,28 +42,22 @@
    "key": "src522"
   },
   {
-   "name": "[98ms|vv] 影视 • 巨量",
-   "api": "https://api.juliang.live/api/provide/vod",
+   "name": "玉兔资源",
+   "api": "https://apiyutu.com/api.php/provide/vod/",
    "kind": "active",
-   "key": "src525"
-  },
-  {
-   "name": "[136ms|apple] 🔞大地av",
-   "api": "https://dadiapi.com/apple_m3u8.php",
-   "kind": "active",
-   "key": "src518"
-  },
-  {
-   "name": "[174ms|荐片] 🦚360┃采集",
-   "api": "https://360zy.com/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src492"
+   "key": "src325"
   },
   {
    "name": "魔都动漫资源",
    "api": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
    "kind": "active",
    "key": "pocket_275acd6551209e29"
+  },
+  {
+   "name": "[174ms|荐片] 🦚360┃采集",
+   "api": "https://360zy.com/api.php/provide/vod/",
+   "kind": "active",
+   "key": "src492"
   },
   {
    "name": "🕹️淘片┃采集",
@@ -82,18 +76,6 @@
    "api": "https://aosikazy.com/api.php/provide/vod/",
    "kind": "active",
    "key": "aosikazy.com"
-  },
-  {
-   "name": "玉兔资源",
-   "api": "https://apiyutu.com/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src325"
-  },
-  {
-   "name": "[229ms|我的] 天涯API",
-   "api": "https://tyyszyapi.com/api.php/provide/vod",
-   "kind": "active",
-   "key": "src567"
   },
   {
    "name": "魔都动漫资源采集网采集接口",
@@ -120,10 +102,28 @@
    "key": "src529"
   },
   {
-   "name": "[271ms|5] 非凡影视",
-   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
+   "name": "🚀深林",
+   "api": "https://slapibf.com/api.php/provide/vod/at/json",
    "kind": "active",
-   "key": "src509"
+   "key": "src400"
+  },
+  {
+   "name": "爱奇艺",
+   "api": "https://tv2.910501.xyz/clean/aqyzy/?ac=list",
+   "kind": "active",
+   "key": "aqyzy"
+  },
+  {
+   "name": "subozy",
+   "api": "https://subocj.com/api.php/provide/vod/from/subm3u8/at/xml/",
+   "kind": "active",
+   "key": "s941cd8d2"
+  },
+  {
+   "name": "百度",
+   "api": "https://api.apibdzy.com/api.php/provide/vod/at/xml/",
+   "kind": "active",
+   "key": "sdf9da9d1"
   },
   {
    "name": "金鹰点播",
@@ -132,10 +132,10 @@
    "key": "jinyingzy"
   },
   {
-   "name": "极速资源",
-   "api": "https://tv2.910501.xyz/clean/jisu/?ac=list",
+   "name": "暴风资源",
+   "api": "https://tv2.910501.xyz/clean/bfzy/?ac=list",
    "kind": "rot",
-   "key": "jisu"
+   "key": "bfzy"
   },
   {
    "name": "[136ms|apple] 天涯资源",

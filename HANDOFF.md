@@ -214,3 +214,12 @@
   新口径下 `124.165` 稳定测到 204 KB/s，和家宽实测的 306 对得上。
 - **未动**：点播站点那套（`home_results.json` / `home_speed_rank.json` / `speed_gate.py` /
   `dedupe_library.py` / `registry.py --apply`）仍按项目规则②用家宽实测筛站点，属于另一条链路。
+
+## 2026-12-19 补充：判死线自动隐藏（两轮确认）
+- `scan_tsfile.py` 输出 `dead[]`；`apply_tsfile_probe.py` 把判死地址按 `key_no_query()` 匹配，
+  连续两轮都探不通才移出 `live.txt`、追加进 `live_hidden.txt`（只增不减，可恢复）。
+  计数存 `tsfile_dead_state.json`（`{"fails":{url:次数}}`），探通即清零。
+- 两条保底：①`tsfile_keep.txt` 里的主机永不隐藏（云端探不到、家里能播的线写这里）；
+  ②每个频道至少留 4 条，不足就整台不动。
+- `scan_tsfile.py` 新增第三轮：央视/卫视里非 tsfile 格式的线路也探活（公开列表抓来的死线从未被测过）。
+- 同日：家宽测速链路已整体删除（`apply_live_speed.py` / `live_speed.json` / workflow 步骤）。

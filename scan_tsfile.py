@@ -35,7 +35,9 @@ HOSTS_FILE = "tsfile_hosts.txt"
 VERIFIED6_FILE = "tsfile_verified6.txt"
 PRESCAN_NUMS = ("0001", "0006")   # 存活预筛用的台号
 SPEED_TIMEOUT = 12
-SPEED_CAP = 400_000               # 测速最多读 400KB，够判断快慢
+SPEED_CAP = 2_000_000             # 单次测速最多读 2MB，防止极快线路读太久
+SPEED_WINDOW = 4.0                # 固定 4 秒窗口算平均吞吐（2026-12-19：原来读满 400KB 就停，
+                                  # 测到的是突发峰值，同一条线两次能差 3 倍，排序会抖）
 
 
 def load_seeds(path=HOSTS_FILE):
@@ -100,13 +102,22 @@ def build_maps(entries):
     return srv_q, srv_num_name, num_name, have
 
 
-def http_ok(u):
+def http_state(u):
+    """三态：'' 死线，'live' 真直播，'rec' 录像/回看（ENDLIST 或超长窗口就是整段视频冒充直播）。
+
+    2026-12-19：原来这里只返回真假，录像靠家宽测速结果里的 liv 字段判；家宽那条链路整个
+    删掉后，容器里的 ENDLIST 标记就成了唯一的判据，所以改在这里判。
+    """
     try:
         with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=PROBE_TIMEOUT) as r:
-            b = r.read(4096)
-            return r.status == 200 and b.startswith(b"#EXTM3U") and b".ts" in b
+            b = r.read(8192)
+        if r.status != 200 or not b.startswith(b"#EXTM3U") or b".ts" not in b:
+            return ""
+        if b"ENDLIST" in b:
+            return "rec"
+        return "live"
     except Exception:
-        return False
+        return ""
 
 
 def measure(u):
@@ -121,12 +132,12 @@ def measure(u):
         t0 = time.time()
         n = 0
         with urllib.request.urlopen(urllib.request.Request(su, headers=UA), timeout=SPEED_TIMEOUT) as r:
-            while n < SPEED_CAP:
+            while time.time() - t0 < SPEED_WINDOW and n < SPEED_CAP:
                 b = r.read(65536)
                 if not b:
                     break
                 n += len(b)
-        dt = max(time.time() - t0, 0.05)
+        dt = max(time.time() - t0, 0.5)
         return round(n / dt / 1024, 1), ""
     except Exception as e:
         return 0.0, str(e)[:30]
@@ -157,7 +168,7 @@ def main(live_path="live.txt", out_path="tsfile_probe.json"):
     alive_bases = set()
     workers = int(os.environ.get("PROBE_WORKERS", "64"))
     with cf.ThreadPoolExecutor(workers) as ex:
-        futs = {ex.submit(http_ok, j[2]): j for j in pre_jobs}
+        futs = {ex.submit(http_state, j[2]): j for j in pre_jobs}
         for f in cf.as_completed(futs):
             if f.result():
                 alive_bases.add(futs[f][0])
@@ -175,27 +186,30 @@ def main(live_path="live.txt", out_path="tsfile_probe.json"):
                 num_name[key].most_common(1)[0][0] if key in num_name else None)
             if not name:
                 continue
-            if num in AMBIGUOUS and not names and base not in verified6:
+            if num in AMBIGUOUS and base in verified6:
+                name = "CCTV-6 电影"   # 抽帧核对过的节点：0006 就是 CCTV-6，别被全局投票带偏
+            elif num in AMBIGUOUS and not names:
                 continue          # 0006 有 CCTV-5+/CCTV-6 两种，没核对过不瞎补
             u = "%s/tsfile/live/%s_1.m3u8%s" % (base, key, q)
             jobs.append((base, key, name, u, u not in have.get(name, set())))
 
     print("[探测] %d 个地址（其中新增候选 %d）" % (len(jobs), sum(1 for j in jobs if j[4])))
 
-    alive = []
+    alive = []          # (base, key, name, url, is_new, state)
     with cf.ThreadPoolExecutor(workers // 2) as ex:
-        futs = {ex.submit(http_ok, j[3]): j for j in jobs}
+        futs = {ex.submit(http_state, j[3]): j for j in jobs}
         for f in cf.as_completed(futs):
-            if f.result():
-                alive.append(futs[f])
+            st = f.result()
+            if st:
+                alive.append(futs[f] + (st,))
     print("[探测] 存活 %d/%d" % (len(alive), len(jobs)))
 
     # 对全部活线测速（2026-12-19 改：原来只测新增候选，导致一条线第二次上榜时就没有 kb，
     # 排序时被当成"未知"甩到末尾，几轮下来顺序会来回抖）。557 条活线测一轮约 4 分钟。
-    fresh = alive
+    fresh = [a for a in alive if a[5] != "rec"]
     speeds = {}
     if fresh:
-        with cf.ThreadPoolExecutor(8) as ex:
+        with cf.ThreadPoolExecutor(int(os.environ.get("SPEED_WORKERS", "16"))) as ex:
             futs = {ex.submit(measure, a[3]): a for a in fresh}
             for f in cf.as_completed(futs):
                 kb, note = f.result()
@@ -204,10 +218,11 @@ def main(live_path="live.txt", out_path="tsfile_probe.json"):
         print("[探测] 测速 %d/%d 条可用" % (len(speeds), len(fresh)))
 
     channels = defaultdict(list)
-    for base, key, name, u, is_new in alive:
-        channels[name].append({"u": u, "kb": speeds.get(u, 0), "srv": base, "num": key, "new": is_new})
+    for base, key, name, u, is_new, st in alive:
+        channels[name].append({"u": u, "kb": speeds.get(u, 0), "srv": base, "num": key,
+                               "new": is_new, "rec": st == "rec"})
     for name in channels:
-        channels[name].sort(key=lambda x: -x["kb"])
+        channels[name].sort(key=lambda x: (x["rec"], -x["kb"]))
 
     out = {
         "generated": time.strftime("%Y-%m-%dT%H:%M:%S%z"),

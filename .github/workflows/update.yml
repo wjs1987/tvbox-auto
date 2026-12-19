@@ -209,22 +209,17 @@ jobs:
         # 央视频道/卫视补 1-3 条备线（来自其他公开列表），主线仍是实测最快的那条
         run: python live_backup.py live.txt
 
-      - name: Apply live speed results
-        # 魔屏 App 家宽实测的央视/卫视线路结果（live_speed.json）：
-        # 按实测速度排序、剔除实测失败的备线，保证"切线路"切到的都是通的
-        run: python apply_live_speed.py live.txt live_speed.json
-
-      - name: Apply tsfile probe (fill dead channels)
-        # 把上一步探到的活线补进对应频道：只补列表里还没有的，单台最多 8 条，快的优先。
-        # 放在 apply_live_speed 之后，dead 线路已经被剔除，空位先给实测活的国内线；
-        # 又放在 live_loop 之前，末尾仍然是首条镜像。
+      - name: Apply tsfile probe (fill + sort by speed)
+        # 把上一步探到的活线补进对应频道（只补没有的，单台最多 16 条），
+        # 再按云端实测 KB/s 重排：快的在前、录像线和没测速的沉底。
+        # 2026-12-19 起不再有"家宽测速结果"这一步，速度只有一个来源：scan_tsfile 的云端实测。
         run: python apply_tsfile_probe.py live.txt tsfile_probe.json
 
       - name: Loop live lines (last = first)
         # FongMi 直播出错自动换线时，当前是最后一条就直接放弃、不会绕回第一条
         # （LivePlaybackController.fallbackAfterError 里 channel.isLast() 提前 return）。
         # 所以把第 1 条线路镜像到列表末尾：切到末条 = 播首条；收藏按地址找回也会落到第 1 条。
-        # 必须放在 apply_live_speed 之后，否则排序会把镜像项挪到中间。
+        # 必须放在 apply_tsfile_probe 排序之后，否则镜像项会被挪到中间。
         run: python live_loop.py live.txt
 
       - name: Validate configs

@@ -1,25 +1,19 @@
 {
- "updated": "2026-12-19T02:53:25+08:00",
+ "updated": "2026-12-19T03:07:10+08:00",
  "groups": [
   {
-   "kept": "天涯资源",
+   "kept": "影视 天涯",
    "members": [
-    "天涯资源",
-    "天涯影视资源网采集接口",
-    "天涯API"
-   ]
-  },
-  {
-   "kept": "非凡资源",
-   "members": [
-    "非凡资源",
-    "非凡影视"
+    "影视 天涯",
+    "天涯API",
+    "天涯资源"
    ]
   },
   {
    "kept": "360zy",
    "members": [
     "360zy",
+    "資源資源（直连）",
     "360资源",
     "資源資源（直连）",
     "360 影视库",
@@ -27,38 +21,12 @@
    ]
   },
   {
-   "kept": "爱坤联盟资源网采集接口",
-   "members": [
-    "爱坤联盟资源网采集接口",
-    "鸡坤 采集"
-   ]
-  },
-  {
    "kept": "魔都资源",
    "members": [
     "魔都资源",
+    "魔都动漫资源采集网采集接口",
+    "魔都动漫资源",
     "影视 魔都"
-   ]
-  },
-  {
-   "kept": "subozy",
-   "members": [
-    "subozy",
-    "速播资源站【绿】"
-   ]
-  },
-  {
-   "kept": "大地av",
-   "members": [
-    "大地av",
-    "成人01"
-   ]
-  },
-  {
-   "kept": "影视 巨量",
-   "members": [
-    "影视 巨量",
-    "巨量资源网"
    ]
   },
   {
@@ -67,28 +35,35 @@
     "杏吧资源站采集接口",
     "杏吧资源站"
    ]
+  },
+  {
+   "kept": "大地av",
+   "members": [
+    "大地av",
+    "成人01"
+   ]
   }
  ],
  "hidden": [
   {
-   "name": "天涯影视资源网采集接口",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "天涯资源",
-   "speed": 0.0,
+   "name": "天涯API",
+   "api": "https://tyyszyapi.com/api.php/provide/vod",
+   "kept": "影视 天涯",
+   "speed": 365.3,
    "kept_speed": 259.8
   },
   {
-   "name": "天涯API",
-   "api": "https://tyyszyapi.com/api.php/provide/vod",
-   "kept": "天涯资源",
-   "speed": 0.0,
+   "name": "天涯资源",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "kept": "影视 天涯",
+   "speed": 474.3,
    "kept_speed": 259.8
   },
   {
    "name": "資源資源（直连）",
    "api": "https://360zy.com/api.php/provide/vod/at/json",
    "kept": "360zy",
-   "speed": 0.0,
+   "speed": 7346,
    "kept_speed": 1843
   },
   {
@@ -106,13 +81,6 @@
    "kept_speed": 1843
   },
   {
-   "name": "鸡坤 采集",
-   "api": "https://jkunzyapi.com/api.php/provide/vod/",
-   "kept": "爱坤联盟资源网采集接口",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
    "name": "影视 魔都",
    "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
    "kept": "魔都资源",
@@ -120,11 +88,11 @@
    "kept_speed": 534.7
   },
   {
-   "name": "速播资源站【绿】",
-   "api": "https://www.suboziyuan.net/api.php/provide/vod",
-   "kept": "subozy",
-   "speed": 769.8,
-   "kept_speed": 0.0
+   "name": "杏吧资源站",
+   "api": "https://json.xingba222.com/api.php/provide/vod",
+   "kept": "杏吧资源站采集接口",
+   "speed": 0.0,
+   "kept_speed": 190.7
   },
   {
    "name": "成人01",
@@ -132,13 +100,6 @@
    "kept": "大地av",
    "speed": 0.0,
    "kept_speed": 369.3
-  },
-  {
-   "name": "杏吧资源站",
-   "api": "https://json.xingba222.com/api.php/provide/vod",
-   "kept": "杏吧资源站采集接口",
-   "speed": 0.0,
-   "kept_speed": 0.0
   }
  ]
 }

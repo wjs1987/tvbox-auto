@@ -316,7 +316,7 @@
    "ok": "2026-12-19"
   },
   "ffzy.tv/api.php/provide/vod": {
-   "streak": 1,
+   "streak": 0,
    "last": "2026-12-19",
    "ok": "2026-12-19"
   },
@@ -1459,6 +1459,16 @@
    "streak": 0,
    "last": "",
    "ok": "2026-12-19"
+  },
+  "tyyszyapi.com/api.php/provide/vod/at": {
+   "streak": 0,
+   "last": "",
+   "ok": "2026-12-19"
+  },
+  "tv2.910501.xyz/clean/hhzyapi": {
+   "streak": 0,
+   "last": "",
+   "ok": "2026-12-19"
   }
  },
  "order": [
@@ -1516,7 +1526,6 @@
   "bhziyuan.com/api.php/provide/vod",
   "api.ukuapi88.com/api.php/provide/vod",
   "api.ukuapi88.com/api.php/provide/vod",
-  "api.ukuapi88.com/api.php/provide/vod/from/ukm3u8",
   "api.ukuapi88.com/api.php/provide/vod/from/ukm3u8",
   "api.apibdzy.com/api.php/provide/vod",
   "aosikazy.com/api.php/provide/vod",
@@ -1715,6 +1724,7 @@
   "csp_sp360",
   "csp_duanju",
   "csp_sp33",
-  "haohuazy.com/api.php/provide/vod"
+  "tv2.910501.xyz/clean/hhzyapi",
+  "tyyszyapi.com/api.php/provide/vod/at"
  ]
 }

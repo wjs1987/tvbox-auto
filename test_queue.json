@@ -1,105 +1,15 @@
 {
- "updated": "2026-12-19T01:56:16+08:00",
+ "updated": "2026-12-19T02:53:05+08:00",
  "active_total": 20,
  "new_total": 3,
  "rot_total": 2,
  "revive_total": 1,
  "items": [
   {
-   "name": "360zy",
-   "api": "https://360zy.com/api.php/provide/vod/from/360zy/at/xml/",
-   "kind": "active",
-   "key": "s9146adfa"
-  },
-  {
-   "name": "魔都动漫资源",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
-   "kind": "active",
-   "key": "pocket_275acd6551209e29"
-  },
-  {
    "name": "資源資源（直连）",
    "api": "https://360zy.com/api.php/provide/vod/at/json",
    "kind": "active",
    "key": "360資源資源"
-  },
-  {
-   "name": "魔都动漫资源采集网采集接口",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
-   "kind": "active",
-   "key": "src385"
-  },
-  {
-   "name": "360资源站采集接口",
-   "api": "https://360zyzz.com/api.php/provide/vod/at/xml/",
-   "kind": "active",
-   "key": "src391"
-  },
-  {
-   "name": "[127ms|vv] 影视 • 魔都",
-   "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
-   "kind": "active",
-   "key": "src521"
-  },
-  {
-   "name": "杏吧资源站采集接口",
-   "api": "https://xingba222.com/api.php/provide/vod/at/xml/",
-   "kind": "active",
-   "key": "src362"
-  },
-  {
-   "name": "奥斯卡",
-   "api": "https://aosikazy.com/api.php/provide/vod/",
-   "kind": "active",
-   "key": "aosikazy.com"
-  },
-  {
-   "name": "大奶子资源",
-   "api": "https://apidanaizi.com/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src313"
-  },
-  {
-   "name": "9号资源",
-   "api": "http://fhapi9.com/api.php/provide/vod/at/xml/",
-   "kind": "active",
-   "key": "src118"
-  },
-  {
-   "name": "百花资源",
-   "api": "https://bhziyuan.com/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src351"
-  },
-  {
-   "name": "🕹️淘片┃采集",
-   "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
-   "kind": "active",
-   "key": "src111"
-  },
-  {
-   "name": "[69ms|apple] 🔞大地av",
-   "api": "https://dadiapi.com/apple_m3u8.php",
-   "kind": "active",
-   "key": "src502"
-  },
-  {
-   "name": "[179ms|我的] 魔都资源",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-   "kind": "active",
-   "key": "src522"
-  },
-  {
-   "name": "[494ms|123] 天涯资源",
-   "api": "http://tyyszy.com/api.php/provide/vod",
-   "kind": "active",
-   "key": "src583"
-  },
-  {
-   "name": "[179ms|我的] 360资源ZZ",
-   "api": "https://360zyzz.com/api.php/provide/vod",
-   "kind": "active",
-   "key": "src518"
   },
   {
    "name": "360资源",
@@ -108,10 +18,76 @@
    "key": "src271"
   },
   {
+   "name": "爱坤联盟资源网采集接口",
+   "api": "https://www.jkunzyapi.com/api.php/provide/vod/at/xml/",
+   "kind": "active",
+   "key": "src392"
+  },
+  {
+   "name": "🕹️淘片┃采集",
+   "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+   "kind": "active",
+   "key": "src111"
+  },
+  {
+   "name": "非凡资源",
+   "api": "http://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/",
+   "kind": "active",
+   "key": "cms_非凡资源"
+  },
+  {
+   "name": "金鹰云播 jinyingm3u8",
+   "api": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
+   "kind": "active",
+   "key": "pocket_2ab551edbf366199"
+  },
+  {
+   "name": "[127ms|vv] 影视 • 巨量",
+   "api": "https://api.juliang.live/api/provide/vod",
+   "kind": "active",
+   "key": "src505"
+  },
+  {
    "name": "速播资源站【绿】",
    "api": "https://www.suboziyuan.net/api.php/provide/vod",
    "kind": "active",
    "key": "zy_26"
+  },
+  {
+   "name": "玉兔资源",
+   "api": "https://apiyutu.com/api.php/provide/vod/",
+   "kind": "active",
+   "key": "src325"
+  },
+  {
+   "name": "[69ms|apple] 巨量资源网",
+   "api": "https://api.juliang.live/api/provide/vod/at/xml/",
+   "kind": "active",
+   "key": "src510"
+  },
+  {
+   "name": "[368ms|5] 非凡影视",
+   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
+   "kind": "active",
+   "key": "src579"
+  },
+  {
+   "name": "🚀深林",
+   "api": "https://slapibf.com/api.php/provide/vod/at/json",
+   "kind": "active",
+   "key": "src400"
+  },
+  {
+   "name": "subozy",
+   "api": "https://subocj.com/api.php/provide/vod/from/subm3u8/at/xml/",
+   "kind": "active",
+   "key": "s941cd8d2"
+  },
+  {
+   "name": "奥斯卡",
+   "api": "https://aosikazy.com/api.php/provide/vod/",
+   "kind": "active",
+   "key": "aosikazy.com"
   },
   {
    "name": "[179ms|我的] 天涯API",
@@ -120,22 +96,46 @@
    "key": "src558"
   },
   {
+   "name": "[179ms|我的] 魔都资源",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "kind": "active",
+   "key": "src522"
+  },
+  {
+   "name": "360资源站采集接口",
+   "api": "https://360zyzz.com/api.php/provide/vod/at/xml/",
+   "kind": "active",
+   "key": "src391"
+  },
+  {
    "name": "百度",
    "api": "https://api.apibdzy.com/api.php/provide/vod/at/xml/",
    "kind": "active",
    "key": "sdf9da9d1"
   },
   {
-   "name": "金鹰云播 jinyingm3u8",
-   "api": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
-   "kind": "rot",
-   "key": "pocket_2ab551edbf366199"
+   "name": "天涯影视资源网采集接口",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
+   "kind": "active",
+   "key": "src358"
   },
   {
-   "name": "金鹰点播【黄】",
-   "api": "https://jyzyapi.com/provide/vod/from/jinyingyun",
+   "name": "[368ms|5] U酷影视",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/xml",
+   "kind": "active",
+   "key": "src576"
+  },
+  {
+   "name": "速博资源",
+   "api": "https://tv2.910501.xyz/clean/subocaiji/?ac=list",
    "kind": "rot",
-   "key": "zy_68"
+   "key": "subocaiji"
+  },
+  {
+   "name": "新浪资源",
+   "api": "https://tv2.910501.xyz/clean/xinlangaa/?ac=list",
+   "kind": "rot",
+   "key": "xinlangaa"
   },
   {
    "name": "[69ms|apple] 天涯资源",

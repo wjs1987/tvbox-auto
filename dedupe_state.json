@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:57:56+08:00",
+ "updated": "2026-12-19T04:30:32+08:00",
  "groups": [
   {
    "kept": "天涯资源",
@@ -13,9 +13,8 @@
    "members": [
     "360zy",
     "資源資源（直连）",
-    "360资源",
-    "360 影视库",
-    "66-360*"
+    "360 采集",
+    "360资源"
    ]
   },
   {
@@ -25,6 +24,13 @@
     "魔都动漫资源采集网采集接口",
     "魔都动漫资源",
     "影视 魔都"
+   ]
+  },
+  {
+   "kept": "杏吧资源站采集接口",
+   "members": [
+    "杏吧资源站采集接口",
+    "杏吧资源站"
    ]
   },
   {
@@ -51,17 +57,10 @@
    "kept_speed": 1843
   },
   {
-   "name": "360 影视库",
-   "api": "https://360zy5.com/api.php/provide/vod/",
+   "name": "360资源",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
    "kept": "360zy",
-   "speed": 0.0,
-   "kept_speed": 1843
-  },
-  {
-   "name": "66-360*",
-   "api": "https://360zy.tv/api.php/provide/vod",
-   "kept": "360zy",
-   "speed": 0.0,
+   "speed": 775.4,
    "kept_speed": 1843
   },
   {
@@ -70,6 +69,13 @@
    "kept": "魔都资源",
    "speed": 484.6,
    "kept_speed": 534.7
+  },
+  {
+   "name": "杏吧资源站",
+   "api": "https://json.xingba222.com/api.php/provide/vod",
+   "kept": "杏吧资源站采集接口",
+   "speed": 0.0,
+   "kept_speed": 190.7
   },
   {
    "name": "成人01",

@@ -647,6 +647,7 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [
+        "电影",
         "欧美剧",
         "香港剧",
         "韩剧",
@@ -778,6 +779,7 @@
         "港台动漫",
         "动漫电影",
         "里番动漫",
+        "电影",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -832,6 +834,7 @@
         "港台动漫",
         "动漫电影",
         "里番动漫",
+        "电影",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -883,6 +886,7 @@
         "港台动漫",
         "动漫电影",
         "里番动漫",
+        "电影",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -1306,10 +1310,10 @@
       ]
     },
     {
-      "key": "pocket_406dadf6af626fed",
-      "name": "红牛资源 超清极速",
+      "key": "pocket_d1748edcb3696c8c",
+      "name": "红牛影视②",
       "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/at/json",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -1357,10 +1361,10 @@
       ]
     },
     {
-      "key": "pocket_d1748edcb3696c8c",
-      "name": "红牛影视②",
+      "key": "pocket_406dadf6af626fed",
+      "name": "红牛资源 超清极速",
       "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/at/json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -1712,6 +1716,7 @@
       "quickSearch": 1,
       "timeout": 15,
       "categories": [
+        "综艺片",
         "纪录片",
         "动作片",
         "爱情片",
@@ -1740,7 +1745,6 @@
         "海外动漫",
         "伦理片",
         "体育赛事",
-        "短剧大全",
         "篮球",
         "足球",
         "网球",
@@ -2282,6 +2286,7 @@
         "港台动漫",
         "动漫电影",
         "里番动漫",
+        "电影",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -2564,18 +2569,12 @@
       "hide": 1
     },
     {
-      "id": "9",
-      "key": "src271",
-      "name": "360资源",
-      "api": "https://360zy.com/api.php/provide/vod/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
+      "key": "src492",
+      "name": "360 采集",
       "type": 1,
-      "ext": "",
-      "isActive": true,
-      "timeout": 15,
-      "hide": 1,
+      "api": "https://360zy.com/api.php/provide/vod?",
+      "searchable": 1,
+      "changeable": 1,
       "categories": [
         "伦理片",
         "动作片",
@@ -2622,7 +2621,8 @@
         "女频恋爱",
         "成长逆袭"
       ],
-      "searchable": 1
+      "timeout": 15,
+      "hide": 1
     },
     {
       "key": "jiaheyy",
@@ -2846,7 +2846,8 @@
         "撸管必看",
         "偷情少妇",
         "成人黄剧"
-      ]
+      ],
+      "hide": 1
     },
     {
       "key": "11bat",
@@ -2895,7 +2896,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "伦理片",
         "动作片",
@@ -3411,6 +3411,7 @@
       "changeable": 1,
       "playerType": 2,
       "categories": [
+        "电影片",
         "动作片",
         "喜剧片",
         "恐怖片",
@@ -3428,6 +3429,7 @@
         "日本剧",
         "海外剧",
         "泰国剧",
+        "动漫片",
         "国产动漫",
         "日韩动漫",
         "欧美动漫",
@@ -3716,6 +3718,7 @@
       "filterable": 0,
       "timeout": 15,
       "categories": [
+        "电影",
         "纪录片",
         "动作片",
         "爱情片",
@@ -3817,7 +3820,6 @@
       "filterable": 0,
       "timeout": 15,
       "categories": [
-        "连续剧",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -3865,7 +3867,6 @@
       "quickSearch": 1,
       "filterable": 0,
       "timeout": 15,
-      "hide": 1,
       "categories": [
         "伦理片",
         "动作片",
@@ -3956,7 +3957,7 @@
       "filterable": 0,
       "timeout": 15,
       "categories": [
-        "动漫",
+        "综艺片",
         "纪录片",
         "动作片",
         "爱情片",
@@ -3985,7 +3986,6 @@
         "海外动漫",
         "伦理片",
         "体育赛事",
-        "短剧大全",
         "篮球",
         "足球",
         "网球",
@@ -5528,7 +5528,7 @@
       "filterable": 1,
       "timeout": 15,
       "categories": [
-        "欧美精品",
+        "国产自拍",
         "动漫专栏",
         "强奸迷奸",
         "丝袜制服",
@@ -5669,7 +5669,6 @@
       "filterable": 0,
       "timeout": 15,
       "categories": [
-        "连续剧",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -5718,6 +5717,7 @@
       "filterable": 0,
       "timeout": 15,
       "categories": [
+        "电影片",
         "动作片",
         "喜剧片",
         "恐怖片",
@@ -5735,6 +5735,7 @@
         "日本剧",
         "海外剧",
         "泰国剧",
+        "动漫片",
         "国产动漫",
         "日韩动漫",
         "欧美动漫",
@@ -6118,6 +6119,7 @@
       "ext": "",
       "timeout": 15,
       "categories": [
+        "电影片",
         "喜剧片",
         "动作片",
         "爱情片",
@@ -7031,7 +7033,6 @@
       },
       "timeout": 15,
       "categories": [
-        "电影",
         "欧美剧",
         "香港剧",
         "韩剧",
@@ -7050,7 +7051,6 @@
         "中国动漫",
         "日本动漫",
         "欧美动漫",
-        "综艺",
         "台湾剧",
         "大陆综艺",
         "日韩综艺",
@@ -7130,6 +7130,61 @@
         "擦边短剧",
         "AI漫剧"
       ]
+    },
+    {
+      "name": "360资源",
+      "api": "https://360zy.com/api.php/seaxml/vod/",
+      "type": 1,
+      "timeout": 15,
+      "key": "s2b6a7be1",
+      "hide": 1,
+      "categories": [
+        "伦理片",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "香港剧",
+        "韩国剧",
+        "欧美剧",
+        "NBA",
+        "惊悚片",
+        "家庭篇",
+        "古装片",
+        "历史片",
+        "悬疑片",
+        "犯罪片",
+        "灾难片",
+        "纪录片",
+        "短片",
+        "动画片",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "欧美动漫",
+        "日韩动漫",
+        "足球",
+        "未分类",
+        "西部片",
+        "爽文短剧",
+        "现代都市",
+        "脑洞悬疑",
+        "年代穿越",
+        "古装仙侠",
+        "女频恋爱",
+        "成长逆袭"
+      ],
+      "searchable": 1
     }
   ],
   "lives": [

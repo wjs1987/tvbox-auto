@@ -1,7 +1,7 @@
 {
  "_说明": "同一地址挂在多个不同台名下、且尚未核对归属的清单。核对办法：对该 url 抽一帧看图/OCR 台标，把结论写进 url_owner_map.json（owner=留在哪个台名下 / hide=占位不可播），本脚本下轮自动执行。",
- "when": "2026-12-19 17:26:05",
- "count": 4,
+ "when": "2026-12-19 17:46:25",
+ "count": 3,
  "items": [
   {
    "url": "http://173.208.212.130:8181/1080p/cctv4.m3u8",
@@ -15,13 +15,6 @@
    "names": [
     "CCTV-4 中文国际",
     "CCTV4K"
-   ]
-  },
-  {
-   "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
-   "names": [
-    "湖南卫视",
-    "Hunan TV"
    ]
   },
   {

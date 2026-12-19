@@ -1,6 +1,6 @@
 {
-  "when": "2026-12-19 17:26:04",
-  "moved": 14,
+  "when": "2026-12-19 17:46:25",
+  "moved": 10,
   "merged": [
     {
       "group": "央视频道",
@@ -19,12 +19,12 @@
       "group": "央视频道",
       "key": "cctv-16",
       "keep": "CCTV-16 奥林匹克",
-      "lines": 6,
+      "lines": 9,
       "absorbed": [
         {
           "row": "CCTV16",
           "moved": 0,
-          "dup": 4
+          "dup": 7
         }
       ]
     },
@@ -32,12 +32,12 @@
       "group": "央视频道",
       "key": "cctv-17",
       "keep": "CCTV-17 农业农村",
-      "lines": 16,
+      "lines": 13,
       "absorbed": [
         {
           "row": "CCTV17",
-          "moved": 4,
-          "dup": 3
+          "moved": 0,
+          "dup": 4
         }
       ]
     },
@@ -49,8 +49,8 @@
       "absorbed": [
         {
           "row": "CCTV8",
-          "moved": 5,
-          "dup": 3
+          "moved": 6,
+          "dup": 2
         }
       ]
     }

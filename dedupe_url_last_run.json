@@ -1,5 +1,5 @@
 {
-  "when": "2026-12-19 17:26:05",
+  "when": "2026-12-19 17:46:25",
   "renamed": [
     {
       "group": "地方频道",
@@ -98,6 +98,11 @@
       "to": "CCTV-4 中文国际"
     },
     {
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub",
+      "from": "CCTV-4 中文国际",
+      "to": "CCTV4K"
+    },
+    {
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?",
       "from": "浙江经济",
       "to": "浙江经济生活"
@@ -155,5 +160,5 @@
       ]
     }
   ],
-  "conflicts": 4
+  "conflicts": 3
 }

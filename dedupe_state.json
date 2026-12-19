@@ -1,12 +1,23 @@
 {
- "updated": "2026-12-19T17:16:18+08:00",
+ "updated": "2026-12-19T17:37:14+08:00",
  "groups": [
+  {
+   "kept": "非凡影视",
+   "members": [
+    "非凡影视",
+    "影视 非凡[直连]",
+    "非凡秒播 [1364ms]",
+    "7-非凡",
+    "6-非凡",
+    "无广1线(非凡)"
+   ]
+  },
   {
    "kept": "360zy",
    "members": [
     "360zy",
-    "資源資源（直连）",
     "360 采集",
+    "資源資源（直连）",
     "360资源",
     "360 影视库",
     "66-360*"
@@ -31,8 +42,7 @@
    "members": [
     "魔都动漫资源",
     "魔都动漫资源采集网采集接口",
-    "影视 魔都",
-    "魔都资源"
+    "影视 魔都"
    ]
   },
   {
@@ -55,31 +65,44 @@
     "金鹰云播 jinyingm3u8",
     "金鹰点播"
    ]
-  },
-  {
-   "kept": "玉兔资源",
-   "members": [
-    "玉兔资源",
-    "老色逼(直连)"
-   ]
-  },
-  {
-   "kept": "天涯API",
-   "members": [
-    "天涯API",
-    "天涯资源",
-    "影视 天涯"
-   ]
-  },
-  {
-   "kept": "爱奇艺",
-   "members": [
-    "爱奇艺",
-    "iqiyi资源"
-   ]
   }
  ],
  "hidden": [
+  {
+   "name": "影视 非凡[直连]",
+   "api": "http://ffzy.tv/api.php/provide/vod/at/xml/",
+   "kept": "非凡影视",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "非凡秒播 [1364ms]",
+   "api": "http://ffzy5.tv/api.php/provide/vod/from/ffm3u8/",
+   "kept": "非凡影视",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "7-非凡",
+   "api": "https://ffzy4.tv/api.php/provide/vod",
+   "kept": "非凡影视",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "6-非凡",
+   "api": "https://ffzy3.tv/api.php/provide/vod",
+   "kept": "非凡影视",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "无广1线(非凡)",
+   "api": "https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json",
+   "kept": "非凡影视",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
   {
    "name": "360 采集",
    "api": "https://360zy.com/api.php/provide/vod?",
@@ -116,13 +139,6 @@
    "kept_speed": 0.0
   },
   {
-   "name": "魔都资源",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
-   "kept": "影视 魔都",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
    "name": "成人01",
    "api": "http://dadiapi.com/api.php",
    "kept": "大地av",
@@ -133,34 +149,6 @@
    "name": "金鹰点播",
    "api": "https://tv2.910501.xyz/clean/jinyingzy/?ac=list",
    "kept": "金鹰云播 jinyingm3u8",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "老色逼(直连)",
-   "api": "https://apilsbzy1.com/api.php/provide/vod/?ac=list",
-   "kept": "玉兔资源",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "天涯资源",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-   "kept": "天涯API",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "影视 天涯",
-   "api": "http://tyyszy.com/api.php/provide/vod",
-   "kept": "天涯API",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "iqiyi资源",
-   "api": "https://www.iqiyizyapi.com/api.php/provide/vod",
-   "kept": "爱奇艺",
    "speed": 0.0,
    "kept_speed": 0.0
   }

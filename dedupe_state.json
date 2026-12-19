@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-19T07:20:20+08:00",
+ "updated": "2026-12-19T07:32:00+08:00",
  "groups": [
   {
-   "kept": "天涯资源",
+   "kept": "影视 天涯",
    "members": [
-    "天涯资源",
-    "天涯API"
+    "影视 天涯",
+    "天涯API",
+    "天涯资源"
    ]
   },
   {
@@ -38,7 +39,14 @@
   {
    "name": "天涯API",
    "api": "https://tyyszyapi.com/api.php/provide/vod",
-   "kept": "天涯资源",
+   "kept": "影视 天涯",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
+   "name": "天涯资源",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "kept": "影视 天涯",
    "speed": 0.0,
    "kept_speed": 0.0
   },

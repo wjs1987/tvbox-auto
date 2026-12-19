@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:20:10+08:00",
+ "updated": "2026-12-19T07:31:51+08:00",
  "active_total": 20,
  "new_total": 3,
  "rot_total": 2,
@@ -72,6 +72,12 @@
    "key": "src391"
   },
   {
+   "name": "[136ms|apple] 天涯资源",
+   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
+   "kind": "active",
+   "key": "src532"
+  },
+  {
    "name": "魔都动漫资源采集网采集接口",
    "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
    "kind": "active",
@@ -120,28 +126,16 @@
    "key": "zy_26"
   },
   {
-   "name": "[98ms|vv] 影视 • 巨量",
-   "api": "https://api.juliang.live/api/provide/vod",
-   "kind": "active",
-   "key": "src525"
-  },
-  {
-   "name": "索尼采集站【绿】",
-   "api": "https://suonizy.net/api.php/provide/vod",
+   "name": "[1556ms|xn--6orr3pi6g9uu] 量子┃二号",
+   "api": "https://lzizy8.com/api.php/provide/vod/",
    "kind": "rot",
-   "key": "zy_8"
+   "key": "src602"
   },
   {
-   "name": "1080资源",
-   "api": "https://tv2.910501.xyz/clean/1080zyk/?ac=list",
+   "name": "茅台资源站",
+   "api": "https://mtzy5.com/api.php/provide/vod",
    "kind": "rot",
-   "key": "1080zyk"
-  },
-  {
-   "name": "[136ms|apple] 天涯资源",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-   "kind": "new",
-   "key": "src532"
+   "key": "茅台资源站"
   },
   {
    "name": "天涯资源",
@@ -154,6 +148,12 @@
    "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/json",
    "kind": "new",
    "key": "U酷影视"
+  },
+  {
+   "name": "红牛影视②",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
+   "kind": "new",
+   "key": "pocket_d1748edcb3696c8c"
   },
   {
    "name": "光速资源站采集接口地址",

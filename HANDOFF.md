@@ -281,3 +281,34 @@ CCTV-5+ 组从 1 条涨到 17 条（另 12 条在老的重名行 `CCTV5+` 里）
 **遗留**：`CCTV-16 奥林匹克` 现在只剩 1 条可用线（其余是死线，`apply_tsfile_probe` 两轮后会自己沉掉）。
 想要这条频道稳，得再扫一轮"哪台主机把 CCTV-16 放在哪个编号"（已知 8 台主机的 0016/0018~0021 里都没有），
 这件事要单独开一轮，别混在这次并台里。
+
+## 2026-12-19（第二轮）全链路整改：清洗假台 / 同址多台 / 单台上限 / tsfile 扩面核对 / 下线手机测速
+
+用户指令："全部整改，去掉已经不用的手机专用测速了，就用直播自带的测速就可以了。"
+本轮四个新脚本全部上线并接进 workflow，两轮本地串跑验证**幂等**（第二次跑 0 变化）。
+
+**直播段新的执行顺序**（`.github/workflows/update.yml`）：
+`merge_live` → **`clean_live_junk`** → `scan_tsfile` → `live_backup` → `apply_tsfile_probe`
+→ `apply_chmap` → `merge_dup_rows` → **`dedupe_url_rows`** → **`cap_live_lines`** → `live_loop` → `validate_config`
+
+1. **`clean_live_junk.py`（新）**：整组剔 `更新时间`（43 行，台名是时间戳 / `www.izbds.com`，同一支水印 mp4）、
+   单行剔"支持作者/打赏"水印台；被剔行原样写 `live_junk_removed.txt` 留痕可恢复。首轮剔 44 行（725 → 680 行）。
+2. **`dedupe_url_rows.py`（新）+ `url_owner_map.json` + `trad2simp.json`**：治"点 A 播 B"。
+   51 个地址同时挂两个台，按抽帧核对的结论执行 rename / owner / hide，
+   再做同台异名合并与**台内同址去重**（http/https、`?zzhed` 缓存串算同一条，换线才有意义）。
+   首轮：台内去重 32、改名 19、隐藏 8、定归属 29、并台 24，台行 667 → 608；剩 1 条待核（宾阳/田东，回源 5XX）。
+   核对依据：`东方卫视 148/3`=东方卫视4K、`kankanlive` 同流=张掖新闻综合（台标与张掖台徽一致）、
+   `ysxtv.cn`=营山电视台、`hrbtv/zxpd`=哈尔滨资讯、`SXyuyao2`=余姚姚江文化…
+   未核对的只写 `url_conflicts.json`，**不动数据**。
+3. **`cap_live_lines.py`（新）**：单台统一 16 条有效线路（末条镜像不算），
+   `apply_chmap.HARD_CAP` 同步从 18 改回 16。首轮裁 17 条（CCTV-5 23→16、CCTV-15 23→16、CCTV-3 18→16、CCTV-12 17→16），
+   溢出线路写 `live_hidden.txt` 可恢复。
+4. **`tsfile_chmap.json` 扩面核对**：未核对主机 34 台，本轮抽 50 帧核对 21 台（共 37 台有记录）。
+   修正两处错标：`221.7.49.226:50085` 的 0017 = **甘肃卫视**（原标 CCTV-17）、
+   `183.62.8.58:50085` 的 0017 = **翡翠台**（原标 CCTV-17）。待核 3 条写在 `_2026-12-19_扩面核对` 里。
+5. **手机专用测速下线**：删 `home_speed_rank.json`；`speed_gate.py` 参数收敛为 `latest.json speed_state.json candidates.json`；
+   `dedupe_library.py` 去掉 rank 参数；`registry.py` / `check_sources.py` 的读取指向 `home_speed_rank.retired`（永不存在的名字，分支自然跳过）；
+   workflow 的 jsDelivr purge 列表同步删掉该文件。速度唯一来源 = `scan_tsfile` 云端实测 + 魔屏 App 本机实测。
+
+**App 侧（翰宝直播 1.0.17 / versionCode 196）**：探测只记速度、不再计失败（治"两次粗测超时=判死 6 小时"）；
+当前线自测改走独立单线程池（不再排批量任务队尾）；`FAST_CAP_BYTES` 384KB → 256KB。已装机验证顶栏正常出数。

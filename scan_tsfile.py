@@ -10,6 +10,8 @@
    （2026-12-19 起：魔屏不再跑测速 App，候选池由仓库自己维护，从公开列表全量收割）；
 2. 先对每台服务器抽 0001/0006 两个台号做存活预筛（1087 台全量探 17 个台号太贵），
    活的再探 0001–0017，返回 #EXTM3U 就算活；
+2b. 2026-12-19 追加：央视/卫视里**不是 tsfile 格式**的线路也顺手探一遍（这批从来没人测过，
+   死线一直留在列表里），判死的同样进隐藏清单；
 3. 对全部活线下首个分片估速度（用于排序；只测新增候选会让老线失去 kb 而顺序抖动）；
 4. 结果写 tsfile_probe.json，由构建里的 apply_tsfile_probe.py 补进 live.txt。
 
@@ -195,18 +197,24 @@ def main(live_path="live.txt", out_path="tsfile_probe.json"):
 
     print("[探测] %d 个地址（其中新增候选 %d）" % (len(jobs), sum(1 for j in jobs if j[4])))
 
+    dead = []           # 明确判死/判录像的地址，交给 apply_tsfile_probe 挪进隐藏清单
     alive = []          # (base, key, name, url, is_new, state)
     with cf.ThreadPoolExecutor(workers // 2) as ex:
         futs = {ex.submit(http_state, j[3]): j for j in jobs}
         for f in cf.as_completed(futs):
             st = f.result()
-            if st:
+            if st == "live":
                 alive.append(futs[f] + (st,))
+            else:
+                # '' = 连不上/不是直播流；'rec' = 录像冒充直播。两种都不该留在直播列表里
+                b, k, nm, u, is_new = futs[f]
+                dead.append({"u": u, "name": nm, "num": k, "srv": b,
+                             "why": "rec" if st == "rec" else "dead"})
     print("[探测] 存活 %d/%d" % (len(alive), len(jobs)))
 
     # 对全部活线测速（2026-12-19 改：原来只测新增候选，导致一条线第二次上榜时就没有 kb，
     # 排序时被当成"未知"甩到末尾，几轮下来顺序会来回抖）。557 条活线测一轮约 4 分钟。
-    fresh = [a for a in alive if a[5] != "rec"]
+    fresh = alive
     speeds = {}
     if fresh:
         with cf.ThreadPoolExecutor(int(os.environ.get("SPEED_WORKERS", "16"))) as ex:
@@ -216,6 +224,40 @@ def main(live_path="live.txt", out_path="tsfile_probe.json"):
                 if kb > 0:
                     speeds[futs[f][3]] = kb
         print("[探测] 测速 %d/%d 条可用" % (len(speeds), len(fresh)))
+
+    # 第三轮：央视/卫视里非 tsfile 格式的线路（这批是公开列表抓来的，从来没人测过）
+    tsfile_url_re = re.compile(r"/tsfile/live/\d{1,4}_\d+\.m3u8")
+    already = {a[3] for a in alive}
+    extra_jobs = []
+    for _g, name, urls in entries:
+        if _g not in ("央视频道", "卫视频道"):
+            continue
+        for u in urls:
+            if tsfile_url_re.search(u) or u in already:
+                continue
+            base = re.match(r"^(https?://[^/]+)/", u)
+            extra_jobs.append((base.group(1) if base else "", name, u))
+    # 去重
+    seen_x, xjobs = set(), []
+    for b, n, u in extra_jobs:
+        if u in seen_x:
+            continue
+        seen_x.add(u)
+        xjobs.append((b, n, u))
+    print("[探测] 非 tsfile 的央视/卫视线路 %d 条，一并探活" % len(xjobs))
+    if xjobs:
+        with cf.ThreadPoolExecutor(workers // 2) as ex:
+            futs = {ex.submit(http_state, j[2]): j for j in xjobs}
+            for f in cf.as_completed(futs):
+                st = f.result()
+                b, nm, u = futs[f]
+                if st == "live":
+                    alive.append((b, "extra", nm, u, False, st))
+                else:
+                    dead.append({"u": u, "name": nm, "num": "extra", "srv": b,
+                                 "why": "rec" if st == "rec" else "dead"})
+        print("[探测] 非 tsfile 线路新增活线 %d 条"
+              % sum(1 for a in alive if a[1] == "extra"))
 
     channels = defaultdict(list)
     for base, key, name, u, is_new, st in alive:
@@ -231,9 +273,10 @@ def main(live_path="live.txt", out_path="tsfile_probe.json"):
         "tested": len(jobs),
         "alive": len(alive),
         "channels": channels,
+        "dead": dead,
     }
     json.dump(out, open(out_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print("[探测] 写出 %s：%d 个频道有活线" % (out_path, len(channels)))
+    print("[探测] 写出 %s：%d 个频道有活线，判死/录像 %d 条" % (out_path, len(channels), len(dead)))
     for name in sorted(channels)[:20]:
         print("   %-16s %d 条" % (name, len(channels[name])))
     return 0

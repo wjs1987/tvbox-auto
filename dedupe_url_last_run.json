@@ -1,17 +1,11 @@
 {
-  "when": "2026-12-19 07:41:17",
+  "when": "2026-12-19 16:46:16",
   "renamed": [
     {
       "group": "地方频道",
       "from": "浙江数码时代",
       "to": "之江纪录",
       "merged": true
-    },
-    {
-      "group": "其他",
-      "from": "餘姚姚江文化",
-      "to": "余姚姚江文化",
-      "merged": false
     },
     {
       "group": "地方频道",
@@ -27,50 +21,14 @@
     },
     {
       "group": "地方频道",
-      "from": "嵊州综合",
-      "to": "嵊州新闻综合",
-      "merged": true
-    },
-    {
-      "group": "地方频道",
       "from": "余姚综合",
       "to": "余姚新闻综合",
       "merged": true
     },
     {
       "group": "地方频道",
-      "from": "上虞1新闻综合",
-      "to": "上虞新闻综合",
-      "merged": true
-    },
-    {
-      "group": "其他",
-      "from": "上虞3新商都",
-      "to": "上虞新商都",
-      "merged": false
-    },
-    {
-      "group": "其他",
-      "from": "上虞經濟文化",
-      "to": "上虞经济文化",
-      "merged": false
-    },
-    {
-      "group": "地方频道",
       "from": "上虞文化影院",
       "to": "上虞经济文化",
-      "merged": false
-    },
-    {
-      "group": "地方频道",
-      "from": "萧山综合",
-      "to": "萧山新闻综合",
-      "merged": true
-    },
-    {
-      "group": "地方频道",
-      "from": "上海第一财经",
-      "to": "第一财经",
       "merged": true
     },
     {
@@ -95,7 +53,7 @@
       "group": "地方频道",
       "from": "遂昌综合",
       "to": "遂昌新闻综合",
-      "merged": false
+      "merged": true
     },
     {
       "group": "地方频道",
@@ -114,12 +72,6 @@
       "from": "浙江遂昌",
       "to": "遂昌新闻综合",
       "merged": true
-    },
-    {
-      "group": "地方频道",
-      "from": "兵团卫",
-      "to": "兵团卫视",
-      "merged": false
     }
   ],
   "hidden": [
@@ -129,28 +81,13 @@
       "why": "福州台占位页(由于播出安排 暂不支持播放)"
     },
     {
-      "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
-      "row": "福州广播电视台都市生活频道 (FZTV-3)",
-      "why": "福州台占位页(由于播出安排 暂不支持播放)"
-    },
-    {
       "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
       "row": "嘉兴新闻综合",
       "why": "福州台占位页(由于播出安排 暂不支持播放)"
     },
     {
-      "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
-      "row": "福州广播电视台新闻综合频道 (FZTV-1)",
-      "why": "福州台占位页(由于播出安排 暂不支持播放)"
-    },
-    {
       "url": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
       "row": "福州少儿",
-      "why": "福州台占位页(由于播出安排 暂不支持播放)"
-    },
-    {
-      "url": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
-      "row": "福州电视台少儿频道 (FZTV-少儿)",
       "why": "福州台占位页(由于播出安排 暂不支持播放)"
     }
   ],
@@ -161,32 +98,7 @@
       "to": "CCTV-4 中文国际"
     },
     {
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub",
-      "from": "CCTV-4 中文国际",
-      "to": "CCTV4K"
-    },
-    {
-      "url": "https://event.pull.hebtv.com/live/live101.m3u8",
-      "from": "Hebei TV",
-      "to": "河北卫视"
-    },
-    {
-      "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
-      "from": "Nei Monggol TV",
-      "to": "内蒙古卫视"
-    },
-    {
-      "url": "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8",
-      "from": "苏州",
-      "to": "苏州4k"
-    },
-    {
-      "url": "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8",
-      "from": "苏州4k",
-      "to": "苏州新闻综合"
-    },
-    {
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?",
       "from": "浙江经济",
       "to": "浙江经济生活"
     },
@@ -196,17 +108,7 @@
       "to": "浙江经济生活"
     },
     {
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed",
-      "from": "数码时代",
-      "to": "之江纪录"
-    },
-    {
-      "url": "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8",
-      "from": "象山综合",
-      "to": "象山新闻综合"
-    },
-    {
-      "url": "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8",
       "from": "普陀电视台",
       "to": "普陀新闻综合"
     },
@@ -216,29 +118,9 @@
       "to": "新昌生活"
     },
     {
-      "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
-      "from": "新昌休闲影视",
-      "to": "新昌生活"
-    },
-    {
       "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
       "from": "嵊泗综合",
       "to": "嵊州新闻综合"
-    },
-    {
-      "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8",
-      "from": "北京科教",
-      "to": "纪实科教"
-    },
-    {
-      "url": "https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8",
-      "from": "邯郸科教",
-      "to": "邯郸科技教育"
-    },
-    {
-      "url": "https://hplayer1.juyun.tv/camera/154379194.m3u8",
-      "from": "Anshun Comprehensive News Channel",
-      "to": "安顺新闻"
     },
     {
       "url": "http://zbbf2.ahbztv.com/live/416.m3u8?zanhd",
@@ -246,49 +128,9 @@
       "to": "亳州新闻"
     },
     {
-      "url": "https://liveout.xntv.tv/a65jur/96iln2.m3u8",
-      "from": "安多卫视",
-      "to": "西宁新闻综合"
-    },
-    {
-      "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
-      "from": "Dongguan Comprehensive News Channel",
-      "to": "东莞新闻综合"
-    },
-    {
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTRfNDAzMDAxOTlfOTI4OTY2ODE2MTBfMF8z_b_B11a778e34390a21de42d407e94f45b91.mp4",
-      "from": "春晚2018",
-      "to": "2018年春晚"
-    },
-    {
-      "url": "https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTRfNDAzMDAxOTlfOTI4OTY2ODE2MTBfMF8z_b_B11a778e34390a21de42d407e94f45b91.mp4",
-      "from": "春晚2019",
-      "to": "2018年春晚"
-    },
-    {
-      "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
-      "from": "东方卫视",
-      "to": "东方卫视4K"
-    },
-    {
       "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8",
       "from": "浙江钱江都市",
       "to": "余姚姚江文化"
-    },
-    {
-      "url": "http://play.kankanlive.com/live/1720583434627241.m3u8",
-      "from": "嘉峪关综合",
-      "to": "张掖新闻综合"
-    },
-    {
-      "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd",
-      "from": "汶川新闻综合",
-      "to": "营山电视台"
-    },
-    {
-      "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd",
-      "from": "沐川综合",
-      "to": "营山电视台"
     },
     {
       "url": "https://stream.hrbtv.net/zxpd/sd/live.m3u8",
@@ -296,7 +138,7 @@
       "to": "哈尔滨资讯"
     }
   ],
-  "in_row_dup": 39,
+  "in_row_dup": 35,
   "merged": [
     {
       "key": "文化精品",
@@ -306,166 +148,12 @@
       ]
     },
     {
-      "key": "萧山生活",
-      "keep": "萧山生活",
-      "absorbed": [
-        "蕭山生活頻道"
-      ]
-    },
-    {
-      "key": "新昌新闻综合",
-      "keep": "新昌新闻综合",
-      "absorbed": [
-        "新昌新聞綜合"
-      ]
-    },
-    {
-      "key": "万州三峡移民",
-      "keep": "万州三峡移民",
-      "absorbed": [
-        "萬州三峽移民"
-      ]
-    },
-    {
       "key": "邯郸公共",
       "keep": "邯郸公共",
       "absorbed": [
         "邯郸公共频道"
       ]
-    },
-    {
-      "key": "春晚1993",
-      "keep": "1993年春晚",
-      "absorbed": [
-        "春晚1993"
-      ]
-    },
-    {
-      "key": "春晚1994",
-      "keep": "1994年春晚",
-      "absorbed": [
-        "春晚1994"
-      ]
-    },
-    {
-      "key": "春晚1995",
-      "keep": "1995年春晚",
-      "absorbed": [
-        "春晚1995"
-      ]
-    },
-    {
-      "key": "春晚1996",
-      "keep": "1996年春晚",
-      "absorbed": [
-        "春晚1996"
-      ]
-    },
-    {
-      "key": "春晚2000",
-      "keep": "2000年春晚",
-      "absorbed": [
-        "春晚2000"
-      ]
-    },
-    {
-      "key": "春晚2001",
-      "keep": "2001年春晚",
-      "absorbed": [
-        "春晚2001"
-      ]
-    },
-    {
-      "key": "春晚2002",
-      "keep": "2002年春晚",
-      "absorbed": [
-        "春晚2002"
-      ]
-    },
-    {
-      "key": "春晚2003",
-      "keep": "2003年春晚",
-      "absorbed": [
-        "春晚2003"
-      ]
-    },
-    {
-      "key": "春晚2004",
-      "keep": "2004年春晚",
-      "absorbed": [
-        "春晚2004"
-      ]
-    },
-    {
-      "key": "春晚2005",
-      "keep": "2005年春晚",
-      "absorbed": [
-        "春晚2005"
-      ]
-    },
-    {
-      "key": "春晚2006",
-      "keep": "2006年春晚",
-      "absorbed": [
-        "春晚2006"
-      ]
-    },
-    {
-      "key": "春晚2007",
-      "keep": "2007年春晚",
-      "absorbed": [
-        "春晚2007"
-      ]
-    },
-    {
-      "key": "春晚2009",
-      "keep": "2009年春晚",
-      "absorbed": [
-        "春晚2009"
-      ]
-    },
-    {
-      "key": "春晚2010",
-      "keep": "2010年春晚",
-      "absorbed": [
-        "春晚2010"
-      ]
-    },
-    {
-      "key": "春晚2013",
-      "keep": "2013年春晚",
-      "absorbed": [
-        "春晚2013"
-      ]
-    },
-    {
-      "key": "春晚2014",
-      "keep": "2014年春晚",
-      "absorbed": [
-        "春晚2014"
-      ]
-    },
-    {
-      "key": "第一剧场",
-      "keep": "CCTV第一剧场",
-      "absorbed": [
-        "第一剧场"
-      ]
-    },
-    {
-      "key": "风云剧场",
-      "keep": "风云剧场",
-      "absorbed": [
-        "CCTV风云剧场"
-      ]
-    },
-    {
-      "key": "怀旧剧场",
-      "keep": "CCTV怀旧剧场",
-      "absorbed": [
-        "怀旧剧场"
-      ]
     }
   ],
-  "conflicts": 3
+  "conflicts": 5
 }

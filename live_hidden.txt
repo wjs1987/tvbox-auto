@@ -1,49 +1,63 @@
 # 直播隐藏线路（可恢复）：从 live.txt 移出的线路，按频道记录
 # 恢复：把地址粘回 live.txt 里同名频道那一行的 # 分隔列表中即可
-# 更新 2026-12-19 07:41:17
+# 更新 2026-12-19 16:46:16
+[央视频道] CCTV-8 电视剧  超出单台 16 条上限  http://jxcbn.ws-cdn.gitv.tv/hls/CCTV8_HD/index.m3u8?gMac=unknown&livodToken=a262d6f91c91f1b3b9970ca0005377026a37645dbb4150a3131badc4e3a5ad2f_1720508010_604800&fromCDN=ws
+[央视频道] CCTV-8 电视剧  超出单台 16 条上限  http://58.248.112.205:8006/GD_CUCC/G_CCTV-8-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHW6PrfWRPRPmGe%2BdNGyl5jItN86kueV3HZoMvTL28BOV&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
+[央视频道] CCTV-8 电视剧  超出单台 16 条上限  http://74.91.26.218:82/live/cctv8hd.m3u8
+[央视频道] CCTV-8 电视剧  超出单台 16 条上限  http://bztv.tvbus.cc:8081/cdnlive/cctv8.m3u8
+[央视频道] CCTV-8 电视剧  超出单台 16 条上限  http://207.56.13.146:81/cdnlive/cctv8.m3u8
 [央视频道] CCTV-13 新闻  超出单台 16 条上限  http://bztv.tvbus.cc:8081/cdnlive/cctv13.m3u8
-[央视频道] CCTV-13 新闻  超出单台 16 条上限  http://jxcbn.ws-cdn.gitv.tv/hls/CCTV13HD/index.m3u8?gMac=unknown&livodToken=f4be577234c226bfecf00f96b626bcca106a9d4eaeeaae331b860678bd3f60e7_1720508191_604800&fromCDN=ws
 [央视频道] CCTV-13 新闻  超出单台 16 条上限  http://58.248.112.205:8006/GD_CUCC/G_CCTV-13-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHeUi4Thb7vkXG9wotcNmK%2FSVHtMQrYKMhXfF9Bgs%2FQgY&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
-[央视频道] CCTV-13 新闻  超出单台 16 条上限  http://74.91.26.218:82/live/cctv13hd.m3u8
-[央视频道] CCTV-15 音乐  超出单台 16 条上限  http://gmxw.7766.org:808/hls/102/index.m3u8
-[央视频道] CCTV-15 音乐  超出单台 16 条上限  http://198.204.228.26/live/cctv15hd.m3u8
+[央视频道] CCTV-13 新闻  超出单台 16 条上限  http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
+[央视频道] CCTV-13 新闻  超出单台 16 条上限  http://jxcbn.ws-cdn.gitv.tv/hls/CCTV13HD/index.m3u8?gMac=unknown&livodToken=f4be577234c226bfecf00f96b626bcca106a9d4eaeeaae331b860678bd3f60e7_1720508191_604800&fromCDN=ws
 [卫视频道] 东南卫视  福州台占位页(由于播出安排 暂不支持播放)  http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-[其他] 福州广播电视台都市生活频道 (FZTV-3)  福州台占位页(由于播出安排 暂不支持播放)  http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 [地方频道] 嘉兴新闻综合  福州台占位页(由于播出安排 暂不支持播放)  http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
-[其他] 福州广播电视台新闻综合频道 (FZTV-1)  福州台占位页(由于播出安排 暂不支持播放)  http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
-[少儿动漫] 福州少儿  福州台占位页(由于播出安排 暂不支持播放)  http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
-[少儿动漫] 福州电视台少儿频道 (FZTV-少儿)  福州台占位页(由于播出安排 暂不支持播放)  http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
-[央视频道] CCTV-1 综合  dead  http://101.35.240.114:88/live.php?id=CCTV1
-[央视频道] CCTV-2 财经  dead  http://101.35.240.114:88/live.php?id=CCTV2
-[央视频道] CCTV-6 电影  dead  http://101.35.240.114:88/live.php?id=CCTV6
+[儿童频道] 福州少儿  福州台占位页(由于播出安排 暂不支持播放)  http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+[央视频道] CCTV-5 体育  dead  http://101.35.240.114:88/live.php?id=CCTV5
 [央视频道] CCTV-7 国防军事  dead  http://101.35.240.114:88/live.php?id=CCTV7
-[央视频道] CCTV-12 社会与法  dead  http://101.35.240.114:88/live.php?id=CCTV12
+[央视频道] CCTV-14 少儿  dead  http://101.35.240.114:88/live.php?id=CCTV14
+[央视频道] CCTV-16 奥林匹克  dead  http://207.56.13.146:81/cdnlive/cctv16.m3u8
 [央视频道] CCTV-16 奥林匹克  dead  http://101.35.240.114:88/live.php?id=CCTV16
-[央视频道] CCTV-17 农业农村  dead  https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 [央视频道] CCTV-17 农业农村  dead  https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+[央视频道] CCTV-17 农业农村  dead  https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 [央视频道] CCTV-17 农业农村  dead  http://101.35.240.114:88/live.php?id=CCTV17
 [央视频道] CCTV4K  dead  http://101.35.240.114:88/live.php?id=CCTV4
 [央视频道] CCTV4K  dead  http://101.35.240.114:88/live.php?id=CCTV4K
+[央视频道] CCTV8  dead  http://101.35.240.114:88/live.php?id=CCTV8
 [央视频道] CCTV13  dead  http://101.35.240.114:88/live.php?id=CCTV13
-[央视频道] CCTV17  dead  https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+[央视频道] CCTV16  dead  http://101.35.240.114:88/live.php?id=CCTV16
+[央视频道] CCTV16  dead  http://207.56.13.146:81/cdnlive/cctv16.m3u8
 [央视频道] CCTV17  dead  https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+[央视频道] CCTV17  dead  https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 [央视频道] CCTV17  dead  http://101.35.240.114:88/live.php?id=CCTV17
 [卫视频道] 安徽卫视  dead  http://101.35.240.114:88/live.php?id=安徽卫视
 [卫视频道] 北京卫视  dead  http://101.35.240.114:88/live.php?id=北京卫视
+[卫视频道] 东方卫视  dead  https://txmov2.a.kwimgs.com/bs3/video-hls/5219953535631090825_hlsb.m3u8
+[卫视频道] 东方卫视  dead  http://jxcbn.ws-cdn.gitv.tv/hls/DONGFHD/index.m3u8?gMac=unknown&livodToken=4cb7770cf7195c2891acab71a8b5139c0f4abf80546956b07e6b8dd94b49e4e8_1720508420_604800&fromCDN=ws
+[卫视频道] 东方卫视  dead  http://58.248.112.205:8006/GD_CUCC/G_DONGFANG-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHfFI8ayEeoekFD8P08%2F7EXF4NHMHVaPey3ntJx7niV8g&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
 [卫视频道] 东方卫视  dead  http://101.35.240.114:88/live.php?id=东方卫视
+[卫视频道] 东南卫视  dead  http://jxcbn.ws-cdn.gitv.tv/hls/DONGNHD/index.m3u8?gMac=unknown&livodToken=5fc20660dbcb940d20412d743ece597d91c8b06af193d6a9b81ad2781b1b8a54_1720509176_604800&fromCDN=ws
+[卫视频道] 东南卫视  dead  http://iptv.huuc.edu.cn/hls/dnhd.m3u8
+[卫视频道] 东南卫视  dead  http://58.248.112.205:8006/GD_CUCC/G_DONGNAN-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHQ3sVbVN1ZTQKUpnK8xcf7yRQN%2BYLDq5f9pmexwERDLi&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
 [卫视频道] 东南卫视  dead  http://101.35.240.114:88/live.php?id=东南卫视
 [卫视频道] 广东卫视  dead  https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
 [卫视频道] 广东卫视  dead  http://101.35.240.114:88/live.php?id=广东卫视
+[卫视频道] 河北卫视  dead  http://jxcbn.ws-cdn.gitv.tv/hls/HAIBHD/index.m3u8?gMac=unknown&livodToken=e80bcd155eabf8e0dbe4c1fa52d05d048c86c1398334b5085f6c985eb88548ca_1720508762_604800&fromCDN=ws
+[卫视频道] 河北卫视  dead  http://58.248.112.205:8006/GD_CUCC/G_HEBEI-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHQcq7ejyAAXuDG88sZCpS0RSM%2B19aM2hw2IMIRHBBV72&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
+[卫视频道] 河北卫视  dead  http://204.12.221.218:8181/3m1080p/hews.m3u8
 [卫视频道] 河北卫视  dead  http://101.35.240.114:88/live.php?id=河北卫视
+[卫视频道] 河南卫视  dead  http://173.208.212.130:8181/720p/haws.m3u8
+[卫视频道] 河南卫视  dead  http://jxcbn.ws-cdn.gitv.tv/hls/HENHD/index.m3u8?gMac=unknown&livodToken=c7713f989c35d7b798afec34071e72743fa784617458f4679369d1842cd422ac_1720508889_604800&fromCDN=ws
+[卫视频道] 河南卫视  dead  http://58.248.112.205:8006/GD_CUCC/G_HENAN-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHWZ%2Fm7n7CVTCrcobp4nZ6sZSM%2B19aM2hw2IMIRHBBV72&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
 [卫视频道] 河南卫视  dead  http://101.35.240.114:88/live.php?id=河南卫视
 [卫视频道] 湖南卫视  dead  http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-[卫视频道] 湖南卫视  dead  http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 [卫视频道] 湖南卫视  dead  http://101.35.240.114:88/live.php?id=湖南卫视
 [卫视频道] 江苏卫视  dead  http://101.35.240.114:88/live.php?id=江苏卫视
 [卫视频道] 辽宁卫视  dead  http://101.35.240.114:88/live.php?id=辽宁卫视
 [卫视频道] 山东卫视  dead  http://101.35.240.114:88/live.php?id=山东卫视
 [卫视频道] 深圳卫视  dead  http://101.35.240.114:88/live.php?id=深圳卫视
 [卫视频道] 天津卫视  dead  http://101.35.240.114:88/live.php?id=天津卫视
+[卫视频道] 浙江卫视  dead  http://58.248.112.205:8006/GD_CUCC/G_ZHEJIANG-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHdr3tmmw%2BL49D6e6Yw0TfYx4NHMHVaPey3ntJx7niV8g&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
 [卫视频道] 浙江卫视  dead  http://101.35.240.114:88/live.php?id=浙江卫视
 [卫视频道] 江西卫视  dead  https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 [卫视频道] 江西卫视  dead  http://101.35.240.114:88/live.php?id=江西卫视
@@ -52,14 +66,30 @@
 [卫视频道] 新疆卫视  dead  https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 [卫视频道] 新疆卫视  dead  http://101.35.240.114:88/live.php?id=新疆卫视
 [卫视频道] 吉林卫视  dead  http://101.35.240.114:88/live.php?id=吉林卫视
-[卫视频道] 山西卫视  dead  https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 [卫视频道] 山西卫视  dead  https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+[卫视频道] 山西卫视  dead  https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 [卫视频道] 山西卫视  dead  http://101.35.240.114:88/live.php?id=山西卫视
+[卫视频道] 甘肃卫视  dead  http://jxcbn.ws-cdn.gitv.tv/hls/GSWS/index.m3u8?gMac=unknown&livodToken=171a8342304b3c81ad3c96545782987d838c6b9fb512cc6905270159a52113c2_1720508692_604800&fromCDN=ws
+[卫视频道] 甘肃卫视  dead  https://zby.130519.xyz/PLTV/11/224/3221226090/index.m3u8
+[卫视频道] 甘肃卫视  dead  http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227020/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Err-CLugPnTcUinEM8JeySg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
+[卫视频道] 甘肃卫视  dead  http://58.248.112.205:8006/GD_CUCC/G_GANSU-HQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHQqvE61CmV4kFMWXpFeskG1SM%2B19aM2hw2IMIRHBBV72&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
 [卫视频道] 甘肃卫视  dead  http://101.35.240.114:88/live.php?id=甘肃卫视
 [卫视频道] 贵州卫视  dead  https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 [卫视频道] 贵州卫视  dead  http://101.35.240.114:88/live.php?id=贵州卫视
 [卫视频道] 黑龙江卫视  dead  https://idclive.hljtv.com:4430/live/hljws_own.m3u8
 [卫视频道] 黑龙江卫视  dead  http://101.35.240.114:88/live.php?id=黑龙江卫视
+[央视频道] CCTV-13 新闻  超出单台 16 条上限  http://74.91.26.218:82/live/cctv13hd.m3u8
+[央视频道] CCTV-15 音乐  超出单台 16 条上限  http://gmxw.7766.org:808/hls/102/index.m3u8
+[央视频道] CCTV-15 音乐  超出单台 16 条上限  http://198.204.228.26/live/cctv15hd.m3u8
+[其他] 福州广播电视台都市生活频道 (FZTV-3)  福州台占位页(由于播出安排 暂不支持播放)  http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+[其他] 福州广播电视台新闻综合频道 (FZTV-1)  福州台占位页(由于播出安排 暂不支持播放)  http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
+[少儿动漫] 福州少儿  福州台占位页(由于播出安排 暂不支持播放)  http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+[少儿动漫] 福州电视台少儿频道 (FZTV-少儿)  福州台占位页(由于播出安排 暂不支持播放)  http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+[央视频道] CCTV-1 综合  dead  http://101.35.240.114:88/live.php?id=CCTV1
+[央视频道] CCTV-2 财经  dead  http://101.35.240.114:88/live.php?id=CCTV2
+[央视频道] CCTV-6 电影  dead  http://101.35.240.114:88/live.php?id=CCTV6
+[央视频道] CCTV-12 社会与法  dead  http://101.35.240.114:88/live.php?id=CCTV12
+[卫视频道] 湖南卫视  dead  http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 [央视频道] CCTV-3 综艺  dead  http://tpc.x3322.net:9901/tsfile/live/0003_1.m3u8
 [央视频道] CCTV-3 综艺  dead  http://58.248.112.205:8006/GD_CUCC/G_CCTV-3-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHTZfkz7RIpdfIwJsxT6gQaB4ZwGH0TEaahnmJ3AUk9g%2B&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
 [央视频道] CCTV-4 中文国际  dead  http://207.56.13.146:81/cdnlive/cctv4.m3u8
@@ -157,7 +187,6 @@
 [央视频道] CCTV-10 科教  dead  http://bztv.tvbus.cc:8081/cdnlive/cctv10.m3u8
 [央视频道] CCTV-13 新闻  dead  http://jxcbn.ws-cdn.gitv.tv/hls/CCTV13HD/index.m3u8?gMac=unknown&livodToken=f4be577234c226bfecf00f96b626bcca106a9d4eaeeaae331b860678bd3f60e7_1720508191_604800&fromCDN=ws
 [央视频道] CCTV-13 新闻  dead  http://58.248.112.205:8006/GD_CUCC/G_CCTV-13-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHeUi4Thb7vkXG9wotcNmK%2FSVHtMQrYKMhXfF9Bgs%2FQgY&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
-[央视频道] CCTV-16 奥林匹克  dead  http://207.56.13.146:81/cdnlive/cctv16.m3u8
 [央视频道] CCTV13  dead  http://jxcbn.ws-cdn.gitv.tv/hls/CCTV13HD/index.m3u8?gMac=unknown&livodToken=f4be577234c226bfecf00f96b626bcca106a9d4eaeeaae331b860678bd3f60e7_1720508191_604800&fromCDN=ws
 [央视频道] CCTV13  dead  http://58.248.112.205:8006/GD_CUCC/G_CCTV-13-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHeUi4Thb7vkXG9wotcNmK%2FSVHtMQrYKMhXfF9Bgs%2FQgY&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
 [央视频道] CCTV13  dead  http://bztv.tvbus.cc:8081/cdnlive/cctv13.m3u8
@@ -165,33 +194,14 @@
 [央视频道] CCTV8  dead  http://58.248.112.205:8006/GD_CUCC/G_CCTV-8-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHW6PrfWRPRPmGe%2BdNGyl5jItN86kueV3HZoMvTL28BOV&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
 [央视频道] CCTV8  dead  http://207.56.13.146:81/cdnlive/cctv8.m3u8
 [央视频道] CCTV8  dead  http://jxcbn.ws-cdn.gitv.tv/hls/CCTV8_HD/index.m3u8?gMac=unknown&livodToken=a262d6f91c91f1b3b9970ca0005377026a37645dbb4150a3131badc4e3a5ad2f_1720508010_604800&fromCDN=ws
-[央视频道] CCTV8  dead  http://101.35.240.114:88/live.php?id=CCTV8
 [央视频道] CCTV12  dead  http://101.35.240.114:88/live.php?id=CCTV12
 [央视频道] CCTV3  dead  http://101.35.240.114:88/live.php?id=CCTV3
 [央视频道] CCTV15  dead  https://smart.pendy.dpdns.org/Smart.php?id=cctv15
 [央视频道] CCTV15  dead  http://101.35.240.114:88/live.php?id=CCTV15
 [央视频道] CCTV5  dead  http://173.208.212.130:8181/720p/cctv5.m3u8
 [央视频道] CCTV5  dead  http://101.35.240.114:88/live.php?id=CCTV5
-[卫视频道] 东方卫视  dead  https://txmov2.a.kwimgs.com/bs3/video-hls/5219953535631090825_hlsb.m3u8
-[卫视频道] 东方卫视  dead  http://58.248.112.205:8006/GD_CUCC/G_DONGFANG-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHfFI8ayEeoekFD8P08%2F7EXF4NHMHVaPey3ntJx7niV8g&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
-[卫视频道] 东方卫视  dead  http://jxcbn.ws-cdn.gitv.tv/hls/DONGFHD/index.m3u8?gMac=unknown&livodToken=4cb7770cf7195c2891acab71a8b5139c0f4abf80546956b07e6b8dd94b49e4e8_1720508420_604800&fromCDN=ws
-[卫视频道] 东南卫视  dead  http://jxcbn.ws-cdn.gitv.tv/hls/DONGNHD/index.m3u8?gMac=unknown&livodToken=5fc20660dbcb940d20412d743ece597d91c8b06af193d6a9b81ad2781b1b8a54_1720509176_604800&fromCDN=ws
-[卫视频道] 东南卫视  dead  http://58.248.112.205:8006/GD_CUCC/G_DONGNAN-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHQ3sVbVN1ZTQKUpnK8xcf7yRQN%2BYLDq5f9pmexwERDLi&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
-[卫视频道] 东南卫视  dead  http://iptv.huuc.edu.cn/hls/dnhd.m3u8
-[卫视频道] 河北卫视  dead  http://204.12.221.218:8181/3m1080p/hews.m3u8
-[卫视频道] 河北卫视  dead  http://58.248.112.205:8006/GD_CUCC/G_HEBEI-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHQcq7ejyAAXuDG88sZCpS0RSM%2B19aM2hw2IMIRHBBV72&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
-[卫视频道] 河北卫视  dead  http://jxcbn.ws-cdn.gitv.tv/hls/HAIBHD/index.m3u8?gMac=unknown&livodToken=e80bcd155eabf8e0dbe4c1fa52d05d048c86c1398334b5085f6c985eb88548ca_1720508762_604800&fromCDN=ws
-[卫视频道] 河南卫视  dead  http://58.248.112.205:8006/GD_CUCC/G_HENAN-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHWZ%2Fm7n7CVTCrcobp4nZ6sZSM%2B19aM2hw2IMIRHBBV72&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
-[卫视频道] 河南卫视  dead  http://jxcbn.ws-cdn.gitv.tv/hls/HENHD/index.m3u8?gMac=unknown&livodToken=c7713f989c35d7b798afec34071e72743fa784617458f4679369d1842cd422ac_1720508889_604800&fromCDN=ws
-[卫视频道] 河南卫视  dead  http://173.208.212.130:8181/720p/haws.m3u8
 [卫视频道] 江苏卫视  dead  http://223.78.65.165:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
-[卫视频道] 浙江卫视  dead  http://58.248.112.205:8006/GD_CUCC/G_ZHEJIANG-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHdr3tmmw%2BL49D6e6Yw0TfYx4NHMHVaPey3ntJx7niV8g&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
-[卫视频道] 甘肃卫视  dead  http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227020/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Err-CLugPnTcUinEM8JeySg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
-[卫视频道] 甘肃卫视  dead  http://58.248.112.205:8006/GD_CUCC/G_GANSU-HQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHQqvE61CmV4kFMWXpFeskG1SM%2B19aM2hw2IMIRHBBV72&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
-[卫视频道] 甘肃卫视  dead  https://zby.130519.xyz/PLTV/11/224/3221226090/index.m3u8
-[卫视频道] 甘肃卫视  dead  http://jxcbn.ws-cdn.gitv.tv/hls/GSWS/index.m3u8?gMac=unknown&livodToken=171a8342304b3c81ad3c96545782987d838c6b9fb512cc6905270159a52113c2_1720508692_604800&fromCDN=ws
 [央视频道] CCTV-4 中文国际  dead  http://101.35.240.114:88/live.php?id=CCTV4K
-[央视频道] CCTV-14 少儿  dead  http://101.35.240.114:88/live.php?id=CCTV14
 [央视频道] CCTV-15 音乐  dead  http://101.35.240.114:88/live.php?id=CCTV15
 [央视频道] CCTV-4 中文国际  dead  http://jxcbn.ws-cdn.gitv.tv/hls/CCTV4HD/index.m3u8?gMac=unknown&livodToken=a2076a91d4ab3e3a8d96df561854b17563ddc027aec6e893eac3be4e11830fb7_1720507863_604800&fromCDN=ws
 [央视频道] CCTV-4 中文国际  dead  http://27.222.3.214/liveali-tp4k.cctv.cn/live/4K10M.stream/playlist.m3u8
@@ -286,7 +296,6 @@
 [央视频道] CCTV4K  live  http://101.35.240.114:88/live.php?id=CCTV4
 [央视频道] CCTV5  live  http://101.35.240.114:88/live.php?id=CCTV5
 [央视频道] CCTV5  dead  http://112.30.73.119:9901/tsfile/live/0005_2.m3u8?key=txiptv&playlive=0&authid=0
-[央视频道] CCTV16  dead  http://207.56.13.146:81/cdnlive/cctv16.m3u8
 [卫视频道] 安徽卫视  live  http://101.35.240.114:88/live.php?id=安徽卫视
 [卫视频道] 重庆卫视  dead  http://iptv.huuc.edu.cn/hls/cqhd.m3u8
 [卫视频道] 重庆卫视  dead  http://58.248.112.205:8006/GD_CUCC/G_CHONGQING-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHS5XA1hsd3RREgysPiqqJeTFDuOvLs1zu4981Mqid2sx&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b

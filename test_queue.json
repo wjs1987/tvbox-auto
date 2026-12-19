@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:31:51+08:00",
+ "updated": "2026-12-19T16:37:59+08:00",
  "active_total": 20,
  "new_total": 3,
  "rot_total": 2,
@@ -22,12 +22,6 @@
    "api": "https://360zy.com/api.php/provide/vod/from/360zy/at/xml/",
    "kind": "active",
    "key": "s9146adfa"
-  },
-  {
-   "name": "360资源",
-   "api": "https://360zy.com/api.php/seaxml/vod/",
-   "kind": "active",
-   "key": "s2b6a7be1"
   },
   {
    "name": "[174ms|荐片] 🦚360┃采集",
@@ -126,16 +120,22 @@
    "key": "zy_26"
   },
   {
-   "name": "[1556ms|xn--6orr3pi6g9uu] 量子┃二号",
-   "api": "https://lzizy8.com/api.php/provide/vod/",
-   "kind": "rot",
-   "key": "src602"
+   "name": "[98ms|vv] 影视 • 巨量",
+   "api": "https://api.juliang.live/api/provide/vod",
+   "kind": "active",
+   "key": "src525"
   },
   {
-   "name": "茅台资源站",
-   "api": "https://mtzy5.com/api.php/provide/vod",
+   "name": "iKun资源",
+   "api": "https://tv2.910501.xyz/clean/ikun/?ac=list",
    "kind": "rot",
-   "key": "茅台资源站"
+   "key": "ikun"
+  },
+  {
+   "name": "金鹰点播",
+   "api": "https://tv2.910501.xyz/clean/jinyingzy/?ac=list",
+   "kind": "rot",
+   "key": "jinyingzy"
   },
   {
    "name": "天涯资源",
@@ -144,16 +144,16 @@
    "key": "src574"
   },
   {
+   "name": "360资源",
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "kind": "new",
+   "key": "s2b6a7be1"
+  },
+  {
    "name": "U酷影视",
    "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/json",
    "kind": "new",
    "key": "U酷影视"
-  },
-  {
-   "name": "红牛影视②",
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
-   "kind": "new",
-   "key": "pocket_d1748edcb3696c8c"
   },
   {
    "name": "光速资源站采集接口地址",

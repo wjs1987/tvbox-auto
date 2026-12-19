@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:59:00+08:00",
+ "updated": "2026-12-19T01:20:23+08:00",
  "groups": [
   {
    "kept": "影视 天涯",
@@ -11,41 +11,56 @@
    ]
   },
   {
-   "kept": "魔都资源",
+   "kept": "360zy",
+   "members": [
+    "360zy",
+    "360资源",
+    "360 一伊影视",
+    "66-360*"
+   ]
+  },
+  {
+   "kept": "爱坤联盟资源网采集接口",
+   "members": [
+    "爱坤联盟资源网采集接口",
+    "鸡坤 采集"
+   ]
+  },
+  {
+   "kept": "影视 魔都",
    "members": [
     "魔都资源",
-    "魔都动漫资源采集网采集接口",
-    "魔都动漫资源"
+    "影视 魔都"
    ]
   },
   {
-   "kept": "U酷影视",
+   "kept": "subozy",
    "members": [
-    "樱花资源",
-    "U酷影视"
+    "subozy",
+    "速播资源站【绿】",
+    "速播 资源",
+    "速博资源"
    ]
   },
   {
-   "kept": "奥斯卡",
+   "kept": "大地av",
    "members": [
-    "奥斯卡",
-    "奥斯卡资源API采集接口大全"
+    "大地av",
+    "成人01"
    ]
   },
   {
-   "kept": "360资源",
+   "kept": "影视 巨量",
    "members": [
-    "360资源",
-    "資源資源（直连）"
+    "影视 巨量",
+    "巨量资源网"
    ]
   },
   {
-   "kept": "索尼资源",
+   "kept": "玉兔资源",
    "members": [
-    "索尼资源",
-    "红牛影视②",
-    "hongniu3",
-    "红牛资源 hnm3u8"
+    "玉兔资源",
+    "老色逼(直连)"
    ]
   }
  ],
@@ -53,37 +68,72 @@
   {
    "name": "天涯影视资源网采集接口",
    "api": "https://tyyszyapi.com/api.php/provide/vod/at/xml/",
-   "kept": "影视 天涯",
-   "speed": 212.1,
-   "kept_speed": 360.7
+   "kept": "天涯资源",
+   "speed": 263.7,
+   "kept_speed": 460.1
   },
   {
-   "name": "天涯资源",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-   "kept": "影视 天涯",
-   "speed": 248.1,
-   "kept_speed": 360.7
-  },
-  {
-   "name": "红牛影视②",
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
-   "kept": "索尼资源",
+   "name": "天涯API",
+   "api": "https://tyyszyapi.com/api.php/provide/vod",
+   "kept": "天涯资源",
    "speed": 0.0,
-   "kept_speed": 0.0
+   "kept_speed": 460.1
   },
   {
-   "name": "hongniu3",
-   "api": "https://hongniuzy3.com/api.php/provide/vod",
-   "kept": "索尼资源",
+   "name": "360 一伊影视",
+   "api": "https://360zy5.com/api.php/provide/vod",
+   "kept": "360zy",
    "speed": 0.0,
-   "kept_speed": 0.0
+   "kept_speed": 2724.5
   },
   {
-   "name": "红牛资源 hnm3u8",
-   "api": "https://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
-   "kept": "索尼资源",
+   "name": "66-360*",
+   "api": "https://360zy.tv/api.php/provide/vod",
+   "kept": "360zy",
    "speed": 0.0,
-   "kept_speed": 0.0
+   "kept_speed": 2724.5
+  },
+  {
+   "name": "鸡坤 采集",
+   "api": "https://jkunzyapi.com/api.php/provide/vod/",
+   "kept": "爱坤联盟资源网采集接口",
+   "speed": 0.0,
+   "kept_speed": 889.8
+  },
+  {
+   "name": "速播资源站【绿】",
+   "api": "https://www.suboziyuan.net/api.php/provide/vod",
+   "kept": "subozy",
+   "speed": 459.4,
+   "kept_speed": 338.7
+  },
+  {
+   "name": "速播 资源",
+   "api": "https://subocj.com/api.php/provide/vod/at/xml/",
+   "kept": "subozy",
+   "speed": 0.0,
+   "kept_speed": 338.7
+  },
+  {
+   "name": "速博资源",
+   "api": "https://tv2.910501.xyz/clean/subocaiji/?ac=list",
+   "kept": "subozy",
+   "speed": 0.0,
+   "kept_speed": 338.7
+  },
+  {
+   "name": "成人01",
+   "api": "http://dadiapi.com/api.php",
+   "kept": "大地av",
+   "speed": 0.0,
+   "kept_speed": 452.7
+  },
+  {
+   "name": "老色逼(直连)",
+   "api": "https://apilsbzy1.com/api.php/provide/vod/?ac=list",
+   "kept": "玉兔资源",
+   "speed": 0.0,
+   "kept_speed": 376.6
   }
  ]
 }

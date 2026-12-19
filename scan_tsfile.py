@@ -10,7 +10,7 @@
    （2026-12-19 起：魔屏不再跑测速 App，候选池由仓库自己维护，从公开列表全量收割）；
 2. 先对每台服务器抽 0001/0006 两个台号做存活预筛（1087 台全量探 17 个台号太贵），
    活的再探 0001–0017，返回 #EXTM3U 就算活；
-3. 对「该台当前列表里还没有」的活线再下首个分片估速度（用于排序）；
+3. 对全部活线下首个分片估速度（用于排序；只测新增候选会让老线失去 kb 而顺序抖动）；
 4. 结果写 tsfile_probe.json，由构建里的 apply_tsfile_probe.py 补进 live.txt。
 
 为什么不在构建里写 live.txt：探测要跑几百个请求，放在构建里会拖慢并加重冲突；
@@ -190,8 +190,9 @@ def main(live_path="live.txt", out_path="tsfile_probe.json"):
                 alive.append(futs[f])
     print("[探测] 存活 %d/%d" % (len(alive), len(jobs)))
 
-    # 只对新增候选测速；已在列表里的不用再测（排序交给播放端自己学）
-    fresh = [a for a in alive if a[4]]
+    # 对全部活线测速（2026-12-19 改：原来只测新增候选，导致一条线第二次上榜时就没有 kb，
+    # 排序时被当成"未知"甩到末尾，几轮下来顺序会来回抖）。557 条活线测一轮约 4 分钟。
+    fresh = alive
     speeds = {}
     if fresh:
         with cf.ThreadPoolExecutor(8) as ex:
@@ -200,7 +201,7 @@ def main(live_path="live.txt", out_path="tsfile_probe.json"):
                 kb, note = f.result()
                 if kb > 0:
                     speeds[futs[f][3]] = kb
-        print("[探测] 新增候选测速 %d 条可用" % len(speeds))
+        print("[探测] 测速 %d/%d 条可用" % (len(speeds), len(fresh)))
 
     channels = defaultdict(list)
     for base, key, name, u, is_new in alive:

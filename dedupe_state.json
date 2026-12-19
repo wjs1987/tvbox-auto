@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:43:11+08:00",
+ "updated": "2026-12-19T00:43:55+08:00",
  "groups": [
   {
    "kept": "天涯资源",
@@ -15,13 +15,6 @@
     "魔都资源",
     "魔都动漫资源采集网采集接口",
     "魔都动漫资源"
-   ]
-  },
-  {
-   "kept": "杏吧资源站采集接口",
-   "members": [
-    "杏吧资源站采集接口",
-    "杏吧资源站"
    ]
   },
   {
@@ -51,7 +44,7 @@
     "索尼资源",
     "红牛影视②",
     "hongniu3",
-    "红牛采集"
+    "红牛资源 hnm3u8"
    ]
   }
  ],
@@ -62,13 +55,6 @@
    "kept": "天涯资源",
    "speed": 212.1,
    "kept_speed": 360.7
-  },
-  {
-   "name": "杏吧资源站",
-   "api": "https://json.xingba222.com/api.php/provide/vod",
-   "kept": "杏吧资源站采集接口",
-   "speed": 0.0,
-   "kept_speed": 396
   },
   {
    "name": "红牛影视②",
@@ -85,8 +71,8 @@
    "kept_speed": 0.0
   },
   {
-   "name": "红牛采集",
-   "api": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8/at/json",
+   "name": "红牛资源 hnm3u8",
+   "api": "https://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
    "kept": "索尼资源",
    "speed": 0.0,
    "kept_speed": 0.0

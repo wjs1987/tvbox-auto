@@ -27,7 +27,9 @@ from apply_tsfile_probe import MAX_LINES, append_hidden
 LIVE = Path(sys.argv[1] if len(sys.argv) > 1 else "live.txt")
 MAP = Path(sys.argv[2] if len(sys.argv) > 2 else "tsfile_chmap.json")
 
-TSFILE = re.compile(r"^http://([\d\.]+):(\d+)/tsfile/live/(\d{4})_1\.m3u8")
+# 主机名也要认：vip1.xinketongxun.fun / hczn.x3322.net 这类域名主机同样会错位
+# （2026-12-19 复核发现它们的 0016 也不是 CCTV-16）。
+TSFILE = re.compile(r"^http://([\w\.\-]+):(\d+)/tsfile/live/(\d{4})_1\.m3u8")
 
 # 目标台允许比常规上限多放 2 条：这些是"核对过确实属于这个台"的线路，
 # 为一个硬上限把能用的线丢掉（或让它继续挂在错的台下面）都不划算。

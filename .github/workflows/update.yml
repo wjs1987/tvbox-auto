@@ -222,6 +222,14 @@ jobs:
         # CI 里不需要 ffmpeg。必须夹在 apply_tsfile_probe（排序）之后、live_loop（尾环）之前。
         run: python apply_chmap.py live.txt tsfile_chmap.json
 
+      - name: Merge duplicate channel rows (同名台并成一行)
+        # 同一个台被上游写成两行：CCTV-3 综艺 / CCTV3、CCTV-8 电视剧 / CCTV8、CCTV-5+ 体育 / CCTV5+ …
+        # 2026-12-19 逐帧核对台标确认两行内容一致（CCTV-12 社会与法、CCTV-13 新闻、CCTV-8 电视剧
+        # 均实拍确认，CCTV-5+ 两行地址 11 条完全相同；其余裸编号行的线路全部已死，不存在内容风险）。
+        # 合并规则：同组内同一频道键 → 保留带中文名的行，另一行的线路按 URL 去重后接在后面，一条不删。
+        # 顺序：必须排在 apply_chmap（搬线往目标行追加地址）之后、live_loop（按最终行重建尾环）之前。
+        run: python merge_dup_rows.py live.txt
+
       - name: Loop live lines (last = first)
         # FongMi 直播出错自动换线时，当前是最后一条就直接放弃、不会绕回第一条
         # （LivePlaybackController.fallbackAfterError 里 channel.isLast() 提前 return）。

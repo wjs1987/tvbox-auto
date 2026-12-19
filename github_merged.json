@@ -5912,13 +5912,13 @@
    "_gh_seen": "2026-12-19"
   },
   {
-   "key": "360一伊影视",
-   "name": "360┃一伊影视",
+   "key": "zy360",
+   "name": "🎬360┃影视库",
    "type": 1,
-   "api": "https://360zy5.com/api.php/provide/vod",
+   "api": "https://360zy5.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 0,
+   "filterable": 1,
    "_gh_key": "360zy5.com/api.php/provide/vod",
    "_gh_added": "2026-12-19",
    "_gh_seen": "2026-12-19"
@@ -6122,162 +6122,6 @@
    "timeout": 20,
    "group": "APP影视",
    "_gh_key": "csp_appdrama",
-   "_gh_added": "2026-12-19",
-   "_gh_seen": "2026-12-19"
-  },
-  {
-   "key": "zy360",
-   "name": "🎬360┃影视库",
-   "type": 1,
-   "api": "https://360zy5.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "_gh_key": "360zy5.com/api.php/provide/vod",
-   "_gh_added": "2026-12-19",
-   "_gh_seen": "2026-12-19"
-  },
-  {
-   "key": "itv10",
-   "name": "itv_10",
-   "type": 1,
-   "api": "https://hong.hgyx.vip/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "_gh_key": "hong.hgyx.vip/api.php/provide/vod",
-   "_gh_added": "2026-12-19",
-   "_gh_seen": "2026-12-19"
-  },
-  {
-   "key": "分享爬虫",
-   "name": "分享爬虫",
-   "type": 1,
-   "api": "https://dy.7772888.xyz/api.php/tvbox",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "_gh_key": "dy.7772888.xyz/api.php/tvbox",
-   "_gh_added": "2026-12-19",
-   "_gh_seen": "2026-12-19"
-  },
-  {
-   "key": "桃花资源采集网采集接口",
-   "name": "桃花资源采集网采集接口",
-   "type": 1,
-   "api": "https://thzy1.me/api.php/provide/vod/at/xml",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "_gh_key": "thzy1.me/api.php/provide/vod/at/xml",
-   "_gh_added": "2026-12-19",
-   "_gh_seen": "2026-12-19"
-  },
-  {
-   "key": "分享迷你",
-   "name": "分享迷你",
-   "type": 1,
-   "api": "https://qp.69mini.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "_gh_key": "qp.69mini.com/api.php/provide/vod",
-   "_gh_added": "2026-12-19",
-   "_gh_seen": "2026-12-19"
-  },
-  {
-   "key": "稀饭影视",
-   "name": "稀饭影视",
-   "type": 1,
-   "api": "https://xifanys.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "_gh_key": "xifanys.com/api.php/provide/vod",
-   "_gh_added": "2026-12-19",
-   "_gh_seen": "2026-12-19"
-  },
-  {
-   "key": "量子2",
-   "name": "量子",
-   "type": 1,
-   "api": "http://23.224.101.30/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "_gh_key": "23.224.101.30/api.php/provide/vod",
-   "_gh_added": "2026-12-19",
-   "_gh_seen": "2026-12-19"
-  },
-  {
-   "key": "62秒播",
-   "name": "62-秒播",
-   "type": 1,
-   "api": "https://api.zeqaht.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "_gh_key": "api.zeqaht.com/api.php/provide/vod",
-   "_gh_added": "2026-12-19",
-   "_gh_seen": "2026-12-19"
-  },
-  {
-   "key": "影视星光4K直连",
-   "name": "影视 • 星光4K[直连]",
-   "type": 1,
-   "api": "https://xkykmovie.com/api/maccms",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "_gh_key": "xkykmovie.com/api/maccms",
-   "_gh_added": "2026-12-19",
-   "_gh_seen": "2026-12-19"
-  },
-  {
-   "key": "cdn09022024gitlink",
-   "name": "cdn09022024.gi",
-   "type": 1,
-   "api": "https://cdn09022024.gitlink.org.cn/api/v1/repos/xxooo/in/raw/in.bmp\">",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "_gh_key": "cdn09022024.gitlink.org.cn/api/v1/repos/xxooo/in/raw/in.bmp\">",
-   "_gh_added": "2026-12-19",
-   "_gh_seen": "2026-12-19"
-  },
-  {
-   "key": "pt",
-   "name": "pt",
-   "type": 1,
-   "api": "https://xy.183933.xyz/php/pt.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "_gh_key": "xy.183933.xyz/php/pt.php/provide/vod",
-   "_gh_added": "2026-12-19",
-   "_gh_seen": "2026-12-19"
-  },
-  {
-   "key": "taiee96",
-   "name": "taiee96",
-   "type": 1,
-   "api": "https://ww96.taiee.xyz/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "_gh_key": "ww96.taiee.xyz/api.php/provide/vod",
-   "_gh_added": "2026-12-19",
-   "_gh_seen": "2026-12-19"
-  },
-  {
-   "key": "大师兄影视",
-   "name": "大师兄影视",
-   "type": 1,
-   "api": "https://zhouyu86-bh1.pages.dev/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "_gh_key": "zhouyu86-bh1.pages.dev/api.php/provide/vod",
    "_gh_added": "2026-12-19",
    "_gh_seen": "2026-12-19"
   },
@@ -10343,6 +10187,23 @@
    "_gh_key": "csp_renren",
    "_gh_added": "2026-12-19",
    "_gh_seen": "2026-12-19"
+  },
+  {
+   "key": "lf_js_lf_live",
+   "name": "直播",
+   "type": 3,
+   "api": "./lib/lf_live_min.js",
+   "style": {
+    "type": "oval"
+   },
+   "searchable": 1,
+   "changeable": 0,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "./js/lf_live.txt",
+   "_gh_key": "./lib/lf_live_min.js",
+   "_gh_added": "2026-12-19",
+   "_gh_seen": "2026-12-19"
   }
  ],
  "live_refs": [
@@ -10381,7 +10242,7 @@
    "name": "YM",
    "url": "https://live.zbds.top/tv/iptv4.txt",
    "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-12-18"
+   "_gh_seen": "2026-12-19"
   },
   {
    "name": "QQ",
@@ -10711,7 +10572,7 @@
    "name": "范明明（需开启V6网络）",
    "url": "https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u",
    "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-12-18"
+   "_gh_seen": "2026-12-19"
   },
   {
    "name": "虎牙一起看1线",
@@ -11185,13 +11046,13 @@
    "name": "切换直播源(1)",
    "url": "https://gh.927223.xyz/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
    "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-12-16"
+   "_gh_seen": "2026-12-19"
   },
   {
    "name": "切换直播源(2)",
    "url": "https://gh.927223.xyz/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt",
    "_gh_added": "2026-11-29",
-   "_gh_seen": "2026-12-13"
+   "_gh_seen": "2026-12-19"
   },
   {
    "name": "直播",

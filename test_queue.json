@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:41:20+08:00",
+ "updated": "2026-12-19T01:56:16+08:00",
  "active_total": 20,
  "new_total": 3,
  "rot_total": 2,
@@ -120,22 +120,28 @@
    "key": "src558"
   },
   {
+   "name": "百度",
+   "api": "https://api.apibdzy.com/api.php/provide/vod/at/xml/",
+   "kind": "active",
+   "key": "sdf9da9d1"
+  },
+  {
+   "name": "金鹰云播 jinyingm3u8",
+   "api": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
+   "kind": "rot",
+   "key": "pocket_2ab551edbf366199"
+  },
+  {
+   "name": "金鹰点播【黄】",
+   "api": "https://jyzyapi.com/provide/vod/from/jinyingyun",
+   "kind": "rot",
+   "key": "zy_68"
+  },
+  {
    "name": "[69ms|apple] 天涯资源",
    "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-   "kind": "active",
+   "kind": "new",
    "key": "src528"
-  },
-  {
-   "name": "非凡秒播 [1364ms]",
-   "api": "http://ffzy5.tv/api.php/provide/vod/from/ffm3u8/",
-   "kind": "rot",
-   "key": "tim_ffzy"
-  },
-  {
-   "name": "豪华",
-   "api": "https://haohuazy.com/api.php/provide/vod",
-   "kind": "rot",
-   "key": "豪华"
   },
   {
    "name": "天涯资源",
@@ -148,12 +154,6 @@
    "api": "https://360zy.com/api.php/seaxml/vod/",
    "kind": "new",
    "key": "s2b6a7be1"
-  },
-  {
-   "name": "U酷影视",
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/at/json",
-   "kind": "new",
-   "key": "U酷影视"
   },
   {
    "name": "光速资源站采集接口地址",

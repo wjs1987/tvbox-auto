@@ -1,20 +1,14 @@
 {
-  "spider": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png",
+  "spider": "http://oss4liview.moji.com/thd_file/2026/12/17/74a8b1cf80050a3170e365ac2bf8e255.jpg",
   "sites": [
     {
-      "key": "src230",
-      "name": "影视 天涯",
+      "key": "src487",
+      "name": "天涯资源",
       "type": 1,
-      "api": "http://tyyszy.com/api.php/provide/vod",
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
+      "api": "https://tyyszy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "changeable": 1,
-      "playerType": 2,
       "timeout": 15,
       "categories": [
         "动作片",
@@ -643,13 +637,12 @@
       "hide": 1
     },
     {
-      "key": "src119",
-      "name": "火狐采集",
+      "key": "src27",
+      "name": "豪华 资源",
       "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
+      "quickSearch": 1,
       "categories": [
         "欧美剧",
         "香港剧",
@@ -813,8 +806,7 @@
         "伦理片",
         "足球",
         "AI漫剧"
-      ],
-      "hide": 1
+      ]
     },
     {
       "id": "132",
@@ -872,12 +864,13 @@
       "searchable": 1
     },
     {
-      "key": "src522",
+      "key": "src486",
       "name": "魔都资源",
       "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15,
       "hide": 1,
       "categories": [
@@ -1951,7 +1944,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 15
+      "timeout": 15,
+      "hide": 1
     },
     {
       "key": "src543",
@@ -2045,7 +2039,8 @@
         "国产人妻",
         "探花嫖娼",
         "同性恋"
-      ]
+      ],
+      "hide": 1
     },
     {
       "id": "135",
@@ -2409,17 +2404,11 @@
       ]
     },
     {
-      "id": "140",
-      "key": "src393",
       "name": "奥斯卡资源API采集接口大全",
       "api": "https://aosikazy.com/api.php/provide/vod/at/xml/",
-      "playUrl": "",
-      "search": 1,
-      "group": "影视",
       "type": 0,
-      "ext": "",
-      "isActive": true,
       "timeout": 15,
+      "key": "s2f31e0fa",
       "hide": 1,
       "categories": [
         "国产视频",
@@ -2435,7 +2424,10 @@
         "明星换脸",
         "抖阴视频",
         "女优明星",
+        "视频一区",
+        "视频二区",
         "网曝黑料",
+        "视频三区",
         "伦理三级",
         "AV解说",
         "SM调教",
@@ -2743,8 +2735,7 @@
         "古装仙侠",
         "女频恋爱",
         "成长逆袭"
-      ],
-      "hide": 1
+      ]
     },
     {
       "id": "9",
@@ -3669,7 +3660,6 @@
         "欧美动漫",
         "港台动漫",
         "海外动漫",
-        "综艺片",
         "大陆综艺",
         "港台综艺",
         "日韩综艺",
@@ -5444,6 +5434,7 @@
         "欧美动漫",
         "港台动漫",
         "海外动漫",
+        "综艺片",
         "大陆综艺",
         "港台综艺",
         "日韩综艺",
@@ -5639,7 +5630,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/17/74a8b1cf80050a3170e365ac2bf8e255.jpg",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/18/2dc2895ed77d94cfb368acd4bae8cde7.jpg",
       "timeout": 15
     },
     {
@@ -5765,7 +5756,7 @@
       "filterable": 1,
       "timeout": 15,
       "categories": [
-        "欧美精品",
+        "国产自拍",
         "动漫专栏",
         "强奸迷奸",
         "丝袜制服",
@@ -5839,8 +5830,7 @@
         "海外动漫",
         "伦理片",
         "短剧"
-      ],
-      "hide": 1
+      ]
     },
     {
       "key": "极速",
@@ -5977,7 +5967,6 @@
         "欧美动漫",
         "港台动漫",
         "海外动漫",
-        "综艺片",
         "大陆综艺",
         "港台综艺",
         "日韩综艺",
@@ -6120,7 +6109,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/17/74a8b1cf80050a3170e365ac2bf8e255.jpg",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/18/2dc2895ed77d94cfb368acd4bae8cde7.jpg",
       "timeout": 15
     },
     {
@@ -6178,7 +6167,7 @@
         "type": "rect",
         "ratio": 2
       },
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/17/74a8b1cf80050a3170e365ac2bf8e255.jpg",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/18/2dc2895ed77d94cfb368acd4bae8cde7.jpg",
       "timeout": 15
     },
     {
@@ -6568,61 +6557,6 @@
       ]
     },
     {
-      "key": "豪华",
-      "name": "豪华",
-      "type": 1,
-      "api": "https://haohuazy.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "flag": "hhyun",
-      "timeout": 15,
-      "categories": [
-        "欧美剧",
-        "香港剧",
-        "韩剧",
-        "日剧",
-        "马泰剧",
-        "伦理片",
-        "动作片",
-        "爱情片",
-        "喜剧片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "记录片",
-        "内地剧",
-        "动画片",
-        "中国动漫",
-        "日本动漫",
-        "欧美动漫",
-        "台湾剧",
-        "大陆综艺",
-        "日韩综艺",
-        "港台综艺",
-        "欧美综艺",
-        "灾难片",
-        "悬疑片",
-        "犯罪片",
-        "奇幻片",
-        "预告片",
-        "足球",
-        "篮球",
-        "台球",
-        "其他赛事",
-        "古装仙侠",
-        "现代都市",
-        "穿越年代",
-        "言情总裁",
-        "重生民国",
-        "反转爽剧",
-        "脑洞悬疑",
-        "擦边短剧",
-        "AI漫剧"
-      ]
-    },
-    {
       "key": "lzi",
       "name": "量子资源",
       "type": 1,
@@ -6674,63 +6608,6 @@
         "预告片",
         "短剧",
         "动画片",
-        "AI漫剧"
-      ]
-    },
-    {
-      "key": "hhzyapi",
-      "name": "豪华资源",
-      "type": 1,
-      "api": "https://tv2.910501.xyz/clean/hhzyapi/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "header": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36",
-        "Connection": "close"
-      },
-      "timeout": 15,
-      "categories": [
-        "欧美剧",
-        "香港剧",
-        "韩剧",
-        "日剧",
-        "马泰剧",
-        "动作片",
-        "爱情片",
-        "喜剧片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "记录片",
-        "内地剧",
-        "动画片",
-        "中国动漫",
-        "日本动漫",
-        "欧美动漫",
-        "台湾剧",
-        "大陆综艺",
-        "日韩综艺",
-        "港台综艺",
-        "欧美综艺",
-        "灾难片",
-        "悬疑片",
-        "犯罪片",
-        "奇幻片",
-        "预告片",
-        "足球",
-        "篮球",
-        "台球",
-        "其他赛事",
-        "古装仙侠",
-        "现代都市",
-        "穿越年代",
-        "言情总裁",
-        "重生民国",
-        "反转爽剧",
-        "脑洞悬疑",
         "AI漫剧"
       ]
     },
@@ -7317,50 +7194,104 @@
       "timeout": 15
     },
     {
-      "key": "src528",
-      "name": "天涯资源",
+      "key": "p_src190",
+      "name": "戏曲 秒播",
+      "type": 3,
+      "api": "csp_MusicAiLiYuanGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 2
+      },
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/18/2dc2895ed77d94cfb368acd4bae8cde7.jpg",
+      "timeout": 15
+    },
+    {
+      "key": "haohua",
+      "name": "豪华",
       "type": 1,
-      "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-      "playUrl": "",
+      "api": "https://www.haohuazy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15,
-      "hide": 1,
       "categories": [
+        "欧美剧",
+        "香港剧",
+        "韩剧",
+        "日剧",
+        "马泰剧",
+        "伦理片",
         "动作片",
-        "喜剧片",
         "爱情片",
+        "喜剧片",
         "科幻片",
         "恐怖片",
         "剧情片",
         "战争片",
-        "国产剧",
-        "欧美剧",
-        "韩国剧",
-        "日本剧",
-        "港台剧",
+        "记录片",
+        "内地剧",
+        "动画片",
+        "中国动漫",
+        "日本动漫",
+        "欧美动漫",
         "台湾剧",
-        "泰国剧",
-        "纪录片",
-        "海外剧",
         "大陆综艺",
         "日韩综艺",
         "港台综艺",
         "欧美综艺",
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "动画片",
-        "港台动漫",
-        "伦理",
-        "女频恋爱",
-        "反转爽剧",
+        "灾难片",
+        "悬疑片",
+        "犯罪片",
+        "奇幻片",
+        "预告片",
+        "足球",
+        "篮球",
+        "台球",
+        "其他赛事",
         "古装仙侠",
-        "年代穿越",
-        "脑洞悬疑",
         "现代都市",
-        "ai短剧"
+        "穿越年代",
+        "言情总裁",
+        "重生民国",
+        "反转爽剧",
+        "脑洞悬疑",
+        "擦边短剧",
+        "AI漫剧"
       ]
+    },
+    {
+      "key": "src61",
+      "name": "360 官源",
+      "type": 3,
+      "api": "csp_SP360",
+      "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png",
+      "timeout": 15
+    },
+    {
+      "key": "src222",
+      "name": "短剧",
+      "type": 3,
+      "api": "csp_Duanju",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
+      "timeout": 15
+    },
+    {
+      "key": "src221",
+      "name": "360",
+      "type": 3,
+      "api": "csp_SP33",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "jar": "http://xhztv.top/xhz/Yoursmile.jar",
+      "timeout": 15
     }
   ],
   "lives": [

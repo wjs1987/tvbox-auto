@@ -215,6 +215,13 @@ jobs:
         # 2026-12-19 起不再有"家宽测速结果"这一步，速度只有一个来源：scan_tsfile 的云端实测。
         run: python apply_tsfile_probe.py live.txt tsfile_probe.json
 
+      - name: Fix channel mismatch by tsfile map (台名对不上画面的搬走)
+        # 央视这些线路是按地址编号猜台名的（0003 → CCTV-3），但这套假设在部分主机上不成立：
+        # 有主机把 CCTV5+ 塞在 0016 位，有主机整体错一位。结果就是点 CCTV-3 却播 CCTV-5+。
+        # tsfile_chmap.json 是抽帧+台标 OCR 一次性核对出来的对照表，这里每轮构建直接套用，
+        # CI 里不需要 ffmpeg。必须夹在 apply_tsfile_probe（排序）之后、live_loop（尾环）之前。
+        run: python apply_chmap.py live.txt tsfile_chmap.json
+
       - name: Loop live lines (last = first)
         # FongMi 直播出错自动换线时，当前是最后一条就直接放弃、不会绕回第一条
         # （LivePlaybackController.fallbackAfterError 里 channel.isLast() 提前 return）。

@@ -1,5 +1,5 @@
 {
-  "when": "2026-12-19 16:58:11",
+  "when": "2026-12-19 17:14:01",
   "renamed": [
     {
       "group": "地方频道",
@@ -98,9 +98,9 @@
       "to": "CCTV-4 中文国际"
     },
     {
-      "url": "http://207.56.13.146:81/cdnlive/cctv4.m3u8",
-      "from": "CCTV4K",
-      "to": "CCTV-4 中文国际"
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub",
+      "from": "CCTV-4 中文国际",
+      "to": "CCTV4K"
     },
     {
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?",
@@ -143,7 +143,7 @@
       "to": "哈尔滨资讯"
     }
   ],
-  "in_row_dup": 35,
+  "in_row_dup": 33,
   "merged": [
     {
       "key": "文化精品",

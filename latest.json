@@ -475,12 +475,12 @@
       ]
     },
     {
-      "key": "src29",
-      "name": "光速 资源",
+      "key": "src535",
+      "name": "光速 采集",
       "type": 1,
-      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "api": "http://api.guangsuapi.com/api.php/provide/vod/",
       "searchable": 1,
-      "filterable": 0,
+      "changeable": 1,
       "categories": [
         "动作片",
         "喜剧片",
@@ -537,6 +537,56 @@
       "timeout": 15
     },
     {
+      "key": "src589",
+      "name": "索尼资源",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 15,
+      "categories": [
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "港澳剧",
+        "日剧",
+        "欧美剧",
+        "台湾剧",
+        "泰剧",
+        "韩剧",
+        "纪录片",
+        "动漫电影",
+        "伦理片",
+        "预告片",
+        "足球",
+        "篮球",
+        "台球",
+        "其他赛事",
+        "中国动漫",
+        "日本动漫",
+        "欧美动漫",
+        "大陆综艺",
+        "日韩综艺",
+        "港台综艺",
+        "欧美综艺",
+        "古装仙侠",
+        "现代都市",
+        "穿越年代",
+        "言情总裁",
+        "重生民国",
+        "反转爽剧",
+        "脑洞悬疑",
+        "擦边短剧",
+        "AI漫剧"
+      ]
+    },
+    {
       "key": "src28",
       "name": "红牛 资源",
       "type": 1,
@@ -583,67 +633,16 @@
         "擦边短剧",
         "AI漫剧"
       ],
-      "timeout": 15
+      "timeout": 15,
+      "hide": 1
     },
     {
-      "key": "src589",
-      "name": "索尼资源",
+      "key": "src27",
+      "name": "豪华 资源",
       "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list",
+      "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15,
-      "hide": 1,
-      "categories": [
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "国产剧",
-        "港澳剧",
-        "日剧",
-        "欧美剧",
-        "台湾剧",
-        "泰剧",
-        "韩剧",
-        "纪录片",
-        "动漫电影",
-        "伦理片",
-        "预告片",
-        "足球",
-        "篮球",
-        "台球",
-        "其他赛事",
-        "中国动漫",
-        "日本动漫",
-        "欧美动漫",
-        "大陆综艺",
-        "日韩综艺",
-        "港台综艺",
-        "欧美综艺",
-        "古装仙侠",
-        "现代都市",
-        "穿越年代",
-        "言情总裁",
-        "重生民国",
-        "反转爽剧",
-        "脑洞悬疑",
-        "擦边短剧",
-        "AI漫剧"
-      ]
-    },
-    {
-      "key": "src119",
-      "name": "火狐采集",
-      "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
       "categories": [
         "欧美剧",
         "香港剧",
@@ -808,15 +807,17 @@
         "伦理片",
         "足球",
         "AI漫剧"
-      ]
+      ],
+      "hide": 1
     },
     {
-      "key": "src497",
+      "key": "src486",
       "name": "魔都资源",
       "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 1,
       "timeout": 15,
       "hide": 1,
       "categories": [
@@ -996,8 +997,7 @@
         "擦边短剧",
         "AI漫剧"
       ],
-      "searchable": 1,
-      "hide": 1
+      "searchable": 1
     },
     {
       "key": "src518",
@@ -1582,8 +1582,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 15,
-      "hide": 1
+      "timeout": 15
     },
     {
       "key": "番号资源",
@@ -1756,8 +1755,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 15,
-      "hide": 1
+      "timeout": 15
     },
     {
       "key": "src523",
@@ -2830,8 +2828,7 @@
         "撸管必看",
         "偷情少妇",
         "成人黄剧"
-      ],
-      "hide": 1
+      ]
     },
     {
       "key": "11bat",
@@ -2966,8 +2963,7 @@
         "伦理片",
         "短剧"
       ],
-      "timeout": 15,
-      "hide": 1
+      "timeout": 15
     },
     {
       "key": "hsckzy888com-c558",
@@ -3395,6 +3391,7 @@
       "changeable": 1,
       "playerType": 2,
       "categories": [
+        "电影片",
         "动作片",
         "喜剧片",
         "恐怖片",
@@ -3452,6 +3449,7 @@
       "flag": "liangzi",
       "timeout": 15,
       "categories": [
+        "电影片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -3501,6 +3499,7 @@
       "flag": "liangzi",
       "timeout": 15,
       "categories": [
+        "电影片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -3550,6 +3549,7 @@
       "flag": "liangzi",
       "timeout": 15,
       "categories": [
+        "电影片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -3599,6 +3599,7 @@
       "flag": "liangzi",
       "timeout": 15,
       "categories": [
+        "电影片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -3647,6 +3648,7 @@
       "filterable": 1,
       "timeout": 15,
       "categories": [
+        "电影片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -3746,6 +3748,7 @@
       "flag": "liangzi",
       "timeout": 15,
       "categories": [
+        "电影片",
         "动作片",
         "喜剧片",
         "爱情片",
@@ -4187,10 +4190,10 @@
       ]
     },
     {
-      "key": "pocket_1083a4da6ad60b4b",
-      "name": "红牛采集",
+      "key": "pocket_efbc564c28f2a017",
+      "name": "红牛资源 hnm3u8",
       "type": 1,
-      "api": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8/at/json",
+      "api": "https://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -4237,10 +4240,10 @@
       ]
     },
     {
-      "key": "pocket_efbc564c28f2a017",
-      "name": "红牛资源 hnm3u8",
+      "key": "pocket_1083a4da6ad60b4b",
+      "name": "红牛采集",
       "type": 1,
-      "api": "https://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+      "api": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8/at/json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -5572,8 +5575,7 @@
         "海外动漫",
         "伦理片",
         "短剧"
-      ],
-      "hide": 1
+      ]
     },
     {
       "key": "极速",
@@ -5687,6 +5689,7 @@
       "filterable": 0,
       "timeout": 15,
       "categories": [
+        "电影片",
         "动作片",
         "喜剧片",
         "恐怖片",
@@ -6193,59 +6196,6 @@
       ]
     },
     {
-      "key": "guangsuapi",
-      "name": "光速资源",
-      "type": 1,
-      "api": "https://tv2.910501.xyz/clean/guangsuapi/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "header": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36",
-        "Connection": "close"
-      },
-      "timeout": 15,
-      "categories": [
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "剧情片",
-        "恐怖片",
-        "战争片",
-        "大陆剧",
-        "欧美剧",
-        "港澳剧",
-        "韩剧",
-        "动漫电影",
-        "日剧",
-        "台湾剧",
-        "泰剧",
-        "记录片",
-        "预告片",
-        "足球",
-        "篮球",
-        "台球",
-        "其他赛事",
-        "大陆综艺",
-        "日韩综艺",
-        "港台综艺",
-        "欧美综艺",
-        "中国动漫",
-        "日本动漫",
-        "欧美动漫",
-        "古装仙侠",
-        "现代都市",
-        "穿越年代",
-        "言情总裁",
-        "重生民国",
-        "反转爽剧",
-        "脑洞悬疑",
-        "AI漫剧"
-      ]
-    },
-    {
       "key": "jinyingzy",
       "name": "金鹰点播",
       "type": 1,
@@ -6658,6 +6608,7 @@
       "ext": "",
       "timeout": 15,
       "categories": [
+        "电影片",
         "动作片",
         "喜剧片",
         "恐怖片",
@@ -6980,63 +6931,6 @@
       "timeout": 15
     },
     {
-      "key": "hhzyapi",
-      "name": "豪华资源",
-      "type": 1,
-      "api": "https://tv2.910501.xyz/clean/hhzyapi/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "header": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36",
-        "Connection": "close"
-      },
-      "timeout": 15,
-      "categories": [
-        "欧美剧",
-        "香港剧",
-        "韩剧",
-        "日剧",
-        "马泰剧",
-        "动作片",
-        "爱情片",
-        "喜剧片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "记录片",
-        "内地剧",
-        "动画片",
-        "中国动漫",
-        "日本动漫",
-        "欧美动漫",
-        "台湾剧",
-        "大陆综艺",
-        "日韩综艺",
-        "港台综艺",
-        "欧美综艺",
-        "灾难片",
-        "悬疑片",
-        "犯罪片",
-        "奇幻片",
-        "预告片",
-        "足球",
-        "篮球",
-        "台球",
-        "其他赛事",
-        "古装仙侠",
-        "现代都市",
-        "穿越年代",
-        "言情总裁",
-        "重生民国",
-        "反转爽剧",
-        "脑洞悬疑",
-        "AI漫剧"
-      ]
-    },
-    {
       "name": "360资源",
       "api": "https://360zy.com/api.php/seaxml/vod/",
       "type": 1,
@@ -7143,6 +7037,59 @@
         "反转爽剧",
         "脑洞悬疑",
         "擦边短剧",
+        "AI漫剧"
+      ]
+    },
+    {
+      "key": "guangsuapi",
+      "name": "光速资源",
+      "type": 1,
+      "api": "https://tv2.910501.xyz/clean/guangsuapi/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36",
+        "Connection": "close"
+      },
+      "timeout": 15,
+      "categories": [
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "剧情片",
+        "恐怖片",
+        "战争片",
+        "大陆剧",
+        "欧美剧",
+        "港澳剧",
+        "韩剧",
+        "动漫电影",
+        "日剧",
+        "台湾剧",
+        "泰剧",
+        "记录片",
+        "预告片",
+        "足球",
+        "篮球",
+        "台球",
+        "其他赛事",
+        "大陆综艺",
+        "日韩综艺",
+        "港台综艺",
+        "欧美综艺",
+        "中国动漫",
+        "日本动漫",
+        "欧美动漫",
+        "古装仙侠",
+        "现代都市",
+        "穿越年代",
+        "言情总裁",
+        "重生民国",
+        "反转爽剧",
+        "脑洞悬疑",
         "AI漫剧"
       ]
     }

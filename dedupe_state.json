@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:48:52+08:00",
+ "updated": "2026-12-19T17:04:43+08:00",
  "groups": [
   {
    "kept": "天涯资源",
@@ -12,11 +12,8 @@
    "kept": "非凡资源",
    "members": [
     "非凡资源",
-    "影视 非凡[直连]",
-    "非凡秒播 [1364ms]",
     "7-非凡",
-    "6-非凡",
-    "无广1线(非凡)"
+    "6-非凡"
    ]
   },
   {
@@ -48,7 +45,8 @@
    "members": [
     "魔都资源",
     "魔都动漫资源采集网采集接口",
-    "影视 魔都"
+    "影视 魔都",
+    "魔都动漫资源"
    ]
   },
   {
@@ -69,8 +67,6 @@
    "kept": "速播资源站【绿】",
    "members": [
     "速播资源站【绿】",
-    "subozy",
-    "速播 资源",
     "速博资源"
    ]
   },
@@ -91,20 +87,6 @@
    "kept_speed": 0.0
   },
   {
-   "name": "影视 非凡[直连]",
-   "api": "http://ffzy.tv/api.php/provide/vod/at/xml/",
-   "kept": "非凡资源",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "非凡秒播 [1364ms]",
-   "api": "http://ffzy5.tv/api.php/provide/vod/from/ffm3u8/",
-   "kept": "非凡资源",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
    "name": "7-非凡",
    "api": "https://ffzy4.tv/api.php/provide/vod",
    "kept": "非凡资源",
@@ -119,15 +101,8 @@
    "kept_speed": 0.0
   },
   {
-   "name": "无广1线(非凡)",
-   "api": "https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json",
-   "kept": "非凡资源",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "360资源",
-   "api": "https://360zy.com/api.php/provide/vod/",
+   "name": "360 采集",
+   "api": "https://360zy.com/api.php/provide/vod?",
    "kept": "360zy",
    "speed": 0.0,
    "kept_speed": 0.0
@@ -161,6 +136,13 @@
    "kept_speed": 0.0
   },
   {
+   "name": "魔都动漫资源",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/at/json",
+   "kept": "影视 魔都",
+   "speed": 0.0,
+   "kept_speed": 0.0
+  },
+  {
    "name": "金鹰点播",
    "api": "https://tv2.910501.xyz/clean/jinyingzy/?ac=list",
    "kept": "金鹰云播 jinyingm3u8",
@@ -175,20 +157,6 @@
    "kept_speed": 0.0
   },
   {
-   "name": "subozy",
-   "api": "https://subocj.com/api.php/provide/vod/from/subm3u8/at/xml/",
-   "kept": "速播资源站【绿】",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "速播 资源",
-   "api": "https://subocj.com/api.php/provide/vod/at/xml/",
-   "kept": "速播资源站【绿】",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
    "name": "速博资源",
    "api": "https://tv2.910501.xyz/clean/subocaiji/?ac=list",
    "kept": "速播资源站【绿】",
@@ -199,13 +167,6 @@
    "name": "茅台资源",
    "api": "https://caiji.maotaizy.cc/api.php/provide/vod/at/josn/",
    "kept": "茅台资源站",
-   "speed": 0.0,
-   "kept_speed": 0.0
-  },
-  {
-   "name": "杏吧资源站",
-   "api": "https://json.xingba222.com/api.php/provide/vod",
-   "kept": "杏吧资源站采集接口",
    "speed": 0.0,
    "kept_speed": 0.0
   }

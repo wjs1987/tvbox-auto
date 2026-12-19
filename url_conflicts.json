@@ -1,7 +1,7 @@
 {
  "_说明": "同一地址挂在多个不同台名下、且尚未核对归属的清单。核对办法：对该 url 抽一帧看图/OCR 台标，把结论写进 url_owner_map.json（owner=留在哪个台名下 / hide=占位不可播），本脚本下轮自动执行。",
- "when": "2026-12-19 16:46:16",
- "count": 5,
+ "when": "2026-12-19 16:58:11",
+ "count": 4,
  "items": [
   {
    "url": "http://173.208.212.130:8181/1080p/cctv4.m3u8",
@@ -12,13 +12,6 @@
   },
   {
    "url": "http://107.150.60.122/live/cctv4hd.m3u8",
-   "names": [
-    "CCTV-4 中文国际",
-    "CCTV4K"
-   ]
-  },
-  {
-   "url": "http://58.248.112.205:8006/GD_CUCC/G_CCTV-4-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHe5MfrWrjPe5q06p5LAS8TUtN86kueV3HZoMvTL28BOV&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
    "names": [
     "CCTV-4 中文国际",
     "CCTV4K"

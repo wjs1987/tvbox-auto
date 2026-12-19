@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-19T03:07:10+08:00",
+ "updated": "2026-12-19T03:57:56+08:00",
  "groups": [
   {
-   "kept": "影视 天涯",
+   "kept": "天涯资源",
    "members": [
-    "影视 天涯",
-    "天涯API",
-    "天涯资源"
+    "天涯资源",
+    "天涯API"
    ]
   },
   {
@@ -15,7 +14,6 @@
     "360zy",
     "資源資源（直连）",
     "360资源",
-    "資源資源（直连）",
     "360 影视库",
     "66-360*"
    ]
@@ -30,13 +28,6 @@
    ]
   },
   {
-   "kept": "杏吧资源站采集接口",
-   "members": [
-    "杏吧资源站采集接口",
-    "杏吧资源站"
-   ]
-  },
-  {
    "kept": "大地av",
    "members": [
     "大地av",
@@ -48,15 +39,8 @@
   {
    "name": "天涯API",
    "api": "https://tyyszyapi.com/api.php/provide/vod",
-   "kept": "影视 天涯",
+   "kept": "天涯资源",
    "speed": 365.3,
-   "kept_speed": 259.8
-  },
-  {
-   "name": "天涯资源",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list",
-   "kept": "影视 天涯",
-   "speed": 474.3,
    "kept_speed": 259.8
   },
   {
@@ -86,13 +70,6 @@
    "kept": "魔都资源",
    "speed": 484.6,
    "kept_speed": 534.7
-  },
-  {
-   "name": "杏吧资源站",
-   "api": "https://json.xingba222.com/api.php/provide/vod",
-   "kept": "杏吧资源站采集接口",
-   "speed": 0.0,
-   "kept_speed": 190.7
   },
   {
    "name": "成人01",
